@@ -17,6 +17,18 @@ class ResearchRecordTests(unittest.TestCase):
         self.assertEqual(self.r["decision"]["state"],"hold")
         self.assertFalse(self.r["performance"]["comparison_valid"])
 
+    def test_missing_nested_field_fails(self):
+        del self.r["hardware"]["machines"][0]["memory_gb"]
+        self.assertTrue(any("memory_gb" in e for e in audit(self.r)))
+
+    def test_unexpected_field_fails(self):
+        self.r["identity"]["made_up_installation"] = True
+        self.assertTrue(any("unknown key" in e for e in audit(self.r)))
+
+    def test_wrong_data_type_fails(self):
+        self.r["hardware"]["machines"][0]["memory_gb"] = "128 gigabytes"
+        self.assertTrue(any("memory_gb" in e for e in audit(self.r)))
+
     def test_missing_section_fails(self):
         del self.r["hardware"]
         self.assertTrue(any("hardware" in e for e in audit(self.r)))
