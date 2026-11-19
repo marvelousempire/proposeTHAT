@@ -29,6 +29,26 @@ class ResearchRecordTests(unittest.TestCase):
         self.r["hardware"]["machines"][0]["memory_gb"] = "128 gigabytes"
         self.assertTrue(any("memory_gb" in e for e in audit(self.r)))
 
+    def test_cloud_provider_adoption_refused(self):
+        self.r["decision"]["state"]="adopt"
+        self.r["decision"]["human_acceptance"]="accepted"
+        self.r["receipts"]["tested"]={"state":"verified","reference":"synthetic-test","observed_at":"2026-11-19"}
+        self.r["risk_privacy"]["local_first"]={
+            "execution":"remote","inference":"remote","browser_control":"remote",
+            "private_data_egress":"allowed","cloud_fallback":"enabled",
+            "endpoint_policy":"open","proven_by":"synthetic","test_state":"passed"}
+        self.assertTrue(any("fully local" in e for e in audit(self.r)))
+
+    def test_local_only_must_be_proven_even_if_claimed(self):
+        self.r["decision"]["state"]="reuse"
+        self.r["decision"]["human_acceptance"]="accepted"
+        self.r["receipts"]["tested"]={"state":"verified","reference":"synthetic-test","observed_at":"2026-11-19"}
+        self.r["risk_privacy"]["local_first"]={
+            "execution":"local","inference":"local","browser_control":"none",
+            "private_data_egress":"unknown","cloud_fallback":"disabled",
+            "endpoint_policy":"deny-by-default","proven_by":None,"test_state":"unverified"}
+        self.assertTrue(any("fully local" in e for e in audit(self.r)))
+
     def test_missing_section_fails(self):
         del self.r["hardware"]
         self.assertTrue(any("hardware" in e for e in audit(self.r)))
