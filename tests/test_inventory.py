@@ -3,6 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from tools.build_inventory import scan, generate, category
+from tools.recommendations_index import scan_recommendations
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -13,6 +14,53 @@ class InventoryTests(unittest.TestCase):
         self.assertEqual(actual, {e["id"] for e in entries})
         self.assertEqual(len(entries), len(actual))
         self.assertTrue(all(e["record"].endswith(e["id"] + ".v2.json") for e in entries))
+
+    def test_every_experiment_has_individual_recommendations(self):
+        entries = scan(ROOT)
+        children = scan_recommendations(ROOT, entries)
+        self.assertEqual(set(e["id"] for e in entries), set(c["parent_id"] for c in children))
+        self.assertEqual(len(children), len(set(c["id"] for c in children)))
+        self.assertGreaterEqual(len(children), len(entries))
+        for child in children:
+            self.assertTrue(child["owners"])
+            self.assertTrue(child["next_test"])
+            self.assertTrue(child["source_ref"])
+            self.assertEqual(child["evidence_state"], "unverified" if child["status"] == "proposed" else child["evidence_state"])
+
+    def test_no_empty_parent_recommendations(self):
+        entries = [{"id":"blank"}]
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = root / "experiments" / "blank"
+            folder.mkdir(parents=True)
+            (folder / "recommendations.json").write_text(json.dumps({
+                "schema":"proposethat.recommendations/v1",
+                "parent_id":"blank",
+                "recommendations":[]
+            }))
+            with self.assertRaisesRegex(ValueError, "missing or empty recommendation children"):
+                scan_recommendations(root, entries)
+
+    def test_unverified_child_cannot_claim_integration(self):
+        entries=[{"id":"source"}]
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            folder=root/"experiments"/"source"
+            folder.mkdir(parents=True)
+            (folder/"review.md").write_text("Source review")
+            (folder/"recommendations.json").write_text(json.dumps({
+                "schema":"proposethat.recommendations/v1","parent_id":"source",
+                "recommendations":[{
+                    "id":"source-r01","title":"Test feature","role":"Study",
+                    "result":"Result","owners":["ACT V5"],"status":"integrated",
+                    "evidence_state":"unverified","source_ref":"experiments/source/review.md",
+                    "why":"Original recommendation","next_test":"Run proof",
+                    "receiving":{"function_owner":"Nephew One","result_owner":"Niece One"},
+                    "adoption_receipt":None
+                }]
+            }))
+            with self.assertRaisesRegex(ValueError, "without verified receipt"):
+                scan_recommendations(root, entries)
 
     def test_files_match_authoritative_folders(self):
         for path, generated in generate(ROOT).items():
