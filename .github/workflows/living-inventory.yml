@@ -1,0 +1,62 @@
+name: Living proposeTHAT inventory
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/**'
+      - 'records/**'
+      - 'inventory/**'
+      - 'tools/build_inventory.py'
+      - 'README.md'
+      - 'tests/test_inventory.py'
+      - '.github/workflows/living-inventory.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'experiments/**'
+      - 'records/**'
+      - 'inventory/**'
+      - 'tools/build_inventory.py'
+      - 'README.md'
+      - 'tests/test_inventory.py'
+      - '.github/workflows/living-inventory.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: propose-inventory-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate full source-derived index
+        if: github.event_name != 'pull_request'
+        run: python3 tools/build_inventory.py --write
+      - name: Confirm every source folder is accounted for
+        run: python3 tools/build_inventory.py --check
+      - name: Check inventory regression tests
+        run: python3 -m unittest discover -s tests -p 'test_inventory.py' -v
+      - name: Commit generated README and JSON only
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          if git diff --quiet -- README.md experiments/README.md inventory/experiments.json; then
+            echo "Inventory is already current"
+            exit 0
+          fi
+          git config user.name "proposeTHAT Inventory Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md experiments/README.md inventory/experiments.json
+          git commit -m "chore(inventory): refresh living proposal catalog [skip ci]"
+          git push origin HEAD:main
