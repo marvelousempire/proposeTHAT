@@ -34,10 +34,12 @@ def convert(manifest,folder):
     machines=[
         {"id":"fivemac","identity_evidence":"NetworkTHAT/YouSirJuan current reading required",
          "configured_runtime":[],"runtime_evidence":proof(),"memory_gb":None,
-         "compute":"Actual configured Apple Silicon runtime unverified","health":"unknown","observed_at":None},
+         "compute":"Actual configured Apple Silicon runtime unverified","health":"unknown","observed_at":None,
+         "custom_tuning":[],"reserved_services":[],"power_mode":None,"tuning_evidence":proof()},
         {"id":"dgx-spark","identity_evidence":"NetworkTHAT/YouSirJuan current reading required",
          "configured_runtime":[],"runtime_evidence":proof(),"memory_gb":None,
-         "compute":"Actual configured NVIDIA GB10 runtime unverified","health":"unknown","observed_at":None}
+         "compute":"Actual configured NVIDIA GB10 runtime unverified","health":"unknown","observed_at":None,
+         "custom_tuning":[],"reserved_services":[],"power_mode":None,"tuning_evidence":proof()}
     ]
     strategies=[
         {"id":"fivemac-alone","kind":"single","workers":["fivemac"],"state":"candidate","evidence":proof(),"bottleneck":"Current toolchain and host availability unverified"},
