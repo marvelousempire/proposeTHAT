@@ -93,7 +93,19 @@
         "memory_gb": 128,
         "compute": "Apple Metal, MLX/GGUF candidates; actual engine must be re-read",
         "health": "stale",
-        "observed_at": "2026-11-10"
+        "observed_at": "2026-11-10",
+        "custom_tuning": [
+          "Owner-described fully configured M5 Max, HyperDrive Next TB5; current power mode and inference settings unverified"
+        ],
+        "reserved_services": [
+          "Do not change active Hermes/MLX models or voice services"
+        ],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
       },
       {
         "id": "dgx-spark",
@@ -110,7 +122,19 @@
         "memory_gb": 128,
         "compute": "NVIDIA CUDA, vLLM production; specialty llama.cpp only if admitted",
         "health": "stale",
-        "observed_at": null
+        "observed_at": null,
+        "custom_tuning": [
+          "Protected Qwen3-32B-FP8 service documented historically; actual custom kernels, memory, backend and isolation to be freshly verified"
+        ],
+        "reserved_services": [
+          "Do not stop or evict existing Qwen3-32B-FP8 without approved maintenance"
+        ],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
       },
       {
         "id": "onemac",
@@ -126,7 +150,17 @@
         "memory_gb": 8,
         "compute": "CPU/Apple Metal limited; secondary I/O and orchestration candidate",
         "health": "stale",
-        "observed_at": "2026-11-10"
+        "observed_at": "2026-11-10",
+        "custom_tuning": [
+          "No assumed accelerated model runtime"
+        ],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
       }
     ],
     "storage_paths": [
@@ -136,7 +170,15 @@
         "protocol": "internal NVMe",
         "capacity_gb": 8000,
         "mounted": "unknown",
-        "observed_at": null
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
       },
       {
         "id": "hyperdrive-next-symb",
@@ -144,7 +186,15 @@
         "protocol": "Thunderbolt 5 attachment; verify negotiated speed and two 2 TB Samsung 990 Pro slots independently",
         "capacity_gb": 4000,
         "mounted": "unknown",
-        "observed_at": null
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
       },
       {
         "id": "ugreen-dxp6800-pro",
@@ -152,7 +202,15 @@
         "protocol": "direct 10 GbE NAS path; verify current connection, filesystem and free space",
         "capacity_gb": null,
         "mounted": "unknown",
-        "observed_at": null
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
       },
       {
         "id": "dgx-internal",
@@ -160,7 +218,15 @@
         "protocol": "internal NVMe",
         "capacity_gb": 4000,
         "mounted": "unknown",
-        "observed_at": null
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
       }
     ]
   },
