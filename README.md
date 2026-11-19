@@ -41,7 +41,7 @@ Repository initialization does not install third-party software, provision machi
 
 ## Portable skill — runs outside ChatGPT
 
-The [proposeTHAT Research Inventory skill](skills/proposethat-research-inventory/SKILL.md) is a standalone, local-first `SKILL.md` for existing compatible agent skill loaders. It teaches Hermes, Nephew One, Niece One and other *approved* consumers to research and file new discoveries, preserve every meaningful recommendation, regenerate the dual index, perform source tests, and emit truthful receipts. **No ChatGPT API, hosted browser, or enterprise model is required by the skill.** This is a committed source artifact, not a verified installed skill.
+The [canonical proposeTHAT Research Inventory skill](https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/SKILL.md) lives in the AI Skills Library. The [proposeTHAT compatibility copy](skills/proposethat-research-inventory/SKILL.md) is a standalone, local-first `SKILL.md` for existing compatible agent skill loaders. It teaches Hermes, Nephew One, Niece One and other *approved* consumers to research and file new discoveries, preserve every meaningful recommendation, regenerate the dual index, perform source tests, and emit truthful receipts. **No ChatGPT API, hosted browser, or enterprise model is required by the skill.** This is a committed source artifact, not a verified installed skill.
 
 To validate the exact accepted local checkout (Gitea canonical when applicable): `make accept-local`. This runs guarded source tests and saves its receipt privately; it does not start a model or install agent skills. The original AI Skills Library research method and SkillTHAT lifecycle remain authoritative.
 
