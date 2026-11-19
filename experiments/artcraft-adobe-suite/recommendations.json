@@ -1,0 +1,176 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "artcraft-adobe-suite",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "artcraft-adobe-suite-r01",
+      "title": "PhotoCraft raster editor techniques",
+      "role": "Study selected licensed file import and raster actions",
+      "result": "Study selected licensed file import and raster actions",
+      "owners": [
+        "Creative Canvas",
+        "CameraTHAT",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Test an original harmless image roundtrip",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r02",
+      "title": "VectorCraft paths and shape editor",
+      "role": "Assess vector editing, snapping and format interoperability",
+      "result": "Assess vector editing, snapping and format interoperability",
+      "owners": [
+        "ACT V5 Creative",
+        "SVGTHAT",
+        "Chromatophore"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Test a source-controlled SVG",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r03",
+      "title": "FilmCraft timeline primitives",
+      "role": "Extract frame/timeline/clip operations without another editor shell",
+      "result": "Extract frame/timeline/clip operations without another editor shell",
+      "owners": [
+        "SequenceTHAT",
+        "VideoTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Run isolated editable timeline fixture",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r04",
+      "title": "EffectCraft compositor graph",
+      "role": "Study reusable effects nodes and transitions",
+      "result": "Study reusable effects nodes and transitions",
+      "owners": [
+        "MakeTHAT",
+        "ACT V5",
+        "Chromatophore"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Render one deterministic compositing scene",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r05",
+      "title": "DesignCraft layout and print",
+      "role": "Compare publishing and page composition capabilities",
+      "result": "Compare publishing and page composition capabilities",
+      "owners": [
+        "Super Fast Look",
+        "HandbookTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Reproduce controlled multi-page layout",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r06",
+      "title": "PdfCraft document actions",
+      "role": "Compare PDF editing/export without copying proprietary code",
+      "result": "Compare PDF editing/export without copying proprietary code",
+      "owners": [
+        "DocumentTHAT",
+        "HandbookTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Roundtrip synthetic PDF",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r07",
+      "title": "Craft Anything clean-room method",
+      "role": "Evaluate agent-assisted rebuilding with observable tests",
+      "result": "Evaluate agent-assisted rebuilding with observable tests",
+      "owners": [
+        "ExtractTHAT",
+        "StubTHAT",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Use only self-authored sample program",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r08",
+      "title": "Other ArtCraft family projects",
+      "role": "Preserve and evaluate individual upstream projects added to the family inventory",
+      "result": "Preserve and evaluate individual upstream projects added to the family inventory",
+      "owners": [
+        "gameTHAT",
+        "Creative Canvas",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Pin each child revision and scope separately",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
