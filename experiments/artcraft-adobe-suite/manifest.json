@@ -3,7 +3,7 @@
   "id": "artcraft-adobe-suite",
   "review_date": "2026-11-19",
   "kind": "software",
-  "status": "source-identified-isolated-review-only",
+  "status": "expanded-source-inventory-fifteen-apps-plus-community-example",
   "upstream": {
     "repository": "storytold/photocraft (one of seven independent repositories)",
     "url": "https://github.com/storytold/photocraft",
@@ -71,6 +71,70 @@
       "pinned_revision": null,
       "installed": false,
       "tested": false
+    },
+    {
+      "id": "figcraft",
+      "role": "interface design and prototyping",
+      "url": "https://github.com/storytold/figcraft",
+      "pinned_revision": null,
+      "installed": false,
+      "tested": false
+    },
+    {
+      "id": "wordcraft",
+      "role": "word processing",
+      "url": "https://github.com/storytold/wordcraft",
+      "pinned_revision": null,
+      "installed": false,
+      "tested": false
+    },
+    {
+      "id": "soundcraft",
+      "role": "audio editing",
+      "url": "https://github.com/storytold/soundcraft",
+      "pinned_revision": null,
+      "installed": false,
+      "tested": false
+    },
+    {
+      "id": "deckcraft",
+      "role": "presentations",
+      "url": "https://github.com/storytold/deckcraft",
+      "pinned_revision": null,
+      "installed": false,
+      "tested": false
+    },
+    {
+      "id": "cadcraft",
+      "role": "computer aided design",
+      "url": "https://github.com/storytold/cadcraft",
+      "pinned_revision": null,
+      "installed": false,
+      "tested": false
+    },
+    {
+      "id": "gridcraft",
+      "role": "spreadsheets",
+      "url": "https://github.com/storytold/gridcraft",
+      "pinned_revision": null,
+      "installed": false,
+      "tested": false
+    },
+    {
+      "id": "texturecraft",
+      "role": "3D texture painting",
+      "url": "https://github.com/storytold/texturecraft",
+      "pinned_revision": null,
+      "installed": false,
+      "tested": false
+    },
+    {
+      "id": "craft-anything",
+      "role": "software inspection and clean-room rebuilding",
+      "url": "https://github.com/storytold/craft-anything",
+      "pinned_revision": null,
+      "installed": false,
+      "tested": false
     }
   ],
   "hardware_candidates": [
@@ -83,5 +147,14 @@
   "output_verified": false,
   "hardware_verified": false,
   "door": null,
-  "port": null
+  "port": null,
+  "additional_community_app": {
+    "repository": "TangencyLabs/SolidCraft",
+    "status": "community listing; not attributed to storytold"
+  },
+  "association": {
+    "subject": "morluto/rea",
+    "state": "unverified",
+    "note": "ArtCraft Craft Anything is a separate clean-room tool. No evidence the family used morluto/rea."
+  }
 }
