@@ -20,6 +20,8 @@ REQUIRED_STRATEGIES = {"single","parallel","pipeline","distributed-model"}
 
 def audit(record):
     errors=validate_shape(record)
+    if errors:
+        return errors  # Never perform semantic checks on malformed nested fields.
     if not isinstance(record,dict):
         return ["record must be an object"]
     if record.get("schema") != "proposethat.research-record/v2":
