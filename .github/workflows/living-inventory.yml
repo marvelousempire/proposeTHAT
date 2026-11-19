@@ -11,54 +11,30 @@ on:
       - 'tools/recommendations_index.py'
       - 'README.md'
       - 'tests/test_inventory.py'
+      - 'tests/test_living_index_acceptance.py'
       - '.github/workflows/living-inventory.yml'
   pull_request:
     branches: [main]
-    paths:
-      - 'experiments/**'
-      - 'records/**'
-      - 'inventory/**'
-      - 'tools/build_inventory.py'
-      - 'tools/recommendations_index.py'
-      - 'README.md'
-      - 'tests/test_inventory.py'
-      - '.github/workflows/living-inventory.yml'
   workflow_dispatch:
 
+# GitHub is a mirror when Gitea is canonical.
+# Never let an unattended GitHub bot create source commits over the Gitea owner.
 permissions:
-  contents: write
-
-concurrency:
-  group: propose-inventory-${{ github.ref }}
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  update-inventory:
+  validate-inventory:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          persist-credentials: true
-          fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Generate full source-derived index
-        if: github.event_name != 'pull_request'
-        run: python3 tools/build_inventory.py --write
-      - name: Confirm every source folder is accounted for
+      - name: Verify canonical generated README and JSON indexes
         run: python3 tools/build_inventory.py --check
-      - name: Check inventory regression tests
+      - name: Prove one added child changes both indexes in a disposable fixture
+        run: make acceptance
+      - name: Test full source inventory refusal paths
         run: python3 -m unittest discover -s tests -p 'test_inventory.py' -v
-      - name: Commit generated README and JSON only
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: |
-          if git diff --quiet -- README.md experiments/README.md inventory/experiments.json inventory/recommendations.json; then
-            echo "Inventory is already current"
-            exit 0
-          fi
-          git config user.name "proposeTHAT Inventory Bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- README.md experiments/README.md inventory/experiments.json inventory/recommendations.json
-          git commit -m "chore(inventory): refresh living proposal catalog [skip ci]"
-          git push origin HEAD:main
+      - name: Run source record and rendering gates
+        run: make test
