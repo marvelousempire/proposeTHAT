@@ -65,3 +65,16 @@ Do not use a production child or leave fixture entries in the committed inventor
 
 ## At this source checkpoint
 The index and recommendations **exist**, generator/check/tests are committed, and a new temporary-workspace regression test has been authored. We have **not yet obtained a successful full Python test log or fresh green GitHub Actions run** from the private runtime. Consequently the acceptance gate remains **OPEN**. This is explicit work, not an assumed release.
+
+
+## Executable source-acceptance handoff — November 19 follow-up
+
+**Genuine source acceptance trial on GitHub mirror:** source recommendations `lemo-opuscar-r01`, `r02`, and `r03` remain; a new bona fide proposal `lemo-opuscar-r04` (offline frame-by-frame Creative audition) is now in its parent `recommendations.json`, the machine child index, and the root README. Direct connector readback confirms **19 parent experiments and 67 recommendation children**; index entry title and next test match the parent child source, with exactly one visible `r04` row. This is **not** a runtime or canonical Gitea merge receipt.
+
+**One-command guarded check for the accepted local source:**
+```sh
+make accept-local
+```
+The new `scripts/accept-local-inventory.sh` checks for uncommitted or untracked source and stops before running if present, captures its source revision, runs inventory-check, acceptance, full tests, and manifest checks, then writes a private local source-only receipt under `~/.proposethat/private/acceptance/`. It changes no global packages, model defaults, network settings, Git branch, production files or host services. It does **not** push Gitea or GitHub; operator/owner must inspect the receipt and reconcile canonical Gitea separately. A GitHub-only clone is explicitly marked unknown/mirror, never canonical acceptance.
+
+**Known CI blocker:** GitHub Actions [run 44628206847](https://github.com/marvelousempire/proposeTHAT/actions/runs/44628206847) concluded failure; its available connected job record did not provide steps. [Dated source receipt](../receipts/living-inventory-source-change-2026-11-19.json) preserves the split verdict. Do not mark this acceptance gate closed until a real local pass plus canonical source and independent receiver readback.
