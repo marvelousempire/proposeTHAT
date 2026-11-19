@@ -39,6 +39,12 @@ Repository initialization does not install third-party software, provision machi
 
 [experiments/lemo-opuscar](experiments/lemo-opuscar/) contains the dated upstream-source comparison and offline research-record tests. Film rendering, source checkout, and owner-admitted installation have not occurred. [Studio census policy](https://github.com/marvelousempire/that-app-studio/blob/main/data/studio-app-census-policy.json) now declares proposeTHAT as a source-stage THAT App Studio app; live catalog refresh and receiver installation still need a target-owner run.
 
+## Portable skill — runs outside ChatGPT
+
+The [proposeTHAT Research Inventory skill](skills/proposethat-research-inventory/SKILL.md) is a standalone, local-first `SKILL.md` for existing compatible agent skill loaders. It teaches Hermes, Nephew One, Niece One and other *approved* consumers to research and file new discoveries, preserve every meaningful recommendation, regenerate the dual index, perform source tests, and emit truthful receipts. **No ChatGPT API, hosted browser, or enterprise model is required by the skill.** This is a committed source artifact, not a verified installed skill.
+
+To validate the exact accepted local checkout (Gitea canonical when applicable): `make accept-local`. This runs guarded source tests and saves its receipt privately; it does not start a model or install agent skills. The original AI Skills Library research method and SkillTHAT lifecycle remain authoritative.
+
 ## Research and Proving Engine v2 — November 19
 
 [Full engine method, hardware authority and remaining runtime gates](docs/RESEARCH-AND-PROVING-ENGINE-V2.md) · [13-section typed schema](schemas/research-record.v2.schema.json) · [Qwen3.8 model evidence example](records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json).
