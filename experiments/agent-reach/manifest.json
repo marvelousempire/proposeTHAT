@@ -1,0 +1,25 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "agent-reach",
+  "review_date": "2026-11-19",
+  "status": "existing-forks-and-specifications-verified-installation-unverified",
+  "upstream": {
+    "repository": "Panniantong/Agent-Reach",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "revision": null,
+    "license": "MIT per upstream; verify pinned revision"
+  },
+  "owned_sources": [
+    "marvelousempire/Agent-Reach",
+    "marvelousempire/agentreach",
+    "marvelousempire/nephew/docs/investigations/agent-reach-research-intake-bootstrap-english.md",
+    "marvelousempire/ai-skills-library/skills/SK-AGENT-REACH-RESEARCH-INTAKE.md"
+  ],
+  "distinction": "Python Agent-Reach internet research; Go agentreach is remote SSH execution and is not interchangeable",
+  "installed": false,
+  "tested": false,
+  "owner_runtime_verified": false,
+  "door": null,
+  "port": null,
+  "privacy_review_required": true
+}
