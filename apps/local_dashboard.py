@@ -33,7 +33,8 @@ class RefuseRedirect(HTTPRedirectHandler):
 LOCAL_OPENER = build_opener(ProxyHandler({}), RefuseRedirect())
 
 def fetch_local(method, path, payload=None, owner_port=9001):
-    assert path.startswith("/api/jobs")
+    if not (path == "/api/health" or re.fullmatch(r"/api/jobs(?:/[A-Za-z0-9_-]{1,128})?", path) or re.fullmatch(r"/api/library/[a-f0-9]{12}", path)):
+        raise ValueError("Unsupported Media Resolver owner path")
     raw = None if payload is None else json.dumps(payload).encode()
     req = Request("http://127.0.0.1:%d%s" % (owner_port, path),
                   data=raw, method=method,
@@ -86,7 +87,8 @@ def save_private(root, job_id, payload):
     # Only minimal research metadata leaves raw source receipt.
     candidate = prepare(payload, job_id)
     root.mkdir(parents=True, exist_ok=True, mode=0o700)
-    os.chmod(root, 0o700)
+    for folder in (root,root.parent,root.parent.parent):
+        os.chmod(folder,0o700)
     path = root / (candidate["id"] + ".json")
     encoded = json.dumps(candidate, indent=2, sort_keys=True).encode() + b"\n"
     fd = os.open(str(path), os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
@@ -138,10 +140,14 @@ class Handler(BaseHTTPRequestHandler):
     def route(self):
         return self.path.split("?",1)[0]
     def local_origin(self):
+        if self.headers.get("Host")!="127.0.0.1:%d" % self.server.server_port:
+            return False
         origin=self.headers.get("Origin")
         if not origin:return True
         return origin == "http://127.0.0.1:%d" % self.server.server_port
     def do_GET(self):
+        if not self.local_origin():
+            self.send(403,{"error":"Unexpected local browser host"});return
         from urllib.parse import parse_qs,urlsplit
         path=urlsplit(self.path).path
         if path=="/":
@@ -155,8 +161,8 @@ class Handler(BaseHTTPRequestHandler):
             self.end_headers();self.wfile.write(raw);return
         if path=="/api/status":
             try:
-                fetch_local("GET","/api/jobs?ids=nonexistent-proposethat-health-probe",owner_port=self.server.owner_port)
-                reachable=True
+                health=fetch_local("GET","/api/health",owner_port=self.server.owner_port)
+                reachable=health.get("ok") is True and health.get("id")=="media-resolver"
             except Exception:
                 reachable=False
             self.send(200,{"media_resolver_reachable":reachable,
@@ -172,19 +178,42 @@ class Handler(BaseHTTPRequestHandler):
                     self.send(404,{"error":"Job not submitted by this local console"});return
             try:
                 data=fetch_local("GET","/api/jobs/"+identifier,owner_port=self.server.owner_port)
+                job=data.get("job") if isinstance(data.get("job"),dict) else {}
+                if data.get("ok") is not True or (job and job.get("id")!=identifier):
+                    raise ValueError("Media Resolver job identity mismatch")
                 state=text_state(data)
                 terminal=state in ("completed","complete","done","succeeded","failed","error","cancelled","canceled")
-                completed = (data.get("output_true") is True or
-                             (isinstance(data.get("result"),dict) and data["result"].get("output_true") is True))
+                result=job.get("result") if isinstance(job.get("result"),dict) else {}
+                completed = (result.get("output_true") is True or data.get("output_true") is True)
+                identified = []
+                report_read = False
                 saved=False
                 if terminal:
                     with self.server.lock:
                         if not self.server.jobs[identifier].get("recorded"):
-                            candidate=save_private(self.server.inbox,identifier,data)
+                            material=data
+                            resource=result.get("resource") if isinstance(result.get("resource"),dict) else {}
+                            resource_id=resource.get("id")
+                            if state in ("completed","complete","done","succeeded") and isinstance(resource_id,str) and re.fullmatch(r"[a-f0-9]{12}",resource_id):
+                                report=fetch_local("GET","/api/library/"+resource_id,owner_port=self.server.owner_port)
+                                post=report.get("post") if isinstance(report.get("post"),dict) else {}
+                                if report.get("ok") is True and post.get("id")==resource_id:
+                                    material={"job":job,"post":post,"result":{"output_true": completed or post.get("output_true") is True}}
+                                    completed=material["result"]["output_true"]
+                                    report_read=True
+                                else:
+                                    raise ValueError("Media Resolver report identity mismatch")
+                            candidate=save_private(self.server.inbox,identifier,material)
                             self.server.jobs[identifier]["recorded"]=True
+                            self.server.jobs[identifier]["candidate"]=candidate
+                            self.server.jobs[identifier]["report_read"]=report_read
                         saved=True
+                        identified=self.server.jobs[identifier].get("candidate",{}).get("candidate_repository_urls",[])
+                        report_read=self.server.jobs[identifier].get("report_read",False)
                 self.send(200,{"job_id":identifier,"status":state,"terminal":terminal,
                                "output_true":completed,"saved":saved,
+                               "report_read":report_read,
+                               "candidate_repository_urls":identified,
                                "candidate_stage":"HOLD" if saved else "awaiting-result",
                                "note":"Requires Cleaner and actual CameraTHAT tests; nothing installed."});return
             except Exception as exc:
@@ -202,7 +231,9 @@ class Handler(BaseHTTPRequestHandler):
             link=validate_share_url(data.get("url"))
             admitted=fetch_local("POST","/api/jobs",{"url":link},owner_port=self.server.owner_port)
             identifier=job_id_from_reply(admitted)
-            with self.server.lock:self.server.jobs[identifier]={"recorded":False}
+            if admitted.get("ok") is not True:
+                raise ValueError("Media Resolver admission did not confirm acceptance")
+            with self.server.lock:self.server.jobs[identifier]={"recorded":False,"url":link}
             self.send(202,{"job_id":identifier,"status":"submitted","owner":"media-resolver"});return
         except Exception as exc:
             self.send(422,{"error":"Could not submit to local Media Resolver: "+str(exc)[:180]})
