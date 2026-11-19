@@ -1,0 +1,31 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "penclaw-glm-5-3-offensive-cyber",
+  "review_date": "2026-11-19",
+  "kind": "security-model",
+  "status": "exact-model-source-disabled-hold",
+  "upstream": {
+    "repository": "audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber",
+    "url": "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber",
+    "revision": null,
+    "license": "mit shown on disabled Hugging Face card; full license unverified"
+  },
+  "related_not_equivalent": {
+    "repository": "audnai/penclaw-GLM-5.3-abliterated",
+    "url": "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated",
+    "access": "gated, requires user account acceptance; cannot silently substitute"
+  },
+  "hardware_candidates": [
+    "fivemac",
+    "dgx-spark",
+    "clusterthat"
+  ],
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "authorization": "none",
+  "download_permitted": false,
+  "door": null,
+  "port": null
+}
