@@ -12,6 +12,9 @@ metadata:
 
 # proposeTHAT Research Inventory — portable local skill
 
+**Canonical reusable skill:** [AI Skills Library — proposeTHAT Research Inventory](https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/SKILL.md). This file remains as a compatibility copy for the proposeTHAT checkout; update teaching at its AI Skills Library owner first. Do not treat differing copies as independently accepted authority.
+
+
 This skill is usable from a local filesystem by any compatible agent that can read this `SKILL.md`. **It does not require ChatGPT.** Hermes, Nephew One, Niece One and other consumers can read this skill through their existing approved skill loaders. Do not invent a new daemon or silently copy it into global agent configurations.
 
 ## Trigger
