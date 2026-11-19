@@ -528,7 +528,11 @@
         "memory_gb",
         "compute",
         "health",
-        "observed_at"
+        "observed_at",
+        "custom_tuning",
+        "reserved_services",
+        "power_mode",
+        "tuning_evidence"
       ],
       "properties": {
         "id": {
@@ -568,6 +572,27 @@
             "string",
             "null"
           ]
+        },
+        "custom_tuning": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reserved_services": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "power_mode": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tuning_evidence": {
+          "$ref": "#/$defs/proof"
         }
       }
     },
@@ -580,7 +605,11 @@
         "protocol",
         "capacity_gb",
         "mounted",
-        "observed_at"
+        "observed_at",
+        "negotiated_gbps",
+        "free_gb",
+        "measured_transfer_mb_s",
+        "link_evidence"
       ],
       "properties": {
         "id": {
@@ -610,6 +639,27 @@
             "string",
             "null"
           ]
+        },
+        "negotiated_gbps": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "free_gb": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "measured_transfer_mb_s": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "link_evidence": {
+          "$ref": "#/$defs/proof"
         }
       }
     },
