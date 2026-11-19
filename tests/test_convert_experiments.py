@@ -7,7 +7,7 @@ from engine.validate_research import audit
 ROOT=Path(__file__).resolve().parents[1]
 FOLDERS=("lemo-opuscar","pentest-agent-suite-claude","rust-anything",
          "comfyui-photoshoot","agent-reach","rag-anything",
-         "qwen3-8-27b-ultimate-heretic-agi-neo","penclaw-glm-5-3-offensive-cyber","artcraft-adobe-suite","reverse-engineer-anything-rea")
+         "qwen3-8-27b-ultimate-heretic-agi-neo","penclaw-glm-5-3-offensive-cyber","artcraft-adobe-suite","reverse-engineer-anything-rea","meshtastic-raven")
 
 class ConversionTests(unittest.TestCase):
     def test_every_intake_migrates_to_same_contract(self):
