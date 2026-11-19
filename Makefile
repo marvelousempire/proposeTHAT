@@ -1,7 +1,7 @@
 .DEFAULT_GOAL := help
-.PHONY: help check test example cluster audit-experiments inventory inventory-check report
+.PHONY: help check test acceptance example cluster audit-experiments inventory inventory-check report
 help:
-	@printf '%s\n' 'make inventory       - regenerate README and catalog from all research folders' 'make inventory-check - fail if README, index or research folders are stale/incomplete' 'make check           - audit current Qwen reference and living index' 'make test            - run complete read-only source regression suite' 'make cluster         - compare measured and blocked cluster topology choices' 'make report          - create one static HTML proposal report, refuses overwrite'
+	@printf '%s\n' 'make inventory       - regenerate README and catalog from all research folders' 'make inventory-check - fail if README, index or research folders are stale/incomplete' 'make check           - audit current Qwen reference and living index' 'make test            - run complete read-only source regression suite' 'make acceptance      - prove new recommendation updates both indexes in temporary workspace' 'make cluster         - compare measured and blocked cluster topology choices' 'make report          - create one static HTML proposal report, refuses overwrite'
 inventory:
 	@python3 tools/build_inventory.py --write
 inventory-check:
@@ -10,6 +10,8 @@ check: inventory-check
 	@python3 engine/validate_research.py records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json
 test: inventory-check
 	@python3 -m unittest discover -s tests -v
+acceptance:
+	@python3 -m unittest discover -s tests -p 'test_living_index_acceptance.py' -v
 example: check
 cluster:
 	@python3 engine/validate_research.py records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json --cluster
