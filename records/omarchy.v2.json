@@ -1,0 +1,310 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "omarchy",
+    "kind": "software",
+    "source": "https://github.com/omacom/omarchy",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": "MIT reported by official repository; pin before code reuse",
+    "prior_reviews": [
+      "experiments/omarchy/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Analyze Omarchy agentic Linux user experience and operations without altering existing machines",
+    "expected_result": "Select proven agent-friendly workflow ideas that integrate into ACT V5/Hello/Automata rather than replacing customized Mac/DGX systems",
+    "acceptance": [
+      "Pin upstream and relevant installer docs",
+      "Prove isolated read-only demo or spare VM with synthetic tasks",
+      "Preserve DGX CUDA/vLLM and macOS services",
+      "Adopt only tested compatible component"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "NetworkTHAT/YouSirJuan",
+      "ClusterTHAT",
+      "stackTHAT",
+      "Automata",
+      "ACT V5",
+      "Hello Avery Goodman",
+      "Hermes",
+      "SkillTHAT",
+      "MakeTHAT"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Exact current DGX custom kernel/CUDA/vLLM settings",
+      "Current installed desktop/agent preferences and owner workflows",
+      "Live FiveMac M5 environment and VM support"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Agent-friendly Arch/Hyprland desktop with keyboard-driven focus, themes and development workflow",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Preliminary Omarchy ARM support for NVIDIA DGX Spark as of 4.5 publisher announcement",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Existing ACT V5 persistent canvas, bespoke Mac/DGX model/runtime and ClusterTHAT governance",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Desktop launchers and developer tools",
+      "Agent skills and diagnostics",
+      "Theme and workspace control"
+    ],
+    "reusable_parts": [
+      "Keyboard launcher and tiling UX reference",
+      "Agent-readable diagnostic contract",
+      "Non-destructive plugin/theming approach"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "A full Arch Linux/Hyprland desktop and matching kernel/graphics support",
+      "Official ISO installation changes OS/disks; cannot run in production",
+      "Official M native support M1/M2/M3/Neo, not current FiveMac M5 Max",
+      "DGX ARM preview not proof of CUDA/GB10 production parity"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Arch Linux distribution and desktop configuration",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Requires supported isolated desktop plus measured selected task; production host OS replacement prohibited"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Requires supported isolated desktop plus measured selected task; production host OS replacement prohibited"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Requires supported isolated desktop plus measured selected task; production host OS replacement prohibited"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Requires supported isolated desktop plus measured selected task; production host OS replacement prohibited"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Omarchy is not a distributed model runtime"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "An OS desktop installer does not improve combined model memory; only bounded tasks can be distributed by the true ClusterTHAT owner"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "ISO can rewrite target disk",
+      "Arch kernel/graphics changes could disrupt DGX GB10 CUDA/vLLM",
+      "M5 Max native installation not advertised",
+      "Installer may touch attached storage",
+      "Unverified privacy and agent permissions"
+    ],
+    "data_boundary": "Read-only public source and isolated demo; production Macs/DGX never altered",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/omarchy",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Pin upstream, inspect installer and distinguish non-destructive demo from system replacement",
+      "Verify exact current customized host and protected workloads through owners",
+      "Use official web demo or supported isolated VM without host disk operations",
+      "Compare launcher, crash diagnostics and agent skills with ACT V5/Hello",
+      "Choose smallest licensed UX/micro-slice and test independently"
+    ],
+    "rollback": "Never install over a running OS; delete only isolated demo/VM with approved owner controls"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Promising agent-first desktop ideas, but production OS replacement is high risk and unnecessary",
+    "next_action": "Run read-only official demo and audit useful individual desktop/agent patterns, no Spark disk install",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}
