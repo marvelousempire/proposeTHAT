@@ -1,0 +1,71 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "agent-reach",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "agent-reach-r01",
+      "title": "Public-source channel router",
+      "role": "Choose suitable local controlled reader for GitHub, web and media",
+      "result": "Choose suitable local controlled reader for GitHub, web and media",
+      "owners": [
+        "ResearchTHAT",
+        "proposeTHAT",
+        "Hello Avery Goodman"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/agent-reach/review.md",
+      "why": "Earlier proposeTHAT assessment of agent-reach; recommendation to validate, not installed feature",
+      "next_test": "Test a public GitHub page with a local reader",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "agent-reach-r02",
+      "title": "Backend health and fallback",
+      "role": "Select only preapproved local alternatives on failure",
+      "result": "Select only preapproved local alternatives on failure",
+      "owners": [
+        "NetworkTHAT",
+        "MonitorTHAT",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/agent-reach/review.md",
+      "why": "Earlier proposeTHAT assessment of agent-reach; recommendation to validate, not installed feature",
+      "next_test": "Simulate channel outage without cookies",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "agent-reach-r03",
+      "title": "Provenance and intake receipts",
+      "role": "Preserve links, dates and extracted source evidence",
+      "result": "Preserve links, dates and extracted source evidence",
+      "owners": [
+        "ResearchTHAT",
+        "Historia",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/agent-reach/review.md",
+      "why": "Earlier proposeTHAT assessment of agent-reach; recommendation to validate, not installed feature",
+      "next_test": "Compare receipts against original public source",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
