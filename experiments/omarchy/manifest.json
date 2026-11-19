@@ -1,0 +1,40 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "omarchy",
+  "review_date": "2026-11-19",
+  "kind": "software",
+  "status": "research-only-OS-install-prohibited-on-working-hosts",
+  "upstream": {
+    "repository": "omacom/omarchy",
+    "url": "https://github.com/omacom/omarchy",
+    "revision": null,
+    "license": "MIT shown in upstream GitHub; verify at pin"
+  },
+  "related_install_source": {
+    "repository": "omacom/omarchy-iso",
+    "url": "https://github.com/omacom/omarchy-iso",
+    "install_effect": "OS installer writes a full disk/partition image, NOT a safe app setup"
+  },
+  "release_observation": "Omarchy 4.5.0 official site, November 2026; preliminary DGX Spark ARM64 support; Apple Silicon native Omarchy M supports M1/M2/M3, not M5",
+  "ownership": [
+    "YouSirJuan/NetworkTHAT",
+    "stackTHAT",
+    "ClusterTHAT",
+    "Automata",
+    "Hello Avery Goodman",
+    "ACT V5",
+    "SkillTHAT",
+    "Hermes"
+  ],
+  "hardware_candidates": [
+    "FiveMac M5 Max via disposable VM only where supported",
+    "DGX Spark research or isolated test host, NOT OS replacement",
+    "Spare explicitly approved x86/ARM computer"
+  ],
+  "installed": false,
+  "tested": false,
+  "hardware_verified": false,
+  "output_verified": false,
+  "door": null,
+  "port": null
+}
