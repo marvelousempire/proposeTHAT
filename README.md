@@ -38,3 +38,18 @@ Repository initialization does not install third-party software, provision machi
 ## First real study
 
 [experiments/lemo-opuscar](experiments/lemo-opuscar/) contains the dated upstream-source comparison and offline research-record tests. Film rendering, source checkout, and owner-admitted installation have not occurred. [Studio census policy](https://github.com/marvelousempire/that-app-studio/blob/main/data/studio-app-census-policy.json) now declares proposeTHAT as a source-stage THAT App Studio app; live catalog refresh and receiver installation still need a target-owner run.
+
+## Research and Proving Engine v2 — November 19
+
+[Full engine method, hardware authority and remaining runtime gates](docs/RESEARCH-AND-PROVING-ENGINE-V2.md) · [13-section typed schema](schemas/research-record.v2.schema.json) · [Qwen3.8 model evidence example](records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json).
+
+The original general R&D contract now has a **real source auditor, 13-section machine-readable reports, five single/cluster topology alternatives, and a dependency-free HTML report renderer**. The human report separates source, install, running, benchmark and application proof. The reusable teaching is in [AI Skills Library](https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/technology-research-comparison-proving/SKILL.md).
+
+```sh
+make check
+make test
+make cluster
+make report          # creates a new static report once, refuses overwrite
+```
+
+A passing source test is not live Fleet/ClusterTHAT placement, a deployed proposal app, or an installed ACT V5 renderer. Next: approved read-only owner probes, independently measured model/hardware evidence, source-bound benching and actual receiving.
