@@ -1,0 +1,33 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "hermes-local-model-lineup",
+  "kind": "model",
+  "review_date": "2026-11-19",
+  "status": "existing-owner-research-offline-proof-pending",
+  "upstream": {
+    "url": "https://github.com/unslothai/unsloth",
+    "revision": null,
+    "license": "per-model licenses and tool licenses must be pinned"
+  },
+  "role": "Local model selection, serving, quantization and fine-tuning comparison",
+  "expected_result": "Benchmark trainable and deployable Qwen, DeepSeek, Mistral, GLM, Kimi and gpt-oss on actual FiveMac/DGX under Hermes tool tasks",
+  "existing_owners": [
+    "ModelTHAT",
+    "Hermes",
+    "Automata",
+    "NetworkTHAT/YouSirJuan",
+    "ClusterTHAT",
+    "stackTHAT",
+    "SkillTHAT"
+  ],
+  "installed": false,
+  "tested": false,
+  "hardware_verified": false,
+  "output_verified": false,
+  "local_first_required": true,
+  "cloud_inference_allowed": false,
+  "private_data_egress_allowed": false,
+  "default_service_changed": false,
+  "door": null,
+  "port": null
+}
