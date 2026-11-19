@@ -58,6 +58,29 @@ class InventoryTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "manifest identity/schema mismatch"):
                 scan(root)
 
+    def test_orphan_record_refuses(self):
+        with tempfile.TemporaryDirectory() as path:
+            root = Path(path)
+            (root / "experiments" / "active").mkdir(parents=True)
+            (root / "records").mkdir()
+            for name in ("README.md", "review.md", "Makefile"):
+                (root / "experiments" / "active" / name).write_text("research")
+            (root / "experiments" / "active" / "manifest.json").write_text(json.dumps({
+                "schema":"proposethat.experiment/v1", "id":"active",
+                "review_date":"2026-11-19", "installed":False,
+                "upstream":{"url":"https://github.com/example/active"}
+            }))
+            receipt = {k:{"state":"unknown"} for k in
+                       ("source","installed","running","tested","benchmarked","production_changed")}
+            (root / "records" / "active.v2.json").write_text(json.dumps({
+                "schema":"proposethat.research-record/v2",
+                "identity":{"id":"active"}, "decision":{"state":"hold"},
+                "receipts":receipt
+            }))
+            (root / "records" / "forgotten.v2.json").write_text("{}")
+            with self.assertRaisesRegex(ValueError, "orphan v2 record"):
+                scan(root)
+
     def test_categories_keep_model_and_game_distinct(self):
         self.assertEqual(category("local-llm", "qwen-test"), "Models")
         self.assertEqual(category("skill", "awesome-gamedev-agent-skills"), "Games")
