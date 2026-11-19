@@ -53,3 +53,9 @@ make report          # creates a new static report once, refuses overwrite
 ```
 
 A passing source test is not live Fleet/ClusterTHAT placement, a deployed proposal app, or an installed ACT V5 renderer. Next: approved read-only owner probes, independently measured model/hardware evidence, source-bound benching and actual receiving.
+
+## Uniform v2 records for every current experiment
+
+All seven existing discoveries now have a [same-schema record](records/) without pretending to have been installed. `python3 -m engine.new_record experiments/<slug>/manifest.json --output records/<slug>.v2.json` creates a new record for future intakes; the tool refuses overwrite. `engine/schema_check.py` checks the documented field vocabulary and `engine/validate_research.py` enforces safety and evidence semantics. The self-contained `engine/render_report.py` provides a reusable, CSS-only, responsive, dark/light-aware report with all thirteen sections.
+
+Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its output stays private and the collector does not grant worker identity, confirm host health or replace ClusterTHAT nominations.
