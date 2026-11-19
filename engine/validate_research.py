@@ -5,6 +5,11 @@ import datetime as dt
 import json
 from pathlib import Path
 
+try:
+    from engine.schema_check import validate_shape
+except ModuleNotFoundError:
+    from schema_check import validate_shape
+
 REQUIRED = ("identity","function_result","ecosystem","uniqueness","hardware","stack",
             "cluster","performance","risk_privacy","experiment","decision","presentation","receipts")
 PROOFS = ("source","installed","running","tested","benchmarked","production_changed")
@@ -14,7 +19,7 @@ ALLOWED_STATES = {"hold","research","test","adopt","adapt","reuse","reject"}
 REQUIRED_STRATEGIES = {"single","parallel","pipeline","distributed-model"}
 
 def audit(record):
-    errors=[]
+    errors=validate_shape(record)
     if not isinstance(record,dict):
         return ["record must be an object"]
     if record.get("schema") != "proposethat.research-record/v2":
