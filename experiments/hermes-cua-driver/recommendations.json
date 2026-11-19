@@ -1,0 +1,71 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "hermes-cua-driver",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "hermes-cua-driver-r01",
+      "title": "Existing Hermes native computer use",
+      "role": "Qualify built-in driver rather than another MCP or CUA engine",
+      "result": "Qualify built-in driver rather than another MCP or CUA engine",
+      "owners": [
+        "Hermes",
+        "Hello Avery Goodman",
+        "Drive My Mac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-cua-driver/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-cua-driver; recommendation to validate, not installed feature",
+      "next_test": "Run read-only doctor on FiveMac",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-cua-driver-r02",
+      "title": "Scoped native desktop actions",
+      "role": "Use local approved mouse/keyboard/window automation",
+      "result": "Use local approved mouse/keyboard/window automation",
+      "owners": [
+        "Automata",
+        "Approval Engine",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-cua-driver/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-cua-driver; recommendation to validate, not installed feature",
+      "next_test": "Test disposable local application",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-cua-driver-r03",
+      "title": "Computer-use safety and recovery",
+      "role": "Bind permissions, kill switch and exact action receipts",
+      "result": "Bind permissions, kill switch and exact action receipts",
+      "owners": [
+        "Nephew One",
+        "Niece One",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-cua-driver/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-cua-driver; recommendation to validate, not installed feature",
+      "next_test": "Run safe refusal and abort test",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
