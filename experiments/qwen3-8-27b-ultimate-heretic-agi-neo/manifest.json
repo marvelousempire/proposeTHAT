@@ -1,0 +1,51 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "qwen3-8-27b-ultimate-heretic-agi-neo",
+  "review_date": "2026-11-19",
+  "kind": "local-llm-gguf",
+  "status": "published-model-found-no-local-verification",
+  "upstream": {
+    "repository": "DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF",
+    "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF",
+    "revision": null,
+    "license": "apache-2.0 displayed; verify model/base/merge provenance at pin"
+  },
+  "base_model": "Qwen/Qwen3.8-27B",
+  "size_class": "27B",
+  "candidate_quantizations": [
+    {
+      "quant": "IQ3_M",
+      "approx_gb": 12.8
+    },
+    {
+      "quant": "Q4_K_M",
+      "approx_gb": 16.8
+    },
+    {
+      "quant": "Q5_K_M",
+      "approx_gb": 19.5
+    },
+    {
+      "quant": "Q6_K",
+      "approx_gb": 22.1
+    },
+    {
+      "quant": "Q8_0",
+      "approx_gb": 28.6
+    }
+  ],
+  "notes": "Approximate publisher-listed disk weights; runtime KV cache, modality projector and overhead are additional. Files may include MTP variants.",
+  "recommended_first_quant": "Q4_K_M",
+  "target_candidates": [
+    "FiveMac M5 Max",
+    "DGX Spark"
+  ],
+  "hardware_verified": false,
+  "installed": false,
+  "tested": false,
+  "quality_measured": false,
+  "unsloth_training_compatibility": "unknown; GGUF is inference artifact, not suitable directly as Unsloth training base",
+  "door": null,
+  "port": null,
+  "production_default_changed": false
+}
