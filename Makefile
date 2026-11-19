@@ -1,18 +1,20 @@
 .DEFAULT_GOAL := help
-.PHONY: help check test example cluster audit-experiments
+.PHONY: help check test example cluster audit-experiments inventory inventory-check report
 help:
-	@printf '%s\n' 'make check            - audit Qwen reference record' 'make test             - run research engine regression tests' 'make example          - print source-held reference verdict' 'make cluster          - compare five topologies with evidence states' 'make audit-experiments - validate indexed experiment packets'
-check:
+	@printf '%s\n' 'make inventory       - regenerate README and catalog from all research folders' 'make inventory-check - fail if README, index or research folders are stale/incomplete' 'make check           - audit current Qwen reference and living index' 'make test            - run complete read-only source regression suite' 'make cluster         - compare measured and blocked cluster topology choices' 'make report          - create one static HTML proposal report, refuses overwrite'
+inventory:
+	@python3 tools/build_inventory.py --write
+inventory-check:
+	@python3 tools/build_inventory.py --check
+check: inventory-check
 	@python3 engine/validate_research.py records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json
-test:
+test: inventory-check
 	@python3 -m unittest discover -s tests -v
 example: check
 cluster:
 	@python3 engine/validate_research.py records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json --cluster
-audit-experiments:
+audit-experiments: inventory-check
 	@for file in experiments/*/manifest.json; do python3 -m json.tool "$$file" >/dev/null || exit 1; done
-	@echo 'PASS: JSON parse of experiment manifests, not runtime installation'
-
-.PHONY: report
-report:
+	@echo 'PASS: manifests and living inventory; NOT physical installation'
+report: check
 	@python3 -m engine.render_report records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json --output build/reports/qwen3-8-27b-ultimate-heretic-agi-neo.html
