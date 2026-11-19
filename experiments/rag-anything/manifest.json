@@ -1,0 +1,34 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "rag-anything",
+  "review_date": "2026-11-19",
+  "status": "source-reviewed-isolated-preflight-pending",
+  "upstream": {
+    "repository": "HKUDS/RAG-Anything",
+    "url": "https://github.com/HKUDS/RAG-Anything",
+    "revision": null,
+    "license": "MIT upstream; verify at pin",
+    "release_example": "v1.4.4; do not assume target compatible"
+  },
+  "kind": "multimodal-document-retrieval",
+  "owner_comparison": [
+    "marvelousempire/standard-rag-stack",
+    "Nephew LightRAG integration",
+    "WordPress Knowledge OS",
+    "ResearchTHAT",
+    "StudyTHAT",
+    "IngredientTHAT"
+  ],
+  "hardware_candidates": [
+    "FiveMac",
+    "DGX Spark"
+  ],
+  "hardware_verified": false,
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "door": null,
+  "port": null,
+  "model_variant": null,
+  "privacy": "local-only preferred; explicit approval before external model/API or parsing private material"
+}
