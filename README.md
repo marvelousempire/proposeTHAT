@@ -97,7 +97,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**66 tracked recommendations** linked to **19 experiment folders**. These are proposed opportunities, not installed or tested features.
+**67 tracked recommendations** linked to **19 experiment folders**. These are proposed opportunities, not installed or tested features.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -140,6 +140,7 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [lemo-opuscar](experiments/lemo-opuscar/) | [Cinematic style library](experiments/lemo-opuscar/recommendations.json) · `lemo-opuscar-r01` | Super Fast Look, ACT V5 Creative, MakeTHAT | PROPOSED / unverified | Test a small original film style against existing CSS/GSAP/FFmpeg |
 | [lemo-opuscar](experiments/lemo-opuscar/) | [Storyboard and film-direction method](experiments/lemo-opuscar/recommendations.json) · `lemo-opuscar-r02` | SequenceTHAT, VideoTHAT, ResearchTHAT | PROPOSED / unverified | Compare one storyboard's inputs and output against existing owner |
 | [lemo-opuscar](experiments/lemo-opuscar/) | [Source-to-video rendering pipeline](experiments/lemo-opuscar/recommendations.json) · `lemo-opuscar-r03` | VideoTHAT, Automata, FiveMac | PROPOSED / unverified | Render a small synthetic clip offline and inspect quality, size and timing |
+| [lemo-opuscar](experiments/lemo-opuscar/) | [Offline frame-by-frame creative audition](experiments/lemo-opuscar/recommendations.json) · `lemo-opuscar-r04` | ACT V5 Creative, Super Fast Look, VideoTHAT, MakeTHAT, SequenceTHAT, Automata | PROPOSED / unverified | On qualified FiveMac, produce a 3–5 second synthetic local clip with the approved current FFmpeg/video owner, extract timed frame thumbnails, compare one Lemo style against current owned tools, verify hashes and retain source-only privacy receipts |
 | [meshtastic-raven](experiments/meshtastic-raven/) | [Offline LoRa message transport](experiments/meshtastic-raven/recommendations.json) · `meshtastic-raven-r01` | Raven, NetworkTHAT, Automata | PROPOSED / unverified | Prove packet delivery on two owned radios |
 | [meshtastic-raven](experiments/meshtastic-raven/) | [Five-node relay recovery](experiments/meshtastic-raven/recommendations.json) · `meshtastic-raven-r02` | Raven, ClusterTHAT, MonitorTHAT | PROPOSED / unverified | Test relay loss and return on verified nodes |
 | [meshtastic-raven](experiments/meshtastic-raven/) | [Phone and Mac radio cassette](experiments/meshtastic-raven/recommendations.json) · `meshtastic-raven-r03` | Raven, ACT V5, CameraTHAT | PROPOSED / unverified | Verify local permission and status |
