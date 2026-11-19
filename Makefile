@@ -1,7 +1,7 @@
 .DEFAULT_GOAL := help
-.PHONY: help check test acceptance example cluster audit-experiments inventory inventory-check report
+.PHONY: help check test acceptance example cluster audit-experiments inventory inventory-check accept-local report
 help:
-	@printf '%s\n' 'make inventory       - regenerate README and catalog from all research folders' 'make inventory-check - fail if README, index or research folders are stale/incomplete' 'make check           - audit current Qwen reference and living index' 'make test            - run complete read-only source regression suite' 'make acceptance      - prove new recommendation updates both indexes in temporary workspace' 'make cluster         - compare measured and blocked cluster topology choices' 'make report          - create one static HTML proposal report, refuses overwrite'
+	@printf '%s\n' 'make inventory       - regenerate README and catalog from all research folders' 'make inventory-check - fail if README, index or research folders are stale/incomplete' 'make check           - audit current Qwen reference and living index' 'make test            - run complete read-only source regression suite' 'make acceptance      - prove new recommendation updates both indexes in temporary workspace' 'make accept-local     - guarded real Mac source acceptance with private result receipt' 'make cluster         - compare measured and blocked cluster topology choices' 'make report          - create one static HTML proposal report, refuses overwrite'
 inventory:
 	@python3 tools/build_inventory.py --write
 inventory-check:
@@ -20,3 +20,6 @@ audit-experiments: inventory-check
 	@echo 'PASS: manifests and living inventory; NOT physical installation'
 report: check
 	@python3 -m engine.render_report records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json --output build/reports/qwen3-8-27b-ultimate-heretic-agi-neo.html
+
+accept-local:
+	@bash scripts/accept-local-inventory.sh
