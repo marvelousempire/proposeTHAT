@@ -12,3 +12,7 @@ cluster:
 audit-experiments:
 	@for file in experiments/*/manifest.json; do python3 -m json.tool "$$file" >/dev/null || exit 1; done
 	@echo 'PASS: JSON parse of experiment manifests, not runtime installation'
+
+.PHONY: report
+report:
+	@python3 -m engine.render_report records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json --output build/reports/qwen3-8-27b-ultimate-heretic-agi-neo.html
