@@ -39,6 +39,7 @@ make check
 make test
 make cluster
 make audit-experiments
+make report  # once only, refuses overwrite
 ```
 
 These never download a model, probe a machine, open a port, modify a service, install an app, or call an external API. They validate declared source facts and evidence boundaries.
@@ -46,9 +47,15 @@ These never download a model, probe a machine, open a port, modify a service, in
 ## What remains unfinished
 
 1. Connect exact live read-only YouSirJuan/NetworkTHAT, ClusterTHAT, MonitorTHAT and stackTHAT evidence through existing owner-approved adapters, preserving timestamps and equipment configurations.
-2. Validate schema with approved SchemaTHAT reader and generate actual human-readable Super Fast Look report (not a mockup), ACT V5 Bone/Grand Canvas receiving only upon proof.
+2. Source for an offline, escaped self-contained HTML research report exists; qualify actual output against the owner acceptance, then connect ACT V5 Bone/Grand Canvas only upon receiver proof. Independent SchemaTHAT acceptance is still open.
 3. Pin real model and installed reference revisions; isolate a genuine Q4/Q5 test without changing Hermes defaults.
 4. Compare real single-worker, parallel, pipeline and where viable cross-vendor distributed inference on identical workloads, including network and storage bottlenecks.
 5. Integrate with proposeTHAT intake, SkillTHAT lifecycle and user-visible Studio/ACT presentation; verify actual Mac operation and recovery.
 
 **Source merge is not installed runtime proof.**
+
+## Uniform intake updates
+
+`engine/new_record.py` converts any existing experiment v1 manifest into a schema-complete HOLD state, and the existing seven folders have been recorded as individual `records/*.v2.json` files. This guarantees a consistent *record shape*, not equal research depth or live execution. `engine/render_report.py` is an escaped, fully self-contained HTML presentation, respecting system dark/light mode, mobile fit and Reduced Motion. It does not execute untrusted source and is not yet an accepted running ACT receiver.
+
+[Read-only FiveMac/DGX host snapshot handoff](HOST-AND-CLUSTER-READBACK.md) provides an owner-safe next step. Further source validators need actual CI/local Python receipt and the accepted host-source readback before status can be upgraded beyond SOURCE BUILT.
