@@ -1,0 +1,304 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "artcraft-adobe-suite",
+    "kind": "software",
+    "source": "https://github.com/storytold/photocraft",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": null,
+    "prior_reviews": [
+      "experiments/artcraft-adobe-suite/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Evaluate the seven Rust creative applications and extract reusable capabilities",
+    "expected_result": "Compare real editing, media and file-format functions against THAT App Studio and ACT V5, without installing a parallel foreign shell",
+    "acceptance": [
+      "Pin every original app revision/license separately",
+      "Build and test one original app with a harmless own test file",
+      "Prove an isolated useful function and ACT-compatible handoff before adoption"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "ACT V5 Grand Canvas",
+      "CameraTHAT",
+      "MakeTHAT",
+      "SequenceTHAT",
+      "Cabinet Kitchen",
+      "Super Fast Look",
+      "Bone Fast Look",
+      "stackTHAT",
+      "Automata",
+      "ClusterTHAT",
+      "SkillTHAT"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "ArtCraft seven distinct source revisions and licenses",
+      "Whether any ArtCraft code used morluto/rea (unproved)",
+      "Actual compatible ACT V5 receiver and file-format tests"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Rust-written open-source creative editor modules and file format implementations are candidates for reuse; actual feature quality untested",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Existing continuous Grand Canvas and owner-qualified media/camera/creative system may provide integration ArtCraft lacks; actual parity to confirm",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Image editing",
+      "Video timeline",
+      "Compositing",
+      "PDF and design",
+      "Native Rust modules"
+    ],
+    "reusable_parts": [
+      "Smallest tested image edit primitive",
+      "Portable file parser/exporter",
+      "Timeline node/sequence component",
+      "AI-assisted editor interface integration"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Pin and audit each of PhotoCraft, VectorCraft, FilmCraft, LightCraft, EffectCraft, DesignCraft, PdfCraft",
+      "Verify Rust toolchain and graphics dependencies separately, including Apple Metal and any GPU/codec support",
+      "Preserve distinct REA source; ArtCraft association with Reverse Engineer Anything is unverified"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Separate Rust source applications, not one compiled suite artifact",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Live hardware, graphics, source and network benchmarks unverified"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Live hardware, graphics, source and network benchmarks unverified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Live hardware, graphics, source and network benchmarks unverified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Live hardware, graphics, source and network benchmarks unverified"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Not required for a Rust GUI editor and no cross-vendor model sharding proof"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Native Rust GUI experiments prioritize local FiveMac; DGX secondary renderer/model worker only with verified model, network and admission. Distributed single GPU not established."
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Copyright/trade dress and licensing review",
+      "Unverified format compatibility and data-loss risks",
+      "Untrusted code/dependency execution",
+      "Unknown graphical host support"
+    ],
+    "data_boundary": "Isolated synthetic local assets only, no proprietary Adobe code or uploaded private media",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/artcraft-adobe-suite",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Identify seven distinct repos and pin each license/commit",
+      "Read existing ACT V5/creative owner implementations",
+      "Test one harmless file in an isolated Rust build",
+      "Compare fidelity, features and performance with best existing THAT function",
+      "Test one owner-approved micro-slice integration and rollback"
+    ],
+    "rollback": "Do not replace an existing working editor or original files; delete only isolated experiment-owned artifacts"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Source candidates identified; actual compiled function, tests and owner adapter missing",
+    "next_action": "Choose PhotoCraft read-only file import or FilmCraft timeline as first scoped Rust benchmark and verify exact build dependencies",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}
