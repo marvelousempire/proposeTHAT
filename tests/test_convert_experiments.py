@@ -5,11 +5,9 @@ from engine.new_record import convert
 from engine.validate_research import audit
 
 ROOT=Path(__file__).resolve().parents[1]
-FOLDERS=("lemo-opuscar","pentest-agent-suite-claude","rust-anything",
-         "comfyui-photoshoot","agent-reach","rag-anything",
-         "qwen3-8-27b-ultimate-heretic-agi-neo","penclaw-glm-5-3-offensive-cyber","artcraft-adobe-suite","reverse-engineer-anything-rea","meshtastic-raven")
+FOLDERS=tuple(sorted(p.name for p in (ROOT / "experiments").iterdir() if p.is_dir() and not p.name.startswith(".")))
 
-# Kokonut UI uses the same experiment v1 intake contract.
+# Every experiment must convert; new folders are included automatically.
 class ConversionTests(unittest.TestCase):
     def test_every_intake_migrates_to_same_contract(self):
         for slug in FOLDERS:
