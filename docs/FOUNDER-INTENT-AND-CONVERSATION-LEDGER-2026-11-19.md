@@ -63,3 +63,21 @@ The actual generated inventory, not this historical list, decides whether the fo
 ## Current delivery boundaries
 
 The 13-section research engine, static report builder, schema, local host snapshot tool and experiment stubs are *source code*. The new living index generator will be source-built and CI-connected; that does not prove a running local ACT V5 front end or measured live cluster inference. The explicit next acceptance is owner-approved FiveMac readback, checks/test pass, current Gitea canonical synchronization, and a genuine receiving result in the original ACT V5 Stage.
+
+
+## November 19 clarification — recommendation children are mandatory
+
+**User direction retained in accessible conversation:**
+> "You gotta add everything from the beginning. I’m looking at this one that you had that says Lemo LEMO OPUSCAR. That needs to be in there too. All that from the beginning on down"
+
+> "Like when you recommend it The five components I evaluate first section you said there , you have AI tool approval and the rest. You must always add those too."
+
+> "The serious recommendations you find that match and line up with our grand canvas, our ACTV five, our automata, our nephew, one, our niece, one, everything you know what I mean."
+
+**Required behavior:** Every meaningful recommendation becomes an individually addressable child of its source experiment, with parent, unique ID, owner candidates, Function/Result accountability, reason, actual review source, status, proof requirements and next smallest test. Do not omit the first Lemo Opuscar experiment, the named Kokonut UI selections, or later discoveries. Do not use one vague summary to replace five separately recommended capabilities. Where a recommendation fits several existing THAT apps, record all applicable owners but do not install duplicate engines.
+
+**Source backfill performed:** `experiments/*/recommendations.json` records **66 individually proposed capabilities** across the **19 experiments** present in the November 19 inventory. These are curated from accessible conversation and committed source reviews, not proof of individual app installation or complete byte-for-byte archival of every prior chat. For an externally supplied screenshot, keep the source identity and a reference; never infer full original media files are preserved in public GitHub.
+
+**Living double index implementation:** `tools/build_inventory.py` reads all parent folders and `tools/recommendations_index.py` validates child status and source linkage. It generates root README experiment and recommendation sections plus `inventory/experiments.json` and `inventory/recommendations.json`. Each new folder requires a valid, nonempty recommendation inventory. Verified/integrated claims need a real receipt.
+
+**Remaining acceptance boundary:** GitHub source creation and its files do not prove GitHub Actions executed successfully, the canonical Gitea source was reconciled, or the installed ACT V5/Automata/Nephew/Niece owner consumed any child recommendation. Those require separate physical, runtime and receiver receipts.
