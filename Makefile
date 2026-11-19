@@ -23,3 +23,7 @@ report: check
 
 accept-local:
 	@bash scripts/accept-local-inventory.sh
+
+.PHONY: open-local
+open-local:
+	@bash scripts/open-local-intake.sh

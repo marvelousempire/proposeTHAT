@@ -14,6 +14,18 @@
 
 ResearchTHAT investigates, ClassifyTHAT classifies, ExtractTHAT and DNAThat identify reusable structures, SkillTHAT governs the method, stackTHAT inventories actual qualified resources, Automata coordinates authorized actions, and ACT V5 Grand Canvas presents verified outcomes. MakeTHAT and SequenceTHAT assemble eligible micro-slices. Super Rick, Scrappy-Doo, Queen Yeah Right, Ace Roundup and existing Briefcase reviewer slots are evidence-bearing roles, not assumed deployed agents.
 
+## Open the real local intake app — active development branch
+
+The **real** local browser application lives at [apps/local_dashboard.py](apps/local_dashboard.py). It uses the existing Media Resolver job interface: submit a public share URL, read the actual processing state and saved result, extract potential source links and file an unapproved CameraTHAT research candidate. It uses Python's standard library, serves only on this Mac, and opens your default browser automatically.
+
+From an accepted checkout of the `feature/media-resolver-guarded-intake-20261119` branch, run:
+
+```sh
+make open-local
+```
+
+This is not the previous static HTML preview. The real app can still report **Media Resolver unavailable**, **job failed**, or **security HOLD** if the existing owner is down or evidence is missing. It does not install trackers, enable the Cleaner, show an ACT V5 audition stage, or automatically deploy anything. See [exact operator instructions and test boundaries](docs/MEDIA-RESOLVER-CAMERATHAT-INTAKE.md).
+
 ## Standard experiment operations
 
 From inside an experiment directory:
