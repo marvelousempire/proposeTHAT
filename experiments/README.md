@@ -31,3 +31,5 @@ Each discovery gets a separate directory with `README.md`, `manifest.json`, `rev
 **Shared process:** preserve source and exact upstream revision → compare stackTHAT current owners and hardware → qualified isolated installation → original behavior test and receipt → optional ACT V5 Bone Fast Look or Grand Canvas receiving. Unknown evidence always HOLDs. No arbitrary network security tests or disruption to shared model/ComfyUI services.
 
 For Photoshoot, from its folder run `python3 scripts/preflight.py --comfy-root /exact/path/to/ComfyUI` to inspect a real checkout. It never changes the machine. The separately approved `scripts/install-reviewed.sh` requires an actual reviewed 40-character Git commit, the operator's target path, and `PROPOSETHAT_INSTALL_APPROVED=YES`. Installation is not a render test and does not restart ComfyUI. The user's preferences/models remain at the actual ComfyUI owner.
+
+| [kokonutui](kokonutui/) | kokonut-labs/kokonutui | private, selective React motion/UI research; v2 comparison | no |
