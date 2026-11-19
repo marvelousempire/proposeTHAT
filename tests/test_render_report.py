@@ -12,7 +12,7 @@ class RenderTests(unittest.TestCase):
         self.assertIn("<!doctype html>",html)
         self.assertEqual(html.count('class="chapter"'),13)
         self.assertIn("FIVEMAC",html.upper())
-        self.assertIn("DGX SPARK",html.upper())
+        self.assertIn("DGX-SPARK",html.upper())
         self.assertIn("distributed-model",html)
         self.assertNotIn("https://cdn.",html)
         self.assertNotIn("<script",html)
