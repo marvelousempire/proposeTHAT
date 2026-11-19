@@ -1,17 +1,57 @@
-# Media Resolver -> proposeTHAT: guarded CameraTHAT intake (source-stage pilot)
+# proposeTHAT — actual local Media Resolver intake (source candidate)
 
-**Purpose:** Connect Media Resolver's existing local `GET /api/jobs/<job_id>` job receipt to a private proposeTHAT intake record without giving untrusted social-media content authority to install software.
+**This is a real loopback Python application, not a static visual mockup.** It runs a local HTTP server, opens the user's default browser, and makes real Media Resolver job requests through the owner loopback API. There is no npm install, outside AI API or hosted browser involved in the proposeTHAT layer.
 
-**Implemented in this branch:** `tools/media_resolver_intake.py` reads an existing local job receipt, collects GitHub candidate URLs, records its SHA-256 fingerprint, links it to CameraTHAT, and creates a new HOLD-status candidate under a local `inbox/media-resolver/` folder. It refuses duplicate IDs and non-loopback servers. The saved intake contains no full transcript, media or credentials. No automatic network calls beyond the user-specified local loopback receipt read. The receipt response shape has not been validated against a running owner; `output_true` is conservatively treated as incomplete unless explicitly true.
+## One-command use on an approved Mac
 
-**Try after receiving onto a trusted local checkout:**
+From the already-approved checked-out **feature branch**, run:
+
 ```sh
-python3 -m unittest discover -s tests -p 'test_media_resolver_intake.py'
-python3 tools/media_resolver_intake.py --job-id YOUR_JOB_ID
-# OR with a local fixture:
-python3 tools/media_resolver_intake.py --job-id example --from-json /private/path/job.json
+bash scripts/open-local-intake.sh
 ```
 
-**Important:** This step **does not** create an official experiment, update the living index, activate the Cleaner, run containers, install trackers or notify the user. The next owner-verified integration is: Media Resolver submits a completed job ID to this local intake command; a controlled reviewer promotes the candidate into the existing parent/child filing method; the Cleaner produces a security receipt; an isolated CameraTHAT test produces benchmark evidence; Automata requests explicit approval before production. Gitea remains canonical and GitHub work should be reconciled before merging, not pushed over divergent local history.
+The script launches `apps/local_dashboard.py` and opens the actual local app automatically. To stop only this process press **Ctrl-C** in the Terminal where it is running.
 
-**Security:** The job payload is untrusted. Treat links as source leads only, never as executable shell instructions. Confirm licenses and source integrity, enforce sandbox network/secret restrictions, and deny production without separate operator approval and rollback proof.
+For a *temporary isolated checkout* that does not replace the existing repo:
+
+```sh
+dir="$(mktemp -d)" && git clone --quiet --depth 1 --branch feature/media-resolver-guarded-intake-20261119 https://github.com/marvelousempire/proposeTHAT.git "$dir/proposeTHAT" && bash "$dir/proposeTHAT/scripts/open-local-intake.sh"
+```
+
+The GitHub repository is private; this requires the Mac's existing approved GitHub credentials. Do not insert personal-access tokens into a command or chat.
+
+## What the real screen does
+
+1. Opens a local browser UI on an operating-system-selected free loopback port, avoiding any guessed shared-service door.
+2. Reads Media Resolver's real `GET /api/health` to show current reachability.
+3. Accepts **one user-provided public HTTPS share link** and submits it to the existing `POST http://127.0.0.1:9001/api/jobs`.
+4. Receives a real job ID, polls `GET /api/jobs/<id>` and follows a completed job's exact `result.resource.id` to `GET /api/library/<receipt-id>` when available.
+5. Extracts potential GitHub source leads, shows status and saves minimal candidate details to `~/.proposethat/private/inbox/media-resolver/` with HOLD stage.
+6. **Never** installs, executes, downloads a GitHub repository, modifies CameraTHAT, or claims the Cleaner/board approved anything.
+
+If Media Resolver is offline or the job lacks complete evidence, the UI says so. A completed media job is not equivalent to `output_true`; an extracted GitHub link is not automatically a trusted upstream source.
+
+## Security and technical boundaries
+
+- Browser UI binds only `127.0.0.1` and checks exact Host / Origin on requests. No LAN listener.
+- Owner requests go only to loopback, refuse external redirects and proxies and enforce 2MB response caps.
+- User links must use public HTTPS; loopback/private hostnames and raw IP URLs are rejected. Media Resolver must still apply its own canonical-source URL restrictions, authentication and acquisition rules.
+- The proposeTHAT app stores no raw transcripts, media, cookies, model prompts, API tokens or authentication secrets.
+- Candidate source links are extracted strings requiring independent Cleaner verification.
+- The app uses existing Media Resolver processing: its own inference routing, private-data egress posture and source rights must be validated by the actual owner. This source code **cannot prove** those host settings.
+- The code has isolated loopback HTTP and refusal tests, but **neither GitHub source nor synthetic tests prove the app was installed, launched or connected on FiveMac**.
+
+## Test and acceptance
+
+```sh
+python3 -m unittest discover -s tests -p 'test_media_resolver_intake.py' -v
+python3 -m unittest discover -s tests -p 'test_local_dashboard.py' -v
+```
+
+First acceptance: observe the real UI, submit a safe owned public post, obtain a matched Media Resolver job and report, and inspect a newly saved HOLD candidate. If the same report contains no actual repository URL, present an empty source-lead list instead of inventing one.
+
+## What is next after this working intake
+
+Cleaner must operate as an existing-owner, authorized OSINT/dependency/security review, emitting explicit HOLD/FAIL/PASS receipts. After verified source and legal review, an isolated CameraTHAT audition worker may benchmark an authorized tracker and request board/operator approval. The ACT V5 audition display, notifications and production deployment **do not exist as qualified receiving components from this branch**.
+
+Do not merge this GitHub branch over a divergent canonical Gitea checkout. Preserve the current working Hermes, Qwen, Media Resolver and CameraTHAT processes.
