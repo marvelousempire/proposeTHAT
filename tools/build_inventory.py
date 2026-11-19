@@ -63,6 +63,12 @@ def scan(root=ROOT):
             "folder": "experiments/" + folder.name + "/",
             "record": "records/" + folder.name + ".v2.json",
         })
+    # No research record may remain invisible because its experiment folder vanished.
+    for record_file in sorted((root / "records").glob("*.v2.json")):
+        slug = record_file.name.removesuffix(".v2.json")
+        if not (root / "experiments" / slug).is_dir():
+            errors.append(slug + ": orphan v2 record has no experiment folder")
+    # The index must never silently drop a previously filed source.
     if errors: raise ValueError("\n".join(errors))
     if not entries: raise ValueError("no experiments found")
     return entries
