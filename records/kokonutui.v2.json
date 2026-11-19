@@ -1,0 +1,316 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "kokonutui",
+    "kind": "design",
+    "source": "https://github.com/kokonut-labs/kokonutui",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": "MIT upstream; exact source pin pending",
+    "prior_reviews": [
+      "experiments/kokonutui/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Assess Kokonut UI motion and AI agent interface components as existing-owner micro-slices",
+    "expected_result": "Improve approved ACT V5 and Super Fast Look controls with a locally bundled, independently tested interactive component",
+    "acceptance": [
+      "Pin upstream and each component's dependencies/license",
+      "Compare existing ACT/MakeTHAT implementations two ways",
+      "Prove accessible pointer/touch/keyboard/reduced-motion states in local sandbox",
+      "No private AI/provider calls or hosted runtime"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "ACT V5 Grand Canvas",
+      "Chromatophore",
+      "Morph Law",
+      "Super Fast Look",
+      "Bone Fast Look",
+      "MakeTHAT",
+      "stackTHAT",
+      "SkillTHAT",
+      "AI Skills Library",
+      "Hello/Nephew"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Exact component ownership and existing behaviors require current owner inventory",
+      "No registered/installed Kokonut UI source demonstrated"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "AI agent tool-approval and context UI, inline citations, model selector, motion controls, navigation and media widgets (publisher-listed)",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Established persistent ACT V5 stage, contextual rails, Chromatophore, native input behavior and independent governance",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Motion components",
+      "React UI controls",
+      "Mobile interaction",
+      "Agent activity visualization"
+    ],
+    "reusable_parts": [
+      "AI Tool Approval",
+      "AI Context Meter",
+      "AI State Loading",
+      "Marking Menu",
+      "Synced Transcript"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "React, Tailwind CSS 4, shadcn/ui and per-component Motion/lucide dependencies",
+      "Exact pinned component commits and locally cached dependencies",
+      "No shadcn MCP CLI installation in canonical project during research",
+      "Self-contained Super Fast Look must not absorb React runtime by default"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "React/TypeScript components, Tailwind 4, Motion",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Actual approved browser/build environment and timed behavior unverified"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Actual approved browser/build environment and timed behavior unverified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Actual approved browser/build environment and timed behavior unverified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Actual approved browser/build environment and timed behavior unverified"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Not relevant to an interactive component library; no combined GPU memory claim"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Local FiveMac React/browser visual testing is probable best fit; DGX GPU or distributed model inference adds no reasoned benefit to UI component evaluation"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "CLI installs dependencies and modifies repository configuration",
+      "Possible unreviewed package/telemetry requests",
+      "Accessibility and excessive motion",
+      "Overlapping/replacing ACT V5 owner controls",
+      "Remote MCP/hosted agent setup must remain disabled"
+    ],
+    "data_boundary": "All app content, browser states and inference local; reviewed public source download only with permission",
+    "authorization": "not-requested",
+    "protect_running_services": true,
+    "local_first": {
+      "execution": "unknown",
+      "inference": "none",
+      "browser_control": "unknown",
+      "private_data_egress": "unknown",
+      "cloud_fallback": "disabled",
+      "endpoint_policy": "deny-by-default",
+      "proven_by": null,
+      "test_state": "unverified"
+    }
+  },
+  "experiment": {
+    "folder": "experiments/kokonutui",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Pin source and five selected components",
+      "Find equivalent ACT/MakeTHAT parts",
+      "Install one offline reviewed component into disposable React fixture only",
+      "Test touch, pointer, keyboard, reduced-motion and responsive layout",
+      "Compare real bundle cost and behavior against existing owner",
+      "Qualify ACT V5 receiving only after proof"
+    ],
+    "rollback": "Delete only experiment-owned local fixture, never modify ACT or existing component owners"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "High-potential reusable agent controls and interaction patterns but no source-pinned local test or qualified component adoption",
+    "next_action": "Run isolated local Tool Approval and State Loading component comparison with existing ACT/Hello components",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}
