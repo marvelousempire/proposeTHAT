@@ -1,0 +1,71 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "qwenputer",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "qwenputer-r01",
+      "title": "RISC-V computer inside model",
+      "role": "Explore compiled CPU-like exact computation within Qwen weights",
+      "result": "Explore compiled CPU-like exact computation within Qwen weights",
+      "owners": [
+        "Language Pie",
+        "Optimus Instant Baby",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwenputer/review.md",
+      "why": "Earlier proposeTHAT assessment of qwenputer; recommendation to validate, not installed feature",
+      "next_test": "Compare arithmetic to native deterministic code",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "qwenputer-r02",
+      "title": "In-weight memory and filesystem concepts",
+      "role": "Study state semantics without confusing them with durable storage",
+      "result": "Study state semantics without confusing them with durable storage",
+      "owners": [
+        "Historia",
+        "ModelTHAT",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwenputer/review.md",
+      "why": "Earlier proposeTHAT assessment of qwenputer; recommendation to validate, not installed feature",
+      "next_test": "Test controlled persistence/expiry",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "qwenputer-r03",
+      "title": "QwenFX internal coding workflow",
+      "role": "Compare agent-in-model coding research with external safe tools",
+      "result": "Compare agent-in-model coding research with external safe tools",
+      "owners": [
+        "Hermes",
+        "SkillTHAT",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwenputer/review.md",
+      "why": "Earlier proposeTHAT assessment of qwenputer; recommendation to validate, not installed feature",
+      "next_test": "Audit isolated source and executable effects",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
