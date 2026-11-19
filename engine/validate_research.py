@@ -110,6 +110,20 @@ def audit(record):
         errors.append("stage verified requires running proof")
     if record["risk_privacy"].get("protect_running_services") is not True:
         errors.append("protect_running_services must be true")
+    # Source metadata is insufficient to authorize hosted services or private data egress.
+    if dec.get("state") in ("adopt","adapt","reuse"):
+        local=record["risk_privacy"].get("local_first")
+        if not isinstance(local,dict) or any((
+                local.get("execution")!="local",
+                local.get("inference") not in ("local","none"),
+                local.get("browser_control") not in ("local","none"),
+                local.get("private_data_egress")!="blocked",
+                local.get("cloud_fallback")!="disabled",
+                local.get("endpoint_policy")!="deny-by-default",
+                local.get("test_state")!="passed",
+                not local.get("proven_by"),
+        )):
+            errors.append("adoption requires independently proven fully local runtime, denied private-data egress and no cloud fallback")
     if receipt.get("production_changed",{}).get("state")=="verified" and record["risk_privacy"].get("authorization")!="verified-effect":
         errors.append("production changes require verified effect authorization")
     return errors
