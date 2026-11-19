@@ -5,6 +5,11 @@ import json
 from collections import Counter
 from pathlib import Path
 
+try:
+    from tools.recommendations_index import scan_recommendations, recommendations_table, recommendations_payload
+except ModuleNotFoundError:
+    from recommendations_index import scan_recommendations, recommendations_table, recommendations_payload
+
 ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- PROPOSETHAT-INVENTORY:START -->"
 END = "<!-- PROPOSETHAT-INVENTORY:END -->"
@@ -95,6 +100,7 @@ def table(entries, prefix=""):
 
 def generate(root=ROOT):
     entries = scan(root)
+    children = scan_recommendations(root, entries)
     payload = json.dumps({"schema": "proposethat.living-inventory/v1",
                           "source": "experiments/*/manifest.json + records/*.v2.json",
                           "count": len(entries), "categories": dict(sorted(Counter(e["category"] for e in entries).items())),
@@ -102,15 +108,25 @@ def generate(root=ROOT):
     readme_path = root / "README.md"
     readme = readme_path.read_text()
     section = START + "\n" + table(entries) + END
+    child_start = "<!-- PROPOSETHAT-RECOMMENDATIONS:START -->"
+    child_end = "<!-- PROPOSETHAT-RECOMMENDATIONS:END -->"
+    child_section = child_start + "\n" + recommendations_table(children) + child_end
     if START in readme or END in readme:
         if readme.count(START) != 1 or readme.count(END) != 1 or readme.index(START) > readme.index(END):
             raise ValueError("README has invalid inventory markers")
         readme = readme[:readme.index(START)] + section + readme[readme.index(END) + len(END):]
     else:
         readme = readme.rstrip() + "\n\n" + section + "\n"
+    if child_start in readme or child_end in readme:
+        if readme.count(child_start) != 1 or readme.count(child_end) != 1 or readme.index(child_start) > readme.index(child_end):
+            raise ValueError("README has invalid recommendation markers")
+        readme = readme[:readme.index(child_start)] + child_section + readme[readme.index(child_end) + len(child_end):]
+    else:
+        readme = readme.rstrip() + "\n\n" + child_section + "\n"
     experiments_readme = "# proposeTHAT experiments\n\nThis full index is generated from the actual folders and records. Do not edit manually.\n\n" + table(entries, "../")
     return {readme_path: readme, root / "experiments" / "README.md": experiments_readme,
-            root / "inventory" / "experiments.json": payload}
+            root / "inventory" / "experiments.json": payload,
+            root / "inventory" / "recommendations.json": recommendations_payload(children)}
 
 def main():
     parser = argparse.ArgumentParser()
@@ -131,7 +147,7 @@ def main():
     for path, data in expected.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(data)
-    print("UPDATED: " + str(len(scan())) + " experiments indexed from folders")
+    print("UPDATED: " + str(len(scan())) + " experiments and their child recommendations indexed")
 
 if __name__ == "__main__":
     main()
