@@ -8,6 +8,8 @@ Each discovery gets a separate directory with `README.md`, `manifest.json`, `rev
 | [pentest-agent-suite-claude](pentest-agent-suite-claude/) | H-mmer/pentest-agents | experiment stub | no |
 | [rust-anything](rust-anything/) | erkamyaman/rust-anything | experiment stub | no |
 | [comfyui-photoshoot](comfyui-photoshoot/) | ralksta/ComfyUI-Photoshoot | experiment stub and read-only host preflight, reviewed opt-in installation script | no |
+| [agent-reach](agent-reach/) | Panniantong/Agent-Reach | existing-fork research and verification stub | no new runtime verified |
+| [rag-anything](rag-anything/) | HKUDS/RAG-Anything | multimodal research comparison and isolated stub | no |
 
 **Shared process:** preserve source and exact upstream revision → compare stackTHAT current owners and hardware → qualified isolated installation → original behavior test and receipt → optional ACT V5 Bone Fast Look or Grand Canvas receiving. Unknown evidence always HOLDs. No arbitrary network security tests or disruption to shared model/ComfyUI services.
 
