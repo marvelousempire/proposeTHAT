@@ -329,6 +329,79 @@
         },
         "protect_running_services": {
           "const": true
+        },
+        "local_first": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "execution",
+            "inference",
+            "browser_control",
+            "private_data_egress",
+            "cloud_fallback",
+            "endpoint_policy",
+            "proven_by",
+            "test_state"
+          ],
+          "properties": {
+            "execution": {
+              "enum": [
+                "local",
+                "unknown",
+                "remote"
+              ]
+            },
+            "inference": {
+              "enum": [
+                "local",
+                "none",
+                "unknown",
+                "remote"
+              ]
+            },
+            "browser_control": {
+              "enum": [
+                "local",
+                "none",
+                "unknown",
+                "remote"
+              ]
+            },
+            "private_data_egress": {
+              "enum": [
+                "blocked",
+                "unknown",
+                "allowed"
+              ]
+            },
+            "cloud_fallback": {
+              "enum": [
+                "disabled",
+                "unknown",
+                "enabled"
+              ]
+            },
+            "endpoint_policy": {
+              "enum": [
+                "deny-by-default",
+                "unknown",
+                "open"
+              ]
+            },
+            "proven_by": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "test_state": {
+              "enum": [
+                "passed",
+                "unverified",
+                "failed"
+              ]
+            }
+          }
         }
       }
     },
