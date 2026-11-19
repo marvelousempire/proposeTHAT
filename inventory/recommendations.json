@@ -1,0 +1,1329 @@
+{
+  "schema": "proposethat.recommendations-index/v1",
+  "source": "experiments/*/recommendations.json",
+  "count": 66,
+  "experiment_count": 19,
+  "entries": [
+    {
+      "id": "agent-reach-r01",
+      "parent_id": "agent-reach",
+      "title": "Public-source channel router",
+      "role": "Choose suitable local controlled reader for GitHub, web and media",
+      "result": "Choose suitable local controlled reader for GitHub, web and media",
+      "owners": [
+        "ResearchTHAT",
+        "proposeTHAT",
+        "Hello Avery Goodman"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/agent-reach/review.md",
+      "why": "Earlier proposeTHAT assessment of agent-reach; recommendation to validate, not installed feature",
+      "next_test": "Test a public GitHub page with a local reader",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "agent-reach-r02",
+      "parent_id": "agent-reach",
+      "title": "Backend health and fallback",
+      "role": "Select only preapproved local alternatives on failure",
+      "result": "Select only preapproved local alternatives on failure",
+      "owners": [
+        "NetworkTHAT",
+        "MonitorTHAT",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/agent-reach/review.md",
+      "why": "Earlier proposeTHAT assessment of agent-reach; recommendation to validate, not installed feature",
+      "next_test": "Simulate channel outage without cookies",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "agent-reach-r03",
+      "parent_id": "agent-reach",
+      "title": "Provenance and intake receipts",
+      "role": "Preserve links, dates and extracted source evidence",
+      "result": "Preserve links, dates and extracted source evidence",
+      "owners": [
+        "ResearchTHAT",
+        "Historia",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/agent-reach/review.md",
+      "why": "Earlier proposeTHAT assessment of agent-reach; recommendation to validate, not installed feature",
+      "next_test": "Compare receipts against original public source",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r01",
+      "parent_id": "artcraft-adobe-suite",
+      "title": "PhotoCraft raster editor techniques",
+      "role": "Study selected licensed file import and raster actions",
+      "result": "Study selected licensed file import and raster actions",
+      "owners": [
+        "Creative Canvas",
+        "CameraTHAT",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Test an original harmless image roundtrip",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r02",
+      "parent_id": "artcraft-adobe-suite",
+      "title": "VectorCraft paths and shape editor",
+      "role": "Assess vector editing, snapping and format interoperability",
+      "result": "Assess vector editing, snapping and format interoperability",
+      "owners": [
+        "ACT V5 Creative",
+        "SVGTHAT",
+        "Chromatophore"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Test a source-controlled SVG",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r03",
+      "parent_id": "artcraft-adobe-suite",
+      "title": "FilmCraft timeline primitives",
+      "role": "Extract frame/timeline/clip operations without another editor shell",
+      "result": "Extract frame/timeline/clip operations without another editor shell",
+      "owners": [
+        "SequenceTHAT",
+        "VideoTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Run isolated editable timeline fixture",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r04",
+      "parent_id": "artcraft-adobe-suite",
+      "title": "EffectCraft compositor graph",
+      "role": "Study reusable effects nodes and transitions",
+      "result": "Study reusable effects nodes and transitions",
+      "owners": [
+        "MakeTHAT",
+        "ACT V5",
+        "Chromatophore"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Render one deterministic compositing scene",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r05",
+      "parent_id": "artcraft-adobe-suite",
+      "title": "DesignCraft layout and print",
+      "role": "Compare publishing and page composition capabilities",
+      "result": "Compare publishing and page composition capabilities",
+      "owners": [
+        "Super Fast Look",
+        "HandbookTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Reproduce controlled multi-page layout",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r06",
+      "parent_id": "artcraft-adobe-suite",
+      "title": "PdfCraft document actions",
+      "role": "Compare PDF editing/export without copying proprietary code",
+      "result": "Compare PDF editing/export without copying proprietary code",
+      "owners": [
+        "DocumentTHAT",
+        "HandbookTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Roundtrip synthetic PDF",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r07",
+      "parent_id": "artcraft-adobe-suite",
+      "title": "Craft Anything clean-room method",
+      "role": "Evaluate agent-assisted rebuilding with observable tests",
+      "result": "Evaluate agent-assisted rebuilding with observable tests",
+      "owners": [
+        "ExtractTHAT",
+        "StubTHAT",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Use only self-authored sample program",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "artcraft-adobe-suite-r08",
+      "parent_id": "artcraft-adobe-suite",
+      "title": "Other ArtCraft family projects",
+      "role": "Preserve and evaluate individual upstream projects added to the family inventory",
+      "result": "Preserve and evaluate individual upstream projects added to the family inventory",
+      "owners": [
+        "gameTHAT",
+        "Creative Canvas",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/artcraft-adobe-suite/review.md",
+      "why": "Earlier proposeTHAT assessment of artcraft-adobe-suite; recommendation to validate, not installed feature",
+      "next_test": "Pin each child revision and scope separately",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "awesome-gamedev-agent-skills-r01",
+      "parent_id": "awesome-gamedev-agent-skills",
+      "title": "Selective game-engine skill router",
+      "role": "Choose only relevant game skills instead of loading all guidance",
+      "result": "Choose only relevant game skills instead of loading all guidance",
+      "owners": [
+        "gameTHAT",
+        "SkillTHAT",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/awesome-gamedev-agent-skills/review.md",
+      "why": "Earlier proposeTHAT assessment of awesome-gamedev-agent-skills; recommendation to validate, not installed feature",
+      "next_test": "Compare routing on local engine tasks",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "awesome-gamedev-agent-skills-r02",
+      "parent_id": "awesome-gamedev-agent-skills",
+      "title": "Cross-engine build acceptance",
+      "role": "Require real compile and interaction proof per supported engine",
+      "result": "Require real compile and interaction proof per supported engine",
+      "owners": [
+        "gameTHAT",
+        "ROMTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/awesome-gamedev-agent-skills/review.md",
+      "why": "Earlier proposeTHAT assessment of awesome-gamedev-agent-skills; recommendation to validate, not installed feature",
+      "next_test": "Test one local engine sample",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "awesome-gamedev-agent-skills-r03",
+      "parent_id": "awesome-gamedev-agent-skills",
+      "title": "Consistent art and asset workflow",
+      "role": "Reuse licensed asset-production advice without duplicating owner",
+      "result": "Reuse licensed asset-production advice without duplicating owner",
+      "owners": [
+        "gameTHAT",
+        "Creative Canvas",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/awesome-gamedev-agent-skills/review.md",
+      "why": "Earlier proposeTHAT assessment of awesome-gamedev-agent-skills; recommendation to validate, not installed feature",
+      "next_test": "Run a controlled simple game asset workflow",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "comfyui-photoshoot-r01",
+      "parent_id": "comfyui-photoshoot",
+      "title": "Repeatable photoshoot session presets",
+      "role": "Use one controlled subject with lighting, angle and wardrobe variations",
+      "result": "Use one controlled subject with lighting, angle and wardrobe variations",
+      "owners": [
+        "CameraTHAT",
+        "Creative Canvas",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/comfyui-photoshoot/review.md",
+      "why": "Earlier proposeTHAT assessment of comfyui-photoshoot; recommendation to validate, not installed feature",
+      "next_test": "Render identical-session variations locally",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "comfyui-photoshoot-r02",
+      "parent_id": "comfyui-photoshoot",
+      "title": "Contact sheet and batch review",
+      "role": "Show generated results as one inspectable contact sheet",
+      "result": "Show generated results as one inspectable contact sheet",
+      "owners": [
+        "ACT V5 Creative",
+        "RecapTHAT",
+        "TableTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/comfyui-photoshoot/review.md",
+      "why": "Earlier proposeTHAT assessment of comfyui-photoshoot; recommendation to validate, not installed feature",
+      "next_test": "Inspect one synthetic batch and provenance",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "comfyui-photoshoot-r03",
+      "parent_id": "comfyui-photoshoot",
+      "title": "ComfyUI cassette integration",
+      "role": "Keep photo production behind an existing model/creative owner",
+      "result": "Keep photo production behind an existing model/creative owner",
+      "owners": [
+        "CameraTHAT",
+        "Automata",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/comfyui-photoshoot/review.md",
+      "why": "Earlier proposeTHAT assessment of comfyui-photoshoot; recommendation to validate, not installed feature",
+      "next_test": "Prove ComfyUI path and one approved workflow",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-cua-driver-r01",
+      "parent_id": "hermes-cua-driver",
+      "title": "Existing Hermes native computer use",
+      "role": "Qualify built-in driver rather than another MCP or CUA engine",
+      "result": "Qualify built-in driver rather than another MCP or CUA engine",
+      "owners": [
+        "Hermes",
+        "Hello Avery Goodman",
+        "Drive My Mac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-cua-driver/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-cua-driver; recommendation to validate, not installed feature",
+      "next_test": "Run read-only doctor on FiveMac",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-cua-driver-r02",
+      "parent_id": "hermes-cua-driver",
+      "title": "Scoped native desktop actions",
+      "role": "Use local approved mouse/keyboard/window automation",
+      "result": "Use local approved mouse/keyboard/window automation",
+      "owners": [
+        "Automata",
+        "Approval Engine",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-cua-driver/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-cua-driver; recommendation to validate, not installed feature",
+      "next_test": "Test disposable local application",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-cua-driver-r03",
+      "parent_id": "hermes-cua-driver",
+      "title": "Computer-use safety and recovery",
+      "role": "Bind permissions, kill switch and exact action receipts",
+      "result": "Bind permissions, kill switch and exact action receipts",
+      "owners": [
+        "Nephew One",
+        "Niece One",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-cua-driver/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-cua-driver; recommendation to validate, not installed feature",
+      "next_test": "Run safe refusal and abort test",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-local-model-lineup-r01",
+      "parent_id": "hermes-local-model-lineup",
+      "title": "Local Qwen baseline and challenger league",
+      "role": "Compare current protected Qwen with new compatible models",
+      "result": "Compare current protected Qwen with new compatible models",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-local-model-lineup/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-local-model-lineup; recommendation to validate, not installed feature",
+      "next_test": "Run same-task locally on eligible engines",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-local-model-lineup-r02",
+      "parent_id": "hermes-local-model-lineup",
+      "title": "Unsloth LoRA QLoRA training lane",
+      "role": "Find checkpoints truly trainable on actual NVIDIA hardware",
+      "result": "Find checkpoints truly trainable on actual NVIDIA hardware",
+      "owners": [
+        "ModelTHAT",
+        "SkillTHAT",
+        "DGX Spark"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-local-model-lineup/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-local-model-lineup; recommendation to validate, not installed feature",
+      "next_test": "Verify one supported small model training pass",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-local-model-lineup-r03",
+      "parent_id": "hermes-local-model-lineup",
+      "title": "Mac MLX and GGUF options",
+      "role": "Compare MLX and llama.cpp hardware routes without service disruption",
+      "result": "Compare MLX and llama.cpp hardware routes without service disruption",
+      "owners": [
+        "FiveMac",
+        "stackTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-local-model-lineup/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-local-model-lineup; recommendation to validate, not installed feature",
+      "next_test": "Measure tokens per second, quality and memory",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-local-model-lineup-r04",
+      "parent_id": "hermes-local-model-lineup",
+      "title": "Local privacy model routing",
+      "role": "No enterprise fallback or remote agents",
+      "result": "No enterprise fallback or remote agents",
+      "owners": [
+        "Hello Avery Goodman",
+        "Automata",
+        "Hermes"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-local-model-lineup/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-local-model-lineup; recommendation to validate, not installed feature",
+      "next_test": "Verify deny-by-default egress",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "kitesurf-r01",
+      "parent_id": "kitesurf",
+      "title": "Local-only agent browser experiment",
+      "role": "Compare lightweight renderer with current private Chromium",
+      "result": "Compare lightweight renderer with current private Chromium",
+      "owners": [
+        "Hello Avery Goodman",
+        "ACT V5 Browser",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kitesurf/review.md",
+      "why": "Earlier proposeTHAT assessment of kitesurf; recommendation to validate, not installed feature",
+      "next_test": "Prove no cloud Workers or private egress",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "kitesurf-r02",
+      "parent_id": "kitesurf",
+      "title": "CDP and page observation",
+      "role": "Study interoperable local page inspection and screenshots",
+      "result": "Study interoperable local page inspection and screenshots",
+      "owners": [
+        "Hello Browser",
+        "ResearchTHAT",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kitesurf/review.md",
+      "why": "Earlier proposeTHAT assessment of kitesurf; recommendation to validate, not installed feature",
+      "next_test": "Compare an original local test page",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "kitesurf-r03",
+      "parent_id": "kitesurf",
+      "title": "Prompt-injection and remote control guard",
+      "role": "Reject hosted browser endpoints and untrusted tool calls",
+      "result": "Reject hosted browser endpoints and untrusted tool calls",
+      "owners": [
+        "Approval Engine",
+        "SkillTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kitesurf/review.md",
+      "why": "Earlier proposeTHAT assessment of kitesurf; recommendation to validate, not installed feature",
+      "next_test": "Exercise controlled refusal fixtures",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r01",
+      "parent_id": "kokonutui",
+      "title": "AI Tool Approval",
+      "role": "Present agent tool requests and approvals in the existing canvas",
+      "result": "Present agent tool requests and approvals in the existing canvas",
+      "owners": [
+        "Hello Avery Goodman",
+        "Nephew One",
+        "Automata",
+        "Approval Engine"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Test a real approved local action and refusal",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r02",
+      "parent_id": "kokonutui",
+      "title": "AI State Loading",
+      "role": "Show planned, running, finished and failed agent steps",
+      "result": "Show planned, running, finished and failed agent steps",
+      "owners": [
+        "ACT V5",
+        "Grand Canvas",
+        "Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Compare live progress states to owner receipts",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r03",
+      "parent_id": "kokonutui",
+      "title": "AI Context Meter",
+      "role": "Show actual model context consumption, not invented capacity",
+      "result": "Show actual model context consumption, not invented capacity",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Bind a real local model usage receipt",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r04",
+      "parent_id": "kokonutui",
+      "title": "Marking Menu",
+      "role": "Explore spatial gesture navigation without replacing canvas rails",
+      "result": "Explore spatial gesture navigation without replacing canvas rails",
+      "owners": [
+        "Grand Canvas",
+        "Chromatophore",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Test five-finger and touch/keyboard focus",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r05",
+      "parent_id": "kokonutui",
+      "title": "Synced Transcript",
+      "role": "Synchronize speech text and media timing",
+      "result": "Synchronize speech text and media timing",
+      "owners": [
+        "SaidTHAT",
+        "CameraTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Test real locally transcribed sample",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r06",
+      "parent_id": "kokonutui",
+      "title": "AI Diff Review",
+      "role": "Review proposed code/UI changes before acceptance",
+      "result": "Review proposed code/UI changes before acceptance",
+      "owners": [
+        "Nephew One",
+        "SkillTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Compare a synthetic verified diff",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r07",
+      "parent_id": "kokonutui",
+      "title": "AI Inline Citations",
+      "role": "Show evidence pointers inside an agent conversation",
+      "result": "Show evidence pointers inside an agent conversation",
+      "owners": [
+        "ResearchTHAT",
+        "RecapTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Test link-back to original source",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "lemo-opuscar-r01",
+      "parent_id": "lemo-opuscar",
+      "title": "Cinematic style library",
+      "role": "Catalog and qualify the publisher's code-generated film styles",
+      "result": "Catalog and qualify the publisher's code-generated film styles",
+      "owners": [
+        "Super Fast Look",
+        "ACT V5 Creative",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/lemo-opuscar/review.md",
+      "why": "Earlier proposeTHAT assessment of lemo-opuscar; recommendation to validate, not installed feature",
+      "next_test": "Test a small original film style against existing CSS/GSAP/FFmpeg",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "lemo-opuscar-r02",
+      "parent_id": "lemo-opuscar",
+      "title": "Storyboard and film-direction method",
+      "role": "Extract reusable storyboard, narration and timing structure",
+      "result": "Extract reusable storyboard, narration and timing structure",
+      "owners": [
+        "SequenceTHAT",
+        "VideoTHAT",
+        "ResearchTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/lemo-opuscar/review.md",
+      "why": "Earlier proposeTHAT assessment of lemo-opuscar; recommendation to validate, not installed feature",
+      "next_test": "Compare one storyboard's inputs and output against existing owner",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "lemo-opuscar-r03",
+      "parent_id": "lemo-opuscar",
+      "title": "Source-to-video rendering pipeline",
+      "role": "Evaluate locally rendered films without adding another production media stack",
+      "result": "Evaluate locally rendered films without adding another production media stack",
+      "owners": [
+        "VideoTHAT",
+        "Automata",
+        "FiveMac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/lemo-opuscar/review.md",
+      "why": "Earlier proposeTHAT assessment of lemo-opuscar; recommendation to validate, not installed feature",
+      "next_test": "Render a small synthetic clip offline and inspect quality, size and timing",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "meshtastic-raven-r01",
+      "parent_id": "meshtastic-raven",
+      "title": "Offline LoRa message transport",
+      "role": "Evaluate radio-only transport for Raven existing inbox",
+      "result": "Evaluate radio-only transport for Raven existing inbox",
+      "owners": [
+        "Raven",
+        "NetworkTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meshtastic-raven/review.md",
+      "why": "Earlier proposeTHAT assessment of meshtastic-raven; recommendation to validate, not installed feature",
+      "next_test": "Prove packet delivery on two owned radios",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "meshtastic-raven-r02",
+      "parent_id": "meshtastic-raven",
+      "title": "Five-node relay recovery",
+      "role": "Compare real mesh delivery to Raven's prior five-node simulation",
+      "result": "Compare real mesh delivery to Raven's prior five-node simulation",
+      "owners": [
+        "Raven",
+        "ClusterTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meshtastic-raven/review.md",
+      "why": "Earlier proposeTHAT assessment of meshtastic-raven; recommendation to validate, not installed feature",
+      "next_test": "Test relay loss and return on verified nodes",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "meshtastic-raven-r03",
+      "parent_id": "meshtastic-raven",
+      "title": "Phone and Mac radio cassette",
+      "role": "Study local Bluetooth/USB transport adapter",
+      "result": "Study local Bluetooth/USB transport adapter",
+      "owners": [
+        "Raven",
+        "ACT V5",
+        "CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meshtastic-raven/review.md",
+      "why": "Earlier proposeTHAT assessment of meshtastic-raven; recommendation to validate, not installed feature",
+      "next_test": "Verify local permission and status",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "meshtastic-raven-r04",
+      "parent_id": "meshtastic-raven",
+      "title": "Radio security and identity separation",
+      "role": "Preserve Raven end-to-end identity above radio-layer limits",
+      "result": "Preserve Raven end-to-end identity above radio-layer limits",
+      "owners": [
+        "Raven",
+        "Approval Engine",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meshtastic-raven/review.md",
+      "why": "Earlier proposeTHAT assessment of meshtastic-raven; recommendation to validate, not installed feature",
+      "next_test": "Threat-model forwarding, headers and key rotation",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "omarchy-r01",
+      "parent_id": "omarchy",
+      "title": "Keyboard-driven launcher and window focus",
+      "role": "Study fast focus and keyboard navigation, not wholesale OS install",
+      "result": "Study fast focus and keyboard navigation, not wholesale OS install",
+      "owners": [
+        "ACT V5",
+        "Automata",
+        "Chromatophore"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/omarchy/review.md",
+      "why": "Earlier proposeTHAT assessment of omarchy; recommendation to validate, not installed feature",
+      "next_test": "Test local disposable UI prototype",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "omarchy-r02",
+      "parent_id": "omarchy",
+      "title": "Agent-readable desktop diagnostics",
+      "role": "Extract useful error and recovery flows",
+      "result": "Extract useful error and recovery flows",
+      "owners": [
+        "Hello Avery Goodman",
+        "Nephew One",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/omarchy/review.md",
+      "why": "Earlier proposeTHAT assessment of omarchy; recommendation to validate, not installed feature",
+      "next_test": "Compare local diagnostic receipts",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "omarchy-r03",
+      "parent_id": "omarchy",
+      "title": "Theme and command palette patterns",
+      "role": "Compare with Grand Canvas rails and adaptable appearance",
+      "result": "Compare with Grand Canvas rails and adaptable appearance",
+      "owners": [
+        "Chromatophore",
+        "ACT V5",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/omarchy/review.md",
+      "why": "Earlier proposeTHAT assessment of omarchy; recommendation to validate, not installed feature",
+      "next_test": "Test reduced-motion and keyboard behavior",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "omarchy-r04",
+      "parent_id": "omarchy",
+      "title": "Non-destructive host evaluation",
+      "role": "Explicitly exclude replacing custom DGX OS with full Arch installer",
+      "result": "Explicitly exclude replacing custom DGX OS with full Arch installer",
+      "owners": [
+        "NetworkTHAT",
+        "ClusterTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/omarchy/review.md",
+      "why": "Earlier proposeTHAT assessment of omarchy; recommendation to validate, not installed feature",
+      "next_test": "Inspect supported virtual demo only",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "penclaw-glm-5-3-offensive-cyber-r01",
+      "parent_id": "penclaw-glm-5-3-offensive-cyber",
+      "title": "Exact model access and provenance watch",
+      "role": "Preserve disabled-source status and distinguish gated variant",
+      "result": "Preserve disabled-source status and distinguish gated variant",
+      "owners": [
+        "ModelTHAT",
+        "secureTHAT",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/penclaw-glm-5-3-offensive-cyber/review.md",
+      "why": "Earlier proposeTHAT assessment of penclaw-glm-5-3-offensive-cyber; recommendation to validate, not installed feature",
+      "next_test": "Recheck official source availability without bypass",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "penclaw-glm-5-3-offensive-cyber-r02",
+      "parent_id": "penclaw-glm-5-3-offensive-cyber",
+      "title": "Safe defensive model comparison",
+      "role": "Compare only lawful accessible alternatives in owned security lab",
+      "result": "Compare only lawful accessible alternatives in owned security lab",
+      "owners": [
+        "secureTHAT",
+        "Daybreak Defense Factory",
+        "Hermes"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/penclaw-glm-5-3-offensive-cyber/review.md",
+      "why": "Earlier proposeTHAT assessment of penclaw-glm-5-3-offensive-cyber; recommendation to validate, not installed feature",
+      "next_test": "Design isolated harmless defensive benchmark",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pentest-agent-suite-claude-r01",
+      "parent_id": "pentest-agent-suite-claude",
+      "title": "Defensive specialist-agent catalog",
+      "role": "Compare security specialist roles with approved existing security workers",
+      "result": "Compare security specialist roles with approved existing security workers",
+      "owners": [
+        "secureTHAT",
+        "Daybreak Defense Factory",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pentest-agent-suite-claude/review.md",
+      "why": "Earlier proposeTHAT assessment of pentest-agent-suite-claude; recommendation to validate, not installed feature",
+      "next_test": "Review agent permissions in an owned test lab",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pentest-agent-suite-claude-r02",
+      "parent_id": "pentest-agent-suite-claude",
+      "title": "Security workflow and test receipts",
+      "role": "Study repeatable authorized threat-model and scan workflow output",
+      "result": "Study repeatable authorized threat-model and scan workflow output",
+      "owners": [
+        "secureTHAT",
+        "Automata",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pentest-agent-suite-claude/review.md",
+      "why": "Earlier proposeTHAT assessment of pentest-agent-suite-claude; recommendation to validate, not installed feature",
+      "next_test": "Run read-only synthetic findings comparison",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "qwen3-8-27b-ultimate-heretic-agi-neo-r01",
+      "parent_id": "qwen3-8-27b-ultimate-heretic-agi-neo",
+      "title": "Q4 versus Q5 local benchmark",
+      "role": "Compare exact GGUF variants against current protected model",
+      "result": "Compare exact GGUF variants against current protected model",
+      "owners": [
+        "FiveMac",
+        "Hermes",
+        "ModelTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwen3-8-27b-ultimate-heretic-agi-neo/review.md",
+      "why": "Earlier proposeTHAT assessment of qwen3-8-27b-ultimate-heretic-agi-neo; recommendation to validate, not installed feature",
+      "next_test": "Measure same prompts locally with memory and time receipts",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "qwen3-8-27b-ultimate-heretic-agi-neo-r02",
+      "parent_id": "qwen3-8-27b-ultimate-heretic-agi-neo",
+      "title": "Tool-calling and reasoning challenge",
+      "role": "Assess third-party modified Qwen quality without trusting marketing",
+      "result": "Assess third-party modified Qwen quality without trusting marketing",
+      "owners": [
+        "Hermes",
+        "Nephew One",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwen3-8-27b-ultimate-heretic-agi-neo/review.md",
+      "why": "Earlier proposeTHAT assessment of qwen3-8-27b-ultimate-heretic-agi-neo; recommendation to validate, not installed feature",
+      "next_test": "Run owned 24-tool schema evaluation",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "qwen3-8-27b-ultimate-heretic-agi-neo-r03",
+      "parent_id": "qwen3-8-27b-ultimate-heretic-agi-neo",
+      "title": "Training checkpoint eligibility",
+      "role": "Separate inference GGUF from an Unsloth-trainable base",
+      "result": "Separate inference GGUF from an Unsloth-trainable base",
+      "owners": [
+        "ModelTHAT",
+        "SkillTHAT",
+        "Unsloth"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwen3-8-27b-ultimate-heretic-agi-neo/review.md",
+      "why": "Earlier proposeTHAT assessment of qwen3-8-27b-ultimate-heretic-agi-neo; recommendation to validate, not installed feature",
+      "next_test": "Verify actual source checkpoint and LoRA compatibility",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "qwenputer-r01",
+      "parent_id": "qwenputer",
+      "title": "RISC-V computer inside model",
+      "role": "Explore compiled CPU-like exact computation within Qwen weights",
+      "result": "Explore compiled CPU-like exact computation within Qwen weights",
+      "owners": [
+        "Language Pie",
+        "Optimus Instant Baby",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwenputer/review.md",
+      "why": "Earlier proposeTHAT assessment of qwenputer; recommendation to validate, not installed feature",
+      "next_test": "Compare arithmetic to native deterministic code",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "qwenputer-r02",
+      "parent_id": "qwenputer",
+      "title": "In-weight memory and filesystem concepts",
+      "role": "Study state semantics without confusing them with durable storage",
+      "result": "Study state semantics without confusing them with durable storage",
+      "owners": [
+        "Historia",
+        "ModelTHAT",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwenputer/review.md",
+      "why": "Earlier proposeTHAT assessment of qwenputer; recommendation to validate, not installed feature",
+      "next_test": "Test controlled persistence/expiry",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "qwenputer-r03",
+      "parent_id": "qwenputer",
+      "title": "QwenFX internal coding workflow",
+      "role": "Compare agent-in-model coding research with external safe tools",
+      "result": "Compare agent-in-model coding research with external safe tools",
+      "owners": [
+        "Hermes",
+        "SkillTHAT",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwenputer/review.md",
+      "why": "Earlier proposeTHAT assessment of qwenputer; recommendation to validate, not installed feature",
+      "next_test": "Audit isolated source and executable effects",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "rag-anything-r01",
+      "parent_id": "rag-anything",
+      "title": "Diagram and image-aware retrieval",
+      "role": "Search document figures with source attribution",
+      "result": "Search document figures with source attribution",
+      "owners": [
+        "ResearchTHAT",
+        "StudyTHAT",
+        "Standard RAG Stack"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rag-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rag-anything; recommendation to validate, not installed feature",
+      "next_test": "Compare figure questions against existing RAG",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "rag-anything-r02",
+      "parent_id": "rag-anything",
+      "title": "Table and equation preservation",
+      "role": "Index tables and formulas without flattening relationships",
+      "result": "Index tables and formulas without flattening relationships",
+      "owners": [
+        "IngredientTHAT",
+        "TableTHAT",
+        "StudyTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rag-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rag-anything; recommendation to validate, not installed feature",
+      "next_test": "Benchmark an original synthetic PDF",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "rag-anything-r03",
+      "parent_id": "rag-anything",
+      "title": "LightRAG-compatible multimodal parser",
+      "role": "Augment rather than replace the current knowledge authority",
+      "result": "Augment rather than replace the current knowledge authority",
+      "owners": [
+        "LightRAG",
+        "WordPress Knowledge OS",
+        "Qdrant"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rag-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rag-anything; recommendation to validate, not installed feature",
+      "next_test": "Inspect index and deduplication behavior",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "reverse-engineer-anything-rea-r01",
+      "parent_id": "reverse-engineer-anything-rea",
+      "title": "Authorized binary behavior study",
+      "role": "Compare REA's analysis workflow with owned extraction tools",
+      "result": "Compare REA's analysis workflow with owned extraction tools",
+      "owners": [
+        "ExtractTHAT",
+        "DNAThat",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/reverse-engineer-anything-rea/review.md",
+      "why": "Earlier proposeTHAT assessment of reverse-engineer-anything-rea; recommendation to validate, not installed feature",
+      "next_test": "Analyze self-written executable only",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "reverse-engineer-anything-rea-r02",
+      "parent_id": "reverse-engineer-anything-rea",
+      "title": "Agent-assisted compatibility research",
+      "role": "Preserve legal clean-room boundaries and evidence",
+      "result": "Preserve legal clean-room boundaries and evidence",
+      "owners": [
+        "Automata",
+        "StubTHAT",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/reverse-engineer-anything-rea/review.md",
+      "why": "Earlier proposeTHAT assessment of reverse-engineer-anything-rea; recommendation to validate, not installed feature",
+      "next_test": "Audit source and test consent boundaries",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ruflo-hermes-fusion-r01",
+      "parent_id": "ruflo-hermes-fusion",
+      "title": "Pinned Ruflo integration",
+      "role": "Preserve existing version 3.25.1 and avoid full vendoring",
+      "result": "Preserve existing version 3.25.1 and avoid full vendoring",
+      "owners": [
+        "Nephew One",
+        "Automata",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ruflo-hermes-fusion/review.md",
+      "why": "Earlier proposeTHAT assessment of ruflo-hermes-fusion; recommendation to validate, not installed feature",
+      "next_test": "Compare exact installed and pinned runtime",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ruflo-hermes-fusion-r02",
+      "parent_id": "ruflo-hermes-fusion",
+      "title": "Selective multi-agent federation",
+      "role": "Reuse useful teamwork without duplicating ClusterTHAT governor",
+      "result": "Reuse useful teamwork without duplicating ClusterTHAT governor",
+      "owners": [
+        "ClusterTHAT",
+        "Hello Avery Goodman",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ruflo-hermes-fusion/review.md",
+      "why": "Earlier proposeTHAT assessment of ruflo-hermes-fusion; recommendation to validate, not installed feature",
+      "next_test": "Test isolated independent jobs",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ruflo-hermes-fusion-r03",
+      "parent_id": "ruflo-hermes-fusion",
+      "title": "Test generation and workflow modules",
+      "role": "Assess minimal local Ruflo task plugins",
+      "result": "Assess minimal local Ruflo task plugins",
+      "owners": [
+        "SkillTHAT",
+        "Nephew One",
+        "Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ruflo-hermes-fusion/review.md",
+      "why": "Earlier proposeTHAT assessment of ruflo-hermes-fusion; recommendation to validate, not installed feature",
+      "next_test": "Run synthetic test workflow without global config",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "rust-anything-r01",
+      "parent_id": "rust-anything",
+      "title": "Behavior capture and replay",
+      "role": "Preserve exact original function output before porting",
+      "result": "Preserve exact original function output before porting",
+      "owners": [
+        "SliceTHAT",
+        "StubTHAT",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rust-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rust-anything; recommendation to validate, not installed feature",
+      "next_test": "Record deterministic input and edge cases",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "rust-anything-r02",
+      "parent_id": "rust-anything",
+      "title": "Rust micro-slice compatibility bridges",
+      "role": "Replace one measured hotspot without changing its callers",
+      "result": "Replace one measured hotspot without changing its callers",
+      "owners": [
+        "Language Pie",
+        "Automata",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rust-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rust-anything; recommendation to validate, not installed feature",
+      "next_test": "Compile one isolated port and compare outputs",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "rust-anything-r03",
+      "parent_id": "rust-anything",
+      "title": "Before-and-after benchmarks",
+      "role": "Require identical workloads and rollback evidence",
+      "result": "Require identical workloads and rollback evidence",
+      "owners": [
+        "MonitorTHAT",
+        "ClusterTHAT",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rust-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rust-anything; recommendation to validate, not installed feature",
+      "next_test": "Measure memory and latency on exact qualified machine",
+      "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    }
+  ]
+}
