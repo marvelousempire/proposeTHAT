@@ -1,0 +1,92 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "meshtastic-raven",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "meshtastic-raven-r01",
+      "title": "Offline LoRa message transport",
+      "role": "Evaluate radio-only transport for Raven existing inbox",
+      "result": "Evaluate radio-only transport for Raven existing inbox",
+      "owners": [
+        "Raven",
+        "NetworkTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meshtastic-raven/review.md",
+      "why": "Earlier proposeTHAT assessment of meshtastic-raven; recommendation to validate, not installed feature",
+      "next_test": "Prove packet delivery on two owned radios",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "meshtastic-raven-r02",
+      "title": "Five-node relay recovery",
+      "role": "Compare real mesh delivery to Raven's prior five-node simulation",
+      "result": "Compare real mesh delivery to Raven's prior five-node simulation",
+      "owners": [
+        "Raven",
+        "ClusterTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meshtastic-raven/review.md",
+      "why": "Earlier proposeTHAT assessment of meshtastic-raven; recommendation to validate, not installed feature",
+      "next_test": "Test relay loss and return on verified nodes",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "meshtastic-raven-r03",
+      "title": "Phone and Mac radio cassette",
+      "role": "Study local Bluetooth/USB transport adapter",
+      "result": "Study local Bluetooth/USB transport adapter",
+      "owners": [
+        "Raven",
+        "ACT V5",
+        "CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meshtastic-raven/review.md",
+      "why": "Earlier proposeTHAT assessment of meshtastic-raven; recommendation to validate, not installed feature",
+      "next_test": "Verify local permission and status",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "meshtastic-raven-r04",
+      "title": "Radio security and identity separation",
+      "role": "Preserve Raven end-to-end identity above radio-layer limits",
+      "result": "Preserve Raven end-to-end identity above radio-layer limits",
+      "owners": [
+        "Raven",
+        "Approval Engine",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meshtastic-raven/review.md",
+      "why": "Earlier proposeTHAT assessment of meshtastic-raven; recommendation to validate, not installed feature",
+      "next_test": "Threat-model forwarding, headers and key rotation",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
