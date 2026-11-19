@@ -1,0 +1,59 @@
+---
+name: proposethat-research-inventory
+description: Local-first technology research, experiment filing, owner mapping, recommendation inventory and evidence validation for proposeTHAT. Use for every external repository, software, model, agent skill, device, strategy, video or visual inspiration.
+metadata:
+  product: proposeTHAT
+  lifecycle_owner: skillTHAT
+  teaching_owner: ai-skills-library
+  runtime_owner: proposeTHAT
+  requires_cloud_ai: false
+  status: source-ready-not-installed
+---
+
+# proposeTHAT Research Inventory — portable local skill
+
+This skill is usable from a local filesystem by any compatible agent that can read this `SKILL.md`. **It does not require ChatGPT.** Hermes, Nephew One, Niece One and other consumers can read this skill through their existing approved skill loaders. Do not invent a new daemon or silently copy it into global agent configurations.
+
+## Trigger
+Operator shows or names **any technology**: repository, model or quant, AI agent, browser, video, screenshot, film style, software, game component, trading service, OSINT method, defensive security technology, CSS/motion tip or hardware. Preserve the exact original words in local custody; only non-sensitive source references and permitted summaries go to shared Git.
+
+## Always do these steps, in this order
+
+1. **Find existing source**: Search the actual `experiments/` folder and `inventory/experiments.json`. Never create a duplicate parent for the same source/revision.
+2. **Research with receipts**: Verify identity, license, original source, exact revision, version, requirements and meaningful independent evidence. Treat publisher speed claims as claims.
+3. **Review existing owner authority**: compare stackTHAT, MakeTHAT, ACT V5/Automata, Chromatophore/Morph Law, Nephew One FUNCTION, Niece One RESULT, SkillTHAT, AI Skills Library, NetworkTHAT/YouSirJuan, ClusterTHAT, MonitorTHAT and actual existing product owners. Trading sources go to Market Compass for two-way analysis; Raven communications to Raven; security to authorized defensive owners.
+4. **File complete parent**: `experiments/<slug>/manifest.json`, `README.md`, `review.md`, `Makefile`, and `records/<slug>.v2.json`. Respect `proposethat.research-record/v2` 13-section contract. Don't promise an installation just because files exist.
+5. **File every serious recommendation as a distinct child**: `experiments/<slug>/recommendations.json` has a nonempty child array and stable IDs `<slug>-rNN`. Record title, function, measurable result, all owner candidates, source-review link, reason, stage, evidence, next safe test and adopted-feature receipt if actually proven.
+6. **Compare our specific machines properly**: FiveMac is M5 Max MacBook Pro (128GB RAM, 8TB SSD, attached TB5/NVMe); DGX Spark is a customized 128GB GB10 with protected Qwen/Hermes; NAS and other machines have dated attachment states. Use only fresh owner-verified machine facts for runtime recommendations, never imaginary shared VRAM.
+7. **Keep everything private and local**: No hosted enterprise LLM or browser calls for private data. No automatic model-provider fallback, external CUA, Cloudflare Workers, credential export or global plugin installs. An explicit public web research action is not authority to export private context. An operator-approved remote upstream download still needs identity/license inspection.
+8. **Regenerate the living inventory** from source folders via the approved local working copy (not a fabricated table):
+   ```sh
+   make inventory
+   make inventory-check
+   make test
+   ```
+   The two outputs are root `README.md` and `experiments/README.md`, plus `inventory/experiments.json` and `inventory/recommendations.json`.
+9. **Safeguard canonical source**: Gitea is primary when configured. Never overwrite dirty or divergent work, auto-push a GitHub mirror above canonical Gitea, or call source built an installed ACT V5 application.
+10. **Report the truth**: Count actual parent/child records from the generated indexes, source what changed, name HOLD reasons, say exactly which source tests ran, which machine/runtime tests were not run, and the next real acceptance/rollback step.
+
+## Commands for an accepted clean checkout
+
+```sh
+make inventory-check  # detect stale/missing parent and child records; no writes
+make acceptance       # synthetic one-child insert in a disposable workspace
+make test             # source regression suite
+make audit-experiments
+make accept-local     # protected local real checkout verification; writes only private receipt
+```
+
+`make accept-local` refuses a dirty checkout and saves a private receipt in `~/.proposethat/private/acceptance/`. It does not install, start or connect services. **No one can claim the skill is installed until a real named agent loads it and successfully completes a local request and owner readback.**
+
+## First worked example
+- `experiments/lemo-opuscar/recommendations.json` has four recommendations and the most recent is `lemo-opuscar-r04`, offline frame-by-frame creative audition.
+- `experiments/kokonutui/recommendations.json` preserves individually the five originally highlighted components: AI Tool Approval, AI State Loading, AI Context Meter, Marking Menu, Synced Transcript, and two further features.
+- They must appear in `inventory/recommendations.json` and in the root README, without falsely claiming installation.
+
+## Actual acceptance
+A consumer (e.g. locally running Hermes) **discovers this skill using its existing accepted skill loader**, reads its source, receives a new authorized discovery, files a parent and child to a clean local canonical checkout, regenerates and validates the index, and an independent receiver reads the resulting record with source hashes. Until then the delivery is a portable skill file, not an installed application.
+
+Canonical teaching: `marvelousempire/ai-skills-library/skills/research/technology-research-comparison-proving/SKILL.md`.
