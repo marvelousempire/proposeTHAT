@@ -1,35 +1,35 @@
-# proposeTHAT experiment index (2026-11-19)
+# proposeTHAT experiments
 
-Each discovery gets a separate directory with `README.md`, `manifest.json`, `review.md`, and a `Makefile`. A read-only research test is not an application installation or a live end-to-end test.
+This full index is generated from the actual folders and records. Do not edit manually.
 
-| Experiment | Owner | Prepared | Installed and verified here |
-| --- | --- | --- | --- |
-| [lemo-opuscar](lemo-opuscar/) | lemomo-ai/lemo-opuscar | research and selector fixture | no |
-| [pentest-agent-suite-claude](pentest-agent-suite-claude/) | H-mmer/pentest-agents | experiment stub | no |
-| [rust-anything](rust-anything/) | erkamyaman/rust-anything | experiment stub | no |
-| [comfyui-photoshoot](comfyui-photoshoot/) | ralksta/ComfyUI-Photoshoot | experiment stub and read-only host preflight, reviewed opt-in installation script | no |
-| [agent-reach](agent-reach/) | Panniantong/Agent-Reach | existing-fork research and verification stub | no new runtime verified |
-| [rag-anything](rag-anything/) | HKUDS/RAG-Anything | multimodal research comparison and isolated stub | no |
-| [qwen3-8-27b-ultimate-heretic-agi-neo](qwen3-8-27b-ultimate-heretic-agi-neo/) | DavidAU on Hugging Face | model research and quantization-aware hardware comparison | no |
-| [penclaw-glm-5-3-offensive-cyber](penclaw-glm-5-3-offensive-cyber/) | audnai on Hugging Face | exact repository disabled; static source-HOLD | no |
+## Living inventory — generated from source folders
 
-| [artcraft-adobe-suite](artcraft-adobe-suite/) | storytold (seven Rust creative apps) | source-grounded seven-app study, one v2 record | no |
-| [reverse-engineer-anything-rea](reverse-engineer-anything-rea/) | morluto/rea | independent lawful REA tool research and v2 record | no |
+**19 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
-| [meshtastic-raven](meshtastic-raven/) | Meshtastic / Raven FCS | Raven's existing five-node radio pilot review and RF-safe v2 record | no physical radio proof |
+Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
-| [omarchy](omarchy/) | omacom/omarchy + omarchy-iso | agent-first Linux analysis; destructive installer explicitly blocked | no |
-| [awesome-gamedev-agent-skills](awesome-gamedev-agent-skills/) | gamedev-skills/awesome-gamedev-agent-skills | selective gameTHAT/SkillTHAT skills research | no |
+| Category | Experiment | Source | Decision | Installed | Tested |
+| --- | --- | --- | --- | --- | --- |
+| Communications | [meshtastic raven](../experiments/meshtastic-raven/) · [record](../records/meshtastic-raven.v2.json) | [upstream](https://github.com/meshtastic/firmware) | RESEARCH | Unverified | Unverified |
+| Design & media | [artcraft adobe suite](../experiments/artcraft-adobe-suite/) · [record](../records/artcraft-adobe-suite.v2.json) | [upstream](https://github.com/storytold/photocraft) | RESEARCH | Unverified | Unverified |
+| Design & media | [comfyui photoshoot](../experiments/comfyui-photoshoot/) · [record](../records/comfyui-photoshoot.v2.json) | [upstream](https://github.com/ralksta/ComfyUI-Photoshoot) | HOLD | Unverified | Unverified |
+| Design & media | [kokonutui](../experiments/kokonutui/) · [record](../records/kokonutui.v2.json) | [upstream](https://github.com/kokonut-labs/kokonutui) | RESEARCH | Unverified | Unverified |
+| Games | [awesome gamedev agent skills](../experiments/awesome-gamedev-agent-skills/) · [record](../records/awesome-gamedev-agent-skills.v2.json) | [upstream](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | HOLD | Unverified | Unverified |
+| Models | [hermes local model lineup](../experiments/hermes-local-model-lineup/) · [record](../records/hermes-local-model-lineup.v2.json) | [upstream](https://github.com/unslothai/unsloth) | RESEARCH | Unverified | Unverified |
+| Models | [penclaw glm 5 3 offensive cyber](../experiments/penclaw-glm-5-3-offensive-cyber/) · [record](../records/penclaw-glm-5-3-offensive-cyber.v2.json) | [upstream](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber) | HOLD | Unverified | Unverified |
+| Models | [qwen3 8 27b ultimate heretic agi neo](../experiments/qwen3-8-27b-ultimate-heretic-agi-neo/) · [record](../records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json) | [upstream](https://huggingface.co/DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) | HOLD | Unverified | Unverified |
+| Models | [qwenputer](../experiments/qwenputer/) · [record](../records/qwenputer.v2.json) | [upstream](https://github.com/divagr18/qwenputer) | RESEARCH | Unverified | Unverified |
+| Security | [pentest agent suite claude](../experiments/pentest-agent-suite-claude/) · [record](../records/pentest-agent-suite-claude.v2.json) | [upstream](https://github.com/H-mmer/pentest-agents) | HOLD | Unverified | Unverified |
+| Tools & applications | [agent reach](../experiments/agent-reach/) · [record](../records/agent-reach.v2.json) | [upstream](https://github.com/Panniantong/Agent-Reach) | HOLD | Unverified | Unverified |
+| Tools & applications | [hermes cua driver](../experiments/hermes-cua-driver/) · [record](../records/hermes-cua-driver.v2.json) | [upstream](https://github.com/NousResearch/hermes-agent) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [kitesurf](../experiments/kitesurf/) · [record](../records/kitesurf.v2.json) | [upstream](https://github.com/cloudflare/kitesurf) | HOLD | Unverified | Unverified |
+| Tools & applications | [lemo opuscar](../experiments/lemo-opuscar/) · [record](../records/lemo-opuscar.v2.json) | [upstream](https://github.com/lemomo-ai/lemo-opuscar) | HOLD | Unverified | Unverified |
+| Tools & applications | [omarchy](../experiments/omarchy/) · [record](../records/omarchy.v2.json) | [upstream](https://github.com/omacom/omarchy) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [rag anything](../experiments/rag-anything/) · [record](../records/rag-anything.v2.json) | [upstream](https://github.com/HKUDS/RAG-Anything) | HOLD | Unverified | Unverified |
+| Tools & applications | [reverse engineer anything rea](../experiments/reverse-engineer-anything-rea/) · [record](../records/reverse-engineer-anything-rea.v2.json) | [upstream](https://github.com/morluto/rea) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [ruflo hermes fusion](../experiments/ruflo-hermes-fusion/) · [record](../records/ruflo-hermes-fusion.v2.json) | [upstream](https://github.com/ruvnet/ruflo) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [rust anything](../experiments/rust-anything/) · [record](../records/rust-anything.v2.json) | [upstream](https://github.com/erkamyaman/rust-anything) | HOLD | Unverified | Unverified |
 
-| [qwenputer](qwenputer/) | divagr18/qwenputer | local-only model with compiled in-weight RISC-V CPU; standardized v2 record | no |
-| [kitesurf](kitesurf/) | cloudflare/kitesurf | hosted-browser route prohibited; isolated local-only browser study | no |
+[Machine-readable inventory](../inventory/experiments.json) · [Research method](../docs/RESEARCH-AND-PROVING-ENGINE-V2.md)
 
-| [hermes-cua-driver](hermes-cua-driver/) | NousResearch/Hermes Agent + Cua Driver | existing built-in computer-use integration research | no |
-| [ruflo-hermes-fusion](ruflo-hermes-fusion/) | ruvnet/ruflo | selective pin/agent-workflow local-federation comparison | no new install |
-| [hermes-local-model-lineup](hermes-local-model-lineup/) | Unsloth + Qwen, DeepSeek, Mistral and local runtimes | trainable/inference model placement study | no new install |
-
-**Shared process:** preserve source and exact upstream revision → compare stackTHAT current owners and hardware → qualified isolated installation → original behavior test and receipt → optional ACT V5 Bone Fast Look or Grand Canvas receiving. Unknown evidence always HOLDs. No arbitrary network security tests or disruption to shared model/ComfyUI services.
-
-For Photoshoot, from its folder run `python3 scripts/preflight.py --comfy-root /exact/path/to/ComfyUI` to inspect a real checkout. It never changes the machine. The separately approved `scripts/install-reviewed.sh` requires an actual reviewed 40-character Git commit, the operator's target path, and `PROPOSETHAT_INSTALL_APPROVED=YES`. Installation is not a render test and does not restart ComfyUI. The user's preferences/models remain at the actual ComfyUI owner.
-
-| [kokonutui](kokonutui/) | kokonut-labs/kokonutui | private, selective React motion/UI research; v2 comparison | no |
+This section is maintained by `python3 tools/build_inventory.py --write`. Do not edit its rows by hand. `--check` fails on missing files, missing v2 records or out-of-date output.
