@@ -1,0 +1,92 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "omarchy",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "omarchy-r01",
+      "title": "Keyboard-driven launcher and window focus",
+      "role": "Study fast focus and keyboard navigation, not wholesale OS install",
+      "result": "Study fast focus and keyboard navigation, not wholesale OS install",
+      "owners": [
+        "ACT V5",
+        "Automata",
+        "Chromatophore"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/omarchy/review.md",
+      "why": "Earlier proposeTHAT assessment of omarchy; recommendation to validate, not installed feature",
+      "next_test": "Test local disposable UI prototype",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "omarchy-r02",
+      "title": "Agent-readable desktop diagnostics",
+      "role": "Extract useful error and recovery flows",
+      "result": "Extract useful error and recovery flows",
+      "owners": [
+        "Hello Avery Goodman",
+        "Nephew One",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/omarchy/review.md",
+      "why": "Earlier proposeTHAT assessment of omarchy; recommendation to validate, not installed feature",
+      "next_test": "Compare local diagnostic receipts",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "omarchy-r03",
+      "title": "Theme and command palette patterns",
+      "role": "Compare with Grand Canvas rails and adaptable appearance",
+      "result": "Compare with Grand Canvas rails and adaptable appearance",
+      "owners": [
+        "Chromatophore",
+        "ACT V5",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/omarchy/review.md",
+      "why": "Earlier proposeTHAT assessment of omarchy; recommendation to validate, not installed feature",
+      "next_test": "Test reduced-motion and keyboard behavior",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "omarchy-r04",
+      "title": "Non-destructive host evaluation",
+      "role": "Explicitly exclude replacing custom DGX OS with full Arch installer",
+      "result": "Explicitly exclude replacing custom DGX OS with full Arch installer",
+      "owners": [
+        "NetworkTHAT",
+        "ClusterTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/omarchy/review.md",
+      "why": "Earlier proposeTHAT assessment of omarchy; recommendation to validate, not installed feature",
+      "next_test": "Inspect supported virtual demo only",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
