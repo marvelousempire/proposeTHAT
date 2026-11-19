@@ -1,0 +1,21 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "comfyui-photoshoot",
+  "review_date": "2026-11-19",
+  "status": "source-intake",
+  "kind": "comfyui-plugin",
+  "upstream": {
+    "repository": "ralksta/ComfyUI-Photoshoot",
+    "url": "https://github.com/ralksta/ComfyUI-Photoshoot",
+    "revision": null,
+    "license": "MIT; verify at pinned revision"
+  },
+  "requirements_summary": "ComfyUI installed target, Python >=3.10; image models are optional to plugin installation but required for actual image generation",
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "door": null,
+  "port": null,
+  "approved_target": null
+}
