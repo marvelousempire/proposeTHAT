@@ -69,6 +69,8 @@ Each card is fully defined in [recommendations.json](recommendations.json) with 
 
 Founder intent and settings → Founder Settings Harvest and **Avery's Eye** → SchemaTHAT/CCKTHAT/TableTHAT → SkillTHAT/MakeTHAT → approved Nephew/Automata workers → Blender/qualified 3D adapter → the original ACT V5 Creative Canvas → actorTHAT (one official Comp Card) → **Paid in Full** independent acceptance → final user review. CameraTHAT/DetectTHAT/TrackTHAT/SenseTHAT only join when consented input and qualified adapters exist. ClusterTHAT selects actual verified devices; NAS remains local and access-controlled.
 
+[Priority and demand qualification guide](04-PRIORITY-AND-DEMAND.md) ranks the first pilots by observable need, reusable value and realistic proof—not invented revenue.
+
 ## Four immediate tests with maximum near-term leverage
 
 1. **Finish Grand Canvas visibility:** on FiveMac, rerun registered-origin isolated Stage, import actual `nose.obj`, rotate/zoom/Return and preserve work. This resolves a real defect rather than starting a new project.
