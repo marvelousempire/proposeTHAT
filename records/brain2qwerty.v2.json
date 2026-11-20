@@ -39,10 +39,24 @@
   },
   "uniqueness": {
     "external_advantages": [
-      "Laboratory decoding of typed language from specialized brain scanner recordings; not equipment-free or remote mind reading"
+      {
+        "statement": "Laboratory decoding of typed language from specialized brain scanner recordings; not equipment-free or remote mind reading",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "our_advantages": [
-      "Local-first existing THAT owners"
+      {
+        "statement": "Local-first existing THAT owners",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "overlap": [
       "ResearchTHAT",
@@ -221,7 +235,7 @@
   },
   "experiment": {
     "folder": "experiments/brain2qwerty",
-    "setup_state": "not-installed",
+    "setup_state": "not-started",
     "test_state": "not-run",
     "test_plan": [
       "Pin actual source and license",
