@@ -78,6 +78,10 @@ Founder intent and settings → Founder Settings Harvest and **Avery's Eye** →
 3. **Official settings and reusable capsule:** persist one setting and CCK row in their owner-backed stores, replay the Blender generator and compare results against exactly selected values.
 4. **Prove demand before commercial build:** ask 5–10 relevant, consented potential users about specific repetitive tasks and willingness to trial/pay; measure current minutes per task against the completed slice. This is a proposed experiment, not a claim any interviews have happened.
 
+## Reuse already-researched capabilities
+
+The [source-backed review](review.md#existing-proposethat-discoveries-to-reuse--no-duplicate-child-intake) also links relevant existing proposeTHAT children from KokonutUI (tool approval/progress/diffs), Hermes local computer use, Lemo film direction, ComfyUI previews, RAG-Anything knowledge retrieval, agent-reach provenance, ArtCraft editing and selective game-engine skills. These are **candidate donor capabilities**, not newly built Avery Eye features or extra duplicate recommendation IDs.
+
 ## Current status and boundaries
 
 Project and catalog evidence are carefully separated: original idea preserved (YES); generated shape and Blender artifact (real FiveMac evidence); Stage interactivity, live actor, private camera tracking and end-to-end production (NOT YET); business demand/revenue (UNMEASURED). No new global rules, payment movement, hardware purchase, camera activation, hosted inference, shared private recordings or production service changes are authorized by this source study.
