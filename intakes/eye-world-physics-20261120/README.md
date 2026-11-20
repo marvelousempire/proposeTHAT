@@ -1,6 +1,6 @@
 # proposeTHAT — Eye Concept & Reality Machine research and technology audit
 
-**November 20, 2026.** This reuses the actual existing repository owners. It does not create another standalone Canvas, clone the physics engines, install unverified candidates or alter generated inventory counts. Each entry corresponds to a real source component or a separate qualification gap. The [founder's 83-row intent ledger](https://github.com/marvelousempire/avery-goodman-eye/blob/feature/eye-founder-forensic-backfill-20261120/docs/FOUNDER-REQUIREMENT-COVERAGE-20261120.md) controls what must be covered.
+**November 20, 2026.** This reuses the actual existing repository owners. It does not create another standalone Canvas, clone the physics engines, install unverified candidates or alter generated inventory counts. Each entry corresponds to a real source component or a separate qualification gap. The [founder's 97-row intent ledger](https://github.com/marvelousempire/avery-goodman-eye/blob/feature/eye-founder-forensic-backfill-20261120/docs/FOUNDER-REQUIREMENT-COVERAGE-20261120.md) controls what must be covered.
 
 | ID | Item | Current status | Source owner | Required next proof |
 |---|---|---|---|---|
