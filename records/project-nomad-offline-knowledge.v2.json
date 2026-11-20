@@ -1,0 +1,327 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "project-nomad-offline-knowledge",
+    "kind": "software",
+    "source": "https://github.com/Crosstalk-Solutions/project-nomad",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": "Apache-2.0 project core; separately verify all downloaded content and container dependencies",
+    "prior_reviews": [
+      "experiments/project-nomad-offline-knowledge/review.md",
+      "https://www.projectnomad.us/install"
+    ]
+  },
+  "function_result": {
+    "role": "Qualify Project NOMAD as a source-controlled, locally accessed offline knowledge and education service without replacing existing THAT ownership",
+    "expected_result": "Authorized LAN clients can open pinned reference articles, lessons, maps, optional locally grounded AI and saved documentation after WAN disconnection with no production side effects",
+    "acceptance": [
+      "Pin reviewed official repository revision, dependency and rights checks",
+      "Independent security review of installer, Docker socket privileges, access control and network isolation",
+      "Prove approved x86 host suitability; optional NAS VM support is separately unsupported and must be tested",
+      "Demonstrate real WAN-loss, LAN-available knowledge, maps, education and optional AI with no cloud egress",
+      "Restore content after simulated loss and independently record receiver/rollback proof"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "proposeTHAT",
+      "AI Skills Library",
+      "skillTHAT",
+      "That App Studio",
+      "ResearchTHAT",
+      "Pocket Spot",
+      "StudyTHAT",
+      "Atlas That",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "MonitorTHAT",
+      "Architecture of Truth",
+      "handbookTHAT",
+      "Automata",
+      "Paid In Full"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "NOMAD release pin and source audit",
+      "Named supported x86 test host",
+      "Actual NAS virtualization and spare capacity",
+      "Approved local admin auth/reverse proxy and DNS",
+      "DGX inference compatibility and model backend API",
+      "Content licensing, provenance, storage and backup plan",
+      "Live WAN-loss independent recipient"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [],
+    "our_advantages": [],
+    "overlap": [
+      "NOMAD collection and local knowledge tooling may overlap Kiwix/Qdrant/That App Studio knowledge sources; deduplicate before importing"
+    ],
+    "reusable_parts": [
+      "Kiwix ZIM offline knowledge viewer",
+      "Kolibri local education service",
+      "ProtoMaps offline regional map tiles",
+      "NOMAD optional local AI and Qdrant search as an independently tested candidate",
+      "Existing NAS protected storage and independent backups",
+      "Existing DGX serving only after approved endpoint tests"
+    ]
+  },
+  "hardware": {
+    "authority": "NetworkTHAT/YouSirJuan and ClusterTHAT owner readback required at chosen test date",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "dedicated-x86-host",
+        "identity_evidence": "Not selected or purchased; upstream-supported x86 Ubuntu Linux hardware type",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "x86_64 Ubuntu 26.04 LTS proposed",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "ugreen-dxp6800-pro",
+        "identity_evidence": "Previously named NAS; current virtualization support/RAM available not read",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Isolated Ubuntu x86 VM candidate; unsupported by upstream",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Existing DGX Spark owner mention; current Qwen/Hermes service must remain untouched",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Separate ARM-based AI inference only; not official primary NOMAD host",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Dedicated x86 Ubuntu 26.04 LTS official primary candidate; 24.04 LTS/Debian 12 supported",
+      "Internet connection for initial install and content downloads; offline use only after caching",
+      "Docker managed services with potentially privileged management interface",
+      "Kiwix, Kolibri, ProtoMaps optional content and resource rights",
+      "LAN-only private DNS/host routing and management-layer authentication",
+      "UGREEN NAS protected offline archive backups with tested restore",
+      "Remote local model endpoint requires independent API/permission and egress test"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Local HTTP browser services; archived ZIM/education/maps data; optional local AI",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "dedicated-x86-alone",
+        "kind": "single",
+        "workers": [
+          "dedicated-x86-host"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No approved hardware/provisioning/host resource readback; NOMAD primary install not attempted"
+      },
+      {
+        "id": "nas-ubuntu-vm",
+        "kind": "single",
+        "workers": [
+          "ugreen-dxp6800-pro"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "VM installation explicitly unsupported by upstream; nested Docker, storage and privilege boundaries unverified"
+      },
+      {
+        "id": "separate-ai-services",
+        "kind": "parallel",
+        "workers": [
+          "dedicated-x86-host",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "NOMAD optional remote local AI compatibility and retained DGX service budget untested"
+      },
+      {
+        "id": "reference-to-ai-pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "dedicated-x86-host",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No WAN-off grounding, citation quality or protected Qwen inference routing proof"
+      },
+      {
+        "id": "distributed-model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "dedicated-x86-host",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No need for model sharding; DGX model service should remain independent and unchanged"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Prefer documented x86 host candidate before unsupported NAS VM; optional local DGX endpoint only after real qualification"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "NOMAD has no built-in authentication; unauthorized local access unless placed behind access controls",
+      "NOMAD management service may control Docker socket/privileged container runtime",
+      "Virtual machine installs are officially unsupported and could break with image/runtime changes",
+      "Content rights, updates, medical/reference freshness and maps licensing require independent check",
+      "Docker container is not a complete security boundary; NAS production must be isolated",
+      "WAN-loss may also break DNS, authentication, model routing or content refresh",
+      "Unknown storage budgets, network interface, power availability and backup recovery",
+      "Unverified upstream installer/release pin and dependency image integrity"
+    ],
+    "data_boundary": "Local private LAN and offline archives, no external private-data egress and no automatic hosted model fallback",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/project-nomad-offline-knowledge",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Review pinned NOMAD upstream commit, licenses, installer script and image digests without execution",
+      "Read current NAS and network/VM resource support; select supported dedicated x86 host first if suitable",
+      "Use isolated host with dedicated Docker daemon, deny public forwarding, layer real admin authentication",
+      "Pre-download licensed permitted Kiwix, Kolibri and ProtoMaps content; verify source age and size",
+      "Test remote local DGX model endpoint only via reviewed approved adapter without changing model defaults",
+      "WAN-disconnect while keeping LAN energized; run five user journey tests and measure completion",
+      "Test secure recovery from backup and independent Niece One readback"
+    ],
+    "rollback": "No live service is changed by this research packet; any future pilot stops only its own VM/host and restores preflight snapshot; production NAS and protected Qwen untouched"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Source behavior is documented but live host, VM, privilege boundaries, demand and WAN-loss acceptance not yet verified",
+    "next_action": "Run authorized read-only NAS/x86/permissions preflight; inspect pinned NOMAD source; test isolated x86 deployment and offline usage",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

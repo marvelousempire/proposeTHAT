@@ -1,0 +1,33 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "stackthat-productivity-value-opportunities",
+  "review_date": "2026-11-19",
+  "status": "source-catalogued-value-proposals-not-installed",
+  "upstream": {
+    "repository": "marvelousempire/ai-skills-library",
+    "url": "https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/references/stackthat-productivity-opportunities.v1.json",
+    "revision": "f11f481dd61714ae5391657db24c8c9390d5baac",
+    "license": "Owner-authored concepts; source record not a software runtime license"
+  },
+  "kind": "strategy",
+  "owner_comparison": [
+    "StackTHAT",
+    "SkillTHAT",
+    "TableTHAT",
+    "Architecture of Truth",
+    "Nephew One",
+    "Niece One"
+  ],
+  "hardware_candidates": [
+    "FiveMac",
+    "DGX Spark"
+  ],
+  "hardware_verified": false,
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "door": null,
+  "port": null,
+  "model_variant": null,
+  "privacy": "local-first; existing governance; no private conversation or market data automatically published"
+}
