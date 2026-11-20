@@ -1,14 +1,14 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 21,
+  "count": 26,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 4,
-    "Security": 1,
-    "Tools & applications": 11
+    "Security": 3,
+    "Tools & applications": 14
   },
   "entries": [
     {
@@ -70,6 +70,30 @@
       "tested": false,
       "folder": "experiments/comfyui-photoshoot/",
       "record": "records/comfyui-photoshoot.v2.json"
+    },
+    {
+      "id": "crowdstrike-falcon-local-security",
+      "category": "Security",
+      "kind": "security-architecture",
+      "source": "https://www.crowdstrike.com/en-us/platform/",
+      "review_date": "2026-11-20",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/crowdstrike-falcon-local-security/",
+      "record": "records/crowdstrike-falcon-local-security.v2.json"
+    },
+    {
+      "id": "drone-that-private-flying-scout",
+      "category": "Tools & applications",
+      "kind": "other",
+      "source": "https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout",
+      "review_date": "2026-11-19",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/drone-that-private-flying-scout/",
+      "record": "records/drone-that-private-flying-scout.v2.json"
     },
     {
       "id": "hermes-cua-driver",
@@ -180,6 +204,30 @@
       "record": "records/pentest-agent-suite-claude.v2.json"
     },
     {
+      "id": "private-open-source-security-stack",
+      "category": "Security",
+      "kind": "security-architecture",
+      "source": "https://github.com/wazuh/wazuh",
+      "review_date": "2026-11-20",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/private-open-source-security-stack/",
+      "record": "records/private-open-source-security-stack.v2.json"
+    },
+    {
+      "id": "project-nomad-offline-knowledge",
+      "category": "Tools & applications",
+      "kind": "offline-knowledge-server",
+      "source": "https://github.com/Crosstalk-Solutions/project-nomad",
+      "review_date": "2026-11-19",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/project-nomad-offline-knowledge/",
+      "record": "records/project-nomad-offline-knowledge.v2.json"
+    },
+    {
       "id": "qwen3-8-27b-ultimate-heretic-agi-neo",
       "category": "Models",
       "kind": "local-llm-gguf",
@@ -252,10 +300,22 @@
       "record": "records/rust-anything.v2.json"
     },
     {
+      "id": "stackthat-productivity-value-opportunities",
+      "category": "Tools & applications",
+      "kind": "strategy",
+      "source": "https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/references/stackthat-productivity-opportunities.v1.json",
+      "review_date": "2026-11-19",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/stackthat-productivity-value-opportunities/",
+      "record": "records/stackthat-productivity-value-opportunities.v2.json"
+    },
+    {
       "id": "trackthat-live-vision-mixer",
       "category": "Tools & applications",
       "kind": "software",
-      "source": "https://github.com/marvelousempire/trackthat",
+      "source": "https://github.com/marvelousempire/camera-that",
       "review_date": "2026-11-20",
       "decision": "hold",
       "installed": false,
