@@ -54,11 +54,32 @@
   },
   "uniqueness": {
     "external_advantages": [
-      "Falcon is a commercial managed endpoint platform with integrated services and vendor-operated cloud control; this is not proof of effectiveness on operator hardware"
+      {
+        "statement": "Falcon is a commercial managed endpoint platform with integrated services and vendor-operated cloud control; this is not proof of effectiveness on operator hardware",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "our_advantages": [
-      "Owner-governed local retention and data custody",
-      "Existing THAT monitoring, diagnosis and visualization ownership"
+      {
+        "statement": "Owner-governed local retention and data custody",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Existing THAT monitoring, diagnosis and visualization ownership",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "overlap": [
       "Do not create duplicate security center outside Systems Activity Health Studio"
