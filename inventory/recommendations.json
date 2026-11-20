@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 89,
-  "experiment_count": 21,
+  "count": 97,
+  "experiment_count": 24,
   "entries": [
     {
       "id": "agent-reach-r01",
@@ -285,6 +285,46 @@
       "adoption_receipt": null
     },
     {
+      "id": "brain2qwerty-r01",
+      "parent_id": "brain2qwerty",
+      "title": "Research reproducibility and apparatus review",
+      "role": "Evaluate Research reproducibility and apparatus review without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "ResearchTHAT",
+        "StudyTHAT",
+        "AI Skills Library"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/brain2qwerty/review.md",
+      "why": "Owner-requested three-project review: Laboratory decoding of typed language from specialized brain scanner recordings; not equipment-free or remote mind reading",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "brain2qwerty-r02",
+      "parent_id": "brain2qwerty",
+      "title": "Mind-reading claim and privacy review",
+      "role": "Evaluate Mind-reading claim and privacy review without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "ResearchTHAT",
+        "StudyTHAT",
+        "AI Skills Library"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/brain2qwerty/review.md",
+      "why": "Owner-requested three-project review: Laboratory decoding of typed language from specialized brain scanner recordings; not equipment-free or remote mind reading",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
       "id": "comfyui-photoshoot-r01",
       "parent_id": "comfyui-photoshoot",
       "title": "Repeatable photoshoot session presets",
@@ -504,6 +544,126 @@
       "next_test": "Verify full catalog links and tests, then add owner-side physical gate receipts without overwriting history",
       "function_owner": "Nephew One / named Drone That implementation owner",
       "result_owner": "Niece One / independent receiving owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gods-eye-view-r01",
+      "parent_id": "gods-eye-view",
+      "title": "World-watch canvas fit",
+      "role": "Evaluate World-watch canvas fit without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "ACT V5 Grand Canvas",
+        "CameraTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gods-eye-view/review.md",
+      "why": "Owner-requested three-project review: Displays a mixture of public, modeled and simulated world data; not classified tracking, private CCTV or arbitrary live satellite video",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gods-eye-view-r02",
+      "parent_id": "gods-eye-view",
+      "title": "Public-feed freshness and privacy audit",
+      "role": "Evaluate Public-feed freshness and privacy audit without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "ACT V5 Grand Canvas",
+        "CameraTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gods-eye-view/review.md",
+      "why": "Owner-requested three-project review: Displays a mixture of public, modeled and simulated world data; not classified tracking, private CCTV or arbitrary live satellite video",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gods-eye-view-r03",
+      "parent_id": "gods-eye-view",
+      "title": "Reuse of globe and timeline MicroSlices",
+      "role": "Evaluate Reuse of globe and timeline MicroSlices without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "ACT V5 Grand Canvas",
+        "CameraTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gods-eye-view/review.md",
+      "why": "Owner-requested three-project review: Displays a mixture of public, modeled and simulated world data; not classified tracking, private CCTV or arbitrary live satellite video",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "heretic-r01",
+      "parent_id": "heretic",
+      "title": "Original-versus-modified model benchmark",
+      "role": "Evaluate Original-versus-modified model benchmark without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "Hello Avery Goodman",
+        "ClusterTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/heretic/review.md",
+      "why": "Owner-requested three-project review: Modifies compatible AI models to reduce some refusals; not unlimited accuracy, ability or safety",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "heretic-r02",
+      "parent_id": "heretic",
+      "title": "Reliability and behavior regression review",
+      "role": "Evaluate Reliability and behavior regression review without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "Hello Avery Goodman",
+        "ClusterTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/heretic/review.md",
+      "why": "Owner-requested three-project review: Modifies compatible AI models to reduce some refusals; not unlimited accuracy, ability or safety",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "heretic-r03",
+      "parent_id": "heretic",
+      "title": "Isolated hardware fit and rollback",
+      "role": "Evaluate Isolated hardware fit and rollback without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "Hello Avery Goodman",
+        "ClusterTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/heretic/review.md",
+      "why": "Owner-requested three-project review: Modifies compatible AI models to reduce some refusals; not unlimited accuracy, ability or safety",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
       "adoption_receipt": null
     },
     {
