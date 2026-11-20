@@ -69,7 +69,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**21 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**24 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -86,7 +86,10 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Models | [qwenputer](experiments/qwenputer/) · [record](records/qwenputer.v2.json) | [upstream](https://github.com/divagr18/qwenputer) | RESEARCH | Unverified | Unverified |
 | Security | [pentest agent suite claude](experiments/pentest-agent-suite-claude/) · [record](records/pentest-agent-suite-claude.v2.json) | [upstream](https://github.com/H-mmer/pentest-agents) | HOLD | Unverified | Unverified |
 | Tools & applications | [agent reach](experiments/agent-reach/) · [record](records/agent-reach.v2.json) | [upstream](https://github.com/Panniantong/Agent-Reach) | HOLD | Unverified | Unverified |
+| Tools & applications | [brain2qwerty](experiments/brain2qwerty/) · [record](records/brain2qwerty.v2.json) | [upstream](https://github.com/facebookresearch/brain2qwerty) | HOLD | Unverified | Unverified |
 | Tools & applications | [drone that private flying scout](experiments/drone-that-private-flying-scout/) · [record](records/drone-that-private-flying-scout.v2.json) | [upstream](https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [gods eye view](experiments/gods-eye-view/) · [record](records/gods-eye-view.v2.json) | [upstream](https://github.com/bilawalsidhu/gods-eye-view) | HOLD | Unverified | Unverified |
+| Tools & applications | [heretic](experiments/heretic/) · [record](records/heretic.v2.json) | [upstream](https://github.com/p-e-w/heretic) | HOLD | Unverified | Unverified |
 | Tools & applications | [hermes cua driver](experiments/hermes-cua-driver/) · [record](records/hermes-cua-driver.v2.json) | [upstream](https://github.com/NousResearch/hermes-agent) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [kitesurf](experiments/kitesurf/) · [record](records/kitesurf.v2.json) | [upstream](https://github.com/cloudflare/kitesurf) | HOLD | Unverified | Unverified |
 | Tools & applications | [lemo opuscar](experiments/lemo-opuscar/) · [record](records/lemo-opuscar.v2.json) | [upstream](https://github.com/lemomo-ai/lemo-opuscar) | HOLD | Unverified | Unverified |
@@ -105,7 +108,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**89 tracked recommendations** linked to **21 experiment folders**. These are proposed opportunities, not installed or tested features.
+**97 tracked recommendations** linked to **24 experiment folders**. These are proposed opportunities, not installed or tested features.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -125,6 +128,8 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [awesome-gamedev-agent-skills](experiments/awesome-gamedev-agent-skills/) | [Selective game-engine skill router](experiments/awesome-gamedev-agent-skills/recommendations.json) · `awesome-gamedev-agent-skills-r01` | gameTHAT, SkillTHAT, Nephew One | PROPOSED / unverified | Compare routing on local engine tasks |
 | [awesome-gamedev-agent-skills](experiments/awesome-gamedev-agent-skills/) | [Cross-engine build acceptance](experiments/awesome-gamedev-agent-skills/recommendations.json) · `awesome-gamedev-agent-skills-r02` | gameTHAT, ROMTHAT, ACT V5 | PROPOSED / unverified | Test one local engine sample |
 | [awesome-gamedev-agent-skills](experiments/awesome-gamedev-agent-skills/) | [Consistent art and asset workflow](experiments/awesome-gamedev-agent-skills/recommendations.json) · `awesome-gamedev-agent-skills-r03` | gameTHAT, Creative Canvas, MakeTHAT | PROPOSED / unverified | Run a controlled simple game asset workflow |
+| [brain2qwerty](experiments/brain2qwerty/) | [Research reproducibility and apparatus review](experiments/brain2qwerty/recommendations.json) · `brain2qwerty-r01` | ResearchTHAT, StudyTHAT, AI Skills Library | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |
+| [brain2qwerty](experiments/brain2qwerty/) | [Mind-reading claim and privacy review](experiments/brain2qwerty/recommendations.json) · `brain2qwerty-r02` | ResearchTHAT, StudyTHAT, AI Skills Library | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |
 | [comfyui-photoshoot](experiments/comfyui-photoshoot/) | [Repeatable photoshoot session presets](experiments/comfyui-photoshoot/recommendations.json) · `comfyui-photoshoot-r01` | CameraTHAT, Creative Canvas, MakeTHAT | PROPOSED / unverified | Render identical-session variations locally |
 | [comfyui-photoshoot](experiments/comfyui-photoshoot/) | [Contact sheet and batch review](experiments/comfyui-photoshoot/recommendations.json) · `comfyui-photoshoot-r02` | ACT V5 Creative, RecapTHAT, TableTHAT | PROPOSED / unverified | Inspect one synthetic batch and provenance |
 | [comfyui-photoshoot](experiments/comfyui-photoshoot/) | [ComfyUI cassette integration](experiments/comfyui-photoshoot/recommendations.json) · `comfyui-photoshoot-r03` | CameraTHAT, Automata, ACT V5 | PROPOSED / unverified | Prove ComfyUI path and one approved workflow |
@@ -136,6 +141,12 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Nephew and Automata mission authorization](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r06` | Nephew One, Automata, Niece One | PROPOSED / unverified | Run mock mission approval/refusal; show no bypass of onboard safety controls |
 | [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Navigation and safe docking research](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r07` | Drone That, MakeTHAT, Automata | PROPOSED / unverified | Measure positioning error in protected area and test an approved dock without unsafe exposed contacts |
 | [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Table That and cross-repository acceptance record](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r08` | Table That, Imagine That, proposeTHAT, That App Studio | PROPOSED / unverified | Verify full catalog links and tests, then add owner-side physical gate receipts without overwriting history |
+| [gods-eye-view](experiments/gods-eye-view/) | [World-watch canvas fit](experiments/gods-eye-view/recommendations.json) · `gods-eye-view-r01` | ACT V5 Grand Canvas, CameraTHAT, MonitorTHAT | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |
+| [gods-eye-view](experiments/gods-eye-view/) | [Public-feed freshness and privacy audit](experiments/gods-eye-view/recommendations.json) · `gods-eye-view-r02` | ACT V5 Grand Canvas, CameraTHAT, MonitorTHAT | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |
+| [gods-eye-view](experiments/gods-eye-view/) | [Reuse of globe and timeline MicroSlices](experiments/gods-eye-view/recommendations.json) · `gods-eye-view-r03` | ACT V5 Grand Canvas, CameraTHAT, MonitorTHAT | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |
+| [heretic](experiments/heretic/) | [Original-versus-modified model benchmark](experiments/heretic/recommendations.json) · `heretic-r01` | Hello Avery Goodman, ClusterTHAT, NetworkTHAT | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |
+| [heretic](experiments/heretic/) | [Reliability and behavior regression review](experiments/heretic/recommendations.json) · `heretic-r02` | Hello Avery Goodman, ClusterTHAT, NetworkTHAT | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |
+| [heretic](experiments/heretic/) | [Isolated hardware fit and rollback](experiments/heretic/recommendations.json) · `heretic-r03` | Hello Avery Goodman, ClusterTHAT, NetworkTHAT | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |
 | [hermes-cua-driver](experiments/hermes-cua-driver/) | [Existing Hermes native computer use](experiments/hermes-cua-driver/recommendations.json) · `hermes-cua-driver-r01` | Hermes, Hello Avery Goodman, Drive My Mac | PROPOSED / unverified | Run read-only doctor on FiveMac |
 | [hermes-cua-driver](experiments/hermes-cua-driver/) | [Scoped native desktop actions](experiments/hermes-cua-driver/recommendations.json) · `hermes-cua-driver-r02` | Automata, Approval Engine, ACT V5 | PROPOSED / unverified | Test disposable local application |
 | [hermes-cua-driver](experiments/hermes-cua-driver/) | [Computer-use safety and recovery](experiments/hermes-cua-driver/recommendations.json) · `hermes-cua-driver-r03` | Nephew One, Niece One, SkillTHAT | PROPOSED / unverified | Run safe refusal and abort test |
