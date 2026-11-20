@@ -62,7 +62,7 @@
     {
       "id": "drone-that-private-flying-scout",
       "category": "Tools & applications",
-      "kind": "concept",
+      "kind": "other",
       "source": "https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout",
       "review_date": "2026-11-19",
       "decision": "research",
