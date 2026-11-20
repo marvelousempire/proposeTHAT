@@ -1,6 +1,6 @@
 # TrackThat Live Vision Mixer and ARC-SORT 0.1.1 — proposeTHAT staged intake
 
-**As of:** November 19, 2026. This is a **complete, individually addressable source-stage candidate catalog**, not an accepted generated experiment or a claim of installed runtime.
+**As of:** November 19, 2026. This is the preserved **staging provenance**; two full parent research experiments and generated indexes are now included on the feature branch, pending canonical source acceptance or a claim of installed runtime.
 
 **Owner:** TrackThat, `marvelousempire/trackthat`. Source teaching: AI Skills Library, `skills/research/proposethat-research-inventory/SKILL.md`. Reusable catalog: `references/trackthat-live-vision-mixer.catalog.v1.json` in that skill.
 
@@ -21,7 +21,7 @@ An openable Live camera stage where every actually discovered instrument has vis
 
 ## Gate
 
-No new experiment folder is created until a valid 13-section `records/<id>.v2.json` exists and generator validation can be executed. Do not edit generated `README.md`, `experiments/README.md`, `inventory/experiments.json`, or `inventory/recommendations.json` by hand. Stage these recommendations independently, then migrate in one source-valid transaction and run `make inventory && make inventory-check && make test`.
+No experiment is accepted without a valid 13-section `records/<id>.v2.json` exists and generator validation can be executed. Do not edit generated `README.md`, `experiments/README.md`, `inventory/experiments.json`, or `inventory/recommendations.json` by hand. Two source-complete experiment folders were added; reconcile and run `make inventory && make inventory-check && make test`.
 
 ## Acceptance
 
