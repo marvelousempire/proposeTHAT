@@ -63,3 +63,20 @@ These sources were checked November 19, 2026 and are *external market context*, 
 **Bet B — Auditable private automation:** a team with sensitive or expensive creative work cannot safely use externally hosted agents and needs per-action provenance/rollback. Measure the number of handoff errors prevented and steps removed in one accepted demo, without granting any private camera/identity access. **Stop** if integration costs or operational friction exceed the demonstrated reduction in rework.
 
 Both bets require actual interviews or trial users, qualified sample sizes and a test of purchase interest. No demand score should be promoted to “verified” based on these broad industry sources alone.
+
+## Existing proposeTHAT discoveries to reuse — no duplicate child intake
+
+These already have stable source/child identities in the **existing** catalog. They are promising *candidates* to audition for Avery's Eye, not proven installed dependencies. Link to them rather than refile the same upstream technology as a new parent:
+
+| Existing source and child IDs | Possible effect on Avery's Eye productivity | Existing owner admission / next real test |
+| --- | --- | --- |
+| [kokonutui](../kokonutui/recommendations.json) `r01` AI Tool Approval, `r02` AI State Loading, `r06` AI Diff Review, `r07` Inline Citations | Make specialist jobs, approvals, progress and proof understandable in the current Grand Canvas instead of another operator dashboard | ACT V5 / Automata; test actual permissioned local action and independent receipt |
+| [Hermes CUA driver](../hermes-cua-driver/recommendations.json) `r01`–`r03` | Qualified local desktop actions for repeated manual Blender/ACT gestures under existing controls | Nephew/Hermes; read-only doctor and disposable safe action/refusal, **not** automatic production permission |
+| [Lemo Opuscar](../lemo-opuscar/recommendations.json) `r02`–`r04` | Reuse storyboard, original animation and offline frame audition methods once actual rigging exists | SequenceTHAT / VideoTHAT; produce 3–5 second original synthetic local clip |
+| [ComfyUI Photoshoot](../comfyui-photoshoot/recommendations.json) `r01`–`r03` | Repeatable lighting and multi-angle preview batches for a source-controlled 3D subject | Existing creative/model owner; compare identical synthetic session and inspect all source rights |
+| [RAG-Anything](../rag-anything/recommendations.json) `r01`–`r03` | Recover documented topology, science and component settings from figures, equations and tables rather than repeatedly deriving them | Historia / existing RAG; benchmark original synthetic figure and formula questions |
+| [agent-reach](../agent-reach/recommendations.json) `r01`–`r03` | Source/provenance collection and qualified local fallback, reducing missed parts and repeated search | ResearchTHAT / NetworkTHAT; test one public source receipt without private cookies |
+| [ArtCraft source suite](../artcraft-adobe-suite/recommendations.json) `r02` VectorCraft, `r03` FilmCraft, `r04` EffectCraft | Investigate editable paths, 3D-to-2D timing and effects as isolated compatible slices | Original SVG/Sequence/Creative owner; use clean-room licensed fixtures |
+| [Game-development agent skills](../awesome-gamedev-agent-skills/recommendations.json) `r01`–`r03` | Select only engine-relevant skill guidance for Unreal/Blender tasks and demand actual build/asset acceptance | Existing owner skills; prove on one sandbox asset rather than installing every skill |
+
+**How to choose:** test one existing child against the exact user-visible missing behavior, compare its added value with the current owner, preserve licenses/privacy, and accept it only with actual same-asset results. The parent and child counts remain **21/96**; this cross-study graph introduces **zero duplicate recommendation IDs**.
