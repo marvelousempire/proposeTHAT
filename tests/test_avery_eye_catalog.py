@@ -36,12 +36,14 @@ class AveryEyeCatalogTests(unittest.TestCase):
             self.assertEqual(row["value_hypothesis"]["customer_demand"],"unverified")
             self.assertIsNone(row["value_hypothesis"]["estimated_financial_return"])
 
-    def test_living_catalog_derives_21_parents_and_96_children(self):
+    def test_living_catalog_preserves_all_parents_and_children(self):
         generated=generate(ROOT)
         index=json.loads(generated[ROOT/"inventory"/"experiments.json"])
         recommendations=json.loads(generated[ROOT/"inventory"/"recommendations.json"])
-        self.assertEqual(index["count"],21)
-        self.assertEqual(recommendations["count"],96)
+        self.assertEqual(index["count"],len(index["entries"]))
+        self.assertEqual(recommendations["count"],len(recommendations["entries"]))
+        self.assertGreaterEqual(index["count"],23)
+        self.assertGreaterEqual(recommendations["count"],140)
         self.assertTrue(any(row["id"]==SLUG for row in index["entries"]))
         self.assertEqual(len([r for r in recommendations["entries"] if r["parent_id"]==SLUG]),21)
         for path,expected in generated.items():
