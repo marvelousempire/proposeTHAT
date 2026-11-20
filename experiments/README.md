@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**22 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**23 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -19,6 +19,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Models | [penclaw glm 5 3 offensive cyber](../experiments/penclaw-glm-5-3-offensive-cyber/) · [record](../records/penclaw-glm-5-3-offensive-cyber.v2.json) | [upstream](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber) | HOLD | Unverified | Unverified |
 | Models | [qwen3 8 27b ultimate heretic agi neo](../experiments/qwen3-8-27b-ultimate-heretic-agi-neo/) · [record](../records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json) | [upstream](https://huggingface.co/DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) | HOLD | Unverified | Unverified |
 | Models | [qwenputer](../experiments/qwenputer/) · [record](../records/qwenputer.v2.json) | [upstream](https://github.com/divagr18/qwenputer) | RESEARCH | Unverified | Unverified |
+| Security | [crowdstrike falcon local security](../experiments/crowdstrike-falcon-local-security/) · [record](../records/crowdstrike-falcon-local-security.v2.json) | [upstream](https://www.crowdstrike.com/en-us/platform/) | RESEARCH | Unverified | Unverified |
 | Security | [pentest agent suite claude](../experiments/pentest-agent-suite-claude/) · [record](../records/pentest-agent-suite-claude.v2.json) | [upstream](https://github.com/H-mmer/pentest-agents) | HOLD | Unverified | Unverified |
 | Tools & applications | [agent reach](../experiments/agent-reach/) · [record](../records/agent-reach.v2.json) | [upstream](https://github.com/Panniantong/Agent-Reach) | HOLD | Unverified | Unverified |
 | Tools & applications | [drone that private flying scout](../experiments/drone-that-private-flying-scout/) · [record](../records/drone-that-private-flying-scout.v2.json) | [upstream](https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout) | RESEARCH | Unverified | Unverified |
