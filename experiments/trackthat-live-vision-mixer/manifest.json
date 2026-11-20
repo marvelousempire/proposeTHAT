@@ -5,8 +5,8 @@
   "review_date": "2026-11-20",
   "state": "source-reviewed-runtime-unverified",
   "upstream": {
-    "repository": "marvelousempire/trackthat",
-    "url": "https://github.com/marvelousempire/trackthat",
+    "repository": "marvelousempire/camera-that",
+    "url": "https://github.com/marvelousempire/camera-that",
     "revision": null,
     "license": "Owner license must be checked"
   },
