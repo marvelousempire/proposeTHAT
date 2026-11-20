@@ -1,14 +1,14 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 21,
+  "count": 24,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 4,
     "Security": 1,
-    "Tools & applications": 11
+    "Tools & applications": 14
   },
   "entries": [
     {
@@ -48,6 +48,18 @@
       "record": "records/awesome-gamedev-agent-skills.v2.json"
     },
     {
+      "id": "brain2qwerty",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/facebookresearch/brain2qwerty",
+      "review_date": "2026-11-19",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/brain2qwerty/",
+      "record": "records/brain2qwerty.v2.json"
+    },
+    {
       "id": "comfyui-photoshoot",
       "category": "Design & media",
       "kind": "comfyui-plugin",
@@ -70,6 +82,30 @@
       "tested": false,
       "folder": "experiments/drone-that-private-flying-scout/",
       "record": "records/drone-that-private-flying-scout.v2.json"
+    },
+    {
+      "id": "gods-eye-view",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/bilawalsidhu/gods-eye-view",
+      "review_date": "2026-11-19",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/gods-eye-view/",
+      "record": "records/gods-eye-view.v2.json"
+    },
+    {
+      "id": "heretic",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/p-e-w/heretic",
+      "review_date": "2026-11-19",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/heretic/",
+      "record": "records/heretic.v2.json"
     },
     {
       "id": "hermes-cua-driver",
