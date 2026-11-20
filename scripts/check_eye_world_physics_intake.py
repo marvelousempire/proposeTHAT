@@ -9,7 +9,7 @@ def verify():
     if doc.get("schema")!="proposethat.eye-world-stack-intake/v1":raise ValueError("wrong intake")
     rows=doc.get("items")
     if not isinstance(rows,list) or len(rows)!=20 or doc.get("candidate_count")!=20:raise ValueError("20 candidates required")
-    if doc.get("original_requirement_count")!=83:raise ValueError("founder coverage drift")
+    if doc.get("original_requirement_count")!=97:raise ValueError("founder coverage drift")
     if len({x.get("id") for x in rows})!=20:raise ValueError("IDs not unique")
     for i,r in enumerate(rows,1):
         if r.get("id")!=f"EYE-WORLD-R{i:02d}":raise ValueError("missing original order")
