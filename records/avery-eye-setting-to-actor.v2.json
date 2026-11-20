@@ -53,10 +53,38 @@
       "Ready Play Venture Mode"
     ],
     "existing_capabilities": [
-      "Real FiveMac JSON/CSV/OBJ generator and 8 source tests",
-      "Real Blender 4.4.3 .blend/.glb/PNG generation and independent hash verification",
-      "Partial native ACT V5 source receiver and isolated HTTP serving",
-      "Existing Paid in Full candidate stage evaluator (separate unaccepted actor)"
+      {
+        "statement": "Real FiveMac JSON/CSV/OBJ generator and 8 source tests",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/skillTHAT/pull/45",
+          "observed_at": "2026-11-19"
+        }
+      },
+      {
+        "statement": "Real Blender 4.4.3 .blend/.glb/PNG generation and independent hash verification",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/skillTHAT/pull/45",
+          "observed_at": "2026-11-19"
+        }
+      },
+      {
+        "statement": "Partial native ACT V5 source receiver and isolated HTTP serving",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Existing Paid in Full candidate stage evaluator (separate unaccepted actor)",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "open_owners": [
       "Avery's Eye official Comp Card unissued",
@@ -67,15 +95,64 @@
   },
   "uniqueness": {
     "external_advantages": [
-      "Blender provides mature rigging and creative authoring",
-      "Unreal provides high-quality real-time presentation possibilities",
-      "MediaPipe offers a potential established pose processing pipeline after licensing/accuracy review"
+      {
+        "statement": "Blender provides mature rigging and creative authoring",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Unreal provides high-quality real-time presentation possibilities",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "MediaPipe offers a potential established pose processing pipeline after licensing/accuracy review",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "our_advantages": [
-      "Existing local-first FiveMac/DGX/NAS infrastructure",
-      "Measured source-to-Blender build on FiveMac",
-      "Shared ACT V5 Grand Canvas rather than another standalone app",
-      "actorTHAT Comp Card and Paid in Full evidence-led acceptance prevent false completion"
+      {
+        "statement": "Existing local-first FiveMac/DGX/NAS infrastructure",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Measured source-to-Blender build on FiveMac",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/skillTHAT/pull/45",
+          "observed_at": "2026-11-19"
+        }
+      },
+      {
+        "statement": "Shared ACT V5 Grand Canvas rather than another standalone app",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "actorTHAT Comp Card and Paid in Full evidence-led acceptance prevent false completion",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "overlap": [
       "Existing 3D viewers and model builders already exist; avoid duplicating their engines",
@@ -177,10 +254,17 @@
       "Optional, consented MediaPipe Pose/sensor adapters and local Nephew dispatcher"
     ],
     "installed_runtime_evidence": [
-      "Blender 4.4.3 located at ~/Applications/Blender 4.4.app on FiveMac in founder-supplied transcript; not an app-wide installation receipt"
+      {
+        "statement": "Blender 4.4.3 located at ~/Applications/Blender 4.4.app on FiveMac in founder-supplied transcript; not an app-wide installation receipt",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/skillTHAT/pull/45",
+          "observed_at": "2026-11-19"
+        }
+      }
     ],
     "format": "Versioned JSON setting, CCK-style CSV, OBJ, Blender project, GLB, PNG and SHA256 receipts",
-    "model_training": "none performed; no private likeness training authorization"
+    "model_training": "not-applicable"
   },
   "cluster": {
     "owner": "ClusterTHAT",
@@ -290,7 +374,7 @@
       "Commercial demand and price unmeasured"
     ],
     "data_boundary": "Local Mac/DGX/NAS by default; no private imagery/media to hosted AI or web",
-    "authorization": "Existing Automata/actorTHAT/Approval Engine gates required for protected effects",
+    "authorization": "pending",
     "protect_running_services": true,
     "local_first": {
       "execution": "local",
@@ -299,14 +383,14 @@
       "private_data_egress": "blocked",
       "cloud_fallback": "disabled",
       "endpoint_policy": "deny-by-default",
-      "test_state": "pending",
+      "test_state": "unverified",
       "proven_by": null
     }
   },
   "experiment": {
     "folder": "experiments/avery-eye-setting-to-actor",
-    "setup_state": "source-packaged-partial-five-mac-pilot",
-    "test_state": "partial-source-and-blender-only",
+    "setup_state": "prepared",
+    "test_state": "not-run",
     "test_plan": [
       "Re-run accepted source and isolated ACT V5 on allowed core review origin",
       "Human inspect actual OBJ rotation, zoom, reset and Return retaining original work",
@@ -321,10 +405,10 @@
     "state": "research",
     "reason": "Authenticated scope-limited FiveMac Blender proof exists, but broader installed integration, customer demand, animated digital human and autonomous routing are unverified",
     "next_action": "Run ACT V5 viewer on approved registered port and observe actual gesture/Return; then score the 21 opportunities against measured savings and willingness-to-pay",
-    "human_acceptance": "founder idea preserved; partial build observed; whole workflow and commercial opportunity not accepted"
+    "human_acceptance": "pending"
   },
   "presentation": {
-    "mode": "source-catalog",
+    "mode": "none",
     "receiver_verified": false,
     "stage_verified": false
   },
