@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 75,
-  "experiment_count": 20,
+  "count": 96,
+  "experiment_count": 21,
   "entries": [
     {
       "id": "agent-reach-r01",
@@ -222,6 +222,426 @@
       "next_test": "Pin each child revision and scope separately",
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r01",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Interpretation-to-settings intake",
+      "role": "Preserve original founder words and turn supported meaning into adjustable settings",
+      "result": "A versioned setting with source provenance, alternatives and uncertainty",
+      "owners": [
+        "Founder's Settings Harvest",
+        "Avery's Eye",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "Very high candidate: Removes repeated re-explaining of project intentions. The target demand is a hypothesis for Operators with complex creative specifications, not market-validated adoption or revenue.",
+      "next_test": "Receive one new speech/text instruction and independently check no important meaning was lost",
+      "function_owner": "Nephew One / Founder's Settings Harvest implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r02",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "CCK micro-slice work matrix",
+      "role": "Expand every setting into typed per-function CCK/TableTHAT rows",
+      "result": "One complete accountable row for each component and proof gate",
+      "owners": [
+        "CCKTHAT",
+        "TableTHAT",
+        "SchemaTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "Very high candidate: Makes unfinished tasks trackable and reusable across apps. The target demand is a hypothesis for Teams managing multi-tool builds, not market-validated adoption or revenue.",
+      "next_test": "Save the generated 16-row work matrix through official CCK and reopen it",
+      "function_owner": "Nephew One / CCKTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r03",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Evidence-first Paid in Full officer",
+      "role": "Use the existing Paid in Full actor to grade source,test,integration,installed,accepted,release stages",
+      "result": "Correct HOLD until independent evidence for every required result exists",
+      "owners": [
+        "actorTHAT",
+        "Paid in Full",
+        "skillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "Very high candidate: Reduces rework, false releases and unverified handoffs. The target demand is a hypothesis for Engineering teams needing trustworthy acceptance, not market-validated adoption or revenue.",
+      "next_test": "Run authentic source-pinned case and compare with observed browser/host receipts",
+      "function_owner": "Nephew One / actorTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r04",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "One-command guarded FiveMac receiver",
+      "role": "Fetch exact source and perform isolated owner-safe local tests without restarting services",
+      "result": "Single reproducible local pilot and detailed receipt",
+      "owners": [
+        "gitTHAT",
+        "Nephew One",
+        "AI Skills Library"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "Very high candidate: Cuts installation friction and repeated setup mistakes. The target demand is a hypothesis for Local-first labs and individual developers, not market-validated adoption or revenue.",
+      "next_test": "Demonstrate idempotent rerun, refusal, rollback and no production disturbance",
+      "function_owner": "Nephew One / gitTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r05",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Approved-origin ACT Stage launcher",
+      "role": "Select only registered, free ACT V5 review ports and report startup refusals",
+      "result": "Grand Canvas reliably boots on accepted loopback origin",
+      "owners": [
+        "ACT V5",
+        "NetworkTHAT",
+        "Avery's Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Eliminates silent blank-screen troubleshooting. The target demand is a hypothesis for Private local app users, not market-validated adoption or revenue.",
+      "next_test": "FiveMac browser shows ready Stage and logged valid origin without changing registry",
+      "function_owner": "Nephew One / ACT V5 implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r06",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Native interactive 3D part viewer",
+      "role": "Receive real OBJ inside existing Creative Canvas with rotate/zoom/reset/Return",
+      "result": "Actual inspectable and retained 3D part inside Grand Canvas",
+      "owners": [
+        "ACT V5",
+        "Grand Canvas",
+        "Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "Very high candidate: Turns generated assets into a useful editable workflow rather than disconnected files. The target demand is a hypothesis for Designers, manufacturers, educators, not market-validated adoption or revenue.",
+      "next_test": "Human rotates nose, zooms, Returns, confirms saved work and screenshots",
+      "function_owner": "Nephew One / ACT V5 implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r07",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Parameter-driven anatomy part catalog",
+      "role": "Store nose/eye/ear/hand component parameters with explicit units, legal ranges and stable identity",
+      "result": "Reusable library of geometry variants generated from settings",
+      "owners": [
+        "Avery's Eye",
+        "Blender",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Reuses components instead of reconstructing characters for each project. The target demand is a hypothesis for 3D creators and avatar studios, not market-validated adoption or revenue.",
+      "next_test": "Vary 5 parameters and compare deterministic mesh measurements with reference targets",
+      "function_owner": "Nephew One / Avery's Eye implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r08",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Blender production and export recipe",
+      "role": "Run real locally installed Blender to produce .blend, GLB, PNG and hashes",
+      "result": "Verified 3D production artifacts reproducible from the same setting",
+      "owners": [
+        "Blender",
+        "Avery's Eye",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Removes manual exports and improves asset traceability. The target demand is a hypothesis for Indie studios and product visualization teams, not market-validated adoption or revenue.",
+      "next_test": "Replay Blender 4.4.3 on FiveMac and compare source-bound output receipts",
+      "function_owner": "Nephew One / Blender implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r09",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Scientific hexagon/nonagon sampling audition",
+      "role": "Compare pin-and-warp coverage against adaptive triangle meshes and measured curvature",
+      "result": "Benchmark error, continuity, speed and suitable mesh choice",
+      "owners": [
+        "Avery's Eye",
+        "SenseTHAT",
+        "Geometry specialist"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Optimizes local surface scans and deformation where measurement shows value. The target demand is a hypothesis for Digital fabrication, VFX and geometry tool makers, not market-validated adoption or revenue.",
+      "next_test": "Test at least three mesh layouts over same target with identical tolerance and device",
+      "function_owner": "Nephew One / Avery's Eye implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r10",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "CameraTHAT private visual intake",
+      "role": "Take explicit opt-in local camera frames without transmitting biometric media",
+      "result": "Consent-bound source frame, time and hash for component study",
+      "owners": [
+        "CameraTHAT",
+        "Nephew One",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Streamlines local observations while preserving trust. The target demand is a hypothesis for Private studios, accessibility and research users, not market-validated adoption or revenue.",
+      "next_test": "One synthetic or consented frame through actual local capture and readback",
+      "function_owner": "Nephew One / CameraTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r11",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "DetectTHAT local pose detector",
+      "role": "Qualify MediaPipe Pose or licensed alternative for region detection and confidence",
+      "result": "Measured landmarks with provenance and uncertainty",
+      "owners": [
+        "DetectTHAT",
+        "CameraTHAT",
+        "DGX Spark"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Reduces manual landmark placement in motion projects. The target demand is a hypothesis for Motion coaches, creative studios and robotics, not market-validated adoption or revenue.",
+      "next_test": "Benchmark a licensed detector on fixed nonprivate reference frames",
+      "function_owner": "Nephew One / DetectTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r12",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "TrackTHAT temporal continuity",
+      "role": "Track identified object landmarks across frames with timestamps and occlusion handling",
+      "result": "Continuity score and false-positive audit",
+      "owners": [
+        "TrackTHAT",
+        "DetectTHAT",
+        "SenseTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Enables stable animation and machine sensing instead of isolated snapshots. The target demand is a hypothesis for Motion creators and assistive interfaces, not market-validated adoption or revenue.",
+      "next_test": "Replay a controlled clip and measure track continuity and identity errors",
+      "function_owner": "Nephew One / TrackTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r13",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "SenseTHAT spatial confidence",
+      "role": "Combine measured sources, fields of view and coordinate transforms with uncertainty",
+      "result": "Calibrated geometry/pose settings with repeatable error bounds",
+      "owners": [
+        "SenseTHAT",
+        "Avery's Eye",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Removes guesswork in 3D reconstruction and motion transfer. The target demand is a hypothesis for 3D capture and industrial inspection, not market-validated adoption or revenue.",
+      "next_test": "Calibrate synthetic depth and independent measurement against ground truth",
+      "function_owner": "Nephew One / SenseTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r14",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Nephew specialist execution swarm",
+      "role": "Assign observe/detect/track/geometry/review roles through actual authorized dispatcher",
+      "result": "Real job IDs, owner approvals, bounded recovery and signed results",
+      "owners": [
+        "Nephew One",
+        "Automata",
+        "actorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "Very high candidate: Automates repetitive handoffs while keeping human decision rights. The target demand is a hypothesis for Small teams orchestrating local creative tooling, not market-validated adoption or revenue.",
+      "next_test": "Run a permissioned multi-step pilot and prove each worker executed one real job",
+      "function_owner": "Nephew One / Nephew One implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r15",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Function-to-form twin actor",
+      "role": "Maintain one official actor Comp Card while sharing settings with 3D appearance",
+      "result": "Identity and visual representation stay consistent without duplicate registries",
+      "owners": [
+        "actorTHAT",
+        "Niece One",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Makes reusable believable agents manageable and auditable. The target demand is a hypothesis for Digital humans and branded assistants, not market-validated adoption or revenue.",
+      "next_test": "Bishop/Aces issue one reviewed Comp Card and inspect bound asset in ACT",
+      "function_owner": "Nephew One / actorTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r16",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Rig, expression and speech graduation",
+      "role": "Advance static geometry to facial rigs, expressions and locally approved voice",
+      "result": "Controllable animated actor with testable expression/voice timing",
+      "owners": [
+        "Blender",
+        "Unreal Engine",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Unlocks recurring digital-human presentation and training use cases. The target demand is a hypothesis for Film, education, service avatars, not market-validated adoption or revenue.",
+      "next_test": "Test one original permitted expression clip and local synthetic speech alignment",
+      "function_owner": "Nephew One / Blender implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r17",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Cross-tool standard asset handoff",
+      "role": "Preserve OBJ/GLB units, materials, source hashes and explicit license/consent across tools",
+      "result": "No-loss model movement between Blender, ACT V5 and future Unreal/Maya adapters",
+      "owners": [
+        "MakeTHAT",
+        "ACT V5",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "Very high candidate: Avoids custom conversion work and stranded assets. The target demand is a hypothesis for 3D production pipelines, not market-validated adoption or revenue.",
+      "next_test": "Roundtrip one model with dimensions, topology and material metadata intact",
+      "function_owner": "Nephew One / MakeTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r18",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Local private creative asset vault",
+      "role": "Store generated artifacts and receipts on owned NAS with selective access and restoration",
+      "result": "Reproducible versioned private creative assets and rollback",
+      "owners": [
+        "UGREEN NAS",
+        "NetworkTHAT",
+        "Historia"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "High candidate: Avoids asset loss, cloud dependence and repeat export time. The target demand is a hypothesis for Private studios with sensitive client work, not market-validated adoption or revenue.",
+      "next_test": "Prove a NAS save, permission refusal, backup and recovery using synthetic assets",
+      "function_owner": "Nephew One / UGREEN NAS implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r19",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Demand-and-value evidence panel",
+      "role": "Score each proposal by observable need, time saved, reuse, uniqueness, risk and willingness to pay",
+      "result": "Ranked opportunities with evidence state and falsifiable customer test",
+      "owners": [
+        "proposeTHAT",
+        "TableTHAT",
+        "Ready Play Venture Mode"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "Very high candidate: Focuses build capacity on material need and high-value outcomes. The target demand is a hypothesis for Founders choosing which modules deserve investment, not market-validated adoption or revenue.",
+      "next_test": "Interview defined users; measure time saved and willingness-to-pay without inventing revenue",
+      "function_owner": "Nephew One / proposeTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r20",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Skill-to-product reusable capsule",
+      "role": "Make every working micro-slice discoverable by skills, owner function and ACT receiver",
+      "result": "Reusable capability card with exact source, rights, tests and installation state",
+      "owners": [
+        "skillTHAT",
+        "That App Studio",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "Very high candidate: Prevents duplicated engineering and increases catalog productivity. The target demand is a hypothesis for Builders maintaining large app families, not market-validated adoption or revenue.",
+      "next_test": "Find existing accepted implementation for a new request and reuse without new shell",
+      "function_owner": "Nephew One / skillTHAT implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-eye-setting-to-actor-r21",
+      "parent_id": "avery-eye-setting-to-actor",
+      "title": "Production proof and recovery",
+      "role": "Separate candidate source, local sandbox, installed Door, rollback, user acceptance and release",
+      "result": "Safe, reversible approved product delivery with all obligations accounted for",
+      "owners": [
+        "Paid in Full",
+        "ACT V5",
+        "gitTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-eye-setting-to-actor/review.md",
+      "why": "Very high candidate: Cuts deployment mistakes and repeated manual quality checks. The target demand is a hypothesis for Organizations shipping auditable local software, not market-validated adoption or revenue.",
+      "next_test": "Recover from failed startup without affecting prior accepted app, then prove clean production receiving",
+      "function_owner": "Nephew One / Paid in Full implementation owner",
+      "result_owner": "Niece One / independent evidence and product acceptance owner",
       "adoption_receipt": null
     },
     {
