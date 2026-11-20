@@ -1,7 +1,7 @@
 {
   "schema": "proposethat.experiment/v1",
   "id": "drone-that-private-flying-scout",
-  "kind": "concept",
+  "kind": "other",
   "review_date": "2026-11-19",
   "state": "concept-source-merged-hardware-unverified",
   "upstream": {
