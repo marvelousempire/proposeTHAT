@@ -66,3 +66,24 @@ All demand, ROI, performance, commercial benefit, license expense and security o
 
 ## Admission follow-up
 Inspect the real `experiments/` tree and `inventory/experiments.json` for duplicate sources; if admitted create the complete v2 13-section record, manifest, README, review, Makefile and recommendations JSON in the actual proposeTHAT experiment folder. Run `make inventory`, `make inventory-check`, `make test` on an authorized clean checkout and retain the resulting receipts. Only after independent macOS/Linux and privacy/rollback acceptance should candidate capabilities be marked adopted.
+
+
+## Mandatory open-source private-hosted alternative analysis — 2026-11-20
+
+**Canonical policy:** https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/SKILL.md
+
+| Candidate | Functional slice | Self-host/privacy classification | Primary source | Next proof |
+| --- | --- | --- | --- | --- |
+| Wazuh | SIEM, local endpoint collection, threat detection | Open-source core, self-hostable; verify exact edition/component licenses and event egress | https://documentation.wazuh.com/current/installation-guide/index.html | Check isolated manager, Mac sensor compatibility, rules, detection and no outbound private log transfer |
+| Velociraptor | Endpoint forensic investigations and hunting | AGPL; self-host Linux server; workstation agents require separate qualification | https://docs.velociraptor.app/docs/overview/support/ | Test signed binaries, restricted artifact collection and local evidence handling |
+| osquery + OSCTRL/Zentral | Endpoint state, inventory and queries | Open-source ingredients with distinct independent licenses; does not itself supply full prevention | https://github.com/osquery/osquery | Confirm approved manager edition, agent support, local queries and storage |
+| Falco | Linux container/runtime detection | Open-source runtime alerts; not general macOS endpoint EDR | https://falco.org/docs/getting-started/ | Sandbox Linux events, privilege scope and false-positive rate |
+| Suricata | Network intrusion detection | Open-source candidate; requires permitted observable traffic | https://suricata.io/ | Validate interface visibility and local alerts |
+| Fleet | Endpoint management and osquery orchestration | **Open core**, self-hostable; paid premium features must be labeled separately | https://fleetdm.com/docs/get-started/faq | Feature-by-feature license and self-host capability audit |
+| Security Onion | Network + host security observability | **Not wholly OSI open-source**; includes Elastic License 2.0 components | https://docs.securityonion.net/en/3/main/license/ | Audit terms and resource footprint before considering |
+
+**Proposed first local combination**: Wazuh for centralized security findings, Velociraptor for investigations, osquery for machine inventory and Falco for supported Linux hosts, with optional Suricata for observable network segments. This is not a ready deployment, independent security endorsement or proof of CrowdStrike parity. Security Onion and Fleet must not be misclassified as fully open source.
+
+**Evidence gates for an engineer-grade recommendation:** independent review/audit documents, signed maintained releases, actionable security advisories, reproducible offline tests, license review, minimal privilege, local event storage, WAN-disconnected tests, backup/restore and measured CPU/RAM/latency. Unknown external engineering endorsement stays UNKNOWN. Synthetic-only testing until authorized.
+
+**Disposition:** PRIORITIZE LOCAL OPEN SOURCE RESEARCH; HOLD vendor deployment. Parent experiment admission, generated inventory and real FiveMac/DGX/NAS tests are not yet complete.
