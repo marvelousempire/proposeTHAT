@@ -3,7 +3,7 @@
   "identity": {
     "id": "trackthat-live-vision-mixer",
     "kind": "software",
-    "source": "https://github.com/marvelousempire/trackthat",
+    "source": "https://github.com/marvelousempire/camera-that",
     "reviewed_at": "2026-11-20",
     "upstream_revision": null,
     "license": "Owner license must be checked",
@@ -22,8 +22,8 @@
   },
   "ecosystem": {
     "owners_compared": [
-      "TrackThat",
       "CameraTHAT",
+      "TrackThat",
       "READYPLAY",
       "ELSE",
       "ACT V3 M1",
