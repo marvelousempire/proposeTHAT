@@ -17,7 +17,7 @@ An openable Live camera stage where every actually discovered instrument has vis
 - PR #20 added pure mixer ON/OFF/MUTE/SOLO/health state, worker lifecycle bridge, browser Live panel, first EfficientDet linkage, event-based overlays and staged proof scripts. The last observed GitHub Actions run #39830438954 remained failed; further failing diagnostics attempts did not prove a fix.
 - Exact-to-Proof skill and TrackThat archived audit/ACT V3 M1/V4 consumers were committed in separate PRs, but source specification is not installed Settings parity.
 - OneMac GIT THAT mission was handed to Codex, but no live execution/receipts were available to this source review.
-- Named ARC-SORT 0.1.1 source, version and license are not independently established. Remains **IDENTITY_HOLD**.
+- ARC-SORT 0.1.1 is source-identified: [Athlitix/arcsort](https://github.com/Athlitix/arcsort), [PyPI 0.1.1](https://pypi.org/project/arcsort/0.1.1/), Apache-2.0 code per publisher. **INSTALL_UNVERIFIED**. Published SportsMOT 83.04 HOTA is not a TrackThat benchmark.
 
 ## Gate
 
@@ -25,4 +25,4 @@ No new experiment folder is created until a valid 13-section `records/<id>.v2.js
 
 ## Acceptance
 
-Every separate recommendation has a stable ID, Nephew FUNCTION, Niece RESULT, targeted owner, status, exact source review and next test. ARC-SORT remains an identity-hold card, without invented acronym expansion, URL, license or executable capability. Runtime, source review, CI and physical device remain distinct.
+Every separate recommendation has a stable ID, Nephew FUNCTION, Niece RESULT, targeted owner, status, exact source review and next test. ARC-SORT 0.1.1 is source-identified as a tracker candidate, not installed; use a distinct adapter and local proof. Runtime, source review, CI and physical device remain distinct.
