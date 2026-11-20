@@ -1,3 +1,7 @@
+## CameraTHAT full 63-instrument Grand Canvas intake (November 20, 2026)
+
+The [full 63-card source intake](intakes/camerathat-grand-canvas-63-20261120/feature-catalog.v1.json) and [operator delivery method](intakes/camerathat-grand-canvas-63-20261120/README.md) preserve every exact CameraTHAT instrument ID as a separate FUNCTION/RESULT, PASS/FAIL example and acceptance gate, linked to ACT V5 Grand Canvas. Validate source completeness using `python3 scripts/check_camerathat_grand_canvas_63.py`. These records are a **staged proposal**, not 63 installed tools or regenerated official experiment-index entries. Only validated 13-section research parents plus the canonical proposeTHAT generator can change the living inventory. CameraTHAT keeps executable authority.
+
 # proposeTHAT
 
 **Purpose:** Private-first research and development workspace for evaluating outside technology against the complete THAT ecosystem, keeping each experiment isolated, reproducible, and independently provable.
