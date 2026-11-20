@@ -2,7 +2,7 @@
   "schema": "proposethat.research-record/v2",
   "identity": {
     "id": "crowdstrike-falcon-local-security",
-    "kind": "security-platform-comparison",
+    "kind": "security",
     "source": "https://www.crowdstrike.com/en-us/platform/",
     "reviewed_at": "2026-11-20",
     "upstream_revision": null,
@@ -194,6 +194,48 @@
           "observed_at": null
         },
         "bottleneck": "Real isolated host and resource budget not verified"
+      },
+      {
+        "id": "parallel-sensor-analysis",
+        "kind": "parallel",
+        "workers": [
+          "isolated-linux-server"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No proven parallel service capacity or data custody"
+      },
+      {
+        "id": "local-event-pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "isolated-linux-server"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No end-to-end event and dashboard integration tested"
+      },
+      {
+        "id": "distributed-model-not-applicable",
+        "kind": "distributed-model",
+        "workers": [
+          "isolated-linux-server"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No distributed model required for defensive monitoring"
       }
     ],
     "selected_strategy": null,
