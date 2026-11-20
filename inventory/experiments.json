@@ -1,14 +1,14 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 20,
+  "count": 21,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 4,
     "Security": 1,
-    "Tools & applications": 10
+    "Tools & applications": 11
   },
   "entries": [
     {
@@ -178,6 +178,18 @@
       "tested": false,
       "folder": "experiments/pentest-agent-suite-claude/",
       "record": "records/pentest-agent-suite-claude.v2.json"
+    },
+    {
+      "id": "project-nomad-offline-knowledge",
+      "category": "Tools & applications",
+      "kind": "offline-knowledge-server",
+      "source": "https://github.com/Crosstalk-Solutions/project-nomad",
+      "review_date": "2026-11-19",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/project-nomad-offline-knowledge/",
+      "record": "records/project-nomad-offline-knowledge.v2.json"
     },
     {
       "id": "qwen3-8-27b-ultimate-heretic-agi-neo",

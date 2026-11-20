@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**20 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**21 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -26,6 +26,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [kitesurf](../experiments/kitesurf/) · [record](../records/kitesurf.v2.json) | [upstream](https://github.com/cloudflare/kitesurf) | HOLD | Unverified | Unverified |
 | Tools & applications | [lemo opuscar](../experiments/lemo-opuscar/) · [record](../records/lemo-opuscar.v2.json) | [upstream](https://github.com/lemomo-ai/lemo-opuscar) | HOLD | Unverified | Unverified |
 | Tools & applications | [omarchy](../experiments/omarchy/) · [record](../records/omarchy.v2.json) | [upstream](https://github.com/omacom/omarchy) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [project nomad offline knowledge](../experiments/project-nomad-offline-knowledge/) · [record](../records/project-nomad-offline-knowledge.v2.json) | [upstream](https://github.com/Crosstalk-Solutions/project-nomad) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [rag anything](../experiments/rag-anything/) · [record](../records/rag-anything.v2.json) | [upstream](https://github.com/HKUDS/RAG-Anything) | HOLD | Unverified | Unverified |
 | Tools & applications | [reverse engineer anything rea](../experiments/reverse-engineer-anything-rea/) · [record](../records/reverse-engineer-anything-rea.v2.json) | [upstream](https://github.com/morluto/rea) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [ruflo hermes fusion](../experiments/ruflo-hermes-fusion/) · [record](../records/ruflo-hermes-fusion.v2.json) | [upstream](https://github.com/ruvnet/ruflo) | RESEARCH | Unverified | Unverified |
