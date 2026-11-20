@@ -1,13 +1,13 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 22,
+  "count": 23,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 4,
-    "Security": 1,
+    "Security": 2,
     "Tools & applications": 12
   },
   "entries": [
@@ -58,6 +58,18 @@
       "tested": false,
       "folder": "experiments/comfyui-photoshoot/",
       "record": "records/comfyui-photoshoot.v2.json"
+    },
+    {
+      "id": "crowdstrike-falcon-local-security",
+      "category": "Security",
+      "kind": "security-architecture",
+      "source": "https://www.crowdstrike.com/en-us/platform/",
+      "review_date": "2026-11-20",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/crowdstrike-falcon-local-security/",
+      "record": "records/crowdstrike-falcon-local-security.v2.json"
     },
     {
       "id": "drone-that-private-flying-scout",
