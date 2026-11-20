@@ -1,14 +1,14 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 19,
+  "count": 20,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 4,
     "Security": 1,
-    "Tools & applications": 9
+    "Tools & applications": 10
   },
   "entries": [
     {
@@ -58,6 +58,18 @@
       "tested": false,
       "folder": "experiments/comfyui-photoshoot/",
       "record": "records/comfyui-photoshoot.v2.json"
+    },
+    {
+      "id": "drone-that-private-flying-scout",
+      "category": "Tools & applications",
+      "kind": "concept",
+      "source": "https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout",
+      "review_date": "2026-11-19",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/drone-that-private-flying-scout/",
+      "record": "records/drone-that-private-flying-scout.v2.json"
     },
     {
       "id": "hermes-cua-driver",
