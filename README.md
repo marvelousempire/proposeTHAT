@@ -1,6 +1,6 @@
 ## Avery Goodman Eye — full-world physics and renderer research intake
 
-The [20-item current-owner and missing-solver audit](intakes/eye-world-physics-20261120/README.md) maps the founder's [83 unique Eye/Grand Canvas requirements](https://github.com/marvelousempire/avery-goodman-eye/blob/feature/eye-founder-forensic-backfill-20261120/docs/FOUNDER-REQUIREMENT-COVERAGE-20261120.md) against the actual Rust water, Three.js material, SequenceThat saved timeline, Eye geometry, Camera/Skeleton/Sense source and relevant unverified 3D fluid, magnetics, thermal, contact and material research. This is **staged research only**; run `python3 scripts/check_eye_world_physics_intake.py` for source completeness. The existing official generated experiment/recommendation indexes have not been edited.
+The [20-item current-owner and missing-solver audit](intakes/eye-world-physics-20261120/README.md) maps the founder's [97 unique Eye/Grand Canvas requirements](https://github.com/marvelousempire/avery-goodman-eye/blob/feature/eye-founder-forensic-backfill-20261120/docs/FOUNDER-REQUIREMENT-COVERAGE-20261120.md) against the actual Rust water, Three.js material, SequenceThat saved timeline, Eye geometry, Camera/Skeleton/Sense source and relevant unverified 3D fluid, magnetics, thermal, contact and material research. This is **staged research only**; run `python3 scripts/check_eye_world_physics_intake.py` for source completeness. The existing official generated experiment/recommendation indexes have not been edited.
 
 # proposeTHAT
 
