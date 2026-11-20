@@ -24,8 +24,8 @@ def check():
         assert item["source_ref"]=="intakes/trackthat-live-mixer-20261119/review.md"
     arc=[x for x in items if x["external_id"]=="arc-sort-0.1.1"]
     assert len(arc)==1 and arc[0]["version"]=="0.1.1" and arc[0]["identity_hold"] is False and arc[0]["upstream"]=="https://github.com/Athlitix/arcsort"
-    assert manifest["status"]=="STAGED_NOT_GENERATED" and manifest["not_experiment"] is True
-    return {"state":"PASS_STAGED_SOURCE_ONLY","count":len(items),"indexed":False,"installed":False,"arc_sort":"SOURCE_IDENTIFIED_NOT_INSTALLED"}
+    assert manifest["status"]=="STAGING_MIGRATED_TO_EXPERIMENT_SOURCE" and manifest["not_experiment"] is True
+    return {"state":"PASS_SOURCE_MIGRATED_PENDING_ACCEPTANCE","count":len(items),"indexed":False,"installed":False,"arc_sort":"SOURCE_IDENTIFIED_NOT_INSTALLED"}
 
 if __name__=="__main__":
     print(json.dumps(check(),indent=2))
