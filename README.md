@@ -1,3 +1,9 @@
+## Pending TrackThat Live Vision Mixer and ARC-SORT 0.1.1 intake (November 19, 2026)
+
+The [staged intake](intakes/trackthat-live-mixer-20261119/review.md) preserves **12 individually addressable recommendations**, with a [machine-readable child catalog](intakes/trackthat-live-mixer-20261119/recommendations.json), Nephew FUNCTION / Niece RESULT, historical work receipts, and a separate **ARC-SORT 0.1.1 identity hold**. The portable [canonical proposeTHAT skill 1.1.0](https://github.com/marvelousempire/ai-skills-library/blob/feature/proposethat-trackthat-arc-sort-20261119/skills/research/proposethat-research-inventory/SKILL.md) governs it. Validate staging with `python3 scripts/check_pending_trackthat_intake.py`.
+
+**Truth boundary:** This is a staging folder, **not yet a generated experiment** and not part of the living-inventory counts below. Owner must create a 13-section validated record and run the actual `make inventory && make inventory-check && make test` workflow before promoting its rows. No TrackThat app, YOLO tool, person recognition, or ARC-SORT executable installation is inferred from this intake.
+
 # proposeTHAT
 
 **Purpose:** Private-first research and development workspace for evaluating outside technology against the complete THAT ecosystem, keeping each experiment isolated, reproducible, and independently provable.
