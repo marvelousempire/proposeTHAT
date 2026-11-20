@@ -1,0 +1,161 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent": "avery-goodman-ai-swarm",
+  "recommendations": [
+    {
+      "id": "avery-goodman-ai-swarm-r01",
+      "title": "Four-worker orchestration",
+      "function": "Dispatch four independent approved coding jobs",
+      "measurable_result": "Concurrent, evidenced completion",
+      "owner_candidates": [
+        "Hello",
+        "Nephew",
+        "Automata"
+      ],
+      "source_review": "review.md",
+      "reason": "Required part of the four-worker local-only swarm proposal",
+      "stage": "hold",
+      "evidence": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "next_safe_test": "Verify actual owner adapter, local pilot and receipts",
+      "adopted_feature_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r02",
+      "title": "actorTHAT Comp Card admission",
+      "function": "Validate official actor identities",
+      "measurable_result": "No unregistered actors run",
+      "owner_candidates": [
+        "actorTHAT"
+      ],
+      "source_review": "review.md",
+      "reason": "Required part of the four-worker local-only swarm proposal",
+      "stage": "hold",
+      "evidence": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "next_safe_test": "Verify actual owner adapter, local pilot and receipts",
+      "adopted_feature_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r03",
+      "title": "Automata approvals",
+      "function": "Gate protected effects through existing owner",
+      "measurable_result": "Unapproved effects denied",
+      "owner_candidates": [
+        "Automata"
+      ],
+      "source_review": "review.md",
+      "reason": "Required part of the four-worker local-only swarm proposal",
+      "stage": "hold",
+      "evidence": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "next_safe_test": "Verify actual owner adapter, local pilot and receipts",
+      "adopted_feature_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r04",
+      "title": "Cluster That routing",
+      "function": "Route to proven available hardware",
+      "measurable_result": "Measured capacity without oversubscription",
+      "owner_candidates": [
+        "Cluster That"
+      ],
+      "source_review": "review.md",
+      "reason": "Required part of the four-worker local-only swarm proposal",
+      "stage": "hold",
+      "evidence": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "next_safe_test": "Verify actual owner adapter, local pilot and receipts",
+      "adopted_feature_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r05",
+      "title": "DGX local inference",
+      "function": "Serve private local models",
+      "measurable_result": "Model-backed four-worker throughput and no egress",
+      "owner_candidates": [
+        "Cluster That",
+        "Nephew"
+      ],
+      "source_review": "review.md",
+      "reason": "Required part of the four-worker local-only swarm proposal",
+      "stage": "hold",
+      "evidence": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "next_safe_test": "Verify actual owner adapter, local pilot and receipts",
+      "adopted_feature_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r06",
+      "title": "Hermes entry",
+      "function": "Receive bounded job requests",
+      "measurable_result": "Authenticated requests without bypass",
+      "owner_candidates": [
+        "Hermes"
+      ],
+      "source_review": "review.md",
+      "reason": "Required part of the four-worker local-only swarm proposal",
+      "stage": "hold",
+      "evidence": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "next_safe_test": "Verify actual owner adapter, local pilot and receipts",
+      "adopted_feature_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r07",
+      "title": "Historia receipts",
+      "function": "Preserve redacted event provenance",
+      "measurable_result": "Recoverable independently readable evidence",
+      "owner_candidates": [
+        "Historia"
+      ],
+      "source_review": "review.md",
+      "reason": "Required part of the four-worker local-only swarm proposal",
+      "stage": "hold",
+      "evidence": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "next_safe_test": "Verify actual owner adapter, local pilot and receipts",
+      "adopted_feature_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r08",
+      "title": "That App Studio catalog",
+      "function": "Show accurate status and relationships",
+      "measurable_result": "Live source/runtime distinction in ACT",
+      "owner_candidates": [
+        "That App Studio"
+      ],
+      "source_review": "review.md",
+      "reason": "Required part of the four-worker local-only swarm proposal",
+      "stage": "hold",
+      "evidence": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "next_safe_test": "Verify actual owner adapter, local pilot and receipts",
+      "adopted_feature_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r09",
+      "title": "Niece independent acceptance",
+      "function": "Review evidence separately",
+      "measurable_result": "Accepted or held with proof",
+      "owner_candidates": [
+        "Niece",
+        "actorTHAT"
+      ],
+      "source_review": "review.md",
+      "reason": "Required part of the four-worker local-only swarm proposal",
+      "stage": "hold",
+      "evidence": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "next_safe_test": "Verify actual owner adapter, local pilot and receipts",
+      "adopted_feature_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r10",
+      "title": "Canonical inventory generation",
+      "function": "File one parent and children",
+      "measurable_result": "Generated indexes pass checks",
+      "owner_candidates": [
+        "proposeTHAT",
+        "skillTHAT"
+      ],
+      "source_review": "review.md",
+      "reason": "Required part of the four-worker local-only swarm proposal",
+      "stage": "hold",
+      "evidence": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "next_safe_test": "Verify actual owner adapter, local pilot and receipts",
+      "adopted_feature_receipt": null
+    }
+  ]
+}
