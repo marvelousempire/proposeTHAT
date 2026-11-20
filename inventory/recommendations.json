@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 89,
-  "experiment_count": 21,
+  "count": 119,
+  "experiment_count": 22,
   "entries": [
     {
       "id": "agent-reach-r01",
@@ -1788,6 +1788,606 @@
       "next_test": "Measure memory and latency on exact qualified machine",
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r01",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Technology inventory and explainable comparisons",
+      "role": "One canonical read-only capability view and versioned evidence per technology",
+      "result": "Time to find eligible technology; missing/duplicate profile count",
+      "owners": [
+        "marvelousempire/stack-that",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Finding what we own and what is tested takes repeated manual searches",
+      "next_test": "Time to find eligible technology; missing/duplicate profile count",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r02",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Actual performance leaderboards by task and hardware",
+      "role": "Matched task/hardware/suite comparisons with independent receipts",
+      "result": "Time-to-decision; number of verified tasks and datasets",
+      "owners": [
+        "marvelousempire/stack-that",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Catalog listings cannot answer which technology works best on a specific machine",
+      "next_test": "Time-to-decision; number of verified tasks and datasets",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r03",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Hardware-owner benchmark collection",
+      "role": "Bounded local RF-DETR and vLLM observations, then ground truth and energy qualification",
+      "result": "Observed p50/p95 latency, accuracy, power per task, error rates",
+      "owners": [
+        "marvelousempire/nephew",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Existing machines lack fresh comparable workload evidence",
+      "next_test": "Observed p50/p95 latency, accuracy, power per task, error rates",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r04",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Vision competition and continuous object tracking",
+      "role": "RF-DETR, SAM and JEV on matched authorized sequences; track ID continuity and loss",
+      "result": "ID switches, IDF1/HOTA, detection accuracy and occlusion recovery",
+      "owners": [
+        "marvelousempire/standard-vision-stack",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Object detectors and trackers are difficult to compare and maintain IDs under occlusion",
+      "next_test": "ID switches, IDF1/HOTA, detection accuracy and occlusion recovery",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r05",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "JEV object permanence and RGB-D tracking assessment",
+      "role": "Evaluate local JEV Sees memory and depth against incumbent tracking",
+      "result": "Object-ID continuity, false association, memory overhead, depth error",
+      "owners": [
+        "marvelousempire/proposethat",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Per-frame detection loses continuity between visual observations",
+      "next_test": "Object-ID continuity, false association, memory overhead, depth error",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r06",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Screenshot outcome verification for agents",
+      "role": "Assess Jev-Vision against local Qwen vision and owner-controlled before/after checks",
+      "result": "Action-result false positives and task success on controlled screenshots",
+      "owners": [
+        "marvelousempire/nephew",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "A click or generated command is not proof the intended UI outcome occurred",
+      "next_test": "Action-result false positives and task success on controlled screenshots",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r07",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Native LiDAR truth and reusable spatial geometry",
+      "role": "On-device ARKit capabilities, physical calibration, privacy-qualified sensor receipts",
+      "result": "Calibrated geometric error, scan validity, on-device latency",
+      "owners": [
+        "marvelousempire/nephew",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Apps need reliable depth, mesh and spatial measurements separate from inferred 2D images",
+      "next_test": "Calibrated geometric error, scan validity, on-device latency",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r08",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Local private sensor and compute placement",
+      "role": "ClusterTHAT reads bounded sensor capability, nominates only, requires later owner approval",
+      "result": "Unsupported hardware refusal, stale-report rejection, unauthorized dispatch count",
+      "owners": [
+        "marvelousempire/clusterthat",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Sensor eligibility can be mistaken for authorized scanning or dispatch",
+      "next_test": "Unsupported hardware refusal, stale-report rejection, unauthorized dispatch count",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r09",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Portable visual positioning and 3D world composition",
+      "role": "Synthetic 6-DoF solver plus staged private photo/geographic validation with real rights",
+      "result": "Pose reprojection error; real-photo georeference success; privacy exceptions",
+      "owners": [
+        "marvelousempire/standard-vision-stack",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Scenes require spatial position, not only object boxes",
+      "next_test": "Pose reprojection error; real-photo georeference success; privacy exceptions",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r10",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Private hearing and speech-to-text benchmark",
+      "role": "Compare Whisper and Parakeet on the same consented local audio and noise levels",
+      "result": "WER/CER, time to first transcript, streaming delay, device cost",
+      "owners": [
+        "marvelousempire/nephew",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Voice input loses speed and utility when transcription fails or leaks off-device",
+      "next_test": "WER/CER, time to first transcript, streaming delay, device cost",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r11",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Private speech output and turn-taking qualification",
+      "role": "Benchmark Kokoro and Fish Speech on same authorized text corpus and replay controls",
+      "result": "Intelligibility, real-time factor, interruption latency, stable voice quality",
+      "owners": [
+        "marvelousempire/nephew",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Quality, latency and interruption behavior are unknown across voice engines",
+      "next_test": "Intelligibility, real-time factor, interruption latency, stable voice quality",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r12",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Written meaning versus spoken delivery validation",
+      "role": "Double review: content fidelity followed by voice delivery comparison",
+      "result": "Meaning mismatch, pronunciation errors, listener recovery rate",
+      "owners": [
+        "marvelousempire/nephew",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Speech can misrepresent agreed written reasoning and tone",
+      "next_test": "Meaning mismatch, pronunciation errors, listener recovery rate",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r13",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Cost-aware local model selection",
+      "role": "Qualify MLX/Core ML/ANE/vLLM workload profiles then nominate hardware without unauthorized dispatch",
+      "result": "Model latency, quality, residency, resource reserve, unauthorized egress",
+      "owners": [
+        "marvelousempire/clusterthat",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Heavy GPU and Mac workloads compete for resources or silently route to cloud",
+      "next_test": "Model latency, quality, residency, resource reserve, unauthorized egress",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r14",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Architecture of Truth independent result review",
+      "role": "Separate evidence support, counterevidence, reference whole and two independent reviews",
+      "result": "False promotions rejected, reversible verdicts, reproducibility success",
+      "owners": [
+        "marvelousempire/architecture-of-truth",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Source claims and synthetic tests can be mistaken for objective truth",
+      "next_test": "False promotions rejected, reversible verdicts, reproducibility success",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r15",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Private/local AI candidate admission",
+      "role": "Fail-closed identity, license, hardware, privacy and owner admission for every candidate",
+      "result": "Unauthorized activation attempts, prevented data exposure, admission delay",
+      "owners": [
+        "marvelousempire/stack-that",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "New software creates licensing, data egress, billing and unsafe-runtime risks",
+      "next_test": "Unauthorized activation attempts, prevented data exposure, admission delay",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r16",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Exact-release and independent acceptance receipts",
+      "role": "Source hashes, runner checks, protected Briefcase install and live readback gates",
+      "result": "Release failures caught preinstall, rollback time, proof coverage",
+      "owners": [
+        "marvelousempire/stack-that",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Source merges and green tests are repeatedly confused with installed working products",
+      "next_test": "Release failures caught preinstall, rollback time, proof coverage",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r17",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Safe GitHub/Gitea PR reconciliation",
+      "role": "Non-force merge, source parity, CI-aware rebasing and explicit owner receipts",
+      "result": "PR lead time, stale count, force-push incidents, merge regression rate",
+      "owners": [
+        "marvelousempire/stack-that",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Stale branches and conflicted changes leave work behind or overwrite newer releases",
+      "next_test": "PR lead time, stale count, force-push incidents, merge regression rate",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r18",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Visual component relationship atlas",
+      "role": "118-slot read-only Atlas with grounded component cards; extend only with qualified identities",
+      "result": "Time to locate ingredient and understand dependencies, navigation task success",
+      "owners": [
+        "marvelousempire/stack-that",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Large registries become hard to browse as number of technologies grows",
+      "next_test": "Time to locate ingredient and understand dependencies, navigation task success",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r19",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Need-first proposal and demand evidence engine",
+      "role": "Function-before-form proposal cards with demand hypotheses, alternatives, costs, trust and next experiment",
+      "result": "Research effort per decision, pilot conversion, verified willingness to pay",
+      "owners": [
+        "marvelousempire/proposethat",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Ideas arrive faster than they can be evaluated against actual needs and current solutions",
+      "next_test": "Research effort per decision, pilot conversion, verified willingness to pay",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r20",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Table-first time/cost/benefit decision sheet",
+      "role": "TableTHAT owns hypotheses, price, effort, payback and risk; actual revenue requires external proof",
+      "result": "Hours saved, cost-to-run, validated budget or paid pilot demand",
+      "owners": [
+        "marvelousempire/that-app-studio",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "High-value claims are hard to compare without a simple accounting of time and cost",
+      "next_test": "Hours saved, cost-to-run, validated budget or paid pilot demand",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r21",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Safe continuous health and repair scouts",
+      "role": "72-hour bounded audits, diagnostics and proposed safe repairs; hold intentional OFF states",
+      "result": "Time-to-detection, repair lead time, false restarts, outage recurrence",
+      "owners": [
+        "marvelousempire/that-app-studio",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Failures recur between manual reviews and fixes can disrupt intentionally disabled services",
+      "next_test": "Time-to-detection, repair lead time, false restarts, outage recurrence",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r22",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Function and independent result actor receipts",
+      "role": "Named source owner, FUNCTION worker, RESULT reviewer, acceptance test and Paid In Full obligation ledger",
+      "result": "Unverified completions, review cycle time, acceptance rework",
+      "owners": [
+        "marvelousempire/ai-skills-library",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Agents declare completion without independent acceptance or named responsibility",
+      "next_test": "Unverified completions, review cycle time, acceptance rework",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r23",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Portable local skill commissioning",
+      "role": "Gitea-first source, guarded local receiver, full text readback and behavior proof",
+      "result": "Install refusal quality, drift detection, actual task success on device",
+      "owners": [
+        "marvelousempire/ai-skills-library",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Publishing an agent instruction does not mean Hermes/Nephew actually loads it",
+      "next_test": "Install refusal quality, drift detection, actual task success on device",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r24",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Local-first WordPress/Briefcase control plane",
+      "role": "Private CLI and local WP headless control routed through existing Briefcase identity/approval",
+      "result": "Avoided paid actions, failed permission escalations, owner response time",
+      "owners": [
+        "marvelousempire/that-app-studio",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Using external paid provider dashboards for ordinary internal actions can cause costs and access risk",
+      "next_test": "Avoided paid actions, failed permission escalations, owner response time",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r25",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Reusable CCK/WordPress relationship schema",
+      "role": "CCKs first: title/date/alias/meta + linked actor/owner, function, result and consent schema",
+      "result": "Duplicate records, missing required fields, manual migration work",
+      "owners": [
+        "marvelousempire/skillthat",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Agents and apps use inconsistent fields, relationships and proof vocabulary",
+      "next_test": "Duplicate records, missing required fields, manual migration work",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r26",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Private bank statement conversion to canonical BankTHAT",
+      "role": "Migrate CSV header profiles and cassettes into BankTHAT with verified local data protection",
+      "result": "Import error rate, duplicate reconciliation, retirement acceptance",
+      "owners": [
+        "marvelousempire/bank-that-studio",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Legacy bank-reader processing leaves parallel workflows and data copy risk",
+      "next_test": "Import error rate, duplicate reconciliation, retirement acceptance",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r27",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Private/public personal context and scene spots",
+      "role": "Pocket Spot curated public relations plus WireGuard-only Private Spot and dated provenance",
+      "result": "Search success, relationship retrieval, privacy access refusals",
+      "owners": [
+        "marvelousempire/nephew",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Important observations, places and relationships become scattered and hard to retrieve",
+      "next_test": "Search success, relationship retrieval, privacy access refusals",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r28",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Privacy-qualified media creation",
+      "role": "MakeTHAT and local ComfyUI quality/cost test lanes; hosted provider only explicit paid exception",
+      "result": "Creation cycle time, usable output rate, local GPU efficiency, consent violations",
+      "owners": [
+        "marvelousempire/makethat",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Moving from concepts to media production relies on fragmented tools and unclear run costs",
+      "next_test": "Creation cycle time, usable output rate, local GPU efficiency, consent violations",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r29",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Structural retrieval and exact citation research",
+      "role": "Compare existing RAG with STAIR-inspired constrained leaf retrieval and source citations",
+      "result": "Valid leaf IDs, section recall, citation accuracy, answer correctness",
+      "owners": [
+        "marvelousempire/stack-that",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Long technical files yield inaccurate or imprecise section retrieval",
+      "next_test": "Valid leaf IDs, section recall, citation accuracy, answer correctness",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities-r30",
+      "parent_id": "stackthat-productivity-value-opportunities",
+      "title": "Native device awareness across Apple and cluster",
+      "role": "Qualified FiveMac/iPhone/iPad capability cards, location privacy, dynamic runtime checks",
+      "result": "Unsupported route refusals, energy per task, device coverage",
+      "owners": [
+        "marvelousempire/clusterthat",
+        "proposeTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/stackthat-productivity-value-opportunities/review.md",
+      "why": "Agents pick models or UI modes without verifying each device's processor and supported APIs",
+      "next_test": "Unsupported route refusals, energy per task, device coverage",
+      "function_owner": "Nephew One or named owner",
+      "result_owner": "Niece One / independent owner",
       "adoption_receipt": null
     }
   ]
