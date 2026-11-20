@@ -1,0 +1,330 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "project-nomad-offline-knowledge",
+  "recorded_at": "2026-11-19",
+  "provenance": "Project NOMAD source read November 19, 2026 and operator offline resiliency/containers intent. Child market need claims are hypotheses; no live host tests or buyer interviews.",
+  "recommendations": [
+    {
+      "id": "project-nomad-offline-knowledge-r01",
+      "title": "Offline family knowledge shelf",
+      "role": "Give a family an offline Wikipedia, first-aid/reference and manuals shelf with provenance",
+      "result": "FiveMac can retrieve a dated offline reference and source during WAN loss",
+      "owners": [
+        "Pocket Spot",
+        "ResearchTHAT",
+        "Kiwix"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Offline lookup for households is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "WAN-disconnect and retrieve exact versioned ZIM article with timestamp",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P1",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r02",
+      "title": "Offline classroom in a box",
+      "role": "Provide locally downloaded structured lessons and progress",
+      "result": "Two different approved learner accounts can complete and resume a lesson without WAN",
+      "owners": [
+        "StudyTHAT",
+        "Kolibri",
+        "That App Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Education continuity is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Test a complete lesson, quiz, learner progress and restore offline",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P1",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r03",
+      "title": "Field-service manuals and maps",
+      "role": "Allow authorized technicians to use manuals and regional maps without coverage",
+      "result": "Named field checklist and map searched in under the operator's target time",
+      "owners": [
+        "Atlas That",
+        "NetworkTHAT",
+        "Pocket Spot"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Low-connectivity operations is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Survey a technician and time retrieval of a pinned manual/map",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P2",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r04",
+      "title": "Private cited AI answering",
+      "role": "Evaluate NOMAD optional local AI against existing DGX model service",
+      "result": "Answer a dated internal knowledge query with citations and no WAN traffic",
+      "owners": [
+        "ClusterTHAT",
+        "DGX Spark",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Confidential reference Q&A is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Prove adapter authorization, retrieval quality, citation provenance and no cloud egress",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P1",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r05",
+      "title": "Secure x86 deployment boundary",
+      "role": "Deploy NOMAD Docker in isolated dedicated Linux; separately evaluate unsupported NAS VM",
+      "result": "Management plane and Docker control stay isolated from production NAS services",
+      "owners": [
+        "NetworkTHAT",
+        "BuildTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Isolation and reliable operation is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Inspect pinned installer and Docker socket permissions; test disposable supported x86 host then optional NAS VM compatibility",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P0",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r06",
+      "title": "Protected offline library recovery",
+      "role": "Version downloaded data and restore without data loss",
+      "result": "Restore pinned content and search results from independently stored backup",
+      "owners": [
+        "UGREEN NAS",
+        "GitMore",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Recoverable knowledge assets is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Restore snapshots in a disposable host and compare file hashes and content opening",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P0",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r07",
+      "title": "Authenticated LAN-only browsing",
+      "role": "Allow approved household users while denying outsiders and internet access",
+      "result": "FiveMac browser authorized; unknown LAN client and WAN inbound attempts denied",
+      "owners": [
+        "Briefcase",
+        "NetworkTHAT",
+        "Approval Engine"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Safe multi-device access is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Test access control/firewall/no public ports with network traces",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P0",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r08",
+      "title": "Offline studio manuals and skill index",
+      "role": "Export approved versioned Studio/Handbook/skills source snapshots to an offline shelf",
+      "result": "Find the exact approved instruction and receipt without GitHub access",
+      "owners": [
+        "handbookTHAT",
+        "AI Skills Library",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Studio work continuity is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Air-gap read one pinned skill and handbook page with source hash",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P1",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r09",
+      "title": "Truth and freshness labels",
+      "role": "Distinguish current knowledge, historical archives and unverified AI answers",
+      "result": "Show source date, model answer citation and unknown status without false confidence",
+      "owners": [
+        "Architecture of Truth",
+        "ResearchTHAT",
+        "Determine That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Safe source interpretation is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Seed stale and accurate sources; check 10 reference responses for correct freshness/uncertainty labels",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P1",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r10",
+      "title": "Reviewed update and rollback window",
+      "role": "Stage new content downloads and checksum-check them before replacing usable archives",
+      "result": "A failed source refresh leaves last known good content available",
+      "owners": [
+        "ScheduleThat",
+        "MonitorTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Managed long-term operations is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Simulate download corruption and verify automatic refusal; no unapproved external sync",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P2",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r11",
+      "title": "Measured outage rehearsal",
+      "role": "Exercise network/WAN-loss behavior and produce a repeatable readiness receipt",
+      "result": "Full checklist passes with WAN off and no protected services interrupted",
+      "owners": [
+        "NetworkTHAT",
+        "ClusterTHAT",
+        "Paid In Full"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Operational continuity is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Unplug upstream WAN only on authorized test VLAN; document user-visible results and rollback",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P1",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r12",
+      "title": "Small-organization reference packs",
+      "role": "Pilot nonprofit/small-business/clinic non-clinical offline guidance library",
+      "result": "Named stakeholder completes a real permitted retrieval task and confirms usefulness",
+      "owners": [
+        "Ready Play Venture Mode",
+        "Pocket Spot",
+        "StudyTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Unverified external demand hypothesis is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Interview potential user; verify licenses and run bounded pilot without patient data or treatment claims",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P2",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r13",
+      "title": "Accessible multilingual learning",
+      "role": "Provide approved language and accessibility versions of local lessons",
+      "result": "Learner completes one offline accessible language lesson on supported device",
+      "owners": [
+        "StudyTHAT",
+        "ExplainThat",
+        "Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Inclusive offline learning hypothesis is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Verify local rights, rendering, accessibility and learner feedback",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P2",
+      "market_demand_state": "unverified-hypothesis"
+    },
+    {
+      "id": "project-nomad-offline-knowledge-r14",
+      "title": "Offline THAT capability catalog",
+      "role": "Search existing THAT owners and proposeTHAT recommendations without a hosted index",
+      "result": "Find existing capability owner and proof stage with WAN disconnected",
+      "owners": [
+        "That App Studio",
+        "skillTHAT",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/project-nomad-offline-knowledge/review.md",
+      "why": "Work routing and reduced duplication is a plausible recurring need, not verified customer demand; reuse existing assets and preserve explicit unknowns.",
+      "next_test": "Build read-only export and check keyword/relationship search offline",
+      "receiving": {
+        "function_owner": "Nephew One / named actual engineering owner",
+        "result_owner": "Niece One / independent receiver"
+      },
+      "adoption_receipt": null,
+      "priority_hypothesis": "P1",
+      "market_demand_state": "unverified-hypothesis"
+    }
+  ]
+}
