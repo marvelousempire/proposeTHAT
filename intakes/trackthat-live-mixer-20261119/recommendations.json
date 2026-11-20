@@ -248,16 +248,17 @@
     {
       "id": "trackthat-live-mixer-r12",
       "title": "ARC-SORT 0.1.1",
-      "role": "Identity and suitability verification only",
-      "result": "Authoritative original source/release and license found",
+      "role": "Attach training-free ARC-SORT 0.1.1 downstream of one actual detector to maintain track identities across fast motion and camera pan",
+      "result": "Stable measured multi-object tracks with explicit ID switch and loss/reacquisition receipts; no private person identity inferred",
       "owners": [
-        "UNASSIGNED"
+        "TrackThat",
+        "ARC-SORT/Athlitix"
       ],
       "status": "proposed",
-      "evidence_state": "unverified",
+      "evidence_state": "source_verified_runtime_unverified",
       "source_ref": "intakes/trackthat-live-mixer-20261119/review.md",
-      "why": "Preserve arc-sort-0.1.1 from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
-      "next_test": "Get verified upstream identity before judging or installing",
+      "why": "Upstream verified at https://github.com/Athlitix/arcsort and PyPI 0.1.1. Training-free tracking-by-detection for fast motion; external leaderboard results not ours.",
+      "next_test": "Pin tag and verify Apache-2.0 LICENSE; run isolated CPU ARCTracker on consent-safe clip using the exact existing EfficientDet boxes; measure baseline against current IoU/CSRT with identical detections; review ReID extras privacy",
       "receiving": {
         "function_owner": "Nephew One / TrackThat named source implementation",
         "result_owner": "Niece One / independent TrackThat and ACT receiver"
@@ -265,7 +266,9 @@
       "adoption_receipt": null,
       "external_id": "arc-sort-0.1.1",
       "version": "0.1.1",
-      "identity_hold": true
+      "identity_hold": false,
+      "upstream": "https://github.com/Athlitix/arcsort",
+      "license": "Apache-2.0 (published; checkout verification pending)"
     }
   ]
 }
