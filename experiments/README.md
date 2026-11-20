@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**21 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**26 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -19,18 +19,23 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Models | [penclaw glm 5 3 offensive cyber](../experiments/penclaw-glm-5-3-offensive-cyber/) · [record](../records/penclaw-glm-5-3-offensive-cyber.v2.json) | [upstream](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber) | HOLD | Unverified | Unverified |
 | Models | [qwen3 8 27b ultimate heretic agi neo](../experiments/qwen3-8-27b-ultimate-heretic-agi-neo/) · [record](../records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json) | [upstream](https://huggingface.co/DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) | HOLD | Unverified | Unverified |
 | Models | [qwenputer](../experiments/qwenputer/) · [record](../records/qwenputer.v2.json) | [upstream](https://github.com/divagr18/qwenputer) | RESEARCH | Unverified | Unverified |
+| Security | [crowdstrike falcon local security](../experiments/crowdstrike-falcon-local-security/) · [record](../records/crowdstrike-falcon-local-security.v2.json) | [upstream](https://www.crowdstrike.com/en-us/platform/) | RESEARCH | Unverified | Unverified |
 | Security | [pentest agent suite claude](../experiments/pentest-agent-suite-claude/) · [record](../records/pentest-agent-suite-claude.v2.json) | [upstream](https://github.com/H-mmer/pentest-agents) | HOLD | Unverified | Unverified |
+| Security | [private open source security stack](../experiments/private-open-source-security-stack/) · [record](../records/private-open-source-security-stack.v2.json) | [upstream](https://github.com/wazuh/wazuh) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [agent reach](../experiments/agent-reach/) · [record](../records/agent-reach.v2.json) | [upstream](https://github.com/Panniantong/Agent-Reach) | HOLD | Unverified | Unverified |
 | Tools & applications | [arc sort 0 1 1](../experiments/arc-sort-0-1-1/) · [record](../records/arc-sort-0-1-1.v2.json) | [upstream](https://github.com/Athlitix/arcsort) | HOLD | Unverified | Unverified |
+| Tools & applications | [drone that private flying scout](../experiments/drone-that-private-flying-scout/) · [record](../records/drone-that-private-flying-scout.v2.json) | [upstream](https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [hermes cua driver](../experiments/hermes-cua-driver/) · [record](../records/hermes-cua-driver.v2.json) | [upstream](https://github.com/NousResearch/hermes-agent) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [kitesurf](../experiments/kitesurf/) · [record](../records/kitesurf.v2.json) | [upstream](https://github.com/cloudflare/kitesurf) | HOLD | Unverified | Unverified |
 | Tools & applications | [lemo opuscar](../experiments/lemo-opuscar/) · [record](../records/lemo-opuscar.v2.json) | [upstream](https://github.com/lemomo-ai/lemo-opuscar) | HOLD | Unverified | Unverified |
 | Tools & applications | [omarchy](../experiments/omarchy/) · [record](../records/omarchy.v2.json) | [upstream](https://github.com/omacom/omarchy) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [project nomad offline knowledge](../experiments/project-nomad-offline-knowledge/) · [record](../records/project-nomad-offline-knowledge.v2.json) | [upstream](https://github.com/Crosstalk-Solutions/project-nomad) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [rag anything](../experiments/rag-anything/) · [record](../records/rag-anything.v2.json) | [upstream](https://github.com/HKUDS/RAG-Anything) | HOLD | Unverified | Unverified |
 | Tools & applications | [reverse engineer anything rea](../experiments/reverse-engineer-anything-rea/) · [record](../records/reverse-engineer-anything-rea.v2.json) | [upstream](https://github.com/morluto/rea) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [ruflo hermes fusion](../experiments/ruflo-hermes-fusion/) · [record](../records/ruflo-hermes-fusion.v2.json) | [upstream](https://github.com/ruvnet/ruflo) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [rust anything](../experiments/rust-anything/) · [record](../records/rust-anything.v2.json) | [upstream](https://github.com/erkamyaman/rust-anything) | HOLD | Unverified | Unverified |
-| Tools & applications | [trackthat live vision mixer](../experiments/trackthat-live-vision-mixer/) · [record](../records/trackthat-live-vision-mixer.v2.json) | [upstream](https://github.com/marvelousempire/trackthat) | HOLD | Unverified | Unverified |
+| Tools & applications | [stackthat productivity value opportunities](../experiments/stackthat-productivity-value-opportunities/) · [record](../records/stackthat-productivity-value-opportunities.v2.json) | [upstream](https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/references/stackthat-productivity-opportunities.v1.json) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [trackthat live vision mixer](../experiments/trackthat-live-vision-mixer/) · [record](../records/trackthat-live-vision-mixer.v2.json) | [upstream](https://github.com/marvelousempire/camera-that) | HOLD | Unverified | Unverified |
 
 [Machine-readable inventory](../inventory/experiments.json) · [Research method](../docs/RESEARCH-AND-PROVING-ENGINE-V2.md)
 
