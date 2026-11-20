@@ -1,13 +1,13 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 23,
+  "count": 24,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 4,
-    "Security": 2,
+    "Security": 3,
     "Tools & applications": 12
   },
   "entries": [
@@ -190,6 +190,18 @@
       "tested": false,
       "folder": "experiments/pentest-agent-suite-claude/",
       "record": "records/pentest-agent-suite-claude.v2.json"
+    },
+    {
+      "id": "private-open-source-security-stack",
+      "category": "Security",
+      "kind": "security-architecture",
+      "source": "https://github.com/wazuh/wazuh",
+      "review_date": "2026-11-20",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/private-open-source-security-stack/",
+      "record": "records/private-open-source-security-stack.v2.json"
     },
     {
       "id": "project-nomad-offline-knowledge",
