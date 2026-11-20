@@ -2,7 +2,7 @@
   "schema": "proposethat.research-record/v2",
   "identity": {
     "id": "drone-that-private-flying-scout",
-    "kind": "concept",
+    "kind": "other",
     "source": "https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout",
     "reviewed_at": "2026-11-19",
     "upstream_revision": "e89b8d38f09a8442186880dc1a9f005da14a5da0",
