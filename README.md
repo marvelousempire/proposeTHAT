@@ -69,7 +69,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**19 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**20 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -86,6 +86,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Models | [qwenputer](experiments/qwenputer/) · [record](records/qwenputer.v2.json) | [upstream](https://github.com/divagr18/qwenputer) | RESEARCH | Unverified | Unverified |
 | Security | [pentest agent suite claude](experiments/pentest-agent-suite-claude/) · [record](records/pentest-agent-suite-claude.v2.json) | [upstream](https://github.com/H-mmer/pentest-agents) | HOLD | Unverified | Unverified |
 | Tools & applications | [agent reach](experiments/agent-reach/) · [record](records/agent-reach.v2.json) | [upstream](https://github.com/Panniantong/Agent-Reach) | HOLD | Unverified | Unverified |
+| Tools & applications | [drone that private flying scout](experiments/drone-that-private-flying-scout/) · [record](records/drone-that-private-flying-scout.v2.json) | [upstream](https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [hermes cua driver](experiments/hermes-cua-driver/) · [record](records/hermes-cua-driver.v2.json) | [upstream](https://github.com/NousResearch/hermes-agent) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [kitesurf](experiments/kitesurf/) · [record](records/kitesurf.v2.json) | [upstream](https://github.com/cloudflare/kitesurf) | HOLD | Unverified | Unverified |
 | Tools & applications | [lemo opuscar](experiments/lemo-opuscar/) · [record](records/lemo-opuscar.v2.json) | [upstream](https://github.com/lemomo-ai/lemo-opuscar) | HOLD | Unverified | Unverified |
@@ -103,7 +104,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**67 tracked recommendations** linked to **19 experiment folders**. These are proposed opportunities, not installed or tested features.
+**75 tracked recommendations** linked to **20 experiment folders**. These are proposed opportunities, not installed or tested features.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -126,6 +127,14 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [comfyui-photoshoot](experiments/comfyui-photoshoot/) | [Repeatable photoshoot session presets](experiments/comfyui-photoshoot/recommendations.json) · `comfyui-photoshoot-r01` | CameraTHAT, Creative Canvas, MakeTHAT | PROPOSED / unverified | Render identical-session variations locally |
 | [comfyui-photoshoot](experiments/comfyui-photoshoot/) | [Contact sheet and batch review](experiments/comfyui-photoshoot/recommendations.json) · `comfyui-photoshoot-r02` | ACT V5 Creative, RecapTHAT, TableTHAT | PROPOSED / unverified | Inspect one synthetic batch and provenance |
 | [comfyui-photoshoot](experiments/comfyui-photoshoot/) | [ComfyUI cassette integration](experiments/comfyui-photoshoot/recommendations.json) · `comfyui-photoshoot-r03` | CameraTHAT, Automata, ACT V5 | PROPOSED / unverified | Prove ComfyUI path and one approved workflow |
+| [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Compatible Crazyflie starter platform](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r01` | Drone That, Table That, ResearchTHAT | PROPOSED / unverified | Check exact Bitcraze kit and deck support, current vendor stock, price and documentation |
+| [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Snapmaker 2.0 restoration and fixtures](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r02` | Snapmaker, MakeTHAT, Drone That | PROPOSED / unverified | Physically identify Snapmaker model, diagnose repair status, print and measure a calibration part |
+| [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Protected radio and first supervised flight](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r03` | Drone That, FiveMac, Automata | PROPOSED / unverified | Prove local telemetry with motors off, then supervised hover, land and stop in a controlled area |
+| [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Private camera and video handling](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r04` | CameraTHAT, Drone That, Private Spot | PROPOSED / unverified | Verify exact deck, weight, power and transmission; receive one locally captured frame with consent |
+| [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [DGX and NAS processing pipeline](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r05` | ClusterTHAT, NetworkTHAT, DGX Spark, UGREEN NAS | PROPOSED / unverified | Use a synthetic clip to prove local DGX processing and NAS save/retrieve before live drone capture |
+| [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Nephew and Automata mission authorization](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r06` | Nephew One, Automata, Niece One | PROPOSED / unverified | Run mock mission approval/refusal; show no bypass of onboard safety controls |
+| [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Navigation and safe docking research](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r07` | Drone That, MakeTHAT, Automata | PROPOSED / unverified | Measure positioning error in protected area and test an approved dock without unsafe exposed contacts |
+| [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Table That and cross-repository acceptance record](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r08` | Table That, Imagine That, proposeTHAT, That App Studio | PROPOSED / unverified | Verify full catalog links and tests, then add owner-side physical gate receipts without overwriting history |
 | [hermes-cua-driver](experiments/hermes-cua-driver/) | [Existing Hermes native computer use](experiments/hermes-cua-driver/recommendations.json) · `hermes-cua-driver-r01` | Hermes, Hello Avery Goodman, Drive My Mac | PROPOSED / unverified | Run read-only doctor on FiveMac |
 | [hermes-cua-driver](experiments/hermes-cua-driver/) | [Scoped native desktop actions](experiments/hermes-cua-driver/recommendations.json) · `hermes-cua-driver-r02` | Automata, Approval Engine, ACT V5 | PROPOSED / unverified | Test disposable local application |
 | [hermes-cua-driver](experiments/hermes-cua-driver/) | [Computer-use safety and recovery](experiments/hermes-cua-driver/recommendations.json) · `hermes-cua-driver-r03` | Nephew One, Niece One, SkillTHAT | PROPOSED / unverified | Run safe refusal and abort test |
