@@ -1,0 +1,14 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+    "revision": null,
+    "license": null
+  },
+  "target_machine": null,
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false
+}
