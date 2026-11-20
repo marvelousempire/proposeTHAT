@@ -36,9 +36,30 @@
       "That App Studio"
     ],
     "existing_capabilities": [
-      "42 StackTHAT source profiles and five view sources",
-      "Published 30-card AI Skills Library concept dossier",
-      "Owner-backed private benchmark source pipelines"
+      {
+        "statement": "42 StackTHAT source profiles and five view sources",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Published 30-card AI Skills Library concept dossier",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Owner-backed private benchmark source pipelines",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "open_owners": [
       "Actual GitMore/Gitea admission and Hermes installed behavior remain unverified",
@@ -48,8 +69,22 @@
   "uniqueness": {
     "external_advantages": [],
     "our_advantages": [
-      "Source-linked evidence-gated portfolio without duplicate app engines",
-      "Separate technical performance from actual paid or workflow value"
+      {
+        "statement": "Source-linked evidence-gated portfolio without duplicate app engines",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Separate technical performance from actual paid or workflow value",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "overlap": [
       "Existing proposeTHAT value/demand research and NOMAD case must be reused, not duplicated"
@@ -246,7 +281,7 @@
     "human_acceptance": "pending"
   },
   "presentation": {
-    "mode": "catalog-proposal",
+    "mode": "none",
     "receiver_verified": false,
     "stage_verified": false
   },
