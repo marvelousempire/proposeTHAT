@@ -1,14 +1,14 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 21,
+  "count": 22,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 4,
     "Security": 1,
-    "Tools & applications": 11
+    "Tools & applications": 12
   },
   "entries": [
     {
@@ -262,6 +262,18 @@
       "tested": false,
       "folder": "experiments/rust-anything/",
       "record": "records/rust-anything.v2.json"
+    },
+    {
+      "id": "stackthat-productivity-value-opportunities",
+      "category": "Tools & applications",
+      "kind": "strategy",
+      "source": "https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/references/stackthat-productivity-opportunities.v1.json",
+      "review_date": "2026-11-19",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/stackthat-productivity-value-opportunities/",
+      "record": "records/stackthat-productivity-value-opportunities.v2.json"
     }
   ]
 }
