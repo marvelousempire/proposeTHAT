@@ -46,3 +46,20 @@ Gitea canonical where configured; GitHub linked source PRs must reconcile exact 
 5. Time baseline versus the working workflow, then test buyer demand independently before selecting a commercial product.
 
 **No outside-market sources were consulted for the demand claims in this record. Future pricing and competitive analysis needs fresh cited research.**
+
+## Fresh public demand indicators (context, NOT product-market validation)
+
+These sources were checked November 19, 2026 and are *external market context*, not evidence that Avery's Eye has buyers, revenue or an established addressable market:
+
+- **Workflow redesign is more material than isolated tools.** McKinsey's [2026 State of AI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) reports roughly 80% of respondents perceive individual productivity gains but approximately 37% report positive enterprise EBIT impact. Among high performers, workflow redesign is much more common than among other respondents. This favors settings-to-result orchestration and evidence-led adoption, but does not measure this product's ROI.
+- **Build-versus-buy decisions are shifting.** The same [2026 State of AI report](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) reports about 32% of respondents decided against buying at least one software feature/product because it could be built in-house with agentic coding tools. This could support reusable internal capability capsules (r20/r21), but equally increases commercial competition from internal builders.
+- **Design/Make is seeking AI capability.** Autodesk's [2025 AI Jobs Report](https://adsknews.autodesk.com/en/news/ai-jobs-report/) reports that AI mentions in U.S. design/make job listings rose 56.1% in 2025 through April. This is employment-demand evidence, **not** demand for a specifically priced avatar/sensor product. Candidate commercial segment: small 3D production and technical visualization teams; measure time saved per asset and willingness-to-pay directly.
+- **The pose adapter is technically plausible.** Google's [official MediaPipe Pose Landmarker documentation](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker) describes landmark extraction from single images, video, and live streams, including body coordinates. This supports auditioning r11/r12 with licensed reference frames, not claims that CameraTHAT/DetectTHAT/SenseTHAT have actually integrated it.
+
+### Two value bets to falsify first
+
+**Bet A — Local creation workflow:** a small Blender/3D design team repeatedly spends time moving instructions, parameter choices, models and approvals between tools. Compare measured time per nose/head variation with its baseline, count artifact loss and required corrections, and ask whether they would run or pay for a controlled local proof-of-work pipeline. **Stop** if there is no repeatable measurable time saving or the manual Blender workflow is faster.
+
+**Bet B — Auditable private automation:** a team with sensitive or expensive creative work cannot safely use externally hosted agents and needs per-action provenance/rollback. Measure the number of handoff errors prevented and steps removed in one accepted demo, without granting any private camera/identity access. **Stop** if integration costs or operational friction exceed the demonstrated reduction in rework.
+
+Both bets require actual interviews or trial users, qualified sample sizes and a test of purchase interest. No demand score should be promoted to “verified” based on these broad industry sources alone.
