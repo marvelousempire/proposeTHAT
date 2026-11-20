@@ -1,0 +1,290 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "drone-that-private-flying-scout",
+    "kind": "concept",
+    "source": "https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": "e89b8d38f09a8442186880dc1a9f005da14a5da0",
+    "license": "internal proposal; third-party component licenses must be separately checked",
+    "prior_reviews": [
+      "experiments/drone-that-private-flying-scout/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Privately controlled open-source flying scout built and tested in stages",
+    "expected_result": "A safe, local-first, supervised indoor prototype with separately verified image processing and approval gates",
+    "acceptance": [
+      "Physical Snapmaker calibration and accessories",
+      "Verified purchase compatibility and original guards",
+      "Local Mac radio telemetry and manual stop",
+      "Supervised flight receipt",
+      "Local-only image and NAS/DGX readback",
+      "Automata approval refusals before autonomous missions"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "Imagine That",
+      "proposeTHAT",
+      "Table That",
+      "MakeTHAT",
+      "Drone That",
+      "Nephew One",
+      "Niece One",
+      "Automata",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "Private Spot"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Drone That actual app/Stage runtime not established"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      "Documented open-source Crazyflie flight platform"
+    ],
+    "our_advantages": [
+      "Existing local Macs DGX and NAS for offboard processing"
+    ],
+    "overlap": [
+      "Open-source flight controllers must retain their own flight authority"
+    ],
+    "reusable_parts": [
+      "Snapmaker-made noncritical fixtures",
+      "Open flight telemetry protocol",
+      "Private storage and approved mission pattern"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Bitcraze compatible radio and stock guarded Crazyflie",
+      "Snapmaker 2.0 original print module after repair verification",
+      "Local Mac flight dashboard",
+      "Local camera link only after deck compatibility verified"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "local telemetry and optional owner-approved image files",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current hardware and installed runtime proof"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current custom NVIDIA runtime and service budget proof"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No measured workload split or effect ownership"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No real network throughput and task-partition test"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Cross-vendor single-model sharding unproved; irrelevant without model work"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Physical flight remains onboard; no cross-machine inference benchmark has been performed"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Indoor rotor hazard; require stock guards and manual stop",
+      "Battery and charging safety",
+      "Recording privacy and consent",
+      "Unverified Snapmaker accessory, compatibility, camera payload and material choice",
+      "Local network/device security",
+      "No verified hardware procurement or flight"
+    ],
+    "data_boundary": "Local-only by default; no unauthorized cloud storage, hosted AI or external video sharing",
+    "authorization": "human approval required before purchase, launch and recording",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/drone-that-private-flying-scout",
+    "setup_state": "concept-documented-no-hardware",
+    "test_state": "not-run",
+    "test_plan": [
+      "Inspect and calibrate Snapmaker",
+      "Verify chosen stock drone compatibility",
+      "Observe radio and manual stop on FiveMac",
+      "Supervised hover and landing",
+      "Prove local camera, DGX inference and NAS readback",
+      "Prove Nephew/Automata approvals"
+    ],
+    "rollback": "No production modifications; disable test flight and leave all existing services unchanged"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Original concept source merged; live hardware and safety verification pending",
+    "next_action": "Verify physical Snapmaker model and first-stage Crazyflie kit before any spending",
+    "human_acceptance": "idea-kept; purchase-and-flight-not-accepted"
+  },
+  "presentation": {
+    "mode": "source-catalog",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "https://github.com/marvelousempire/imaginethat/pull/9",
+      "observed_at": "2026-11-19"
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}
