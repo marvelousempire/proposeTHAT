@@ -1,3 +1,7 @@
+## ARC-SORT 0.1.1 and TrackThat Live Vision Mixer — current-source research
+
+[Tracking and detection research](experiments/trackthat-live-vision-mixer/) and [isolated ARC-SORT 0.1.1 proposal](experiments/arc-sort-0-1-1/) now join the official generated proposeTHAT index without replacing later experiment records. The Live Mixer source is [CameraTHAT](https://github.com/marvelousempire/camera-that); TrackThat remains its tracking capability. Neither proposed tracking worker nor ARC-SORT is installed or camera-verified by this catalog.
+
 ## CameraTHAT full 63-instrument Grand Canvas intake (November 20, 2026)
 
 The [full 63-card source intake](intakes/camerathat-grand-canvas-63-20261120/feature-catalog.v1.json) and [operator delivery method](intakes/camerathat-grand-canvas-63-20261120/README.md) preserve every exact CameraTHAT instrument ID as a separate FUNCTION/RESULT, PASS/FAIL example and acceptance gate, linked to ACT V5 Grand Canvas. Validate source completeness using `python3 scripts/check_camerathat_grand_canvas_63.py`. These records are a **staged proposal**, not 63 installed tools or regenerated official experiment-index entries. Only validated 13-section research parents plus the canonical proposeTHAT generator can change the living inventory. CameraTHAT keeps executable authority.
@@ -77,7 +81,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**24 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**26 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -96,6 +100,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Security | [pentest agent suite claude](experiments/pentest-agent-suite-claude/) · [record](records/pentest-agent-suite-claude.v2.json) | [upstream](https://github.com/H-mmer/pentest-agents) | HOLD | Unverified | Unverified |
 | Security | [private open source security stack](experiments/private-open-source-security-stack/) · [record](records/private-open-source-security-stack.v2.json) | [upstream](https://github.com/wazuh/wazuh) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [agent reach](experiments/agent-reach/) · [record](records/agent-reach.v2.json) | [upstream](https://github.com/Panniantong/Agent-Reach) | HOLD | Unverified | Unverified |
+| Tools & applications | [arc sort 0 1 1](experiments/arc-sort-0-1-1/) · [record](records/arc-sort-0-1-1.v2.json) | [upstream](https://github.com/Athlitix/arcsort) | HOLD | Unverified | Unverified |
 | Tools & applications | [drone that private flying scout](experiments/drone-that-private-flying-scout/) · [record](records/drone-that-private-flying-scout.v2.json) | [upstream](https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [hermes cua driver](experiments/hermes-cua-driver/) · [record](records/hermes-cua-driver.v2.json) | [upstream](https://github.com/NousResearch/hermes-agent) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [kitesurf](experiments/kitesurf/) · [record](records/kitesurf.v2.json) | [upstream](https://github.com/cloudflare/kitesurf) | HOLD | Unverified | Unverified |
@@ -107,6 +112,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [ruflo hermes fusion](experiments/ruflo-hermes-fusion/) · [record](records/ruflo-hermes-fusion.v2.json) | [upstream](https://github.com/ruvnet/ruflo) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [rust anything](experiments/rust-anything/) · [record](records/rust-anything.v2.json) | [upstream](https://github.com/erkamyaman/rust-anything) | HOLD | Unverified | Unverified |
 | Tools & applications | [stackthat productivity value opportunities](experiments/stackthat-productivity-value-opportunities/) · [record](records/stackthat-productivity-value-opportunities.v2.json) | [upstream](https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/references/stackthat-productivity-opportunities.v1.json) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [trackthat live vision mixer](experiments/trackthat-live-vision-mixer/) · [record](records/trackthat-live-vision-mixer.v2.json) | [upstream](https://github.com/marvelousempire/camera-that) | HOLD | Unverified | Unverified |
 
 [Machine-readable inventory](inventory/experiments.json) · [Research method](docs/RESEARCH-AND-PROVING-ENGINE-V2.md)
 
@@ -116,7 +122,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**139 tracked recommendations** linked to **24 experiment folders**. These are proposed opportunities, not installed or tested features.
+**151 tracked recommendations** linked to **26 experiment folders**. These are proposed opportunities, not installed or tested features.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -125,6 +131,7 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [agent-reach](experiments/agent-reach/) | [Public-source channel router](experiments/agent-reach/recommendations.json) · `agent-reach-r01` | ResearchTHAT, proposeTHAT, Hello Avery Goodman | PROPOSED / unverified | Test a public GitHub page with a local reader |
 | [agent-reach](experiments/agent-reach/) | [Backend health and fallback](experiments/agent-reach/recommendations.json) · `agent-reach-r02` | NetworkTHAT, MonitorTHAT, Nephew One | PROPOSED / unverified | Simulate channel outage without cookies |
 | [agent-reach](experiments/agent-reach/) | [Provenance and intake receipts](experiments/agent-reach/recommendations.json) · `agent-reach-r03` | ResearchTHAT, Historia, proposeTHAT | PROPOSED / unverified | Compare receipts against original public source |
+| [arc-sort-0-1-1](experiments/arc-sort-0-1-1/) | [ARC-SORT 0.1.1](experiments/arc-sort-0-1-1/recommendations.json) · `arc-sort-0-1-1-r01` | TrackThat, ARC-SORT/Athlitix | PROPOSED / unverified | Pin tag and verify Apache-2.0 LICENSE; run isolated CPU ARCTracker on consent-safe clip using the exact existing EfficientDet boxes; measure baseline against current IoU/CSRT with identical detections; review ReID extras privacy |
 | [artcraft-adobe-suite](experiments/artcraft-adobe-suite/) | [PhotoCraft raster editor techniques](experiments/artcraft-adobe-suite/recommendations.json) · `artcraft-adobe-suite-r01` | Creative Canvas, CameraTHAT, MakeTHAT | PROPOSED / unverified | Test an original harmless image roundtrip |
 | [artcraft-adobe-suite](experiments/artcraft-adobe-suite/) | [VectorCraft paths and shape editor](experiments/artcraft-adobe-suite/recommendations.json) · `artcraft-adobe-suite-r02` | ACT V5 Creative, SVGTHAT, Chromatophore | PROPOSED / unverified | Test a source-controlled SVG |
 | [artcraft-adobe-suite](experiments/artcraft-adobe-suite/) | [FilmCraft timeline primitives](experiments/artcraft-adobe-suite/recommendations.json) · `artcraft-adobe-suite-r03` | SequenceTHAT, VideoTHAT, ACT V5 | PROPOSED / unverified | Run isolated editable timeline fixture |
@@ -261,6 +268,17 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [stackthat-productivity-value-opportunities](experiments/stackthat-productivity-value-opportunities/) | [Privacy-qualified media creation](experiments/stackthat-productivity-value-opportunities/recommendations.json) · `stackthat-productivity-value-opportunities-r28` | marvelousempire/makethat, proposeTHAT, StackTHAT | PROPOSED / unverified | Creation cycle time, usable output rate, local GPU efficiency, consent violations |
 | [stackthat-productivity-value-opportunities](experiments/stackthat-productivity-value-opportunities/) | [Structural retrieval and exact citation research](experiments/stackthat-productivity-value-opportunities/recommendations.json) · `stackthat-productivity-value-opportunities-r29` | marvelousempire/stack-that, proposeTHAT, StackTHAT | PROPOSED / unverified | Valid leaf IDs, section recall, citation accuracy, answer correctness |
 | [stackthat-productivity-value-opportunities](experiments/stackthat-productivity-value-opportunities/) | [Native device awareness across Apple and cluster](experiments/stackthat-productivity-value-opportunities/recommendations.json) · `stackthat-productivity-value-opportunities-r30` | marvelousempire/clusterthat, proposeTHAT, StackTHAT | PROPOSED / unverified | Unsupported route refusals, energy per task, device coverage |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [Live Vision Mixer](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r01` | TrackThat | PROPOSED / unverified | Serve Live page and test controls |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [EfficientDet-Lite0 detector](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r02` | TrackThat | PROPOSED / unverified | Run real moving multiclass clip with hash |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [OpenCV CSRT pixel tracking](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r03` | TrackThat | PROPOSED / unverified | Test long occlusion and re-lock |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [YOLO isolated adapter](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r04` | TrackThat | PROPOSED / unverified | Identify licensed weights and benchmark |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [Approved personal labels / recognition](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r05` | TrackThat / CameraTHAT | PROPOSED / unverified | Define privacy and explicit enrollment |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [Crossing-target identity continuity](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r06` | TrackThat | PROPOSED / unverified | Run labeled real crossings |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [Discovered instrument registry](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r07` | TrackThat | PROPOSED / unverified | Query live registry and reconcile |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [Per-worker evidence receipts](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r08` | TrackThat | PROPOSED / unverified | Test stale/restart/no camera |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [Exact audit archive + ACT consumers](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r09` | TrackThat / ACT V3 M1 / ACT V4 | PROPOSED / unverified | Pin canonical hash and test Settings per build |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [Live Mixer CI repair](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r10` | TrackThat / GitHub Actions | PROPOSED / unverified | Reproduce and fix, record run |
+| [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [OneMac/ FiveMac GIT THAT handoff](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r11` | Nephew One / Gitea | PROPOSED / unverified | Run real owner commands |
 
 [Machine-readable recommendations](inventory/recommendations.json) · [Full discovery inventory](inventory/experiments.json)
 

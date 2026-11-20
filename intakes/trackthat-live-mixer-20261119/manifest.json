@@ -1,0 +1,17 @@
+{
+  "schema": "proposethat.pending-intake/v1",
+  "id": "trackthat-live-mixer-20261119",
+  "recorded_at": "2026-11-19",
+  "canonical_skill": "marvelousempire/ai-skills-library/skills/research/proposethat-research-inventory/SKILL.md",
+  "source": "https://github.com/marvelousempire/trackthat/pull/20",
+  "scope": "TrackThat live object detector, full mixer, YOLO module candidate, family/pet name interpretation, exact-to-proof ACT templates, CI, GIT THAT handoff; ARC-SORT 0.1.1 source-identified tracker candidate (not installed)",
+  "catalog_count": 12,
+  "status": "STAGING_MIGRATED_TO_EXPERIMENT_SOURCE",
+  "not_experiment": true,
+  "reason": "Two source-valid experiment parents and derived catalog generated in this PR; canonical acceptance and exact tests outstanding",
+  "private_data_egress": false,
+  "promoted_to": [
+    "experiments/trackthat-live-vision-mixer/",
+    "experiments/arc-sort-0-1-1/"
+  ]
+}
