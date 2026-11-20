@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**21 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**22 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -31,6 +31,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [reverse engineer anything rea](../experiments/reverse-engineer-anything-rea/) · [record](../records/reverse-engineer-anything-rea.v2.json) | [upstream](https://github.com/morluto/rea) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [ruflo hermes fusion](../experiments/ruflo-hermes-fusion/) · [record](../records/ruflo-hermes-fusion.v2.json) | [upstream](https://github.com/ruvnet/ruflo) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [rust anything](../experiments/rust-anything/) · [record](../records/rust-anything.v2.json) | [upstream](https://github.com/erkamyaman/rust-anything) | HOLD | Unverified | Unverified |
+| Tools & applications | [stackthat productivity value opportunities](../experiments/stackthat-productivity-value-opportunities/) · [record](../records/stackthat-productivity-value-opportunities.v2.json) | [upstream](https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/references/stackthat-productivity-opportunities.v1.json) | RESEARCH | Unverified | Unverified |
 
 [Machine-readable inventory](../inventory/experiments.json) · [Research method](../docs/RESEARCH-AND-PROVING-ENGINE-V2.md)
 
