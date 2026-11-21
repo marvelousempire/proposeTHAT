@@ -10,6 +10,7 @@ check: inventory-check
 	@python3 engine/validate_research.py records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json
 test: inventory-check
 	@python3 -m unittest discover -s tests -v
+	@python3 -m unittest discover -s routing -v  # verifies market/trading intake modes
 acceptance:
 	@python3 -m unittest discover -s tests -p 'test_living_index_acceptance.py' -v
 example: check
