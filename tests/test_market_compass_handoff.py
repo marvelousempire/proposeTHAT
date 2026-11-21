@@ -2,7 +2,6 @@
 import io
 import json
 import unittest
-from unittest.mock import Mock
 
 from tools.submit_market_compass import deliver, local_base, prepare
 
