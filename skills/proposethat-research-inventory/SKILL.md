@@ -39,6 +39,14 @@ Operator shows or names **any technology**: repository, model or quant, AI agent
 9. **Safeguard canonical source**: Gitea is primary when configured. Never overwrite dirty or divergent work, auto-push a GitHub mirror above canonical Gitea, or call source built an installed ACT V5 application.
 10. **Report the truth**: Count actual parent/child records from the generated indexes, source what changed, name HOLD reasons, say exactly which source tests ran, which machine/runtime tests were not run, and the next real acceptance/rollback step.
 
+## Automatic approval-to-acceptance execution (2026-11-23)
+
+This compatibility skill follows canonical `marvelousempire/ai-skills-library/skills/research/proposethat-research-inventory/SKILL.md` v1.3.0. Do not wait for a second request after an explicit approval of a named candidate. Immediately perform every available permitted step: inspect Gitea/local canonical repositories, deduplicate, verify official pinned source/license, use or build and **prove a real OS sandbox**, acquire code only within the proven boundary, test a benign fixture, benchmark five Language Pie candidates on the actual machines, write experiment and numbered child records, regenerate indexes, create and merge passing governed PRs, dispatch through existing Automata only when the runtime and authorization genuinely allow it, and independently verify FiveMac receiving with rollback receipts. Keep Paid In Full tracking unfinished steps.
+
+A Starter Box folder, clean room mode or Git worktree is not sufficient isolation. Never run an unknown installer before checks, expose private data, overwrite dirty repositories, silently install global agent hooks or claim that source publication equals installed running software. If no sandbox or local agent runtime is accessible, HOLD execution at that boundary and give an exact owner/work order while completing all GitHub-side work now.
+
+Approved pilot: Craft Anything, intake `intakes/craft-anything-20261123/AGENT-HANDOFF.md`. Approval is not a verified installed sandbox or proof of agent execution. Research-only candidate discussions do not authorize installing unapproved software.
+
 ## Commands for an accepted clean checkout
 
 ```sh
