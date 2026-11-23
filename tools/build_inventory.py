@@ -98,6 +98,48 @@ def table(entries, prefix=""):
                   "This section is maintained by `python3 tools/build_inventory.py --write`. Do not edit its rows by hand. `--check` fails on missing files, missing v2 records or out-of-date output."])
     return "\n".join(lines) + "\n"
 
+VIDEO_START = "<!-- PROPOSETHAT-VIDEO-STUDY:START -->"
+VIDEO_END = "<!-- PROPOSETHAT-VIDEO-STUDY:END -->"
+
+def video_study_table(root=ROOT):
+    """Separate 'Video study' group from intakes/video-study/index.json; the experiment categories above are unchanged."""
+    path = root / "intakes" / "video-study" / "index.json"
+    lines = ["## Video study — Media Resolver category intake", ""]
+    data = None
+    if path.is_file():
+        try:
+            data = json.loads(path.read_text())
+        except ValueError as e:
+            raise ValueError("intakes/video-study/index.json: malformed JSON: " + str(e))
+        if data.get("schema") != "proposethat.video-study-index/v1":
+            raise ValueError("intakes/video-study/index.json: schema mismatch")
+    if not data or not data.get("count"):
+        lines.append("No videos imported yet. Run `python3 tools/import_video_categories.py` (dry run) then `--write`. See [intakes/video-study/README.md](intakes/video-study/README.md).")
+    else:
+        lines += ["**" + str(data["count"]) + " videos** captured and sorted by Media Resolver, not yet studied. This group is separate from the experiment categories above.", "",
+                  "| Category | Primary | Also labelled |", "| --- | --- | --- |"]
+        for cid, v in sorted(data.get("categories", {}).items()):
+            lines.append("| " + str(v.get("label", cid)).replace("|", "/") + " | " + str(v.get("primary", 0)) + " | " + str(v.get("also", 0)) + " |")
+        lines += ["", "[Video study index](intakes/video-study/index.json) · [How it is imported](intakes/video-study/README.md)"]
+    return "\n".join(lines) + "\n"
+
+def with_video_section(readme, root=ROOT):
+    section = VIDEO_START + "\n" + video_study_table(root) + VIDEO_END
+    if VIDEO_START in readme or VIDEO_END in readme:
+        if readme.count(VIDEO_START) != 1 or readme.count(VIDEO_END) != 1 or readme.index(VIDEO_START) > readme.index(VIDEO_END):
+            raise ValueError("README has invalid video study markers")
+        return readme[:readme.index(VIDEO_START)] + section + readme[readme.index(VIDEO_END) + len(VIDEO_END):]
+    return readme.rstrip() + "\n\n" + section + "\n"
+
+def refresh_video_section(root=ROOT):
+    """Update only the Video study README section; works even when experiment folders fail --check."""
+    path = root / "README.md"
+    old = path.read_text()
+    new = with_video_section(old, root)
+    if new != old:
+        path.write_text(new)
+    return new != old
+
 def generate(root=ROOT):
     entries = scan(root)
     children = scan_recommendations(root, entries)
@@ -123,6 +165,7 @@ def generate(root=ROOT):
         readme = readme[:readme.index(child_start)] + child_section + readme[readme.index(child_end) + len(child_end):]
     else:
         readme = readme.rstrip() + "\n\n" + child_section + "\n"
+    readme = with_video_section(readme, root)
     experiments_readme = "# proposeTHAT experiments\n\nThis full index is generated from the actual folders and records. Do not edit manually.\n\n" + table(entries, "../")
     return {readme_path: readme, root / "experiments" / "README.md": experiments_readme,
             root / "inventory" / "experiments.json": payload,
