@@ -1,0 +1,14 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": "https://unsloth.ai/docs/new/studio/install",
+    "revision": "docs fetched 2026-11-23; related merge unslothai/unsloth#5265 (2026-05-06)",
+    "license": "see upstream Unsloth / Unsloth Studio terms"
+  },
+  "target_machine": "FiveMac",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false
+}
