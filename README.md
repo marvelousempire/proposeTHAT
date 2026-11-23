@@ -34,3 +34,16 @@ The template starts in **HOLD** for start/test/status/stop until actual owner-sp
 Copy `templates/experiment/` to `experiments/<slug>/`, set the pinned upstream source and license, fill `review.md` and `manifest.json`, and implement real authorized scripts. Avoid copying gigabytes of models or private data into Git.
 
 Repository initialization does not install third-party software, provision machines, connect ACT V5 or prove a running experiment.
+
+## Drafted experiments (2026-11-23)
+
+These folders were added by ClusterThat against this thin Gitea copy of proposeTHAT. They follow the fuller GitHub `marvelousempire/proposeTHAT` experiment template (Makefile + recommendations.json as well as README, manifest, and review). They are HOLD: not installed, not tested. A later import of GitHub `main` should carry or replay them; do not force-push this work away.
+
+| Slug | Decision (HOLD) |
+|---|---|
+| [experiments/mlx-tune-0-6-0](experiments/mlx-tune-0-6-0/) | FiveMac bleeding bake-off; not the stable Unsloth MLX track |
+| [experiments/meep-squared-spark](experiments/meep-squared-spark/) | Spark-only side quest; not dual-track doctrine |
+| [experiments/unsloth-studio-mac-mlx-gap](experiments/unsloth-studio-mac-mlx-gap/) | Public "coming soon" wording is stale; FiveMac UI training still unproven |
+
+Parent fleet recipe: https://gitmore.app/boss/clusterthat (handbook/unsloth-finetune-recipe.md, filed the same day).
+

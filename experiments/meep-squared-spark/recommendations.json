@@ -1,0 +1,27 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "meep-squared-spark",
+  "recorded_at": "2026-11-23",
+  "provenance": "Boss t44u filing ask (2026-11-23) and the NVIDIA forum / PyPI / GitHub Meep Squared sources fetched the same day. Forum date corrected from 30 October to 29 October 2026. No historical quotation invented.",
+  "recommendations": [
+    {
+      "id": "meep-squared-spark-r01",
+      "title": "Keep Meep Squared as a Spark-only side quest until a fleet receipt exists",
+      "role": "Avoid promoting a second Spark trainer into dual-track doctrine before this box measures it.",
+      "result": "A written doctrine decision (this review) plus, only if the boss later authorizes it, a same-data bake-off on 192.168.5.205 against the pinned Unsloth playbook.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meep-squared-spark/review.md",
+      "why": "Author claims 2.2\u20132.9\u00d7 on Gemma 4 E4B and Qwen 3.5 9B at the same loss, but a tie on Llama 3.1 8B, on one Unsloth pin, for padding-sensitive data. Official playbook standardizes on Unsloth.",
+      "next_test": "Do not install today. If later authorized: in a disposable directory on the Spark, install meepsquared beside a copy of the 25.11 Unsloth playbook (not instead of it), rerun one short job on a model we actually use, and record minutes, peak GiB, and held-out loss with the same evaluation.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
