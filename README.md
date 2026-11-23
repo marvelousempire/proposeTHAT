@@ -284,3 +284,9 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 
 Generated from all `experiments/*/recommendations.json`; do not manually edit index rows. A missing or unlinked child makes inventory verification fail.
 <!-- PROPOSETHAT-RECOMMENDATIONS:END -->
+
+<!-- PROPOSETHAT-VIDEO-STUDY:START -->
+## Video study — Media Resolver category intake
+
+No videos imported yet. Run `python3 tools/import_video_categories.py` (dry run) then `--write`. See [intakes/video-study/README.md](intakes/video-study/README.md).
+<!-- PROPOSETHAT-VIDEO-STUDY:END -->
