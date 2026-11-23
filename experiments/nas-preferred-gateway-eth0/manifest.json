@@ -1,0 +1,14 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": null,
+    "revision": null,
+    "license": null
+  },
+  "target_machine": "UGREEN UGOS NAS nasa.lan 192.168.5.119",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false
+}

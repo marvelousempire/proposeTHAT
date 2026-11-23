@@ -1,0 +1,14 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": null,
+    "revision": null,
+    "license": null
+  },
+  "target_machine": "Gitea gitmore.app (NAS 192.168.5.119) push mirrors to github.com/marvelousempire",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false
+}

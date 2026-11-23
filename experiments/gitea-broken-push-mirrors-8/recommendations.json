@@ -1,0 +1,65 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "gitea-broken-push-mirrors-8",
+  "recorded_at": "2026-11-23",
+  "provenance": "Boss t48u close-out approval (2026-11-23) and ClusterThat read-only measurements the same day. No historical quotation invented.",
+  "recommendations": [
+    {
+      "id": "gitea-broken-push-mirrors-8-r01",
+      "title": "Import GitHub-only refs before any mirror repair",
+      "role": "For each diverged repo, import GitHub-only and different refs into Gitea (github-restore/<name>-<sha8> when a name is taken), then decide per repo which side owns main.",
+      "result": "Per-repo refdiff showing 0 GitHub-only refs, then a recreated mirror with a boss-provided credential and a verified sync with 0 deletions.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "measured-gap",
+      "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
+      "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
+      "next_test": "Run refdiff for the 4 diverged repos; import with plain pushes only; ask the boss for the credential source before recreating any mirror.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "gitea-broken-push-mirrors-8-r02",
+      "title": "Decide the archived ReadyPlay repos",
+      "role": "The 3 GitHub repos are archived, so pushes fail by design; GitHub also holds refs Gitea lacks.",
+      "result": "Either unarchive on GitHub and import first, or remove the 3 mirrors after importing GitHub's refs into Gitea.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "measured-gap",
+      "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
+      "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
+      "next_test": "Boss decision: keep archived (remove mirrors after import) or unarchive.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "gitea-broken-push-mirrors-8-r03",
+      "title": "Give pockithub a credential",
+      "role": "Refs are identical; only the push credential is missing.",
+      "result": "A recreated mirror with a boss-approved GitHub token and a clean sync.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "measured-gap",
+      "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
+      "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
+      "next_test": "Boss to name which GitHub token Gitea mirrors should use; never copy the gh keyring token without that approval.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

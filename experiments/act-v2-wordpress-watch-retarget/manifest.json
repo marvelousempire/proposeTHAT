@@ -1,0 +1,14 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": null,
+    "revision": null,
+    "license": null
+  },
+  "target_machine": "The off-host daily routine that writes docs/doctrine/WORDPRESS-DEVELOPMENT-WATCH.md in act-v2",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false
+}
