@@ -47,3 +47,8 @@ These folders were added by ClusterThat against this thin Gitea copy of proposeT
 
 Parent fleet recipe: https://gitmore.app/boss/clusterthat (handbook/unsloth-finetune-recipe.md, filed the same day).
 
+## Later filing (2026-11-25)
+
+| Slug | Decision (HOLD) |
+|---|---|
+| [experiments/pineal-hw-verification-20261125](experiments/pineal-hw-verification-20261125/) | FiveMac Pineal and hardware verification; documents 02, 04, 05 and 09 not found, so this folder is the package; implementation coding HOLD |
