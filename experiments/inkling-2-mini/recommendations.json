@@ -19,12 +19,12 @@
       "evidence_state": "verified",
       "source_ref": "experiments/inkling-2-mini/review.md",
       "why": "Advance the existing weekly-six proposal under the operator\u2019s November 27 request; retain the existing local-model study as its comparison owner.",
-      "next_test": "Broaden task coverage before any default or production promotion",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
       "receiving": {
         "function_owner": "Hermes local-model integration",
         "result_owner": "Independent fixture validation"
       },
-      "adoption_receipt": "experiments/inkling-2-mini/runtime-receipt.json"
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
     },
     {
       "id": "inkling-2-mini-r02",
@@ -41,7 +41,7 @@
       "evidence_state": "verified",
       "source_ref": "experiments/inkling-2-mini/review.md",
       "why": "Advance the existing weekly-six proposal under the operator\u2019s November 27 request; retain the existing local-model study as its comparison owner.",
-      "next_test": "Finish actual ClusterTHAT/Pineal receiving and DGX comparison; no default promotion",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
       "receiving": {
         "function_owner": "Hermes local-model integration",
         "result_owner": "Independent fixture validation"
@@ -63,12 +63,12 @@
       "evidence_state": "verified",
       "source_ref": "experiments/inkling-2-mini/review.md",
       "why": "Advance the existing weekly-six proposal under the operator\u2019s November 27 request; retain the existing local-model study as its comparison owner.",
-      "next_test": "Broaden task coverage before any default or production promotion",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
       "receiving": {
         "function_owner": "Hermes local-model integration",
         "result_owner": "Independent fixture validation"
       },
-      "adoption_receipt": "experiments/inkling-2-mini/runtime-receipt.json"
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
     }
   ]
 }
