@@ -1,0 +1,25 @@
+name: Research record v2 checks
+on:
+  push:
+    paths:
+      - 'engine/**'
+      - 'records/**'
+      - 'schemas/**'
+      - 'tests/**'
+      - 'Makefile'
+      - '.github/workflows/research-v2.yml'
+  pull_request:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    container:
+      image: nephew/act-runner-toolchain:0.4.2
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify registered Python toolchain
+        run: python3 -c "import sys; assert sys.version_info >= (3,11); print(sys.version)"
+      - run: make check
+      - run: make test
+      - run: make audit-experiments
+      - name: Test actual evidence qualification
+        run: cd tools/qualification-proof && go test ./...
