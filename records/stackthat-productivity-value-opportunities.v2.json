@@ -1,0 +1,320 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "stackthat-productivity-value-opportunities",
+    "kind": "strategy",
+    "source": "https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/references/stackthat-productivity-opportunities.v1.json",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": "f11f481dd61714ae5391657db24c8c9390d5baac",
+    "license": "Owner-created concept catalogue; no third-party runtime license implied",
+    "prior_reviews": [
+      "experiments/stackthat-productivity-value-opportunities/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Qualify 30 productivity and high-value demand concept proposals",
+    "expected_result": "Preserve all 30 children and identify the next measurable owner pilot without claiming market demand, installed runtime or benchmark speed",
+    "acceptance": [
+      "Record all 30 numbered children and their real owners",
+      "Preserve original intent and unverified demand accurately",
+      "Generate both living JSON indexes and READMEs with the actual owner generator",
+      "Perform one bounded owner-approved value experiment with independent result review"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "StackTHAT",
+      "AI Skills Library",
+      "SkillTHAT",
+      "TableTHAT",
+      "Nephew One",
+      "Niece One",
+      "Architecture of Truth",
+      "ClusterTHAT",
+      "Automata",
+      "Briefcase",
+      "That App Studio"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "42 StackTHAT source profiles and five view sources",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Published 30-card AI Skills Library concept dossier",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Owner-backed private benchmark source pipelines",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "open_owners": [
+      "Actual GitMore/Gitea admission and Hermes installed behavior remain unverified",
+      "Real pilot market interviews, saved-time data, and source review required"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [],
+    "our_advantages": [
+      {
+        "statement": "Source-linked evidence-gated portfolio without duplicate app engines",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Separate technical performance from actual paid or workflow value",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Existing proposeTHAT value/demand research and NOMAD case must be reused, not duplicated"
+    ],
+    "reusable_parts": [
+      "StackTHAT catalog",
+      "AoT verdicts",
+      "TableTHAT cost sheet",
+      "local owner benchmark evidence",
+      "FUNCTION/RESULT actor receipts"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [],
+    "installed_runtime_evidence": [],
+    "format": "catalog-plus-child-index",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current hardware and installed runtime proof"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current custom NVIDIA runtime and service budget proof"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No measured workload split or effect ownership"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No real network throughput and task-partition test"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Cross-vendor single-model sharding unproved; irrelevant without model work"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "All modes require current owner-backed evidence"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Market demand and willingness to pay not independently verified",
+      "Performance and energy only scored from same task/hardware/suite reviewed receipts",
+      "Publishing private conversational data or host inventory is prohibited"
+    ],
+    "data_boundary": "Only sourced, non-sensitive summaries and public repository references in GitHub; private original notes stay local",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/stackthat-productivity-value-opportunities",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Run source owner generator --write/--check on actual checkout",
+      "Run complete synthetic inventory/validator tests",
+      "Check all 30 recommendation IDs, links and separate RESULT owners",
+      "Choose one real workflow baseline and owner-approved pilot",
+      "Have AoT/Niece verify actual outcome before reporting saved time"
+    ],
+    "rollback": "No production changes; stop experiment-owned work only"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Source catalog published; no measured customer demand or installed skill behavior",
+    "next_action": "Admit owner-generated parent and child index then choose one bounded value pilot",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

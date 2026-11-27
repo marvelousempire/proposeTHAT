@@ -1,0 +1,71 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "comfyui-photoshoot",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "comfyui-photoshoot-r01",
+      "title": "Repeatable photoshoot session presets",
+      "role": "Use one controlled subject with lighting, angle and wardrobe variations",
+      "result": "Use one controlled subject with lighting, angle and wardrobe variations",
+      "owners": [
+        "CameraTHAT",
+        "Creative Canvas",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/comfyui-photoshoot/review.md",
+      "why": "Earlier proposeTHAT assessment of comfyui-photoshoot; recommendation to validate, not installed feature",
+      "next_test": "Render identical-session variations locally",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "comfyui-photoshoot-r02",
+      "title": "Contact sheet and batch review",
+      "role": "Show generated results as one inspectable contact sheet",
+      "result": "Show generated results as one inspectable contact sheet",
+      "owners": [
+        "ACT V5 Creative",
+        "RecapTHAT",
+        "TableTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/comfyui-photoshoot/review.md",
+      "why": "Earlier proposeTHAT assessment of comfyui-photoshoot; recommendation to validate, not installed feature",
+      "next_test": "Inspect one synthetic batch and provenance",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "comfyui-photoshoot-r03",
+      "title": "ComfyUI cassette integration",
+      "role": "Keep photo production behind an existing model/creative owner",
+      "result": "Keep photo production behind an existing model/creative owner",
+      "owners": [
+        "CameraTHAT",
+        "Automata",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/comfyui-photoshoot/review.md",
+      "why": "Earlier proposeTHAT assessment of comfyui-photoshoot; recommendation to validate, not installed feature",
+      "next_test": "Prove ComfyUI path and one approved workflow",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

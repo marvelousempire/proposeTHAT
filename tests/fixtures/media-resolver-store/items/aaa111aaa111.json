@@ -1,0 +1,7 @@
+{
+  "schema_id": "media-resolver.resource",
+  "id": "aaa111aaa111",
+  "title": "Local voice models for agents",
+  "source_url": "https://www.youtube.com/watch?v=abc123XYZ&t=42s",
+  "shelf": "ai_skills"
+}

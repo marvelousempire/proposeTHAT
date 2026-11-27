@@ -1,0 +1,37 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "kitesurf",
+  "review_date": "2026-11-19",
+  "kind": "software",
+  "status": "source-research-local-only-admission-hold",
+  "upstream": {
+    "repository": "cloudflare/kitesurf",
+    "url": "https://github.com/cloudflare/kitesurf",
+    "revision": null,
+    "license": "Apache-2.0 (upstream; verify pinned revision)"
+  },
+  "vendor_deployment": "Cloudflare Workers; vendor Browser Run remote/hosted is disallowed for private THAT workloads",
+  "local_dev": "wrangler dev per upstream; local execution and zero third-party dependencies NOT independently confirmed",
+  "known_interfaces": [
+    "Chrome DevTools Protocol / Puppeteer",
+    "DOM/HTML inspection",
+    "CSS/JS rendering",
+    "screenshots",
+    "WebMCP"
+  ],
+  "existing_owner": "Nephew/Hello private Playwright Chromium browser and ACT V5 Browser canvas",
+  "local_first_required": true,
+  "hosted_agents_permitted": false,
+  "cloudflare_workers_permitted": false,
+  "private_content_egress_permitted": false,
+  "model_provider": "local only",
+  "live_browser_install_verified": false,
+  "isolated_local_test_passed": false,
+  "network_egress_proven_blocked": false,
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "door": null,
+  "port": null
+}

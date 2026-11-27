@@ -1,0 +1,423 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "qwenputer",
+    "kind": "model",
+    "source": "https://github.com/divagr18/qwenputer",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": "MIT code, Apache-2.0 model; source pinned revision pending",
+    "prior_reviews": [
+      "experiments/qwenputer/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Study a precise RISC-V computer compiled inside a Qwen3.5-4B model",
+    "expected_result": "Measure real local correctness, execution speed and memory versus existing Qwen plus deterministic tools",
+    "acceptance": [
+      "Pin original source and weight revision",
+      "Test arithmetic/CPU tasks against exact standard CPU outputs",
+      "Maintain protected models and offline privacy"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "Language Pie",
+      "Automata",
+      "Hello/Hermes",
+      "stackTHAT",
+      "ClusterTHAT",
+      "NetworkTHAT",
+      "ModelTHAT",
+      "SkillTHAT",
+      "ROMTHAT"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "Our local Qwen/tool routes provide bounded deterministic external tools and owner-controlled state, not in-weight RISC-V layers",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "open_owners": [
+      "Triton on DGX GB10 versus Mac Metal compatibility unverified",
+      "Current custom inference runtime and memory headroom need actual owner readback"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Publisher describes compiled 32-bit RISC-V execution using Qwen3.5 Gated DeltaNet state as CPU memory; not independently verified on our fleet",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Our existing local services and verified tool execution need not modify model weights, and durable storage has explicit ownership",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Local language models",
+      "Deterministic calculation and tools",
+      "Agent task execution"
+    ],
+    "reusable_parts": [
+      "In-weight deterministic circuit design study",
+      "Stateful model CPU benchmark methodology",
+      "QwenFX and embedded file system follow-on science"
+    ]
+  },
+  "hardware": {
+    "authority": "marvelousempire/yousirjuan docs/NETWORKTHAT.md + hardware/dgx-spark-official-spec.md; dated, not currently probed",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "marvelousempire/yousirjuan:docs/NETWORKTHAT.md (2026-11-10 profile)",
+        "configured_runtime": [
+          "Apple M5 Max, 18 CPU cores, 40 GPU cores, 128 GB unified memory, 8 TB internal",
+          "Historical MLX/Metal; current inference engine and allocatable memory must be measured"
+        ],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": 128,
+        "compute": "Apple Metal, MLX/GGUF candidates; actual engine must be re-read",
+        "health": "stale",
+        "observed_at": "2026-11-10",
+        "custom_tuning": [
+          "Owner-described fully configured M5 Max, HyperDrive Next TB5; current power mode and inference settings unverified"
+        ],
+        "reserved_services": [
+          "Do not change active Hermes/MLX models or voice services"
+        ],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "marvelousempire/yousirjuan:hardware/dgx-spark-official-spec.md",
+        "configured_runtime": [
+          "NVIDIA Grace Blackwell GB10, 20 CPU cores, 128 GB unified memory, 4 TB class internal NVMe",
+          "Custom vLLM Qwen3-32B-FP8 protected service recorded; exact current tuning not independently rechecked"
+        ],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": 128,
+        "compute": "NVIDIA CUDA, vLLM production; specialty llama.cpp only if admitted",
+        "health": "stale",
+        "observed_at": null,
+        "custom_tuning": [
+          "Protected Qwen3-32B-FP8 service documented historically; actual custom kernels, memory, backend and isolation to be freshly verified"
+        ],
+        "reserved_services": [
+          "Do not stop or evict existing Qwen3-32B-FP8 without approved maintenance"
+        ],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "onemac",
+        "identity_evidence": "marvelousempire/yousirjuan:docs/NETWORKTHAT.md",
+        "configured_runtime": [
+          "M1 8 GB unified memory; direct HyperDrive Next/SymA attachment historically recorded"
+        ],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": 8,
+        "compute": "CPU/Apple Metal limited; secondary I/O and orchestration candidate",
+        "health": "stale",
+        "observed_at": "2026-11-10",
+        "custom_tuning": [
+          "No assumed accelerated model runtime"
+        ],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": [
+      {
+        "id": "fivemac-internal",
+        "machine": "fivemac",
+        "protocol": "internal NVMe",
+        "capacity_gb": 8000,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "hyperdrive-next-symb",
+        "machine": "fivemac",
+        "protocol": "Thunderbolt 5 attachment; verify negotiated speed and two 2 TB Samsung 990 Pro slots independently",
+        "capacity_gb": 4000,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "ugreen-dxp6800-pro",
+        "machine": "dgx-spark",
+        "protocol": "direct 10 GbE NAS path; verify current connection, filesystem and free space",
+        "capacity_gb": null,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-internal",
+        "machine": "dgx-spark",
+        "protocol": "internal NVMe",
+        "capacity_gb": 4000,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ]
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Pin repository and Qwen3.5-4B-Qwenputer model checkpoint separately",
+      "Verify full transformers/chipformer/Triton/CUDA dependencies",
+      "Determine Metal-compatible fallback on FiveMac; do not assume",
+      "Only local model inference and local test program"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Modified Qwen3.5-4B checkpoint with compiled CPU layers",
+    "model_training": "unverified"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "five-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current configured kernel/backend and measured workload proof"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current configured kernel/backend and measured workload proof"
+      },
+      {
+        "id": "parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current configured kernel/backend and measured workload proof"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current configured kernel/backend and measured workload proof"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No cross-vendor model-parallel runtime or inter-host proof"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Separate-host inference and pipeline candidates; a model-internal CPU does not establish pooled host memory"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Executed model CPU instructions need sandboxing",
+      "External model weights may be untrusted",
+      "Local Mac Metal / DGX Triton compatibility unverified",
+      "Publisher throughput figures are not our measurements"
+    ],
+    "data_boundary": "Entire execution/inference and private prompts confined to locally owned machines, no cloud fallback",
+    "authorization": "not-requested",
+    "protect_running_services": true,
+    "local_first": {
+      "execution": "unknown",
+      "inference": "unknown",
+      "browser_control": "none",
+      "private_data_egress": "unknown",
+      "cloud_fallback": "disabled",
+      "endpoint_policy": "deny-by-default",
+      "proven_by": null,
+      "test_state": "unverified"
+    }
+  },
+  "experiment": {
+    "folder": "experiments/qwenputer",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Pin exact source and model weights",
+      "Verify local engine dependencies and snapshots",
+      "Run local arithmetic/CPU exactness tests on approved isolated host",
+      "Compare with existing local tool and baseline under identical workload",
+      "Evaluate local-only egress before adoption"
+    ],
+    "rollback": "Terminate only sandbox process; never switch active Hermes or production Qwen"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Potentially novel in-weight deterministic computation but no owner-hardware or quality proof yet",
+    "next_action": "Review CUDA/Triton compatibility and collect local owner hardware receipts",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

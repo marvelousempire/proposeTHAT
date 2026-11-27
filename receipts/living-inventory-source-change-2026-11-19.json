@@ -1,0 +1,56 @@
+{
+  "schema": "proposethat.living-inventory-source-receipt/v1",
+  "observed_date": "2026-11-19",
+  "stage": "github-source-readback",
+  "status": "PARTIAL-SOURCE-VERIFIED-CI-FAILED-LOCAL-MAC-UNVERIFIED",
+  "source": {
+    "parent_inventory": "inventory/experiments.json",
+    "child_inventory": "inventory/recommendations.json",
+    "root_readme": "README.md",
+    "changed_parent": "experiments/lemo-opuscar/recommendations.json",
+    "new_recommendation_id": "lemo-opuscar-r04",
+    "source_blob_sha": "dcb194105e283502f773b18ecbd647e91439fea9",
+    "index_blob_sha": "017ecc33745cc75f7f20abe269e4ab918978c3ba",
+    "readme_blob_sha": "fc03b9e165f32511d4d01373e3706932ec4d1329"
+  },
+  "verified_from_fresh_connected_github_readback": {
+    "parent_count_previous": 19,
+    "parent_count_current": 19,
+    "recommendation_count_previous": 66,
+    "recommendation_count_current": 67,
+    "earlier_lemo_ids_retained": [
+      "lemo-opuscar-r01",
+      "lemo-opuscar-r02",
+      "lemo-opuscar-r03"
+    ],
+    "new_id": "lemo-opuscar-r04",
+    "new_readme_row_occurrences": 1,
+    "new_child_matches_index_title_and_next_test": true,
+    "source_unchanged_for_running_hardware": true,
+    "evidence_type": "direct GitHub file readback and deterministic field comparison; NOT a Python runtime test"
+  },
+  "github_actions": {
+    "run_id": 44628206847,
+    "url": "https://github.com/marvelousempire/proposeTHAT/actions/runs/44628206847",
+    "conclusion": "failure",
+    "job_id": 135927548033,
+    "job_name": "validate-inventory",
+    "job_conclusion": "failure",
+    "steps_available": false,
+    "exact_root_cause": "unknown; do not infer from missing logs"
+  },
+  "acceptance": {
+    "temporary_python_acceptance_test": "authored but not run in an accepted local checkout",
+    "source_python_test_suite": "not verified passed",
+    "canonical_gitea_current_branch": "not read",
+    "canonical_gitea_mirror_consistency": "not verified",
+    "fivemac_runtime": "not tested",
+    "act_v5_receiver": "not tested",
+    "next_action": "On accepted clean Gitea checkout run make inventory-check, make acceptance, make test, make audit-experiments; retain command outputs, reconcile mirror and independent result"
+  },
+  "security": {
+    "no_production_services_modified_by_source_edits": true,
+    "local_inference_required": true,
+    "private_data_export_forbidden": true
+  }
+}

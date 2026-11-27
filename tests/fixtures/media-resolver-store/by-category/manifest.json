@@ -1,0 +1,243 @@
+{
+  "schema_id": "media-resolver.category-folders",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-23T16:00:00.000Z",
+  "categories_config": {
+    "schema_version": "1.0.0",
+    "path": "data/resource-categories.json"
+  },
+  "policy": "fixture",
+  "total": 6,
+  "by_category": {
+    "law": {
+      "label": "Law",
+      "primary": 0,
+      "secondary": 0
+    },
+    "coding": {
+      "label": "Coding",
+      "primary": 1,
+      "secondary": 1
+    },
+    "engineering": {
+      "label": "Engineering (incl. Pineal research)",
+      "primary": 0,
+      "secondary": 0
+    },
+    "hardware": {
+      "label": "Hardware",
+      "primary": 1,
+      "secondary": 0
+    },
+    "computer_software": {
+      "label": "Computer software",
+      "primary": 0,
+      "secondary": 0
+    },
+    "ai": {
+      "label": "AI",
+      "primary": 2,
+      "secondary": 0
+    },
+    "ui_design": {
+      "label": "UI design",
+      "primary": 0,
+      "secondary": 0
+    },
+    "ai_infrastructure": {
+      "label": "AI infrastructure",
+      "primary": 0,
+      "secondary": 0
+    },
+    "other": {
+      "label": "Other",
+      "primary": 1,
+      "secondary": 0
+    }
+  },
+  "items": [
+    {
+      "id": "aaa111aaa111",
+      "title": "Local voice models for agents",
+      "source_url": "https://www.youtube.com/watch?v=abc123XYZ&t=42s",
+      "shelf": "ai_skills",
+      "created_at": "2026-11-23T14:00:00.000Z",
+      "primary": "ai",
+      "confidence": 0.85,
+      "labels": [
+        {
+          "id": "ai",
+          "score": 4
+        },
+        {
+          "id": "coding",
+          "score": 2
+        }
+      ],
+      "matched": {
+        "ai": [
+          "agent",
+          "llm",
+          "model",
+          "voice cloning"
+        ],
+        "coding": [
+          "python",
+          "repository"
+        ]
+      },
+      "folders": [
+        "ai",
+        "coding"
+      ],
+      "file": "aaa111aaa111.json",
+      "paths": {
+        "item": "items/aaa111aaa111.json",
+        "dossier": null,
+        "media_dir": null
+      }
+    },
+    {
+      "id": "bbb222bbb222",
+      "title": "Refactoring a TypeScript repo",
+      "source_url": "https://x.com/someone/status/1234567890",
+      "shelf": "tips",
+      "created_at": "2026-11-23T14:05:00.000Z",
+      "primary": "coding",
+      "confidence": 0.69,
+      "labels": [
+        {
+          "id": "coding",
+          "score": 3
+        }
+      ],
+      "matched": {
+        "coding": [
+          "refactor",
+          "repository",
+          "typescript"
+        ]
+      },
+      "folders": [
+        "coding"
+      ],
+      "file": "bbb222bbb222.json",
+      "paths": {
+        "item": "items/bbb222bbb222.json",
+        "dossier": null,
+        "media_dir": null
+      }
+    },
+    {
+      "id": "ccc333ccc333",
+      "title": "Saved youtube post \u00b7 11/23/2026",
+      "source_url": "https://youtu.be/abc123XYZ",
+      "shelf": "tips",
+      "created_at": "2026-11-23T15:00:00.000Z",
+      "primary": "ai",
+      "confidence": 0.61,
+      "labels": [
+        {
+          "id": "ai",
+          "score": 2
+        }
+      ],
+      "matched": {
+        "ai": [
+          "agent",
+          "model"
+        ]
+      },
+      "folders": [
+        "ai"
+      ],
+      "file": "ccc333ccc333.json",
+      "paths": {
+        "item": "items/ccc333ccc333.json",
+        "dossier": null,
+        "media_dir": null
+      }
+    },
+    {
+      "id": "ddd444ddd444",
+      "title": "Saved tiktok post \u00b7 11/23/2026",
+      "source_url": "https://www.tiktok.com/@a/video/987",
+      "shelf": "tips",
+      "created_at": "2026-11-23T15:10:00.000Z",
+      "primary": "other",
+      "confidence": 0.35,
+      "labels": [],
+      "matched": {},
+      "folders": [
+        "other"
+      ],
+      "file": "ddd444ddd444.json",
+      "paths": {
+        "item": "items/ddd444ddd444.json",
+        "dossier": null,
+        "media_dir": null
+      }
+    },
+    {
+      "id": "eee555eee555",
+      "title": "Shorts: chip packaging",
+      "source_url": "https://youtube.com/shorts/Zz9",
+      "shelf": "tips",
+      "created_at": "2026-11-23T15:20:00.000Z",
+      "primary": "hardware",
+      "confidence": 0.61,
+      "labels": [
+        {
+          "id": "hardware",
+          "score": 2
+        }
+      ],
+      "matched": {
+        "hardware": [
+          "chip",
+          "pcb"
+        ]
+      },
+      "folders": [
+        "hardware"
+      ],
+      "file": "eee555eee555.json",
+      "paths": {
+        "item": "items/eee555eee555.json",
+        "dossier": null,
+        "media_dir": null
+      }
+    },
+    {
+      "id": "bbb222bbb222",
+      "title": "Refactoring a TypeScript repo",
+      "source_url": "https://x.com/someone/status/1234567890",
+      "shelf": "tips",
+      "created_at": "2026-11-23T14:05:00.000Z",
+      "primary": "coding",
+      "confidence": 0.69,
+      "labels": [
+        {
+          "id": "coding",
+          "score": 3
+        }
+      ],
+      "matched": {
+        "coding": [
+          "refactor",
+          "repository",
+          "typescript"
+        ]
+      },
+      "folders": [
+        "coding"
+      ],
+      "file": "bbb222bbb222.json",
+      "paths": {
+        "item": "items/bbb222bbb222.json",
+        "dossier": null,
+        "media_dir": null
+      }
+    }
+  ]
+}

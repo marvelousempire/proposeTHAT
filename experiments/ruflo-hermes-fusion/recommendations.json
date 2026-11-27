@@ -1,0 +1,71 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "ruflo-hermes-fusion",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "ruflo-hermes-fusion-r01",
+      "title": "Pinned Ruflo integration",
+      "role": "Preserve existing version 3.25.1 and avoid full vendoring",
+      "result": "Preserve existing version 3.25.1 and avoid full vendoring",
+      "owners": [
+        "Nephew One",
+        "Automata",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ruflo-hermes-fusion/review.md",
+      "why": "Earlier proposeTHAT assessment of ruflo-hermes-fusion; recommendation to validate, not installed feature",
+      "next_test": "Compare exact installed and pinned runtime",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "ruflo-hermes-fusion-r02",
+      "title": "Selective multi-agent federation",
+      "role": "Reuse useful teamwork without duplicating ClusterTHAT governor",
+      "result": "Reuse useful teamwork without duplicating ClusterTHAT governor",
+      "owners": [
+        "ClusterTHAT",
+        "Hello Avery Goodman",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ruflo-hermes-fusion/review.md",
+      "why": "Earlier proposeTHAT assessment of ruflo-hermes-fusion; recommendation to validate, not installed feature",
+      "next_test": "Test isolated independent jobs",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "ruflo-hermes-fusion-r03",
+      "title": "Test generation and workflow modules",
+      "role": "Assess minimal local Ruflo task plugins",
+      "result": "Assess minimal local Ruflo task plugins",
+      "owners": [
+        "SkillTHAT",
+        "Nephew One",
+        "Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ruflo-hermes-fusion/review.md",
+      "why": "Earlier proposeTHAT assessment of ruflo-hermes-fusion; recommendation to validate, not installed feature",
+      "next_test": "Run synthetic test workflow without global config",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

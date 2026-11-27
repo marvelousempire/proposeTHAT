@@ -1,0 +1,71 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "rust-anything",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "rust-anything-r01",
+      "title": "Behavior capture and replay",
+      "role": "Preserve exact original function output before porting",
+      "result": "Preserve exact original function output before porting",
+      "owners": [
+        "SliceTHAT",
+        "StubTHAT",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rust-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rust-anything; recommendation to validate, not installed feature",
+      "next_test": "Record deterministic input and edge cases",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "rust-anything-r02",
+      "title": "Rust micro-slice compatibility bridges",
+      "role": "Replace one measured hotspot without changing its callers",
+      "result": "Replace one measured hotspot without changing its callers",
+      "owners": [
+        "Language Pie",
+        "Automata",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rust-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rust-anything; recommendation to validate, not installed feature",
+      "next_test": "Compile one isolated port and compare outputs",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "rust-anything-r03",
+      "title": "Before-and-after benchmarks",
+      "role": "Require identical workloads and rollback evidence",
+      "result": "Require identical workloads and rollback evidence",
+      "owners": [
+        "MonitorTHAT",
+        "ClusterTHAT",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rust-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rust-anything; recommendation to validate, not installed feature",
+      "next_test": "Measure memory and latency on exact qualified machine",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

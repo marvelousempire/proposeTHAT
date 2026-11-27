@@ -1,0 +1,42 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "project-nomad-offline-knowledge",
+  "review_date": "2026-11-19",
+  "kind": "offline-knowledge-server",
+  "status": "research-architecture-only-not-installed",
+  "upstream": {
+    "repository": "Crosstalk-Solutions/project-nomad",
+    "url": "https://github.com/Crosstalk-Solutions/project-nomad",
+    "revision": null,
+    "license": "Apache-2.0 project core; separately verify all downloaded content and container dependencies"
+  },
+  "related_sources": [
+    "https://www.projectnomad.us/install",
+    "https://github.com/Crosstalk-Solutions/project-nomad/blob/main/admin/docs/getting-started.md",
+    "https://github.com/Crosstalk-Solutions/project-nomad/blob/main/README.md"
+  ],
+  "owner": "marvelousempire/proposeTHAT",
+  "receiving_owners": [
+    "NetworkTHAT",
+    "ClusterTHAT",
+    "That App Studio",
+    "AI Skills Library",
+    "ResearchTHAT",
+    "Automata",
+    "Paid In Full"
+  ],
+  "host_candidates": [
+    "dedicated x86 Ubuntu 26.04 LTS host (official installer path, not owned/selected)",
+    "UGREEN DXP6800 Pro hosted Ubuntu x86 virtual machine (unsupported upstream, pending evidence)"
+  ],
+  "access_policy": "private LAN only; admin authentication required; no external port forward",
+  "source_integrity": "pin exact revision and inspect installer/container image supply chain before running",
+  "docker_privilege_gate": "isolate Docker socket and host privileges from existing NAS and production workloads",
+  "offline_truth": "content downloaded ahead of WAN loss; no live internet mirroring",
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "door": null,
+  "port": null
+}

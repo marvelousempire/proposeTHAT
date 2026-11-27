@@ -1,0 +1,50 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "penclaw-glm-5-3-offensive-cyber",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "penclaw-glm-5-3-offensive-cyber-r01",
+      "title": "Exact model access and provenance watch",
+      "role": "Preserve disabled-source status and distinguish gated variant",
+      "result": "Preserve disabled-source status and distinguish gated variant",
+      "owners": [
+        "ModelTHAT",
+        "secureTHAT",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/penclaw-glm-5-3-offensive-cyber/review.md",
+      "why": "Earlier proposeTHAT assessment of penclaw-glm-5-3-offensive-cyber; recommendation to validate, not installed feature",
+      "next_test": "Recheck official source availability without bypass",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "penclaw-glm-5-3-offensive-cyber-r02",
+      "title": "Safe defensive model comparison",
+      "role": "Compare only lawful accessible alternatives in owned security lab",
+      "result": "Compare only lawful accessible alternatives in owned security lab",
+      "owners": [
+        "secureTHAT",
+        "Daybreak Defense Factory",
+        "Hermes"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/penclaw-glm-5-3-offensive-cyber/review.md",
+      "why": "Earlier proposeTHAT assessment of penclaw-glm-5-3-offensive-cyber; recommendation to validate, not installed feature",
+      "next_test": "Design isolated harmless defensive benchmark",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

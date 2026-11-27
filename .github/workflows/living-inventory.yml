@@ -1,0 +1,40 @@
+name: Living proposeTHAT inventory
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/**'
+      - 'records/**'
+      - 'inventory/**'
+      - 'tools/build_inventory.py'
+      - 'tools/recommendations_index.py'
+      - 'README.md'
+      - 'tests/test_inventory.py'
+      - 'tests/test_living_index_acceptance.py'
+      - '.github/workflows/living-inventory.yml'
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+# GitHub is a mirror when Gitea is canonical.
+# Never let an unattended GitHub bot create source commits over the Gitea owner.
+permissions:
+  contents: read
+
+jobs:
+  validate-inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify canonical generated README and JSON indexes
+        run: python3 tools/build_inventory.py --check
+      - name: Prove one added child changes both indexes in a disposable fixture
+        run: make acceptance
+      - name: Test full source inventory refusal paths
+        run: python3 -m unittest discover -s tests -p 'test_inventory.py' -v
+      - name: Run source record and rendering gates
+        run: make test

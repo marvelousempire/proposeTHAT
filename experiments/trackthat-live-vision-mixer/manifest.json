@@ -1,0 +1,29 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "trackthat-live-vision-mixer",
+  "kind": "software",
+  "review_date": "2026-11-20",
+  "state": "source-reviewed-runtime-unverified",
+  "upstream": {
+    "repository": "marvelousempire/camera-that",
+    "url": "https://github.com/marvelousempire/camera-that",
+    "revision": null,
+    "license": "Owner license must be checked"
+  },
+  "existing_comparison": [
+    "TrackThat",
+    "CameraTHAT",
+    "READYPLAY",
+    "ELSE",
+    "ACT V3 M1",
+    "ACT V4",
+    "ACT V5",
+    "stackTHAT",
+    "NetworkTHAT",
+    "ClusterTHAT",
+    "SkillTHAT"
+  ],
+  "installed": false,
+  "tested": false,
+  "decision": "isolated-evaluation"
+}

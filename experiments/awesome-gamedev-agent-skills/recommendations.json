@@ -1,0 +1,71 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "awesome-gamedev-agent-skills",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "awesome-gamedev-agent-skills-r01",
+      "title": "Selective game-engine skill router",
+      "role": "Choose only relevant game skills instead of loading all guidance",
+      "result": "Choose only relevant game skills instead of loading all guidance",
+      "owners": [
+        "gameTHAT",
+        "SkillTHAT",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/awesome-gamedev-agent-skills/review.md",
+      "why": "Earlier proposeTHAT assessment of awesome-gamedev-agent-skills; recommendation to validate, not installed feature",
+      "next_test": "Compare routing on local engine tasks",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "awesome-gamedev-agent-skills-r02",
+      "title": "Cross-engine build acceptance",
+      "role": "Require real compile and interaction proof per supported engine",
+      "result": "Require real compile and interaction proof per supported engine",
+      "owners": [
+        "gameTHAT",
+        "ROMTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/awesome-gamedev-agent-skills/review.md",
+      "why": "Earlier proposeTHAT assessment of awesome-gamedev-agent-skills; recommendation to validate, not installed feature",
+      "next_test": "Test one local engine sample",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "awesome-gamedev-agent-skills-r03",
+      "title": "Consistent art and asset workflow",
+      "role": "Reuse licensed asset-production advice without duplicating owner",
+      "result": "Reuse licensed asset-production advice without duplicating owner",
+      "owners": [
+        "gameTHAT",
+        "Creative Canvas",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/awesome-gamedev-agent-skills/review.md",
+      "why": "Earlier proposeTHAT assessment of awesome-gamedev-agent-skills; recommendation to validate, not installed feature",
+      "next_test": "Run a controlled simple game asset workflow",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "reverse-engineer-anything-rea",
+    "kind": "software",
+    "source": "https://github.com/morluto/rea",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": null,
+    "prior_reviews": [
+      "experiments/reverse-engineer-anything-rea/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Study REA as an authorized reverse-engineering analysis tool",
+    "expected_result": "Compare agent-assisted binary/function understanding against our existing extraction and analysis tools on a harmless known test program",
+    "acceptance": [
+      "Exact source pin and legal test target",
+      "Demonstrated expected output without proprietary Adobe code",
+      "No unapproved host or security effects"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "ExtractTHAT",
+      "DecantTHAT",
+      "DNAThat",
+      "Application Anatomy",
+      "Adapter Engine",
+      "SkillTHAT",
+      "proposeTHAT",
+      "Automata"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Source/installer and runtime audit",
+      "Specific analyzer and license compatibility",
+      "Evidence of any historical ArtCraft usage not established"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Cross-format reverse-engineering analysis orchestration is an evaluation candidate, not proved superior",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Existing THAT extraction, governed experiments and owner-bound adapter discipline are documented",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Software inspection",
+      "Reusable component extraction",
+      "Agent coding assistance"
+    ],
+    "reusable_parts": [
+      "Evidence-preserving analysis workflow on authorized original programs only"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Pin REA source and security-review dependent analyzers",
+      "Inspect required tooling, licenses and approved test permissions",
+      "No access to Adobe proprietary binary/code without separately lawful authorization"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Agent tool/workflow, not Adobe clone",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Exact supported analyzer and active hardware state unverified"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Exact supported analyzer and active hardware state unverified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Exact supported analyzer and active hardware state unverified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Exact supported analyzer and active hardware state unverified"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Not appropriate for an ordinary REA code analysis task"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Potential tooling runs independently on eligible worker; no distributed model is established"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Legal scope of reverse engineering",
+      "Untrusted binary-analysis tools",
+      "Source provenance and data exfiltration risk",
+      "False association with ArtCraft"
+    ],
+    "data_boundary": "Self-authored/authorized test binaries only; no proprietary Adobe code",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/reverse-engineer-anything-rea",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Check clean source revision/license",
+      "Run isolated self-authored hello-world binary analysis only if approved",
+      "Compare outputs against existing tools",
+      "Document provenance and safe rollback"
+    ],
+    "rollback": "No shared installation; stop experiment-owned process only"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Original tool identified; tested integration and claimed use by ArtCraft not proven",
+    "next_action": "Compare upstream requirements and source to existing ExtractTHAT before any sandbox build",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

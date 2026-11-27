@@ -1,0 +1,45 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "qwenputer",
+  "review_date": "2026-11-19",
+  "kind": "local-llm-research",
+  "status": "source-identified-private-sandbox-unverified",
+  "upstream": {
+    "repository": "divagr18/qwenputer",
+    "url": "https://github.com/divagr18/qwenputer",
+    "revision": null,
+    "license": "MIT for code; Apache-2.0 for model weights; verify pin"
+  },
+  "weights": {
+    "repository": "divagr1925/Qwen3.5-4B-Qwenputer",
+    "url": "https://huggingface.co/divagr1925/Qwen3.5-4B-Qwenputer",
+    "revision": null,
+    "source_claims": [
+      "Qwen3.5 4B modified with compiled RISC-V CPU and DeltaNet memory",
+      "Runs calculator, C/MicroPython in model forward passes",
+      "Publisher reports CPU around 3200 trace tokens/sec on L4 in one configuration; QwenFX around 24000 in a different experimental executor",
+      "File-system and coding-agent experiments remain separate branches/projects"
+    ]
+  },
+  "existing_owners": [
+    "Hermes",
+    "Automata",
+    "Language Pie",
+    "ClusterTHAT",
+    "stackTHAT",
+    "SkillTHAT",
+    "ModelTHAT",
+    "ROMTHAT",
+    "gameTHAT"
+  ],
+  "local_only": true,
+  "cloud_model_calls_allowed": false,
+  "private_prompt_egress_allowed": false,
+  "default_model_changed": false,
+  "installed": false,
+  "tested": false,
+  "hardware_verified": false,
+  "output_verified": false,
+  "door": null,
+  "port": null
+}

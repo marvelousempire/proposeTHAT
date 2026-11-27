@@ -1,0 +1,22 @@
+name: Research record v2 checks
+on:
+  push:
+    paths:
+      - 'engine/**'
+      - 'records/**'
+      - 'schemas/**'
+      - 'tests/**'
+      - 'Makefile'
+      - '.github/workflows/research-v2.yml'
+  pull_request:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: make check
+      - run: make test
+      - run: make audit-experiments

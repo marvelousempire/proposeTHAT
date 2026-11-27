@@ -1,0 +1,50 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "reverse-engineer-anything-rea",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "reverse-engineer-anything-rea-r01",
+      "title": "Authorized binary behavior study",
+      "role": "Compare REA's analysis workflow with owned extraction tools",
+      "result": "Compare REA's analysis workflow with owned extraction tools",
+      "owners": [
+        "ExtractTHAT",
+        "DNAThat",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/reverse-engineer-anything-rea/review.md",
+      "why": "Earlier proposeTHAT assessment of reverse-engineer-anything-rea; recommendation to validate, not installed feature",
+      "next_test": "Analyze self-written executable only",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "reverse-engineer-anything-rea-r02",
+      "title": "Agent-assisted compatibility research",
+      "role": "Preserve legal clean-room boundaries and evidence",
+      "result": "Preserve legal clean-room boundaries and evidence",
+      "owners": [
+        "Automata",
+        "StubTHAT",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/reverse-engineer-anything-rea/review.md",
+      "why": "Earlier proposeTHAT assessment of reverse-engineer-anything-rea; recommendation to validate, not installed feature",
+      "next_test": "Audit source and test consent boundaries",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

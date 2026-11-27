@@ -1,0 +1,56 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "kokonutui",
+  "review_date": "2026-11-19",
+  "kind": "design",
+  "status": "source-studied-no-local-install",
+  "upstream": {
+    "repository": "kokonut-labs/kokonutui",
+    "url": "https://github.com/kokonut-labs/kokonutui",
+    "revision": null,
+    "license": "MIT; see https://github.com/kokonut-labs/kokonutui/blob/main/LICENSE"
+  },
+  "claimed_components": "100+; website advertises 116 at research time",
+  "framework": [
+    "React",
+    "Tailwind CSS 4",
+    "shadcn/ui",
+    "motion",
+    "lucide-react"
+  ],
+  "candidate_components": [
+    "AI Tool Approval",
+    "AI Diff Review",
+    "AI Context Meter",
+    "AI Inline Citations",
+    "AI State Loading",
+    "AI Model Selector",
+    "Voice",
+    "Marking Menu",
+    "Smooth Drawer",
+    "Status Island",
+    "Clip Trimmer",
+    "Synced Transcript",
+    "Magnet Button",
+    "Slide to Confirm"
+  ],
+  "compare_owners": [
+    "ACT V5/Automata Grand Canvas",
+    "Chromatophore/Morph Law",
+    "Super Fast Look",
+    "Bone Fast Look",
+    "SkillTHAT",
+    "AI Skills Library",
+    "MakeTHAT",
+    "Hello/Nephew"
+  ],
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "local_first_required": true,
+  "external_model_required": false,
+  "cloud_runtime_required": false,
+  "door": null,
+  "port": null
+}

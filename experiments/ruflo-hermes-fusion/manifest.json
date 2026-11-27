@@ -1,0 +1,33 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "ruflo-hermes-fusion",
+  "kind": "software",
+  "review_date": "2026-11-19",
+  "status": "existing-owner-research-offline-proof-pending",
+  "upstream": {
+    "url": "https://github.com/ruvnet/ruflo",
+    "revision": null,
+    "license": "verify current upstream pin"
+  },
+  "role": "Selective agent swarm, workflow, learning and federation improvements",
+  "expected_result": "Use pinned, qualified Ruflo features through existing Nephew/ClusterTHAT ownership, not another always-on agent fleet",
+  "existing_owners": [
+    "Nephew",
+    "Automata",
+    "ClusterTHAT",
+    "SkillTHAT",
+    "Ruflo",
+    "Hello",
+    "AI Skills Library"
+  ],
+  "installed": false,
+  "tested": false,
+  "hardware_verified": false,
+  "output_verified": false,
+  "local_first_required": true,
+  "cloud_inference_allowed": false,
+  "private_data_egress_allowed": false,
+  "default_service_changed": false,
+  "door": null,
+  "port": null
+}

@@ -1,0 +1,297 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "penclaw-glm-5-3-offensive-cyber",
+    "kind": "model",
+    "source": "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": null,
+    "prior_reviews": [
+      "experiments/penclaw-glm-5-3-offensive-cyber/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Determine legitimate access and relevance of exact offensive-cyber-oriented abliterated model",
+    "expected_result": "Compare legal model availability and defensive research value against our actual installed models without bypass or production disruption",
+    "acceptance": [
+      "Verify exact primary model source availability",
+      "Verify source/weights license and model integrity before any download",
+      "Compare task quality and resource fit only after lawful access and owner authorization"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "stackTHAT",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "Automata",
+      "Hermes",
+      "secureTHAT",
+      "Daybreak Defense Factory",
+      "Nephew Security Employee",
+      "ACT V5"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Exact special DGX model runtime and tuning unverified",
+      "Current FiveMac model backend unverified",
+      "Primary model access disabled"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Publisher positions model for reduced-refusal security research; no independent defensive quality improvement verified",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Existing protected local Qwen service and approved defensive security workflows documented; fresh runtime evidence required",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Language model inference",
+      "Security research assistance"
+    ],
+    "reusable_parts": [
+      "Comparative model evaluation and governed safety research methodology only"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Exact upstream currently disabled; do not try alternative sources to circumvent access restriction",
+      "A confirmed legitimately available version, weight revision and compatible CUDA/Metal inference backend required",
+      "Verify full BF16 size versus actual host RAM and storage; a historical external index estimates multi-terabyte weights",
+      "No change to live Qwen3-32B-FP8 defaults or security owners"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Exact source tagged safetensors/fp8; actual accessible quant and matching revision unverified",
+    "model_training": "unverified"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Primary source disabled; eligible model and live machine resources not verified"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Primary source disabled; eligible model and live machine resources not verified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Primary source disabled; eligible model and live machine resources not verified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Primary source disabled; eligible model and live machine resources not verified"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No approved cross-vendor model sharding, source access or measurement"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Blocked: source access disabled; available combined machine capacity does not establish a single GPU"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Disabled primary model access",
+      "Unverified license and weight provenance",
+      "Potential terabyte-class weights",
+      "Uncensored behavior not evidence of reliability",
+      "Protected existing inference service"
+    ],
+    "data_boundary": "No downloads or cloud transfers; authorized defensive evaluation only",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/penclaw-glm-5-3-offensive-cyber",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Preserve disabled exact model source and date",
+      "Do not bypass publisher controls",
+      "Check authorized source availability only if status changes",
+      "Requalify size, memory, runtime and permitted defensive benchmarks"
+    ],
+    "rollback": "No external effects; static records only"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Exact Hugging Face model access disabled; no lawful eligible weights or independent runnable proof",
+    "next_action": "Keep source on HOLD; reconsider only if legitimate access and hardware proof become available",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

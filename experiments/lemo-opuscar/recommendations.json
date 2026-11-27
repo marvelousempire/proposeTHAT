@@ -1,0 +1,95 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "lemo-opuscar",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "lemo-opuscar-r01",
+      "title": "Cinematic style library",
+      "role": "Catalog and qualify the publisher's code-generated film styles",
+      "result": "Catalog and qualify the publisher's code-generated film styles",
+      "owners": [
+        "Super Fast Look",
+        "ACT V5 Creative",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/lemo-opuscar/review.md",
+      "why": "Earlier proposeTHAT assessment of lemo-opuscar; recommendation to validate, not installed feature",
+      "next_test": "Test a small original film style against existing CSS/GSAP/FFmpeg",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "lemo-opuscar-r02",
+      "title": "Storyboard and film-direction method",
+      "role": "Extract reusable storyboard, narration and timing structure",
+      "result": "Extract reusable storyboard, narration and timing structure",
+      "owners": [
+        "SequenceTHAT",
+        "VideoTHAT",
+        "ResearchTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/lemo-opuscar/review.md",
+      "why": "Earlier proposeTHAT assessment of lemo-opuscar; recommendation to validate, not installed feature",
+      "next_test": "Compare one storyboard's inputs and output against existing owner",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "lemo-opuscar-r03",
+      "title": "Source-to-video rendering pipeline",
+      "role": "Evaluate locally rendered films without adding another production media stack",
+      "result": "Evaluate locally rendered films without adding another production media stack",
+      "owners": [
+        "VideoTHAT",
+        "Automata",
+        "FiveMac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/lemo-opuscar/review.md",
+      "why": "Earlier proposeTHAT assessment of lemo-opuscar; recommendation to validate, not installed feature",
+      "next_test": "Render a small synthetic clip offline and inspect quality, size and timing",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "lemo-opuscar-r04",
+      "title": "Offline frame-by-frame creative audition",
+      "role": "Inspect one locally rendered short clip as source-backed frames, timing and visual-quality evidence before proposing full film-engine integration",
+      "result": "A local-only, reproducible frame review showing exact render inputs, sequence timing, file hashes and measured result without replacing current video owners",
+      "owners": [
+        "ACT V5 Creative",
+        "Super Fast Look",
+        "VideoTHAT",
+        "MakeTHAT",
+        "SequenceTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/lemo-opuscar/review.md",
+      "why": "The earlier Lemo Opuscar review identified a code-generated source-to-video path and 99 advertised film styles, but no actual film render or side-by-side visual proof. A bounded frame audition provides an objective intermediate result without inventing a second media engine.",
+      "next_test": "On qualified FiveMac, produce a 3–5 second synthetic local clip with the approved current FFmpeg/video owner, extract timed frame thumbnails, compare one Lemo style against current owned tools, verify hashes and retain source-only privacy receipts",
+      "receiving": {
+        "function_owner": "Nephew One / ACT V5 existing creative and video implementation owner",
+        "result_owner": "Niece One / ACT V5 accepted visual result receiver"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

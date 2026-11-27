@@ -1,0 +1,12 @@
+{
+  "schema": "media-resolver.study-intake/v1",
+  "adapted_from": "proposethat.full-tool-intake/v1",
+  "id": "media-resolver-ai_infrastructure",
+  "category": "ai_infrastructure",
+  "label": "AI infrastructure",
+  "recorded_at": "2026-11-23T16:00:00.000Z",
+  "authority": {
+    "producer": "media-resolver"
+  },
+  "entries": []
+}

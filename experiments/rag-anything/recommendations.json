@@ -1,0 +1,71 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "rag-anything",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "rag-anything-r01",
+      "title": "Diagram and image-aware retrieval",
+      "role": "Search document figures with source attribution",
+      "result": "Search document figures with source attribution",
+      "owners": [
+        "ResearchTHAT",
+        "StudyTHAT",
+        "Standard RAG Stack"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rag-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rag-anything; recommendation to validate, not installed feature",
+      "next_test": "Compare figure questions against existing RAG",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "rag-anything-r02",
+      "title": "Table and equation preservation",
+      "role": "Index tables and formulas without flattening relationships",
+      "result": "Index tables and formulas without flattening relationships",
+      "owners": [
+        "IngredientTHAT",
+        "TableTHAT",
+        "StudyTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rag-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rag-anything; recommendation to validate, not installed feature",
+      "next_test": "Benchmark an original synthetic PDF",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "rag-anything-r03",
+      "title": "LightRAG-compatible multimodal parser",
+      "role": "Augment rather than replace the current knowledge authority",
+      "result": "Augment rather than replace the current knowledge authority",
+      "owners": [
+        "LightRAG",
+        "WordPress Knowledge OS",
+        "Qdrant"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/rag-anything/review.md",
+      "why": "Earlier proposeTHAT assessment of rag-anything; recommendation to validate, not installed feature",
+      "next_test": "Inspect index and deduplication behavior",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
