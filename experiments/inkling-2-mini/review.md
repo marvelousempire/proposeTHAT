@@ -1,0 +1,40 @@
+# Inkling 2 Mini — November 27 trial
+
+## 1. Identity and provenance
+Official [announcement](https://thinkingmachines.ai/news/inkling-2-mini/) and [model card](https://huggingface.co/thinkingmachines/Inkling-2-Mini), source revision `c9d028302cd0f035fdf8e7e91f089a4ce94d2195`, Apache-2.0. Ollama `v0.40.18` Darwin archive SHA256 `015261f434d31d7f0781f8ba6b59cc8e1f70ecb562a4e6db44dfdd5e02f7e562` matched publisher checksums and GitHub release digest.
+
+## 2. Function and result
+Provide a usable local Inkling coding/chat trial. Recognize success through actual API replies, independently checked synthetic coding output and local entry-point receiving. An installed runtime or downloaded weights alone is insufficient.
+
+## 3. Existing owners
+Hermes owns agent use, ModelTHAT owns model selection, makeWAY/stackTHAT own resource routing, BenchmarkTHAT owns comparison, ClusterTHAT owns machine placement. Automata and SkillTHAT keep their existing execution/teaching authority. ACT V5 is presentation only; no ACT shell change is required for this model trial.
+
+## 4. Useful difference and overlap
+Publisher describes a 26.4B-parameter looped MoE with 3.4B active and 5.4B weight activations per token. Reported benchmark scores are publisher results, not local proof or an established advantage over installed Qwen.
+
+## 5. Actual hardware
+FiveMac reports 128 GiB unified memory, Apple M5 Max Metal and about 1.4 TiB free storage. Other machines were not probed or commissioned. Existing Qwen/Hermes and voice processes remain protected.
+
+## 6. Runtime and format
+Separate Ollama `v0.40.18`, official `inkling-2-mini:26b-a5b-nvfp4` native 4-bit variant. Use 8192-token trial context and one loaded candidate to bound memory. The public 1M-context claim is not a tested local operating setting.
+
+## 7. Cluster placement
+Single FiveMac worker only. No pooled RAM, remote compute, DGX change or production routing claim.
+
+## 8. Performance
+Not yet measured. Compare same-task quality and timings against the exact existing Qwen revision before choosing a default. Five Language Pie candidates and cross-machine speed are unmeasured; no fabricated numbers.
+
+## 9. Privacy and risk
+macOS sandbox preflight denies reads under the user home outside the dedicated trial directory. Final inference profile blocks external outbound networking while allowing loopback. Runtime cloud features are disabled. Public upstream downloads are separate from inference. No private prompts are used for the initial tests.
+
+## 10. Experiment and acceptance
+Verify archive checksum; prove private-file/external-network refusal; download and verify model blobs; start the final offline process; test deterministic arithmetic, generated code and tool-call structure; verify the normal local entry point. Keep source and actual runtime receipts separate.
+
+## 11. Decision
+Operator authorized getting the named proposal going on November 27. Local trial proceeds; default promotion and comparative superiority remain unproved.
+
+## 12. Presentation and receiving
+No new ACT surface or public Door. A loopback model endpoint and the existing Hermes CLI are receiving candidates. Native UI, vision and long-running autonomous workflows are separate, unproved capabilities.
+
+## 13. Receipts and rollback
+Private detailed receipts live locally under the trial directory, outside Git. Source records contain only non-sensitive summaries. Stop only the experiment-owned service to roll back; retain model cache and evidence. Existing Hermes configuration, sessions, default model and active local engines are preserved.

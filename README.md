@@ -47,3 +47,7 @@ These folders were added by ClusterThat against this thin Gitea copy of proposeT
 
 Parent fleet recipe: https://gitmore.app/boss/clusterthat (handbook/unsloth-finetune-recipe.md, filed the same day).
 
+
+## Inkling 2 Mini local trial (2026-11-27)
+
+[Inkling 2 Mini](experiments/inkling-2-mini/) advances the existing weekly-six proposal into an authorized FiveMac trial. Downloading; inference and Hermes receiving remain unverified. Existing defaults are preserved.

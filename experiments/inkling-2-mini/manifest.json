@@ -1,0 +1,21 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "inkling-2-mini",
+  "kind": "model",
+  "review_date": "2026-11-27",
+  "status": "authorized-local-trial-downloading",
+  "upstream": {
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+    "license": "Apache-2.0"
+  },
+  "target_machine": "FiveMac",
+  "door": null,
+  "port": 18480,
+  "installed": false,
+  "tested": false,
+  "default_service_changed": false,
+  "cloud_inference_allowed": false,
+  "private_data_egress_allowed": false,
+  "related_study": "https://github.com/marvelousempire/proposeTHAT/tree/6c4aef3ff473fda36083dd849a290b1d84766cbc/experiments/hermes-local-model-lineup"
+}
