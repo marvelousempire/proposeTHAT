@@ -24,7 +24,11 @@ on:
 jobs:
   nephew-verify:
     name: nephew-verify ship gate
-    runs-on: nephew-spark
+    # Portable metadata checks use the existing disposable Linux toolchain.
+    # Keep the exact ship-gate name and all source checks.
+    runs-on: ubuntu-latest
+    container:
+      image: nephew/act-runner-toolchain:0.4.2
     timeout-minutes: 15
     steps:
       - name: Checkout (git)
