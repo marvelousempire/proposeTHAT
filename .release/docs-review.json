@@ -1,0 +1,118 @@
+{
+  "schema": "release.documentation-review/v1",
+  "repository": "averygoodman/proposeTHAT",
+  "source_tree_sha256": "ea27857fea81c7204fe9a4c26e6913749bb7042823cbbd8ffa7adb5d62079018",
+  "reviewer": "Codex / current task agent",
+  "reviewed_at": "2026-11-27T13:11:41.810348+00:00",
+  "release": {
+    "summary": "Record the bounded installed Inkling 2 Mini local trial and retained comparison limits",
+    "target": "FiveMac local trial; canonical proposeTHAT documentation",
+    "proof": [
+      "runtime-receipt.json records actual local model and Hermes responses",
+      "All 1260 blobs independently SHA-256 verified",
+      "Six generated-code checks passed in offline sandbox",
+      "Metadata checks remain separate from runtime proof"
+    ],
+    "limitations": [
+      "No Qwen comparison, vision or long-context proof",
+      "Reboot not tested",
+      "Canonical and GitHub mirror remain divergent; no full inventory-generator claim"
+    ]
+  },
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "a4e511d36c1ce2c009e6579137850249e0ea4829f0c2b8579c704a24b545fa5f",
+      "disposition": "updated",
+      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
+    },
+    {
+      "path": "experiments/inkling-2-mini/README.md",
+      "sha256": "3af81bc23f6c7911996ee20d240f6d261dd035fedc8723164d1d3272b8257734",
+      "disposition": "updated",
+      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
+    },
+    {
+      "path": "experiments/inkling-2-mini/review.md",
+      "sha256": "d3b375b4bc31f73a41ff60641af4e87deb0ac4e866c3aa29c582c4be8884bec6",
+      "disposition": "updated",
+      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
+    },
+    {
+      "path": "experiments/inkling-2-mini/manifest.json",
+      "sha256": "3aa1ea448c24298bea3f5304f171a75ff36127389dd90a0a133cf3f75eb7d487",
+      "disposition": "updated",
+      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
+    },
+    {
+      "path": "experiments/inkling-2-mini/recommendations.json",
+      "sha256": "1ba3b2257c0e67afb7259c3aa5ef46c0d30478236c1f5b2e165419302194d3a0",
+      "disposition": "updated",
+      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
+    },
+    {
+      "path": "experiments/inkling-2-mini/runtime-receipt.json",
+      "sha256": "5c2cb6aad9386ecb7395d2151d2ee193e8cbd85792a8e737e658a3b5586bd4a7",
+      "disposition": "updated",
+      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
+    },
+    {
+      "path": "experiments/inkling-2-mini/Makefile",
+      "sha256": "f5e55d6620292defa4b4afbb927c4ba79bd2ca6740bb03439116f62321367b84",
+      "disposition": "updated",
+      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
+    }
+  ],
+  "areas": [
+    {
+      "id": "docs",
+      "disposition": "updated",
+      "reason": "Current root summary, source pins, decisions and non-sensitive runtime evidence updated",
+      "documents": [
+        "README.md",
+        "experiments/inkling-2-mini/review.md",
+        "experiments/inkling-2-mini/manifest.json",
+        "experiments/inkling-2-mini/recommendations.json",
+        "experiments/inkling-2-mini/runtime-receipt.json"
+      ]
+    },
+    {
+      "id": "wiring-guides",
+      "disposition": "updated",
+      "reason": "Exact local profile/endpoint and bounded source-check behavior documented",
+      "documents": [
+        "experiments/inkling-2-mini/README.md",
+        "experiments/inkling-2-mini/Makefile"
+      ]
+    },
+    {
+      "id": "white-papers",
+      "disposition": "not-applicable",
+      "reason": "No architecture white paper is changed by this isolated model trial",
+      "documents": []
+    },
+    {
+      "id": "building-skills",
+      "disposition": "not-applicable",
+      "reason": "Existing proposeTHAT intake and delivery skills cover this trial; no shared skill or executable teaching changed",
+      "documents": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "experiment make check",
+      "status": "pass",
+      "evidence": "Manifest and recommendations JSON parsed; required experiment files present"
+    },
+    {
+      "name": "git diff --check",
+      "status": "pass",
+      "evidence": "Passed before source commits; final metadata-only wording reviewed"
+    }
+  ],
+  "consumer_sync": {
+    "required": false,
+    "reason": "No shared teaching projection changed; installed model receiving is independently recorded in the runtime receipt",
+    "targets": []
+  }
+}

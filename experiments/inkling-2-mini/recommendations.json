@@ -1,0 +1,74 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "inkling-2-mini",
+  "recorded_at": "2026-11-27",
+  "provenance": "Existing weekly-six intake at GitHub 6c4aef3, followed by operator authorization on November 27; no claim that divergent mirror histories were reconciled.",
+  "recommendations": [
+    {
+      "id": "inkling-2-mini-r01",
+      "title": "Local Inkling coding trial",
+      "role": "Offer Inkling as a separate local coding candidate",
+      "result": "A verified local response and coding fixture without changing Hermes defaults",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT",
+        "BenchmarkTHAT"
+      ],
+      "status": "locally-tested",
+      "evidence_state": "verified",
+      "source_ref": "experiments/inkling-2-mini/review.md",
+      "why": "Advance the existing weekly-six proposal under the operator\u2019s November 27 request; retain the existing local-model study as its comparison owner.",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
+      "receiving": {
+        "function_owner": "Hermes local-model integration",
+        "result_owner": "Independent fixture validation"
+      },
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
+    },
+    {
+      "id": "inkling-2-mini-r02",
+      "title": "Qwen comparison",
+      "role": "Compare against the existing Qwen coding lane",
+      "result": "Measured same-task quality, latency and memory before any promotion",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT",
+        "BenchmarkTHAT"
+      ],
+      "status": "locally-tested",
+      "evidence_state": "verified",
+      "source_ref": "experiments/inkling-2-mini/review.md",
+      "why": "Advance the existing weekly-six proposal under the operator\u2019s November 27 request; retain the existing local-model study as its comparison owner.",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
+      "receiving": {
+        "function_owner": "Hermes local-model integration",
+        "result_owner": "Independent fixture validation"
+      },
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
+    },
+    {
+      "id": "inkling-2-mini-r03",
+      "title": "Offline inference boundary",
+      "role": "Run the candidate without private filesystem or external network access",
+      "result": "Demonstrated private-file and external-network refusal with local API retained",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT",
+        "BenchmarkTHAT"
+      ],
+      "status": "locally-tested",
+      "evidence_state": "verified",
+      "source_ref": "experiments/inkling-2-mini/review.md",
+      "why": "Advance the existing weekly-six proposal under the operator\u2019s November 27 request; retain the existing local-model study as its comparison owner.",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
+      "receiving": {
+        "function_owner": "Hermes local-model integration",
+        "result_owner": "Independent fixture validation"
+      },
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
+    }
+  ]
+}
