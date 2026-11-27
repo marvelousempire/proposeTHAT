@@ -13,7 +13,7 @@
         "ClusterThat"
       ],
       "status": "proposed",
-      "evidence_state": "measured-gap",
+      "evidence_state": "unverified",
       "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
       "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
       "next_test": "Run refdiff for the 4 diverged repos; import with plain pushes only; ask the boss for the credential source before recreating any mirror.",
@@ -21,7 +21,8 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "prior_evidence_state": "measured-gap"
     },
     {
       "id": "gitea-broken-push-mirrors-8-r02",
@@ -32,7 +33,7 @@
         "ClusterThat"
       ],
       "status": "proposed",
-      "evidence_state": "measured-gap",
+      "evidence_state": "unverified",
       "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
       "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
       "next_test": "Boss decision: keep archived (remove mirrors after import) or unarchive.",
@@ -40,7 +41,8 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "prior_evidence_state": "measured-gap"
     },
     {
       "id": "gitea-broken-push-mirrors-8-r03",
@@ -51,7 +53,7 @@
         "ClusterThat"
       ],
       "status": "proposed",
-      "evidence_state": "measured-gap",
+      "evidence_state": "unverified",
       "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
       "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
       "next_test": "Boss to name which GitHub token Gitea mirrors should use; never copy the gh keyring token without that approval.",
@@ -59,7 +61,8 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "prior_evidence_state": "measured-gap"
     }
   ]
 }

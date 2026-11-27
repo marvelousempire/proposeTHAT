@@ -1,9 +1,27 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 156,
-  "experiment_count": 27,
+  "count": 167,
+  "experiment_count": 34,
   "entries": [
+    {
+      "id": "act-v2-wordpress-watch-retarget-r01",
+      "parent_id": "act-v2-wordpress-watch-retarget",
+      "title": "Retarget the routine to Gitea",
+      "role": "Stop daily GitHub-only commits that the mirror reverts.",
+      "result": "The routine's next run lands on gitmore.app averygoodman/act-v2 main, and GitHub gets it via the mirror.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/act-v2-wordpress-watch-retarget/review.md",
+      "why": "The routine commits straight to github.com/marvelousempire/act-v2 main; the Gitea push mirror from averygoodman/act-v2 then reverts GitHub main on its next sync, so each day's run is dropped from GitHub.",
+      "next_test": "Owner opens the agent that runs wordpress-development-watch and changes its repo target from GitHub marvelousempire/act-v2 to Gitea averygoodman/act-v2.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
     {
       "id": "agent-reach-r01",
       "parent_id": "agent-reach",
@@ -716,6 +734,60 @@
       "adoption_receipt": null
     },
     {
+      "id": "gitea-broken-push-mirrors-8-r01",
+      "parent_id": "gitea-broken-push-mirrors-8",
+      "title": "Import GitHub-only refs before any mirror repair",
+      "role": "For each diverged repo, import GitHub-only and different refs into Gitea (github-restore/<name>-<sha8> when a name is taken), then decide per repo which side owns main.",
+      "result": "Per-repo refdiff showing 0 GitHub-only refs, then a recreated mirror with a boss-provided credential and a verified sync with 0 deletions.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
+      "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
+      "next_test": "Run refdiff for the 4 diverged repos; import with plain pushes only; ask the boss for the credential source before recreating any mirror.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gitea-broken-push-mirrors-8-r02",
+      "parent_id": "gitea-broken-push-mirrors-8",
+      "title": "Decide the archived ReadyPlay repos",
+      "role": "The 3 GitHub repos are archived, so pushes fail by design; GitHub also holds refs Gitea lacks.",
+      "result": "Either unarchive on GitHub and import first, or remove the 3 mirrors after importing GitHub's refs into Gitea.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
+      "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
+      "next_test": "Boss decision: keep archived (remove mirrors after import) or unarchive.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gitea-broken-push-mirrors-8-r03",
+      "parent_id": "gitea-broken-push-mirrors-8",
+      "title": "Give pockithub a credential",
+      "role": "Refs are identical; only the push credential is missing.",
+      "result": "A recreated mirror with a boss-approved GitHub token and a clean sync.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
+      "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
+      "next_test": "Boss to name which GitHub token Gitea mirrors should use; never copy the gh keyring token without that approval.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
       "id": "grand-canvas-physics-stack-r01",
       "parent_id": "grand-canvas-physics-stack",
       "title": "Rapier3D joint trial",
@@ -944,6 +1016,69 @@
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
       "adoption_receipt": null
+    },
+    {
+      "id": "inkling-2-mini-r01",
+      "parent_id": "inkling-2-mini",
+      "title": "Local Inkling coding trial",
+      "role": "Offer Inkling as a separate local coding candidate",
+      "result": "A verified local response and coding fixture without changing Hermes defaults",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT",
+        "BenchmarkTHAT"
+      ],
+      "status": "test",
+      "evidence_state": "verified",
+      "source_ref": "experiments/inkling-2-mini/review.md",
+      "why": "Advance the existing weekly-six proposal under the operator’s November 27 request; retain the existing local-model study as its comparison owner.",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
+      "function_owner": "Hermes local-model integration",
+      "result_owner": "Independent fixture validation",
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
+    },
+    {
+      "id": "inkling-2-mini-r02",
+      "parent_id": "inkling-2-mini",
+      "title": "Qwen comparison",
+      "role": "Compare against the existing Qwen coding lane",
+      "result": "Measured same-task quality, latency and memory before any promotion",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT",
+        "BenchmarkTHAT"
+      ],
+      "status": "test",
+      "evidence_state": "verified",
+      "source_ref": "experiments/inkling-2-mini/review.md",
+      "why": "Advance the existing weekly-six proposal under the operator’s November 27 request; retain the existing local-model study as its comparison owner.",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
+      "function_owner": "Hermes local-model integration",
+      "result_owner": "Independent fixture validation",
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
+    },
+    {
+      "id": "inkling-2-mini-r03",
+      "parent_id": "inkling-2-mini",
+      "title": "Offline inference boundary",
+      "role": "Run the candidate without private filesystem or external network access",
+      "result": "Demonstrated private-file and external-network refusal with local API retained",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT",
+        "BenchmarkTHAT"
+      ],
+      "status": "test",
+      "evidence_state": "verified",
+      "source_ref": "experiments/inkling-2-mini/review.md",
+      "why": "Advance the existing weekly-six proposal under the operator’s November 27 request; retain the existing local-model study as its comparison owner.",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
+      "function_owner": "Hermes local-model integration",
+      "result_owner": "Independent fixture validation",
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
     },
     {
       "id": "kitesurf-r01",
@@ -1230,6 +1365,24 @@
       "adoption_receipt": null
     },
     {
+      "id": "meep-squared-spark-r01",
+      "parent_id": "meep-squared-spark",
+      "title": "Keep Meep Squared as a Spark-only side quest until a fleet receipt exists",
+      "role": "Avoid promoting a second Spark trainer into dual-track doctrine before this box measures it.",
+      "result": "A written doctrine decision (this review) plus, only if the boss later authorizes it, a same-data bake-off on 192.168.5.205 against the pinned Unsloth playbook.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meep-squared-spark/review.md",
+      "why": "Author claims 2.2–2.9× on Gemma 4 E4B and Qwen 3.5 9B at the same loss, but a tie on Llama 3.1 8B, on one Unsloth pin, for padding-sensitive data. Official playbook standardizes on Unsloth.",
+      "next_test": "Do not install today. If later authorized: in a disposable directory on the Spark, install meepsquared beside a copy of the 25.11 Unsloth playbook (not instead of it), rerun one short job on a model we actually use, and record minutes, peak GiB, and held-out loss with the same evaluation.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
       "id": "meshtastic-raven-r01",
       "parent_id": "meshtastic-raven",
       "title": "Offline LoRa message transport",
@@ -1307,6 +1460,42 @@
       "next_test": "Threat-model forwarding, headers and key rotation",
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "mlx-tune-0-6-0-r01",
+      "parent_id": "mlx-tune-0-6-0",
+      "title": "Bake off mlx-tune 0.6.0 against official Unsloth MLX on FiveMac",
+      "role": "Decide whether mlx-tune should remain a bleeding Mac option or is redundant now that official Unsloth MLX exists.",
+      "result": "One short LoRA job on the same model, data, rank, and sequence length, with recorded peak unified memory, tok/s, and whether export to GGUF/safetensors works.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/mlx-tune-0-6-0/review.md",
+      "why": "Official Unsloth MLX landed in May–July 2026; mlx-tune's original reason (Unsloth required Triton/CUDA) is partly obsolete, but the drop-in API and extra modalities are still advertised.",
+      "next_test": "On the boss's word only: create an isolated venv on FiveMac, pip or uv install mlx-tune==0.6.0, run a tiny LoRA (for example Qwen3 8B QLoRA rank 16 seq 2048, a few dozen steps), then the same job with official Unsloth MLX. Do not retarget Hermes.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nas-preferred-gateway-eth0-r01",
+      "parent_id": "nas-preferred-gateway-eth0",
+      "title": "Set eth0 as preferred gateway in UGOS",
+      "role": "Remove the NAS's internet dependency on Spark.",
+      "result": "NAS default route via the LAN router, GitHub reachable, a mirror sync succeeds with Spark's NAT disabled.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nas-preferred-gateway-eth0/review.md",
+      "why": "Since about 2026-11-11 the NAS default route is via 10.77.0.2 on eth1 (Spark's 10GbE link), so NAS internet depends on Spark's nas-egress-via-dgx NAT service.",
+      "next_test": "Owner changes the gateway order in the UGOS UI; ClusterThat then verifies read-only and, if clean, disables nas-egress-via-dgx with a backup.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
       "adoption_receipt": null
     },
     {
@@ -3075,6 +3264,24 @@
       "next_test": "Run real owner commands",
       "function_owner": "Nephew One / TrackThat named source implementation",
       "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "unsloth-studio-mac-mlx-gap-r01",
+      "parent_id": "unsloth-studio-mac-mlx-gap",
+      "title": "Prove or disprove Studio MLX training on FiveMac before treating the UI as a training path",
+      "role": "Close the gap between current Unsloth Studio docs (training claimed available on Mac) and the lack of a fleet receipt.",
+      "result": "A dated FiveMac receipt: Studio launched on 127.0.0.1:8888, one short MLX LoRA or QLoRA job finished, adapter exported, peak memory recorded. Or a dated failure with logs.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/unsloth-studio-mac-mlx-gap/review.md",
+      "why": "Docs and PR #5265 say Studio can train on Apple Silicon; this fleet has not verified that on FiveMac. Script-level Unsloth MLX remains the default so a UI gap cannot stall training doctrine.",
+      "next_test": "On the boss's word only: install or update via `brew install --cask unsloth` or the official install script, launch `unsloth studio -p 8888`, try one tiny training job, and file a receipt. Do not expose Studio off-machine (`-H 0.0.0.0` or `--secure`) unless separately authorized.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
       "adoption_receipt": null
     }
   ]

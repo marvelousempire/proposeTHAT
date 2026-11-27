@@ -13,7 +13,7 @@
         "ClusterThat"
       ],
       "status": "proposed",
-      "evidence_state": "measured-gap",
+      "evidence_state": "unverified",
       "source_ref": "experiments/act-v2-wordpress-watch-retarget/review.md",
       "why": "The routine commits straight to github.com/marvelousempire/act-v2 main; the Gitea push mirror from averygoodman/act-v2 then reverts GitHub main on its next sync, so each day's run is dropped from GitHub.",
       "next_test": "Owner opens the agent that runs wordpress-development-watch and changes its repo target from GitHub marvelousempire/act-v2 to Gitea averygoodman/act-v2.",
@@ -21,7 +21,8 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "prior_evidence_state": "measured-gap"
     }
   ]
 }

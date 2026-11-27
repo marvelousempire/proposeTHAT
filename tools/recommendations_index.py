@@ -75,7 +75,7 @@ def recommendations_table(children,prefix=""):
     lines=[
         "## Living capability and recommendation index",
         "",
-        "**"+str(len(children))+" tracked recommendations** linked to **"+str(len({r["parent_id"] for r in children}))+" experiment folders**. These are proposed opportunities, not installed or tested features.",
+        "**"+str(len(children))+" tracked recommendations** linked to **"+str(len({r["parent_id"] for r in children}))+" experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.",
         "",
         "Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent \x60recommendations.json\x60.",
         "",

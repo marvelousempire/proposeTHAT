@@ -13,7 +13,7 @@
         "ClusterThat"
       ],
       "status": "proposed",
-      "evidence_state": "measured-gap",
+      "evidence_state": "unverified",
       "source_ref": "experiments/nas-preferred-gateway-eth0/review.md",
       "why": "Since about 2026-11-11 the NAS default route is via 10.77.0.2 on eth1 (Spark's 10GbE link), so NAS internet depends on Spark's nas-egress-via-dgx NAT service.",
       "next_test": "Owner changes the gateway order in the UGOS UI; ClusterThat then verifies read-only and, if clean, disables nas-egress-via-dgx with a backup.",
@@ -21,7 +21,8 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "prior_evidence_state": "measured-gap"
     }
   ]
 }

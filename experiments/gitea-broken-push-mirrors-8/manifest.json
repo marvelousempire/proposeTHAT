@@ -2,7 +2,7 @@
   "schema": "proposethat.experiment/v1",
   "status": "hold",
   "upstream": {
-    "url": null,
+    "url": "https://gitmore.app/",
     "revision": null,
     "license": null
   },
@@ -10,5 +10,7 @@
   "door": null,
   "port": null,
   "installed": false,
-  "tested": false
+  "tested": false,
+  "id": "gitea-broken-push-mirrors-8",
+  "review_date": "2026-11-23"
 }

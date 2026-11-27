@@ -1,16 +1,28 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 27,
+  "count": 34,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
-    "Models": 4,
+    "Models": 5,
     "Security": 3,
-    "Tools & applications": 15
+    "Tools & applications": 21
   },
   "entries": [
+    {
+      "id": "act-v2-wordpress-watch-retarget",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://gitmore.app/averygoodman/act-v2",
+      "review_date": "2026-11-23",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/act-v2-wordpress-watch-retarget/",
+      "record": "records/act-v2-wordpress-watch-retarget.v2.json"
+    },
     {
       "id": "agent-reach",
       "category": "Tools & applications",
@@ -96,6 +108,18 @@
       "record": "records/drone-that-private-flying-scout.v2.json"
     },
     {
+      "id": "gitea-broken-push-mirrors-8",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://gitmore.app/",
+      "review_date": "2026-11-23",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/gitea-broken-push-mirrors-8/",
+      "record": "records/gitea-broken-push-mirrors-8.v2.json"
+    },
+    {
       "id": "grand-canvas-physics-stack",
       "category": "Tools & applications",
       "kind": "software",
@@ -130,6 +154,18 @@
       "tested": false,
       "folder": "experiments/hermes-local-model-lineup/",
       "record": "records/hermes-local-model-lineup.v2.json"
+    },
+    {
+      "id": "inkling-2-mini",
+      "category": "Models",
+      "kind": "model",
+      "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "review_date": "2026-11-27",
+      "decision": "test",
+      "installed": true,
+      "tested": true,
+      "folder": "experiments/inkling-2-mini/",
+      "record": "records/inkling-2-mini.v2.json"
     },
     {
       "id": "kitesurf",
@@ -168,6 +204,18 @@
       "record": "records/lemo-opuscar.v2.json"
     },
     {
+      "id": "meep-squared-spark",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/thinkube/meepsquared",
+      "review_date": "2026-11-23",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/meep-squared-spark/",
+      "record": "records/meep-squared-spark.v2.json"
+    },
+    {
       "id": "meshtastic-raven",
       "category": "Communications",
       "kind": "communications-transport",
@@ -178,6 +226,30 @@
       "tested": false,
       "folder": "experiments/meshtastic-raven/",
       "record": "records/meshtastic-raven.v2.json"
+    },
+    {
+      "id": "mlx-tune-0-6-0",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/ARahim3/mlx-tune",
+      "review_date": "2026-11-23",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/mlx-tune-0-6-0/",
+      "record": "records/mlx-tune-0-6-0.v2.json"
+    },
+    {
+      "id": "nas-preferred-gateway-eth0",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://gitmore.app/averygoodman/yousirjuan",
+      "review_date": "2026-11-23",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/nas-preferred-gateway-eth0/",
+      "record": "records/nas-preferred-gateway-eth0.v2.json"
     },
     {
       "id": "omarchy",
@@ -334,6 +406,18 @@
       "tested": false,
       "folder": "experiments/trackthat-live-vision-mixer/",
       "record": "records/trackthat-live-vision-mixer.v2.json"
+    },
+    {
+      "id": "unsloth-studio-mac-mlx-gap",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://unsloth.ai/docs/new/studio/install",
+      "review_date": "2026-11-23",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/unsloth-studio-mac-mlx-gap/",
+      "record": "records/unsloth-studio-mac-mlx-gap.v2.json"
     }
   ]
 }
