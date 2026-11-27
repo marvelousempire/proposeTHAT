@@ -40,3 +40,20 @@ No new ACT surface or public Door. The loopback model endpoint and separate exis
 Private detailed receipts live locally under the trial directory, outside Git. Source records contain only non-sensitive summaries. Stop only the experiment-owned service to roll back; retain model cache and evidence. Existing Hermes configuration, sessions, default model and active local engines are preserved.
 
 Actual bounded trial evidence is recorded in [runtime-receipt.json](runtime-receipt.json). Source Make targets remain held without experiment adapters; this is separate from the verified installed local service and profile.
+
+## Native supersession — November27
+
+The preceding sections describe the historical Ollama trial, not the requested final
+architecture. [Current native receiving evidence](native-runtime-receipt.json)
+records direct MLX/DSpark and matched Qwen fixtures. The original checkpoint is
+reused without numerical conversion. Mac capacity admission currently refuses;
+DGX full inference is not proved. The working Qwen services remain unchanged.
+
+Why it can be efficient: sparse expert selection and native low precision reduce
+weight traffic; shared middle-layer loops reuse stored weights while adding compute
+and potentially shortening written reasoning. Pruning followed by recovery training
+is a trained model property. DSpark is a matching draft model whose proposals are
+verified together; acceptance determines benefit. Prefix reuse and bounded retrieval
+can help Pineal's generation backend; none of these turns on trained looping or
+accelerates arbitrary BM25/embedding work. See the official announcement and
+[vLLM recipe](https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini).

@@ -1,0 +1,56 @@
+{
+  "schema": "proposethat.native-trial-receipt/v1",
+  "observed_at": "2026-11-27",
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "source_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+  "target": "FiveMac",
+  "runtime": {
+    "name": "mlx-vlm",
+    "version": "0.8.1",
+    "mlx_version": "0.32.5",
+    "runner": "direct Metal GPU",
+    "weight_format": "native NVFP4/MXFP8 safetensors",
+    "context_length": 8192,
+    "dspark": true
+  },
+  "checks": {
+    "arithmetic": true,
+    "grounded_json": true,
+    "executable_code_semantics": true,
+    "tool_format_no_effects": true,
+    "sandbox_private_read_refused": true,
+    "sandbox_outside_write_refused": true,
+    "sandbox_external_network_refused": true,
+    "sandbox_local_health": true
+  },
+  "benchmarks": [
+    {
+      "inkling_dspark": false,
+      "cases_per_lane": 8,
+      "inkling_passed": 8,
+      "qwen_passed": 8,
+      "inkling_median_s": 8.7214509165,
+      "qwen_median_s": 2.5457800415
+    },
+    {
+      "inkling_dspark": true,
+      "cases_per_lane": 8,
+      "inkling_passed": 8,
+      "qwen_passed": 8,
+      "inkling_median_s": 6.959342792,
+      "qwen_median_s": 3.7217839165
+    }
+  ],
+  "baseline": "mlx-community/Qwen3-Coder-Next-4bit",
+  "integration": {
+    "clusterthat_go": "source passed local tests; CI receiving pending",
+    "pineal_live": "existing owner retained; end-to-end generation held by elevated Mac pressure",
+    "dgx_vllm": "pinned image staged, CUDA initialization and source registration passed; full model load/inference held by insufficient capacity"
+  },
+  "limitations": [
+    "Small public mechanical fixtures, shared load and cache/compilation differences; no universal speed or quality claim",
+    "No ANE generation, GGUF, default promotion or DGX inference proof",
+    "Direct model is manually running; persistent named service not installed yet"
+  ],
+  "historical_trial": "runtime-receipt.json; Ollama model unloaded; cache and chat retained"
+}

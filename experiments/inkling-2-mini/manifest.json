@@ -3,7 +3,7 @@
   "id": "inkling-2-mini",
   "kind": "model",
   "review_date": "2026-11-27",
-  "status": "local-trial-verified",
+  "status": "native-model-qualified-integration-held",
   "upstream": {
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
@@ -11,8 +11,8 @@
   },
   "target_machine": "FiveMac",
   "door": null,
-  "port": 18480,
-  "installed": true,
+  "port": 18481,
+  "installed": false,
   "tested": true,
   "default_service_changed": false,
   "cloud_inference_allowed": false,
@@ -21,12 +21,13 @@
   "hardware_verified": true,
   "output_verified": true,
   "runtime": {
-    "name": "Ollama",
-    "version": "0.40.18",
-    "runner": "MLX",
-    "model": "inkling-2-mini:26b-a5b-nvfp4",
-    "model_digest": "d183b1321cb57f018c738d2a826d70f575656fbcb7cec67f333d15b0f6a3d178",
-    "context_length": 8192
+    "name": "mlx-vlm",
+    "version": "0.8.1",
+    "mlx_version": "0.32.5",
+    "runner": "direct Metal GPU",
+    "weight_format": "native NVFP4/MXFP8 safetensors",
+    "context_length": 8192,
+    "dspark": true
   },
-  "proof": "runtime-receipt.json"
+  "proof": "native-runtime-receipt.json"
 }
