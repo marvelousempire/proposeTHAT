@@ -1,0 +1,311 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "meshtastic-raven",
+    "kind": "software",
+    "source": "https://github.com/meshtastic/firmware",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": "GPL-3.0 candidate; confirm exact source and dependencies",
+    "prior_reviews": [
+      "experiments/meshtastic-raven/review.md",
+      "marvelousempire/raven-fcs:docs/USA-SOUTHEAST-HARDWARE-PILOT.md"
+    ]
+  },
+  "function_result": {
+    "role": "Audition Meshtastic as Raven-owned off-grid LoRa transport",
+    "expected_result": "Raven-authorized, source-bound, short-message delivery with independently verified radio and mailbox receipts, without replacing Raven identity or existing network transport",
+    "acceptance": [
+      "Preserve exact existing Raven five-node owner and regional safety contract",
+      "Pass offline simulated envelope and recovery checks without radio transmission",
+      "After separate legal/physical approval, prove actual two-node then five-node delivery and independent Raven readback"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "Raven FCS",
+      "Nephew Flipper/RF kit inventory",
+      "ACT V5 Grand Canvas",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "Automata",
+      "stackTHAT",
+      "Approval Engine"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "Raven has a documented simulated five-node mesh and source pilot profile, but no commissioned over-air delivery proved",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "open_owners": [
+      "Five physical Heltec devices and FCC ID/antenna evidence",
+      "Exact gateway API and firmware revision",
+      "Raven mailbox delivery adapter and device identity"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Off-grid LoRa radio firmware, hop forwarding and client API are available from Meshtastic upstream; not yet demonstrated on Raven's radios",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Raven owns member identity, mailbox, signed receipts, encrypted messaging design and ACT V5 retained UI; no exact Meshtastic equivalent assessed",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Mesh message routing and queuing",
+      "Encrypted payloads with different threat assumptions"
+    ],
+    "reusable_parts": [
+      "Local Meshtastic Python device-reader adapter, read-only initially",
+      "Synthetic offline packet/envelope contract test",
+      "Owner-qualified short-text transport with delivery receipt"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Raven-approved Meshtastic hardware and firmware source revision",
+      "Five Heltec WiFi LoRa 32 V3 HF units planned but ownership unverified",
+      "USB/BLE gateway link to authorized Mac/Linux owner",
+      "Meshtastic Python API, or an owner-reviewed equivalent",
+      "US 902–928 MHz exact hardware and regulatory eligibility",
+      "Meshtastic packet and duty-cycle constraints, separate Raven message-level protection"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Low-bit-rate LoRa packets; not generic IP/voice/video transport",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Not yet qualified with Raven hardware/gateway and source firmware; radio transport cannot assume LAN speed"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Not yet qualified with Raven hardware/gateway and source firmware; radio transport cannot assume LAN speed"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Not yet qualified with Raven hardware/gateway and source firmware; radio transport cannot assume LAN speed"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Not yet qualified with Raven hardware/gateway and source firmware; radio transport cannot assume LAN speed"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Not applicable to radio transport; no compute-memory pooling"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Meshtastic radios are network edge devices, not shared-GPU cluster nodes; FiveMac or DGX can process gateway metadata only with owner qualification"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Unverified physical hardware possession and FCC authorization",
+      "Packet headers not encrypted and no forward secrecy",
+      "Public MQTT may expose metadata or plaintext if misconfigured",
+      "LoRa low airtime/bandwidth, potential congestion/replay",
+      "Loss, routing partitions and captured-node key risk"
+    ],
+    "data_boundary": "Owned devices, offline synthetic test packets first; private keys and location data never committed or published",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/meshtastic-raven",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Verify Raven existing hardware pilot and owner envelopes",
+      "Pin Meshtastic firmware and client API contracts",
+      "Run offline synthetic packet/envelope and queue/refusal tests",
+      "After separately authorized hardware, measure two then five-node radio delivery, duplicates and recovery",
+      "Independently verify Raven mailbox receipts and ACT V5 retained presentation"
+    ],
+    "rollback": "Do not enable RF or public MQTT, flash equipment, alter Raven mailbox, or stop live gateways; abandon only experiment-owned simulated traffic"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Strong fit to already planned Raven mesh, but physical radio hardware and delivery unverified",
+    "next_action": "Check Raven's existing simulated mesh and integrate only a read-only offline Meshtastic adapter candidate first",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

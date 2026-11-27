@@ -10,5 +10,7 @@
   "door": null,
   "port": null,
   "installed": false,
-  "tested": false
+  "tested": false,
+  "id": "meep-squared-spark",
+  "review_date": "2026-11-23"
 }

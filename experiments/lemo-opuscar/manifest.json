@@ -1,0 +1,48 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "lemo-opuscar",
+  "review_date": "2026-11-19",
+  "state": "research-source-reviewed-runtime-unverified",
+  "upstream": {
+    "repository": "lemomo-ai/lemo-opuscar",
+    "url": "https://github.com/lemomo-ai/lemo-opuscar",
+    "revision": null,
+    "readme_blob_sha": "fe19bc34ac00f1aff95a1ccffcdbc97e1434f711",
+    "license": "not-verified-by-this-experiment"
+  },
+  "features": {
+    "film_styles": 99,
+    "categories": 15,
+    "render_method": "programmed canvas/WebGL frames",
+    "voice_narration": true,
+    "source": "upstream README as observed 2026-11-19"
+  },
+  "dependencies": {
+    "node": ">=20",
+    "python": ">=3.11",
+    "ffmpeg": ">=7",
+    "source": "upstream README"
+  },
+  "existing_comparison": [
+    "Super Fast Look",
+    "Very Fast Look",
+    "Standard Video Stack",
+    "ACT V5 Grand Canvas",
+    "HandbookTHAT",
+    "RecapTHAT"
+  ],
+  "target_machine": null,
+  "installed": false,
+  "render_tested": false,
+  "door": null,
+  "port": null,
+  "decision": "isolated-evaluation",
+  "claims_verified_only_from": "GitHub upstream README",
+  "limits": [
+    "No complete live stackTHAT fleet inventory",
+    "No third-party executable run",
+    "No film rendered",
+    "No pinned upstream commit verified",
+    "No Studio Door commissioned"
+  ]
+}

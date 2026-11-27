@@ -1,0 +1,21 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "rust-anything",
+  "review_date": "2026-11-19",
+  "status": "source-intake",
+  "kind": "developer-tool",
+  "upstream": {
+    "repository": "erkamyaman/rust-anything",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "revision": null,
+    "license": "Verify at pinned revision"
+  },
+  "requirements_summary": "Rust toolchain, owner-supported runtime(s) and isolated migration fixture; determine exact dependencies at pinned commit",
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "door": null,
+  "port": null,
+  "approved_target": null
+}

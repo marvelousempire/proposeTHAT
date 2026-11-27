@@ -1,0 +1,13 @@
+{
+  "subject": {
+    "id": "lemo-opuscar-study",
+    "kind": "video",
+    "source_verified": true,
+    "output_verified": false,
+    "required_capabilities": [
+      "video-playback"
+    ]
+  },
+  "seats": [],
+  "receivers": []
+}

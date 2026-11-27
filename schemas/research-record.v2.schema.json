@@ -1,0 +1,828 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "proposethat.research-record/v2",
+  "title": "proposeTHAT elite research record",
+  "description": "All sections required. Unknown is explicit; no unsupported runtime claims.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "identity",
+    "function_result",
+    "ecosystem",
+    "uniqueness",
+    "hardware",
+    "stack",
+    "cluster",
+    "performance",
+    "risk_privacy",
+    "experiment",
+    "decision",
+    "presentation",
+    "receipts"
+  ],
+  "properties": {
+    "schema": {
+      "const": "proposethat.research-record/v2"
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "source",
+        "reviewed_at",
+        "upstream_revision",
+        "license",
+        "prior_reviews"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 3
+        },
+        "kind": {
+          "enum": [
+            "model",
+            "software",
+            "skill",
+            "security",
+            "design",
+            "data",
+            "hardware",
+            "document",
+            "strategy",
+            "other"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "minLength": 8
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "upstream_revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prior_reviews": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "function_result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "expected_result",
+        "acceptance"
+      ],
+      "properties": {
+        "role": {
+          "type": "string",
+          "minLength": 3
+        },
+        "expected_result": {
+          "type": "string",
+          "minLength": 3
+        },
+        "acceptance": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "ecosystem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "owners_compared",
+        "existing_capabilities",
+        "open_owners"
+      ],
+      "properties": {
+        "owners_compared": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "existing_capabilities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "open_owners": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "uniqueness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "external_advantages",
+        "our_advantages",
+        "overlap",
+        "reusable_parts"
+      ],
+      "properties": {
+        "external_advantages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "our_advantages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "overlap": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reusable_parts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "hardware": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authority",
+        "inventory_observed_at",
+        "machines",
+        "storage_paths"
+      ],
+      "properties": {
+        "authority": {
+          "type": "string"
+        },
+        "inventory_observed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "machines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/machine"
+          },
+          "minItems": 1
+        },
+        "storage_paths": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/storage"
+          }
+        }
+      }
+    },
+    "stack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "runtime_requirements",
+        "installed_runtime_evidence",
+        "format",
+        "model_training"
+      ],
+      "properties": {
+        "runtime_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "installed_runtime_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "format": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model_training": {
+          "enum": [
+            "verified",
+            "unverified",
+            "not-applicable",
+            "incompatible"
+          ]
+        }
+      }
+    },
+    "cluster": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "owner",
+        "strategies",
+        "selected_strategy",
+        "reason"
+      ],
+      "properties": {
+        "owner": {
+          "const": "ClusterTHAT"
+        },
+        "strategies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/strategy"
+          },
+          "minItems": 3
+        },
+        "selected_strategy": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 5
+        }
+      }
+    },
+    "performance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "baseline",
+        "candidate",
+        "comparison_valid"
+      ],
+      "properties": {
+        "baseline": {
+          "$ref": "#/$defs/measure"
+        },
+        "candidate": {
+          "$ref": "#/$defs/measure"
+        },
+        "comparison_valid": {
+          "type": "boolean"
+        }
+      }
+    },
+    "risk_privacy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "risks",
+        "data_boundary",
+        "authorization",
+        "protect_running_services"
+      ],
+      "properties": {
+        "risks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "data_boundary": {
+          "type": "string"
+        },
+        "authorization": {
+          "enum": [
+            "not-requested",
+            "pending",
+            "verified-read-only",
+            "verified-effect"
+          ]
+        },
+        "protect_running_services": {
+          "const": true
+        },
+        "local_first": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "execution",
+            "inference",
+            "browser_control",
+            "private_data_egress",
+            "cloud_fallback",
+            "endpoint_policy",
+            "proven_by",
+            "test_state"
+          ],
+          "properties": {
+            "execution": {
+              "enum": [
+                "local",
+                "unknown",
+                "remote"
+              ]
+            },
+            "inference": {
+              "enum": [
+                "local",
+                "none",
+                "unknown",
+                "remote"
+              ]
+            },
+            "browser_control": {
+              "enum": [
+                "local",
+                "none",
+                "unknown",
+                "remote"
+              ]
+            },
+            "private_data_egress": {
+              "enum": [
+                "blocked",
+                "unknown",
+                "allowed"
+              ]
+            },
+            "cloud_fallback": {
+              "enum": [
+                "disabled",
+                "unknown",
+                "enabled"
+              ]
+            },
+            "endpoint_policy": {
+              "enum": [
+                "deny-by-default",
+                "unknown",
+                "open"
+              ]
+            },
+            "proven_by": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "test_state": {
+              "enum": [
+                "passed",
+                "unverified",
+                "failed"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "experiment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "folder",
+        "setup_state",
+        "test_state",
+        "test_plan",
+        "rollback"
+      ],
+      "properties": {
+        "folder": {
+          "type": "string"
+        },
+        "setup_state": {
+          "enum": [
+            "not-started",
+            "prepared",
+            "installed",
+            "verified-running"
+          ]
+        },
+        "test_state": {
+          "enum": [
+            "not-run",
+            "failed",
+            "passed"
+          ]
+        },
+        "test_plan": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "rollback": {
+          "type": "string",
+          "minLength": 4
+        }
+      }
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "reason",
+        "next_action",
+        "human_acceptance"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "hold",
+            "research",
+            "test",
+            "adopt",
+            "adapt",
+            "reuse",
+            "reject"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 5
+        },
+        "next_action": {
+          "type": "string",
+          "minLength": 5
+        },
+        "human_acceptance": {
+          "enum": [
+            "pending",
+            "accepted",
+            "rejected"
+          ]
+        }
+      }
+    },
+    "presentation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "receiver_verified",
+        "stage_verified"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "bone-fast-look",
+            "full-grand-canvas",
+            "none"
+          ]
+        },
+        "receiver_verified": {
+          "type": "boolean"
+        },
+        "stage_verified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "receipts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "installed",
+        "running",
+        "tested",
+        "benchmarked",
+        "production_changed"
+      ],
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/proof"
+        },
+        "installed": {
+          "$ref": "#/$defs/proof"
+        },
+        "running": {
+          "$ref": "#/$defs/proof"
+        },
+        "tested": {
+          "$ref": "#/$defs/proof"
+        },
+        "benchmarked": {
+          "$ref": "#/$defs/proof"
+        },
+        "production_changed": {
+          "$ref": "#/$defs/proof"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "proof": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "reference",
+        "observed_at"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "verified",
+            "unknown",
+            "failed"
+          ]
+        },
+        "reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "statement",
+        "evidence"
+      ],
+      "properties": {
+        "statement": {
+          "type": "string",
+          "minLength": 3
+        },
+        "evidence": {
+          "$ref": "#/$defs/proof"
+        }
+      }
+    },
+    "machine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "identity_evidence",
+        "configured_runtime",
+        "runtime_evidence",
+        "memory_gb",
+        "compute",
+        "health",
+        "observed_at",
+        "custom_tuning",
+        "reserved_services",
+        "power_mode",
+        "tuning_evidence"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "identity_evidence": {
+          "type": "string"
+        },
+        "configured_runtime": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "runtime_evidence": {
+          "$ref": "#/$defs/proof"
+        },
+        "memory_gb": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "compute": {
+          "type": "string"
+        },
+        "health": {
+          "enum": [
+            "verified",
+            "stale",
+            "unknown",
+            "failed"
+          ]
+        },
+        "observed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "custom_tuning": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reserved_services": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "power_mode": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tuning_evidence": {
+          "$ref": "#/$defs/proof"
+        }
+      }
+    },
+    "storage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "machine",
+        "protocol",
+        "capacity_gb",
+        "mounted",
+        "observed_at",
+        "negotiated_gbps",
+        "free_gb",
+        "measured_transfer_mb_s",
+        "link_evidence"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "machine": {
+          "type": "string"
+        },
+        "protocol": {
+          "type": "string"
+        },
+        "capacity_gb": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "mounted": {
+          "enum": [
+            "verified",
+            "unknown",
+            "failed"
+          ]
+        },
+        "observed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "negotiated_gbps": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "free_gb": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "measured_transfer_mb_s": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "link_evidence": {
+          "$ref": "#/$defs/proof"
+        }
+      }
+    },
+    "strategy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "workers",
+        "state",
+        "evidence",
+        "bottleneck"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "single",
+            "parallel",
+            "pipeline",
+            "distributed-model"
+          ]
+        },
+        "workers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "state": {
+          "enum": [
+            "qualified",
+            "candidate",
+            "blocked"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/proof"
+        },
+        "bottleneck": {
+          "type": "string"
+        }
+      }
+    },
+    "measure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "value",
+        "unit",
+        "workload",
+        "observed_at"
+      ],
+      "properties": {
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "workload": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

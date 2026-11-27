@@ -1,0 +1,156 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "kokonutui",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "kokonutui-r01",
+      "title": "AI Tool Approval",
+      "role": "Present agent tool requests and approvals in the existing canvas",
+      "result": "Present agent tool requests and approvals in the existing canvas",
+      "owners": [
+        "Hello Avery Goodman",
+        "Nephew One",
+        "Automata",
+        "Approval Engine"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Test a real approved local action and refusal",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r02",
+      "title": "AI State Loading",
+      "role": "Show planned, running, finished and failed agent steps",
+      "result": "Show planned, running, finished and failed agent steps",
+      "owners": [
+        "ACT V5",
+        "Grand Canvas",
+        "Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Compare live progress states to owner receipts",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r03",
+      "title": "AI Context Meter",
+      "role": "Show actual model context consumption, not invented capacity",
+      "result": "Show actual model context consumption, not invented capacity",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Bind a real local model usage receipt",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r04",
+      "title": "Marking Menu",
+      "role": "Explore spatial gesture navigation without replacing canvas rails",
+      "result": "Explore spatial gesture navigation without replacing canvas rails",
+      "owners": [
+        "Grand Canvas",
+        "Chromatophore",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Test five-finger and touch/keyboard focus",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r05",
+      "title": "Synced Transcript",
+      "role": "Synchronize speech text and media timing",
+      "result": "Synchronize speech text and media timing",
+      "owners": [
+        "SaidTHAT",
+        "CameraTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Test real locally transcribed sample",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r06",
+      "title": "AI Diff Review",
+      "role": "Review proposed code/UI changes before acceptance",
+      "result": "Review proposed code/UI changes before acceptance",
+      "owners": [
+        "Nephew One",
+        "SkillTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Compare a synthetic verified diff",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "kokonutui-r07",
+      "title": "AI Inline Citations",
+      "role": "Show evidence pointers inside an agent conversation",
+      "result": "Show evidence pointers inside an agent conversation",
+      "owners": [
+        "ResearchTHAT",
+        "RecapTHAT",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kokonutui/review.md",
+      "why": "Earlier proposeTHAT assessment of kokonutui; recommendation to validate, not installed feature",
+      "next_test": "Test link-back to original source",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

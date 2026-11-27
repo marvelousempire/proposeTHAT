@@ -10,5 +10,7 @@
   "door": null,
   "port": null,
   "installed": false,
-  "tested": false
+  "tested": false,
+  "id": "unsloth-studio-mac-mlx-gap",
+  "review_date": "2026-11-23"
 }

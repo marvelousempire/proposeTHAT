@@ -1,0 +1,29 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "arc-sort-0-1-1",
+  "kind": "software",
+  "review_date": "2026-11-20",
+  "state": "source-reviewed-runtime-unverified",
+  "upstream": {
+    "repository": "Athlitix/arcsort",
+    "url": "https://github.com/Athlitix/arcsort",
+    "revision": null,
+    "license": "Apache-2.0, published; checkout verification required"
+  },
+  "existing_comparison": [
+    "TrackThat",
+    "CameraTHAT",
+    "READYPLAY",
+    "ELSE",
+    "ACT V3 M1",
+    "ACT V4",
+    "ACT V5",
+    "stackTHAT",
+    "NetworkTHAT",
+    "ClusterTHAT",
+    "SkillTHAT"
+  ],
+  "installed": false,
+  "tested": false,
+  "decision": "isolated-evaluation"
+}

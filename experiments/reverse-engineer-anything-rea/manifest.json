@@ -1,0 +1,24 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "reverse-engineer-anything-rea",
+  "kind": "developer-tool",
+  "review_date": "2026-11-19",
+  "status": "source-identified-lawful-research-only",
+  "upstream": {
+    "repository": "morluto/rea",
+    "url": "https://github.com/morluto/rea",
+    "revision": null,
+    "license": "MIT reported; verify exact commit"
+  },
+  "association": {
+    "subject": "storytold ArtCraft creative apps",
+    "state": "unverified",
+    "note": "No source evidence that this particular REA software created the ArtCraft apps."
+  },
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "door": null,
+  "port": null
+}

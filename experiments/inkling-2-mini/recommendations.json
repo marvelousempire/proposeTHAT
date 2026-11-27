@@ -15,7 +15,7 @@
         "ClusterTHAT",
         "BenchmarkTHAT"
       ],
-      "status": "locally-tested",
+      "status": "test",
       "evidence_state": "verified",
       "source_ref": "experiments/inkling-2-mini/review.md",
       "why": "Advance the existing weekly-six proposal under the operator\u2019s November 27 request; retain the existing local-model study as its comparison owner.",
@@ -24,7 +24,8 @@
         "function_owner": "Hermes local-model integration",
         "result_owner": "Independent fixture validation"
       },
-      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json",
+      "prior_status": "locally-tested"
     },
     {
       "id": "inkling-2-mini-r02",
@@ -37,7 +38,7 @@
         "ClusterTHAT",
         "BenchmarkTHAT"
       ],
-      "status": "locally-tested",
+      "status": "test",
       "evidence_state": "verified",
       "source_ref": "experiments/inkling-2-mini/review.md",
       "why": "Advance the existing weekly-six proposal under the operator\u2019s November 27 request; retain the existing local-model study as its comparison owner.",
@@ -46,7 +47,8 @@
         "function_owner": "Hermes local-model integration",
         "result_owner": "Independent fixture validation"
       },
-      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json",
+      "prior_status": "locally-tested"
     },
     {
       "id": "inkling-2-mini-r03",
@@ -59,7 +61,7 @@
         "ClusterTHAT",
         "BenchmarkTHAT"
       ],
-      "status": "locally-tested",
+      "status": "test",
       "evidence_state": "verified",
       "source_ref": "experiments/inkling-2-mini/review.md",
       "why": "Advance the existing weekly-six proposal under the operator\u2019s November 27 request; retain the existing local-model study as its comparison owner.",
@@ -68,7 +70,8 @@
         "function_owner": "Hermes local-model integration",
         "result_owner": "Independent fixture validation"
       },
-      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json",
+      "prior_status": "locally-tested"
     }
   ]
 }

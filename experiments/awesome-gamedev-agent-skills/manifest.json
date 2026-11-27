@@ -1,0 +1,37 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "awesome-gamedev-agent-skills",
+  "review_date": "2026-11-19",
+  "kind": "skill",
+  "status": "reviewed-source-intake-no-local-install",
+  "upstream": {
+    "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "revision": null,
+    "license": "Apache-2.0 per publisher; verify at pinned revision"
+  },
+  "publisher_claims": {
+    "skills": 79,
+    "engines": 12,
+    "router_accuracy_percent": 98.7,
+    "claim_test_prompts": 366,
+    "claim_engine_compile_coverage": "10 of 12 engine toolchains; publisher reported, not independently reproduced"
+  },
+  "owners": [
+    "gameTHAT",
+    "ROMTHAT",
+    "SkillTHAT",
+    "AI Skills Library",
+    "ACT V5",
+    "Grand Canvas/Automata",
+    "SequenceTHAT",
+    "stackTHAT",
+    "ClusterTHAT"
+  ],
+  "installed": false,
+  "tested": false,
+  "hardware_verified": false,
+  "output_verified": false,
+  "door": null,
+  "port": null
+}

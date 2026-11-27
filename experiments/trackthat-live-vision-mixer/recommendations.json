@@ -1,0 +1,238 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "trackthat-live-vision-mixer",
+  "recorded_at": "2026-11-20",
+  "recommendations": [
+    {
+      "id": "trackthat-live-vision-mixer-r01",
+      "title": "Live Vision Mixer",
+      "role": "Per-tool source-backed controls and overlays",
+      "result": "UI opens within real TrackThat Live stage",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-live-mixer from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Serve Live page and test controls",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-live-mixer",
+      "version": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r02",
+      "title": "EfficientDet-Lite0 detector",
+      "role": "Class boxes, confidences and receipts",
+      "result": "Real observed boxes accurately match camera objects",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-efficientdet from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Run real moving multiclass clip with hash",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-efficientdet",
+      "version": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r03",
+      "title": "OpenCV CSRT pixel tracking",
+      "role": "Selected box follows pixels",
+      "result": "Loss and re-lock measured",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-csrt from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Test long occlusion and re-lock",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-csrt",
+      "version": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r04",
+      "title": "YOLO isolated adapter",
+      "role": "Optionally run a specific licensed YOLO model",
+      "result": "Independent actual model proof and overlay",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-yolo from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Identify licensed weights and benchmark",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-yolo",
+      "version": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r05",
+      "title": "Approved personal labels / recognition",
+      "role": "Manual pet alias and consent-governed household identity",
+      "result": "Reviewable correction, deletion and uncertainty",
+      "owners": [
+        "TrackThat / CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-face-profiles from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Define privacy and explicit enrollment",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-face-profiles",
+      "version": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r06",
+      "title": "Crossing-target identity continuity",
+      "role": "Track fast people/cats/balls crossing paths",
+      "result": "Measured ID switches and recovery",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-multi-crossings from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Run labeled real crossings",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-multi-crossings",
+      "version": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r07",
+      "title": "Discovered instrument registry",
+      "role": "Distinguish configured from actual loadable/running workers",
+      "result": "No fabricated count",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-instrument-inventory from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Query live registry and reconcile",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-instrument-inventory",
+      "version": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r08",
+      "title": "Per-worker evidence receipts",
+      "role": "Record model version/frame provenance/uncertainty",
+      "result": "Receipt readback and valid tracking state",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-receipts from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Test stale/restart/no camera",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-receipts",
+      "version": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r09",
+      "title": "Exact audit archive + ACT consumers",
+      "role": "Immutable byte source, line-map, renderer projections",
+      "result": "Exact bytes plus separate real UI parity",
+      "owners": [
+        "TrackThat / ACT V3 M1 / ACT V4"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-arc-audit from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Pin canonical hash and test Settings per build",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-arc-audit",
+      "version": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r10",
+      "title": "Live Mixer CI repair",
+      "role": "Fix failed test and preserve diagnostics",
+      "result": "Actual green run on exact head",
+      "owners": [
+        "TrackThat / GitHub Actions"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-ci-repair from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Reproduce and fix, record run",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-ci-repair",
+      "version": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r11",
+      "title": "OneMac/ FiveMac GIT THAT handoff",
+      "role": "Fetch, reconcile, test, launch and receive",
+      "result": "Running app with independent receiver evidence",
+      "owners": [
+        "Nephew One / Gitea"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-git-that from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Run real owner commands",
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat named source implementation",
+        "result_owner": "Niece One / independent TrackThat and ACT receiver"
+      },
+      "adoption_receipt": null,
+      "external_id": "trackthat-git-that",
+      "version": null
+    }
+  ]
+}

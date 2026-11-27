@@ -1,0 +1,178 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "drone-that-private-flying-scout",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from the current conversation and Imagine That PR #9 / Issue #10; historical wording paraphrased, not falsely claimed verbatim",
+  "recommendations": [
+    {
+      "id": "drone-that-private-flying-scout-r01",
+      "title": "Compatible Crazyflie starter platform",
+      "role": "Compare one Crazyflie 2.1+ or Brushless package and factory guards/radio/sensors",
+      "result": "Verified single-kit bill of materials and local-control compatibility",
+      "owners": [
+        "Drone That",
+        "Table That",
+        "ResearchTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/drone-that-private-flying-scout/review.md",
+      "why": "Preserve this separately actionable part of the founder's Drone That concept without implying an installed or tested feature",
+      "next_test": "Check exact Bitcraze kit and deck support, current vendor stock, price and documentation",
+      "receiving": {
+        "function_owner": "Nephew One / named Drone That implementation owner",
+        "result_owner": "Niece One / independent receiving owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "drone-that-private-flying-scout-r02",
+      "title": "Snapmaker 2.0 restoration and fixtures",
+      "role": "Verify original model/accessories and print a noncritical landing-pad fixture",
+      "result": "Measured calibration print and reusable CAD/print fixture",
+      "owners": [
+        "Snapmaker",
+        "MakeTHAT",
+        "Drone That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/drone-that-private-flying-scout/review.md",
+      "why": "Preserve this separately actionable part of the founder's Drone That concept without implying an installed or tested feature",
+      "next_test": "Physically identify Snapmaker model, diagnose repair status, print and measure a calibration part",
+      "receiving": {
+        "function_owner": "Nephew One / named Drone That implementation owner",
+        "result_owner": "Niece One / independent receiving owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "drone-that-private-flying-scout-r03",
+      "title": "Protected radio and first supervised flight",
+      "role": "Use factory controller, guarded propellers and local Mac radio tests",
+      "result": "Logged telemetry, supervised hover and demonstrated immediate stop",
+      "owners": [
+        "Drone That",
+        "FiveMac",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/drone-that-private-flying-scout/review.md",
+      "why": "Preserve this separately actionable part of the founder's Drone That concept without implying an installed or tested feature",
+      "next_test": "Prove local telemetry with motors off, then supervised hover, land and stop in a controlled area",
+      "receiving": {
+        "function_owner": "Nephew One / named Drone That implementation owner",
+        "result_owner": "Niece One / independent receiving owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "drone-that-private-flying-scout-r04",
+      "title": "Private camera and video handling",
+      "role": "Evaluate payload-safe camera, wireless transport and privacy boundaries",
+      "result": "Local image capture with no unauthorized cloud transmission",
+      "owners": [
+        "CameraTHAT",
+        "Drone That",
+        "Private Spot"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/drone-that-private-flying-scout/review.md",
+      "why": "Preserve this separately actionable part of the founder's Drone That concept without implying an installed or tested feature",
+      "next_test": "Verify exact deck, weight, power and transmission; receive one locally captured frame with consent",
+      "receiving": {
+        "function_owner": "Nephew One / named Drone That implementation owner",
+        "result_owner": "Niece One / independent receiving owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "drone-that-private-flying-scout-r05",
+      "title": "DGX and NAS processing pipeline",
+      "role": "Test local-only camera inference and protected footage storage",
+      "result": "Local inference result, NAS readback and access-control receipt",
+      "owners": [
+        "ClusterTHAT",
+        "NetworkTHAT",
+        "DGX Spark",
+        "UGREEN NAS"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/drone-that-private-flying-scout/review.md",
+      "why": "Preserve this separately actionable part of the founder's Drone That concept without implying an installed or tested feature",
+      "next_test": "Use a synthetic clip to prove local DGX processing and NAS save/retrieve before live drone capture",
+      "receiving": {
+        "function_owner": "Nephew One / named Drone That implementation owner",
+        "result_owner": "Niece One / independent receiving owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "drone-that-private-flying-scout-r06",
+      "title": "Nephew and Automata mission authorization",
+      "role": "Attach launch permission to existing approval engine and actor roles",
+      "result": "Unauthorized missions refused and permitted supervised request auditable",
+      "owners": [
+        "Nephew One",
+        "Automata",
+        "Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/drone-that-private-flying-scout/review.md",
+      "why": "Preserve this separately actionable part of the founder's Drone That concept without implying an installed or tested feature",
+      "next_test": "Run mock mission approval/refusal; show no bypass of onboard safety controls",
+      "receiving": {
+        "function_owner": "Nephew One / named Drone That implementation owner",
+        "result_owner": "Niece One / independent receiving owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "drone-that-private-flying-scout-r07",
+      "title": "Navigation and safe docking research",
+      "role": "Evaluate positioning, protective landing and approved charging options",
+      "result": "Repeated controlled landings and safe charging, only after earlier gates",
+      "owners": [
+        "Drone That",
+        "MakeTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/drone-that-private-flying-scout/review.md",
+      "why": "Preserve this separately actionable part of the founder's Drone That concept without implying an installed or tested feature",
+      "next_test": "Measure positioning error in protected area and test an approved dock without unsafe exposed contacts",
+      "receiving": {
+        "function_owner": "Nephew One / named Drone That implementation owner",
+        "result_owner": "Niece One / independent receiving owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "drone-that-private-flying-scout-r08",
+      "title": "Table That and cross-repository acceptance record",
+      "role": "Keep complete purchasing, hardware and verification catalog linked to source",
+      "result": "Discoverable card, exact sources, purchase approval and each real test receipt",
+      "owners": [
+        "Table That",
+        "Imagine That",
+        "proposeTHAT",
+        "That App Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/drone-that-private-flying-scout/review.md",
+      "why": "Preserve this separately actionable part of the founder's Drone That concept without implying an installed or tested feature",
+      "next_test": "Verify full catalog links and tests, then add owner-side physical gate receipts without overwriting history",
+      "receiving": {
+        "function_owner": "Nephew One / named Drone That implementation owner",
+        "result_owner": "Niece One / independent receiving owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

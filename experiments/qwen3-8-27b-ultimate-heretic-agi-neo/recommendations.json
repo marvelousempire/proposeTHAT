@@ -1,0 +1,71 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "qwen3-8-27b-ultimate-heretic-agi-neo",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "qwen3-8-27b-ultimate-heretic-agi-neo-r01",
+      "title": "Q4 versus Q5 local benchmark",
+      "role": "Compare exact GGUF variants against current protected model",
+      "result": "Compare exact GGUF variants against current protected model",
+      "owners": [
+        "FiveMac",
+        "Hermes",
+        "ModelTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwen3-8-27b-ultimate-heretic-agi-neo/review.md",
+      "why": "Earlier proposeTHAT assessment of qwen3-8-27b-ultimate-heretic-agi-neo; recommendation to validate, not installed feature",
+      "next_test": "Measure same prompts locally with memory and time receipts",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "qwen3-8-27b-ultimate-heretic-agi-neo-r02",
+      "title": "Tool-calling and reasoning challenge",
+      "role": "Assess third-party modified Qwen quality without trusting marketing",
+      "result": "Assess third-party modified Qwen quality without trusting marketing",
+      "owners": [
+        "Hermes",
+        "Nephew One",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwen3-8-27b-ultimate-heretic-agi-neo/review.md",
+      "why": "Earlier proposeTHAT assessment of qwen3-8-27b-ultimate-heretic-agi-neo; recommendation to validate, not installed feature",
+      "next_test": "Run owned 24-tool schema evaluation",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "qwen3-8-27b-ultimate-heretic-agi-neo-r03",
+      "title": "Training checkpoint eligibility",
+      "role": "Separate inference GGUF from an Unsloth-trainable base",
+      "result": "Separate inference GGUF from an Unsloth-trainable base",
+      "owners": [
+        "ModelTHAT",
+        "SkillTHAT",
+        "Unsloth"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/qwen3-8-27b-ultimate-heretic-agi-neo/review.md",
+      "why": "Earlier proposeTHAT assessment of qwen3-8-27b-ultimate-heretic-agi-neo; recommendation to validate, not installed feature",
+      "next_test": "Verify actual source checkpoint and LoRA compatibility",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

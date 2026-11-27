@@ -2,7 +2,7 @@
   "schema": "proposethat.experiment/v1",
   "status": "hold",
   "upstream": {
-    "url": null,
+    "url": "https://gitmore.app/averygoodman/yousirjuan",
     "revision": null,
     "license": null
   },
@@ -10,5 +10,7 @@
   "door": null,
   "port": null,
   "installed": false,
-  "tested": false
+  "tested": false,
+  "id": "nas-preferred-gateway-eth0",
+  "review_date": "2026-11-23"
 }

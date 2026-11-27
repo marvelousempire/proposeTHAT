@@ -1,0 +1,27 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "REPLACE_WITH_EXPERIMENT_SLUG",
+  "recorded_at": "YYYY-MM-DD",
+  "provenance": "Original user request and primary source; preserve exact references, never invent historical quotations",
+  "recommendations": [
+    {
+      "id": "REPLACE_WITH_EXPERIMENT_SLUG-r01",
+      "title": "REPLACE WITH REAL RECOMMENDATION",
+      "role": "What useful capability it fills",
+      "result": "What actual outcome would prove it",
+      "owners": [
+        "EXISTING THAT OWNER"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/REPLACE_WITH_EXPERIMENT_SLUG/review.md",
+      "why": "Source-grounded reason from the actual study",
+      "next_test": "Smallest safe measurable test",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

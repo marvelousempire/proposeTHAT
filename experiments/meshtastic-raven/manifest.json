@@ -1,0 +1,33 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "meshtastic-raven",
+  "review_date": "2026-11-19",
+  "kind": "communications-transport",
+  "status": "existing-raven-owner-hardware-pilot-not-commissioned",
+  "upstream": {
+    "repository": "meshtastic/firmware",
+    "url": "https://github.com/meshtastic/firmware",
+    "revision": null,
+    "license": "GPL-3.0 firmware; verify complete dependency licenses and exact versions"
+  },
+  "related_sources": [
+    "https://github.com/meshtastic/python",
+    "https://meshtastic.org/docs/overview/encryption/"
+  ],
+  "owner": "marvelousempire/raven-fcs",
+  "owner_records": [
+    "docs/USA-SOUTHEAST-HARDWARE-PILOT.md",
+    "docs/DECENTRALIZED-PUBLISHING-AND-MESH-HANDBOOK.md",
+    "docs/DECENTRALIZED-CORE-DEVELOPMENT.md"
+  ],
+  "hardware_candidate": "Five Heltec WiFi LoRa 32 V3 HF devices (ESP32-S3 + SX1262), per Raven's existing pilot; purchase/physical possession not verified",
+  "regional_gate": "US 902–928 MHz, equipment/antenna/FCC receipts required",
+  "transmit_permitted": false,
+  "installed": false,
+  "tested": false,
+  "radio_delivery_verified": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "door": null,
+  "port": null
+}

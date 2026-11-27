@@ -1,0 +1,71 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "kitesurf",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "kitesurf-r01",
+      "title": "Local-only agent browser experiment",
+      "role": "Compare lightweight renderer with current private Chromium",
+      "result": "Compare lightweight renderer with current private Chromium",
+      "owners": [
+        "Hello Avery Goodman",
+        "ACT V5 Browser",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kitesurf/review.md",
+      "why": "Earlier proposeTHAT assessment of kitesurf; recommendation to validate, not installed feature",
+      "next_test": "Prove no cloud Workers or private egress",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "kitesurf-r02",
+      "title": "CDP and page observation",
+      "role": "Study interoperable local page inspection and screenshots",
+      "result": "Study interoperable local page inspection and screenshots",
+      "owners": [
+        "Hello Browser",
+        "ResearchTHAT",
+        "proposeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kitesurf/review.md",
+      "why": "Earlier proposeTHAT assessment of kitesurf; recommendation to validate, not installed feature",
+      "next_test": "Compare an original local test page",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "kitesurf-r03",
+      "title": "Prompt-injection and remote control guard",
+      "role": "Reject hosted browser endpoints and untrusted tool calls",
+      "result": "Reject hosted browser endpoints and untrusted tool calls",
+      "owners": [
+        "Approval Engine",
+        "SkillTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/kitesurf/review.md",
+      "why": "Earlier proposeTHAT assessment of kitesurf; recommendation to validate, not installed feature",
+      "next_test": "Exercise controlled refusal fixtures",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

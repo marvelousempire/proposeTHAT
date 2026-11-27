@@ -1,0 +1,32 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "hermes-cua-driver",
+  "kind": "software",
+  "review_date": "2026-11-19",
+  "status": "existing-owner-research-offline-proof-pending",
+  "upstream": {
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "revision": null,
+    "license": "MIT per upstream, pin current source"
+  },
+  "role": "Native app computer control for existing Hermes",
+  "expected_result": "Prove authorized local Mac desktop actions without moving the real cursor or exposing private screen data to remote models",
+  "existing_owners": [
+    "Hermes/Hello",
+    "Nephew",
+    "Automata",
+    "Drive My Mac",
+    "ACT V5 Browser",
+    "Approval Engine"
+  ],
+  "installed": false,
+  "tested": false,
+  "hardware_verified": false,
+  "output_verified": false,
+  "local_first_required": true,
+  "cloud_inference_allowed": false,
+  "private_data_egress_allowed": false,
+  "default_service_changed": false,
+  "door": null,
+  "port": null
+}

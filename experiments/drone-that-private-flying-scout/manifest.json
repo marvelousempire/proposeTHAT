@@ -1,0 +1,25 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "drone-that-private-flying-scout",
+  "kind": "other",
+  "review_date": "2026-11-19",
+  "state": "concept-source-merged-hardware-unverified",
+  "upstream": {
+    "repository": "marvelousempire/imaginethat",
+    "url": "https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout",
+    "revision": "e89b8d38f09a8442186880dc1a9f005da14a5da0",
+    "license": "internal-concept-not-an-upstream-code-license"
+  },
+  "source_history": {
+    "origin": "Imagine That PR #9",
+    "physical_acceptance": "Imagine That Issue #10"
+  },
+  "installed": false,
+  "feature_tested": false,
+  "decision": "research",
+  "limits": [
+    "Snapmaker model and repair status unverified",
+    "No purchase or physical flight",
+    "No local Mac/DGX/NAS connection proven"
+  ]
+}

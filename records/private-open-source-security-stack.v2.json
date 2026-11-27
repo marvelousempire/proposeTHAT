@@ -1,0 +1,353 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "private-open-source-security-stack",
+    "kind": "security",
+    "source": "https://github.com/wazuh/wazuh",
+    "reviewed_at": "2026-11-20",
+    "upstream_revision": null,
+    "license": "Composite open-source proposal; check Wazuh GPLv2, Velociraptor AGPLv3, osquery Apache-2.0, Falco Apache-2.0 and Suricata GPLv2 by pinned release",
+    "prior_reviews": [
+      "experiments/private-open-source-security-stack/review.md",
+      "experiments/crowdstrike-falcon-local-security/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Qualify a self-hosted security architecture composed of Wazuh, Velociraptor, osquery, Falco and Suricata, using existing THAT security owners",
+    "expected_result": "Independent receiver can inspect local synthetic endpoint/network alerts, trace evidence, confirm no unauthorized data egress and restore from test backup",
+    "acceptance": [
+      "Compare real owners and currently installed security tooling before proposals",
+      "Verify actual licenses and currently supported versions of all candidate components",
+      "Use isolated test endpoint and server with synthetic alerts; no new agent on production hosts",
+      "Measure latency, resource use, false positives, local storage, egress and restore",
+      "Provide Niece independent result and operator-authorized deployment decision"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "AI Skills Library",
+      "skillTHAT",
+      "stackTHAT",
+      "MakeTHAT",
+      "Systems Activity Health Studio",
+      "MonitorTHAT",
+      "DiagnoseTHAT",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "BenchmarkTHAT",
+      "ACT V5",
+      "Automata",
+      "Nephew One",
+      "Niece One",
+      "Paid In Full"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Confirm current actual security installations",
+      "Local server host and spare resources",
+      "Exact component licenses and pinned secure builds",
+      "Local agent compatibility for Mac Tahoe 27, Ubuntu DGX and NAS",
+      "Independently evidenced professional engineering evaluation",
+      "Local test data and network egress readback",
+      "Approval for any privileged sensor installation",
+      "Treat CrowdStrike only as optional historical feature comparator, not a purchasing or deployment target"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Wazuh endpoint and local central management, Velociraptor investigations, osquery inventory, Falco Linux runtime, Suricata network monitoring are candidate complementary functions, not an independently accepted deployment",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Owner-governed local retention and data custody",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Existing THAT monitoring, diagnosis and visualization ownership",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Do not create duplicate security center outside Systems Activity Health Studio"
+    ],
+    "reusable_parts": [
+      "Wazuh local server and agents",
+      "Velociraptor for bounded endpoint investigation",
+      "osquery for inventory and queries",
+      "Falco for Linux/container runtime only",
+      "Suricata for authorized network observability"
+    ]
+  },
+  "hardware": {
+    "authority": "NetworkTHAT / ClusterTHAT latest verified physical inventory required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "FiveMac Apple Silicon: protected, not a first sensor target",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Current OS and hardware proof pending",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "DGX Spark: protect existing Hermes/Qwen runtime; only read-only host audit",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Current OS and hardware proof pending",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "ugreen-nas",
+        "identity_evidence": "UGREEN NAS: candidate local storage, no production Docker privileges",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Current OS and hardware proof pending",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "isolated-linux-server",
+        "identity_evidence": "Dedicated isolated Linux server/VM: candidate, host not qualified",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Current OS and hardware proof pending",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Private Linux server for Wazuh candidate and optional Velociraptor",
+      "Current signed packages and architecture support confirmed before pilot",
+      "Isolated test endpoint, network ACL and local alert/evidence storage",
+      "Explicit authorization for endpoint privileges",
+      "Retention, backups, access controls, updates and rollback verified"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Locally hosted security findings and investigation evidence",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "isolated-linux-server",
+        "kind": "single",
+        "workers": [
+          "isolated-linux-server"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Real isolated host and resource budget not verified"
+      },
+      {
+        "id": "parallel-sensor-analysis",
+        "kind": "parallel",
+        "workers": [
+          "isolated-linux-server"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No proven parallel service capacity or data custody"
+      },
+      {
+        "id": "local-event-pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "isolated-linux-server"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No end-to-end event and dashboard integration tested"
+      },
+      {
+        "id": "distributed-model-not-applicable",
+        "kind": "distributed-model",
+        "workers": [
+          "isolated-linux-server"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No distributed model required for defensive monitoring"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Keep production DGX, NAS and FiveMac untouched until independent disposable-host acceptance"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Privileged endpoint sensors may disrupt systems or expose sensitive machine activity",
+      "False alerts, retention growth and rules-update supply chain",
+      "Not every component has equivalent prevention or Falcon parity",
+      "Licensing and optional paid features must be audited individually",
+      "Mac version support and Linux kernel compatibility may change",
+      "Sensor telemetry may cross security zones without approved network boundaries"
+    ],
+    "data_boundary": "Local event custody; no private logs to external vendor; approved updates explicitly documented",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/private-open-source-security-stack",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Inspect installed controls and source evidence first",
+      "Pin signed releases, license and trusted build hashes",
+      "Build disposable Linux server and synthetic Mac/Linux test endpoints only after approval",
+      "Measure detection, audit logs, privacy egress, false positives and overhead",
+      "Restore server from backup and verify event reconstruction",
+      "Receive independent Niece acceptance then propose opt-in rollout"
+    ],
+    "rollback": "Research packet has no runtime effects; disposable test host can be destroyed and backup checked"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Candidate open-source architecture, professional independent endorsement and device/runtime acceptance not yet proved",
+    "next_action": "Start with Wazuh and Velociraptor in isolated lab; add osquery, Falco and Suricata only if separate gap tests justify",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

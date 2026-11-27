@@ -1,0 +1,417 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "hermes-cua-driver",
+    "kind": "software",
+    "source": "https://github.com/NousResearch/hermes-agent",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": null,
+    "prior_reviews": [
+      "experiments/hermes-cua-driver/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Add native desktop computer control through Hermes existing built-in computer_use wrapper",
+    "expected_result": "Local tool-model controls Finder and owner-approved macOS UI with Cua Driver, bounded approvals and verified no-foreground behavior",
+    "acceptance": [
+      "Exact local runtime proof",
+      "No private data sent to enterprise model providers",
+      "Independent useful result and a rollback receipt"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "Hermes",
+      "Hello",
+      "Nephew",
+      "Automata",
+      "Drive My Mac",
+      "ACT V5"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "Hello/Nephew already has private Playwright, CDP and Safari control, plus Automata authorization",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "open_owners": [
+      "Actual installed versions / running health require current owner readback"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Built-in Hermes computer_use wrapper backed by cross-platform cua-driver with background accessibility and protected manifests",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Hello/Nephew already has private Playwright, CDP and Safari control, plus Automata authorization",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Local AI agent tooling",
+      "Owner-controlled execution"
+    ],
+    "reusable_parts": [
+      "Pin exact Hermes revision and cua-driver package",
+      "Read-only hermes computer-use status and doctor on actual FiveMac",
+      "Verify local model endpoint and approved capability manifest",
+      "Run one synthetic disposable desktop task, no private credentials"
+    ]
+  },
+  "hardware": {
+    "authority": "marvelousempire/yousirjuan docs/NETWORKTHAT.md + hardware/dgx-spark-official-spec.md; dated, not currently probed",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "marvelousempire/yousirjuan:docs/NETWORKTHAT.md (2026-11-10 profile)",
+        "configured_runtime": [
+          "Apple M5 Max, 18 CPU cores, 40 GPU cores, 128 GB unified memory, 8 TB internal",
+          "Historical MLX/Metal; current inference engine and allocatable memory must be measured"
+        ],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": 128,
+        "compute": "Apple Metal, MLX/GGUF candidates; actual engine must be re-read",
+        "health": "stale",
+        "observed_at": "2026-11-10",
+        "custom_tuning": [
+          "Owner-described fully configured M5 Max, HyperDrive Next TB5; current power mode and inference settings unverified"
+        ],
+        "reserved_services": [
+          "Do not change active Hermes/MLX models or voice services"
+        ],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "marvelousempire/yousirjuan:hardware/dgx-spark-official-spec.md",
+        "configured_runtime": [
+          "NVIDIA Grace Blackwell GB10, 20 CPU cores, 128 GB unified memory, 4 TB class internal NVMe",
+          "Custom vLLM Qwen3-32B-FP8 protected service recorded; exact current tuning not independently rechecked"
+        ],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": 128,
+        "compute": "NVIDIA CUDA, vLLM production; specialty llama.cpp only if admitted",
+        "health": "stale",
+        "observed_at": null,
+        "custom_tuning": [
+          "Protected Qwen3-32B-FP8 service documented historically; actual custom kernels, memory, backend and isolation to be freshly verified"
+        ],
+        "reserved_services": [
+          "Do not stop or evict existing Qwen3-32B-FP8 without approved maintenance"
+        ],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "onemac",
+        "identity_evidence": "marvelousempire/yousirjuan:docs/NETWORKTHAT.md",
+        "configured_runtime": [
+          "M1 8 GB unified memory; direct HyperDrive Next/SymA attachment historically recorded"
+        ],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": 8,
+        "compute": "CPU/Apple Metal limited; secondary I/O and orchestration candidate",
+        "health": "stale",
+        "observed_at": "2026-11-10",
+        "custom_tuning": [
+          "No assumed accelerated model runtime"
+        ],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": [
+      {
+        "id": "fivemac-internal",
+        "machine": "fivemac",
+        "protocol": "internal NVMe",
+        "capacity_gb": 8000,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "hyperdrive-next-symb",
+        "machine": "fivemac",
+        "protocol": "Thunderbolt 5 attachment; verify negotiated speed and two 2 TB Samsung 990 Pro slots independently",
+        "capacity_gb": 4000,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "ugreen-dxp6800-pro",
+        "machine": "dgx-spark",
+        "protocol": "direct 10 GbE NAS path; verify current connection, filesystem and free space",
+        "capacity_gb": null,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-internal",
+        "machine": "dgx-spark",
+        "protocol": "internal NVMe",
+        "capacity_gb": 4000,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ]
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Pin exact Hermes revision and cua-driver package",
+      "Read-only hermes computer-use status and doctor on actual FiveMac",
+      "Verify local model endpoint and approved capability manifest",
+      "Run one synthetic disposable desktop task, no private credentials"
+    ],
+    "installed_runtime_evidence": [],
+    "format": null,
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "five-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No active resource and actual task measurement; preserve protected Qwen/Hermes services"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No active resource and actual task measurement; preserve protected Qwen/Hermes services"
+      },
+      {
+        "id": "parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No active resource and actual task measurement; preserve protected Qwen/Hermes services"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No active resource and actual task measurement; preserve protected Qwen/Hermes services"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No active resource and actual task measurement; preserve protected Qwen/Hermes services"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Evaluate local single worker, independent tasks and pipelines; no pooled GPU or unproven cross-vendor sharding"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Private prompts, screenshots and agent memory could leave local system via plugin/provider defaults",
+      "Existing running Hermes/Qwen disruption",
+      "Unsigned or unreviewed downloaded dependencies"
+    ],
+    "data_boundary": "Local-only inference, execution, storage and agent memory; public source retrieval is separate, no hosted AI or private egress",
+    "authorization": "not-requested",
+    "protect_running_services": true,
+    "local_first": {
+      "execution": "unknown",
+      "inference": "unknown",
+      "browser_control": "unknown",
+      "private_data_egress": "unknown",
+      "cloud_fallback": "disabled",
+      "endpoint_policy": "deny-by-default",
+      "proven_by": null,
+      "test_state": "unverified"
+    }
+  },
+  "experiment": {
+    "folder": "experiments/hermes-cua-driver",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Pin exact Hermes revision and cua-driver package",
+      "Read-only hermes computer-use status and doctor on actual FiveMac",
+      "Verify local model endpoint and approved capability manifest",
+      "Run one synthetic disposable desktop task, no private credentials"
+    ],
+    "rollback": "Stop experiment-owned process only; restore exact prior configuration; never switch production default"
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Existing Hermes version/driver presence and Mac permissions not independently verified",
+    "next_action": "Pin exact Hermes revision and cua-driver package",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

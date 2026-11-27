@@ -1,0 +1,92 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "hermes-local-model-lineup",
+  "recorded_at": "2026-11-19",
+  "provenance": "Curated from accessible November 19 proposeTHAT discussion and committed experiment review; not a claim of verbatim transcript or feature implementation",
+  "recommendations": [
+    {
+      "id": "hermes-local-model-lineup-r01",
+      "title": "Local Qwen baseline and challenger league",
+      "role": "Compare current protected Qwen with new compatible models",
+      "result": "Compare current protected Qwen with new compatible models",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-local-model-lineup/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-local-model-lineup; recommendation to validate, not installed feature",
+      "next_test": "Run same-task locally on eligible engines",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-local-model-lineup-r02",
+      "title": "Unsloth LoRA QLoRA training lane",
+      "role": "Find checkpoints truly trainable on actual NVIDIA hardware",
+      "result": "Find checkpoints truly trainable on actual NVIDIA hardware",
+      "owners": [
+        "ModelTHAT",
+        "SkillTHAT",
+        "DGX Spark"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-local-model-lineup/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-local-model-lineup; recommendation to validate, not installed feature",
+      "next_test": "Verify one supported small model training pass",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-local-model-lineup-r03",
+      "title": "Mac MLX and GGUF options",
+      "role": "Compare MLX and llama.cpp hardware routes without service disruption",
+      "result": "Compare MLX and llama.cpp hardware routes without service disruption",
+      "owners": [
+        "FiveMac",
+        "stackTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-local-model-lineup/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-local-model-lineup; recommendation to validate, not installed feature",
+      "next_test": "Measure tokens per second, quality and memory",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "hermes-local-model-lineup-r04",
+      "title": "Local privacy model routing",
+      "role": "No enterprise fallback or remote agents",
+      "result": "No enterprise fallback or remote agents",
+      "owners": [
+        "Hello Avery Goodman",
+        "Automata",
+        "Hermes"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/hermes-local-model-lineup/review.md",
+      "why": "Earlier proposeTHAT assessment of hermes-local-model-lineup; recommendation to validate, not installed feature",
+      "next_test": "Verify deny-by-default egress",
+      "receiving": {
+        "function_owner": "Nephew One / named implementation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
