@@ -3,7 +3,7 @@
   "id": "inkling-2-mini",
   "kind": "model",
   "review_date": "2026-11-27",
-  "status": "authorized-local-trial-downloading",
+  "status": "local-trial-verified",
   "upstream": {
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
@@ -12,10 +12,21 @@
   "target_machine": "FiveMac",
   "door": null,
   "port": 18480,
-  "installed": false,
-  "tested": false,
+  "installed": true,
+  "tested": true,
   "default_service_changed": false,
   "cloud_inference_allowed": false,
   "private_data_egress_allowed": false,
-  "related_study": "https://github.com/marvelousempire/proposeTHAT/tree/6c4aef3ff473fda36083dd849a290b1d84766cbc/experiments/hermes-local-model-lineup"
+  "related_study": "https://github.com/marvelousempire/proposeTHAT/tree/6c4aef3ff473fda36083dd849a290b1d84766cbc/experiments/hermes-local-model-lineup",
+  "hardware_verified": true,
+  "output_verified": true,
+  "runtime": {
+    "name": "Ollama",
+    "version": "0.40.18",
+    "runner": "MLX",
+    "model": "inkling-2-mini:26b-a5b-nvfp4",
+    "model_digest": "d183b1321cb57f018c738d2a826d70f575656fbcb7cec67f333d15b0f6a3d178",
+    "context_length": 8192
+  },
+  "proof": "runtime-receipt.json"
 }

@@ -5,8 +5,9 @@ SHELL := /bin/bash
 help:
 	@printf '%s\n' 'make check  - validate experiment records' 'make go     - start approved experiment' 'make start  - same as go' 'make test   - run real tests' 'make status - check experiment only' 'make stop   - stop experiment only'
 check:
-	@test -s README.md && test -s review.md && test -s manifest.json || { echo "HOLD: Required records missing"; exit 1; }
+	@test -s README.md && test -s review.md && test -s manifest.json && test -s recommendations.json || { echo "HOLD: Required records missing"; exit 1; }
 	@python3 -m json.tool manifest.json >/dev/null
+	@python3 -m json.tool recommendations.json >/dev/null
 	@echo "Metadata valid; runtime not verified."
 go: start
 start:

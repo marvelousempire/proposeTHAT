@@ -22,19 +22,21 @@ Separate Ollama `v0.40.18`, official `inkling-2-mini:26b-a5b-nvfp4` native 4-bit
 Single FiveMac worker only. No pooled RAM, remote compute, DGX change or production routing claim.
 
 ## 8. Performance
-Not yet measured. Compare same-task quality and timings against the exact existing Qwen revision before choosing a default. Five Language Pie candidates and cross-machine speed are unmeasured; no fabricated numbers.
+One warm synthetic Python generation measured 204 tokens / 7.55 seconds (27.03 tokens/s). Compare same-task quality and timings against the exact existing Qwen revision before choosing a default. Five Language Pie candidates and cross-machine speed are unmeasured; no fabricated numbers.
 
 ## 9. Privacy and risk
-macOS sandbox preflight denies reads under the user home outside the dedicated trial directory. Final inference profile blocks external outbound networking while allowing loopback. Runtime cloud features are disabled. Public upstream downloads are separate from inference. No private prompts are used for the initial tests.
+The final macOS sandbox denies file contents and attributes under the user home outside the dedicated trial directory, with only parent-directory metadata allowed for path resolution. Final inference profile blocks external outbound networking while allowing loopback. Runtime cloud features are disabled. Public upstream downloads are separate from inference. No private prompts are used for the initial tests.
 
 ## 10. Experiment and acceptance
 Verify archive checksum; prove private-file/external-network refusal; download and verify model blobs; start the final offline process; test deterministic arithmetic, generated code and tool-call structure; verify the normal local entry point. Keep source and actual runtime receipts separate.
 
 ## 11. Decision
-Operator authorized getting the named proposal going on November 27. Local trial proceeds; default promotion and comparative superiority remain unproved.
+Operator authorized getting the named proposal going on November 27. Local trial passed the bounded arithmetic, coding, tool-format and Hermes checks; default promotion and comparative superiority remain unproved.
 
 ## 12. Presentation and receiving
-No new ACT surface or public Door. A loopback model endpoint and the existing Hermes CLI are receiving candidates. Native UI, vision and long-running autonomous workflows are separate, unproved capabilities.
+No new ACT surface or public Door. The loopback model endpoint and separate existing Hermes CLI profile passed actual response checks. Native UI, vision and long-running autonomous workflows are separate, unproved capabilities.
 
 ## 13. Receipts and rollback
 Private detailed receipts live locally under the trial directory, outside Git. Source records contain only non-sensitive summaries. Stop only the experiment-owned service to roll back; retain model cache and evidence. Existing Hermes configuration, sessions, default model and active local engines are preserved.
+
+Actual bounded trial evidence is recorded in [runtime-receipt.json](runtime-receipt.json). Source Make targets remain held without experiment adapters; this is separate from the verified installed local service and profile.

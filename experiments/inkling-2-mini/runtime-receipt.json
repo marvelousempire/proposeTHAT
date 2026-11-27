@@ -1,0 +1,40 @@
+{
+  "schema": "proposethat.local-trial-receipt/v1",
+  "observed_at": "2026-11-27T13:10:58.480733+00:00",
+  "target": "FiveMac",
+  "product": "Inkling 2 Mini",
+  "runtime": "Ollama 0.40.18 / MLX",
+  "model": "inkling-2-mini:26b-a5b-nvfp4",
+  "model_digest": "d183b1321cb57f018c738d2a826d70f575656fbcb7cec67f333d15b0f6a3d178",
+  "registry_manifest_sha256": "d183b1321cb57f018c738d2a826d70f575656fbcb7cec67f333d15b0f6a3d178",
+  "verified_blobs": 1260,
+  "verified_bytes": 20188097680,
+  "offline_sandbox_sha256": "76997db2bb997f7bf73892c591200488f2b24ca030a305a918685155d4b18d0d",
+  "checks": {
+    "blob_integrity": "pass",
+    "private_home_content_read_denied": "pass",
+    "outside_write_denied": "pass",
+    "external_network_denied": "pass",
+    "loopback_api": "pass",
+    "arithmetic_response": "323",
+    "python_fixture": "six independent checks passed in the offline sandbox",
+    "tool_format": "multiply with integer a=17 and b=19; no tool effect executed",
+    "hermes_profile_response": "323",
+    "launcher": "purpose-named command with Hermes app icon; payload and executable state verified"
+  },
+  "warm_coding_generation": {
+    "tokens": 204,
+    "duration_ns": 7546409042,
+    "tokens_per_second": 27.03,
+    "scope": "one short synthetic sample; not a comparative benchmark"
+  },
+  "service": "dedicated user LaunchAgent, loopback only, automatic idle unload",
+  "default_model_changed": false,
+  "limitations": [
+    "Qwen comparison not run",
+    "Vision and long-context behavior not tested",
+    "No DGX runtime installation or production routing change",
+    "Canonical and GitHub mirror histories remain divergent",
+    "No full living-inventory generator is installed in this thin canonical repository"
+  ]
+}
