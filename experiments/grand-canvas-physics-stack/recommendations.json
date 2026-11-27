@@ -1,0 +1,102 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "grand-canvas-physics-stack",
+  "recorded_at": "2026-11-27",
+  "recommendations": [
+    {
+      "id": "grand-canvas-physics-stack-r01",
+      "title": "Rapier3D joint trial",
+      "role": "Evaluate rigid bodies, hinge and contact sensing alongside existing ACT motion",
+      "result": "Reproducible elbow-joint traces and measured step-time, constraint error and energy drift",
+      "owners": [
+        "ACT V5 / Avery Goodman Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/grand-canvas-physics-stack/REVIEW.md",
+      "why": "Distinct candidate and acceptance task explicitly preserved in the November20 original review; no new upstream verification claimed",
+      "next_test": "Pin official revision/license, qualify isolation and run one recorded elbow-joint fixture",
+      "adoption_receipt": null,
+      "receiving": {
+        "function_owner": "Existing declared product implementation owner; not yet dispatched",
+        "result_owner": "Independent target receiver; no runtime witness yet"
+      }
+    },
+    {
+      "id": "grand-canvas-physics-stack-r02",
+      "title": "Jolt alternative",
+      "role": "Compare the preserved Jolt alternative if Rapier misses constraints",
+      "result": "Same-workload timing and constraint comparison",
+      "owners": [
+        "Avery Goodman Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/grand-canvas-physics-stack/REVIEW.md",
+      "why": "Distinct candidate and acceptance task explicitly preserved in the November20 original review; no new upstream verification claimed",
+      "next_test": "Pin source/license and compare the identical fixture only after the Rapier baseline",
+      "adoption_receipt": null,
+      "receiving": {
+        "function_owner": "Existing declared product implementation owner; not yet dispatched",
+        "result_owner": "Independent target receiver; no runtime witness yet"
+      }
+    },
+    {
+      "id": "grand-canvas-physics-stack-r03",
+      "title": "NASA Trick framework study",
+      "role": "Research scheduling and recording integration, preserving the license-review requirement",
+      "result": "Owner-grounded framework fit and license decision",
+      "owners": [
+        "ResearchTHAT / SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/grand-canvas-physics-stack/REVIEW.md",
+      "why": "Distinct candidate and acceptance task explicitly preserved in the November20 original review; no new upstream verification claimed",
+      "next_test": "Verify exact NASA project identity and license before any execution",
+      "adoption_receipt": null,
+      "receiving": {
+        "function_owner": "Existing declared product implementation owner; not yet dispatched",
+        "result_owner": "Independent target receiver; no runtime witness yet"
+      }
+    },
+    {
+      "id": "grand-canvas-physics-stack-r04",
+      "title": "Newton and Isaac Lab compatibility",
+      "role": "Assess ARM64/CUDA compatibility for headless robotics experiments",
+      "result": "Exact-host compatibility and isolated workload receipt",
+      "owners": [
+        "ClusterTHAT / NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/grand-canvas-physics-stack/REVIEW.md",
+      "why": "Distinct candidate and acceptance task explicitly preserved in the November20 original review; no new upstream verification claimed",
+      "next_test": "Verify official requirements against current DGX owner facts without changing protected services",
+      "adoption_receipt": null,
+      "receiving": {
+        "function_owner": "Existing declared product implementation owner; not yet dispatched",
+        "result_owner": "Independent target receiver; no runtime witness yet"
+      }
+    },
+    {
+      "id": "grand-canvas-physics-stack-r05",
+      "title": "Three.js presentation bridge",
+      "role": "Present independently simulated geometry through the existing renderer",
+      "result": "Measured render-frame and export readback separate from physics proof",
+      "owners": [
+        "ACT V5 / Avery Goodman Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/grand-canvas-physics-stack/REVIEW.md",
+      "why": "Distinct candidate and acceptance task explicitly preserved in the November20 original review; no new upstream verification claimed",
+      "next_test": "Bind one existing simulation output to the owned renderer and measure frame timing",
+      "adoption_receipt": null,
+      "receiving": {
+        "function_owner": "Existing declared product implementation owner; not yet dispatched",
+        "result_owner": "Independent target receiver; no runtime witness yet"
+      }
+    }
+  ]
+}

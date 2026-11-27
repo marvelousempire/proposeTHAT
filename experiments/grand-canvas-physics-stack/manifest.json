@@ -1,0 +1,17 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "grand-canvas-physics-stack",
+  "kind": "software",
+  "review_date": "2026-11-20",
+  "state": "source-record-completed-runtime-unverified",
+  "upstream": {
+    "url": "https://rapier.rs/docs/",
+    "revision": null,
+    "license": "Apache-2.0 reported in preserved November20 review; pinned checkout verification pending"
+  },
+  "installed": false,
+  "tested": false,
+  "decision": "research",
+  "door": null,
+  "port": null
+}
