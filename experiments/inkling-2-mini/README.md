@@ -24,7 +24,7 @@ Teaching review: existing proposeTHAT skill and private/local-first rule remain 
 
 ## Use the installed trial
 
-On the receiving FiveMac, open **Chat with Inkling 2.command** on the Desktop. It starts the existing Hermes CLI in the separate `inkling2` profile and trial workspace. The dedicated loopback service starts at login and unloads idle model memory after five minutes.
+On the receiving FiveMac, open **Chat with Inkling 2.command** on the Desktop. It starts the existing Hermes CLI in the separate `inkling2` profile and trial workspace. The dedicated loopback service is configured to start at login and unload idle model memory after five minutes; a reboot has not been tested.
 
 The equivalent owner command is `hermes -p inkling2 chat`. Profile configuration names the exact local model, `http://127.0.0.1:18480/v1`, and no fallback. Normal default Hermes work remains on its prior model. Stop only the trial LaunchAgent to suspend it; retain the profile, model cache and receipts for recovery.
 

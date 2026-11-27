@@ -8,7 +8,7 @@ check:
 	@test -s README.md && test -s review.md && test -s manifest.json && test -s recommendations.json || { echo "HOLD: Required records missing"; exit 1; }
 	@python3 -m json.tool manifest.json >/dev/null
 	@python3 -m json.tool recommendations.json >/dev/null
-	@echo "Metadata valid; runtime not verified."
+	@echo "Metadata valid; runtime evidence is separate in runtime-receipt.json."
 go: start
 start:
 	@test -x scripts/start.sh || { echo "HOLD: start adapter not connected"; exit 1; }
