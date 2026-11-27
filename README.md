@@ -98,7 +98,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**26 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**27 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -119,6 +119,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [agent reach](experiments/agent-reach/) · [record](records/agent-reach.v2.json) | [upstream](https://github.com/Panniantong/Agent-Reach) | HOLD | Unverified | Unverified |
 | Tools & applications | [arc sort 0 1 1](experiments/arc-sort-0-1-1/) · [record](records/arc-sort-0-1-1.v2.json) | [upstream](https://github.com/Athlitix/arcsort) | HOLD | Unverified | Unverified |
 | Tools & applications | [drone that private flying scout](experiments/drone-that-private-flying-scout/) · [record](records/drone-that-private-flying-scout.v2.json) | [upstream](https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [grand canvas physics stack](experiments/grand-canvas-physics-stack/) · [record](records/grand-canvas-physics-stack.v2.json) | [upstream](https://rapier.rs/docs/) | HOLD | Unverified | Unverified |
 | Tools & applications | [hermes cua driver](experiments/hermes-cua-driver/) · [record](records/hermes-cua-driver.v2.json) | [upstream](https://github.com/NousResearch/hermes-agent) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [kitesurf](experiments/kitesurf/) · [record](records/kitesurf.v2.json) | [upstream](https://github.com/cloudflare/kitesurf) | HOLD | Unverified | Unverified |
 | Tools & applications | [lemo opuscar](experiments/lemo-opuscar/) · [record](records/lemo-opuscar.v2.json) | [upstream](https://github.com/lemomo-ai/lemo-opuscar) | HOLD | Unverified | Unverified |
@@ -139,7 +140,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**151 tracked recommendations** linked to **26 experiment folders**. These are proposed opportunities, not installed or tested features.
+**156 tracked recommendations** linked to **27 experiment folders**. These are proposed opportunities, not installed or tested features.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -181,6 +182,11 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Nephew and Automata mission authorization](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r06` | Nephew One, Automata, Niece One | PROPOSED / unverified | Run mock mission approval/refusal; show no bypass of onboard safety controls |
 | [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Navigation and safe docking research](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r07` | Drone That, MakeTHAT, Automata | PROPOSED / unverified | Measure positioning error in protected area and test an approved dock without unsafe exposed contacts |
 | [drone-that-private-flying-scout](experiments/drone-that-private-flying-scout/) | [Table That and cross-repository acceptance record](experiments/drone-that-private-flying-scout/recommendations.json) · `drone-that-private-flying-scout-r08` | Table That, Imagine That, proposeTHAT, That App Studio | PROPOSED / unverified | Verify full catalog links and tests, then add owner-side physical gate receipts without overwriting history |
+| [grand-canvas-physics-stack](experiments/grand-canvas-physics-stack/) | [Rapier3D joint trial](experiments/grand-canvas-physics-stack/recommendations.json) · `grand-canvas-physics-stack-r01` | ACT V5 / Avery Goodman Eye | PROPOSED / unverified | Pin official revision/license, qualify isolation and run one recorded elbow-joint fixture |
+| [grand-canvas-physics-stack](experiments/grand-canvas-physics-stack/) | [Jolt alternative](experiments/grand-canvas-physics-stack/recommendations.json) · `grand-canvas-physics-stack-r02` | Avery Goodman Eye | PROPOSED / unverified | Pin source/license and compare the identical fixture only after the Rapier baseline |
+| [grand-canvas-physics-stack](experiments/grand-canvas-physics-stack/) | [NASA Trick framework study](experiments/grand-canvas-physics-stack/recommendations.json) · `grand-canvas-physics-stack-r03` | ResearchTHAT / SkillTHAT | PROPOSED / unverified | Verify exact NASA project identity and license before any execution |
+| [grand-canvas-physics-stack](experiments/grand-canvas-physics-stack/) | [Newton and Isaac Lab compatibility](experiments/grand-canvas-physics-stack/recommendations.json) · `grand-canvas-physics-stack-r04` | ClusterTHAT / NetworkTHAT | PROPOSED / unverified | Verify official requirements against current DGX owner facts without changing protected services |
+| [grand-canvas-physics-stack](experiments/grand-canvas-physics-stack/) | [Three.js presentation bridge](experiments/grand-canvas-physics-stack/recommendations.json) · `grand-canvas-physics-stack-r05` | ACT V5 / Avery Goodman Eye | PROPOSED / unverified | Bind one existing simulation output to the owned renderer and measure frame timing |
 | [hermes-cua-driver](experiments/hermes-cua-driver/) | [Existing Hermes native computer use](experiments/hermes-cua-driver/recommendations.json) · `hermes-cua-driver-r01` | Hermes, Hello Avery Goodman, Drive My Mac | PROPOSED / unverified | Run read-only doctor on FiveMac |
 | [hermes-cua-driver](experiments/hermes-cua-driver/) | [Scoped native desktop actions](experiments/hermes-cua-driver/recommendations.json) · `hermes-cua-driver-r02` | Automata, Approval Engine, ACT V5 | PROPOSED / unverified | Test disposable local application |
 | [hermes-cua-driver](experiments/hermes-cua-driver/) | [Computer-use safety and recovery](experiments/hermes-cua-driver/recommendations.json) · `hermes-cua-driver-r03` | Nephew One, Niece One, SkillTHAT | PROPOSED / unverified | Run safe refusal and abort test |

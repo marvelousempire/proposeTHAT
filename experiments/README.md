@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**26 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**27 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -25,6 +25,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [agent reach](../experiments/agent-reach/) · [record](../records/agent-reach.v2.json) | [upstream](https://github.com/Panniantong/Agent-Reach) | HOLD | Unverified | Unverified |
 | Tools & applications | [arc sort 0 1 1](../experiments/arc-sort-0-1-1/) · [record](../records/arc-sort-0-1-1.v2.json) | [upstream](https://github.com/Athlitix/arcsort) | HOLD | Unverified | Unverified |
 | Tools & applications | [drone that private flying scout](../experiments/drone-that-private-flying-scout/) · [record](../records/drone-that-private-flying-scout.v2.json) | [upstream](https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [grand canvas physics stack](../experiments/grand-canvas-physics-stack/) · [record](../records/grand-canvas-physics-stack.v2.json) | [upstream](https://rapier.rs/docs/) | HOLD | Unverified | Unverified |
 | Tools & applications | [hermes cua driver](../experiments/hermes-cua-driver/) · [record](../records/hermes-cua-driver.v2.json) | [upstream](https://github.com/NousResearch/hermes-agent) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [kitesurf](../experiments/kitesurf/) · [record](../records/kitesurf.v2.json) | [upstream](https://github.com/cloudflare/kitesurf) | HOLD | Unverified | Unverified |
 | Tools & applications | [lemo opuscar](../experiments/lemo-opuscar/) · [record](../records/lemo-opuscar.v2.json) | [upstream](https://github.com/lemomo-ai/lemo-opuscar) | HOLD | Unverified | Unverified |

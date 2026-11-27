@@ -1,14 +1,14 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 26,
+  "count": 27,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 4,
     "Security": 3,
-    "Tools & applications": 14
+    "Tools & applications": 15
   },
   "entries": [
     {
@@ -94,6 +94,18 @@
       "tested": false,
       "folder": "experiments/drone-that-private-flying-scout/",
       "record": "records/drone-that-private-flying-scout.v2.json"
+    },
+    {
+      "id": "grand-canvas-physics-stack",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://rapier.rs/docs/",
+      "review_date": "2026-11-20",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/grand-canvas-physics-stack/",
+      "record": "records/grand-canvas-physics-stack.v2.json"
     },
     {
       "id": "hermes-cua-driver",
