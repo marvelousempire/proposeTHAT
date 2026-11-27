@@ -63,8 +63,9 @@
       "reason": "Matches the installed bounded local trial and explicit untested capabilities"
     }
   ],
-  "areas": {
-    "docs": {
+  "areas": [
+    {
+      "id": "docs",
       "disposition": "updated",
       "reason": "Current root summary, source pins, decisions and non-sensitive runtime evidence updated",
       "documents": [
@@ -75,7 +76,8 @@
         "experiments/inkling-2-mini/runtime-receipt.json"
       ]
     },
-    "wiring-guides": {
+    {
+      "id": "wiring-guides",
       "disposition": "updated",
       "reason": "Exact local profile/endpoint and bounded source-check behavior documented",
       "documents": [
@@ -83,17 +85,19 @@
         "experiments/inkling-2-mini/Makefile"
       ]
     },
-    "white-papers": {
+    {
+      "id": "white-papers",
       "disposition": "not-applicable",
       "reason": "No architecture white paper is changed by this isolated model trial",
       "documents": []
     },
-    "building-skills": {
+    {
+      "id": "building-skills",
       "disposition": "not-applicable",
       "reason": "Existing proposeTHAT intake and delivery skills cover this trial; no shared skill or executable teaching changed",
       "documents": []
     }
-  },
+  ],
   "checks": [
     {
       "name": "experiment make check",
