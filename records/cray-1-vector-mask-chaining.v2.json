@@ -383,7 +383,7 @@
   "receipts": {
     "source": {
       "state": "unknown",
-      "reference": "Historical-simd-vector-mapping chapter SHAs (t72u), this filing SHA to be filled in a follow-up commit (never amended): philosophy-particular-frequency-node-model 50c38984357d34acf3b5f0e32f37afcc294a4954; oh-negative-node ba789f4ad9c07ad02dbaaf9106fb9f2fbc572b98; pineal-kernel b0093a43f8cc56ccd03d23f324cdf4c1b308421c; pineal-live eab9ec9098ee038aac63355fb6fe5961f179cf2f; cluster-that-pineal 90b5822ba481be3870c88e367c2d886113a376ff; clusterthat 6b13aaf93cbeb8392f30d49dcb0026e14264d0a1",
+      "reference": "Historical-simd-vector-mapping chapter SHAs (t72u), this filing SHA 31a7c6ba13be1490fbb1b435aee9167dcbda50c6 (filled in a follow-up commit, never amended): philosophy-particular-frequency-node-model 50c38984357d34acf3b5f0e32f37afcc294a4954; oh-negative-node ba789f4ad9c07ad02dbaaf9106fb9f2fbc572b98; pineal-kernel b0093a43f8cc56ccd03d23f324cdf4c1b308421c; pineal-live eab9ec9098ee038aac63355fb6fe5961f179cf2f; cluster-that-pineal 90b5822ba481be3870c88e367c2d886113a376ff; clusterthat 6b13aaf93cbeb8392f30d49dcb0026e14264d0a1",
       "observed_at": "2026-11-29"
     },
     "installed": {

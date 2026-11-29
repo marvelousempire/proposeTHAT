@@ -135,7 +135,7 @@ The six historical-simd-vector-mapping chapter SHAs (t72u) are:
 - `averygoodman/cluster-that-pineal` `docs/wiki/Historical-SIMD-Vector-Mapping.md` `90b5822ba481be3870c88e367c2d886113a376ff`
 - `boss/clusterthat` `handbook/historical-simd-vector-mapping.md` `6b13aaf93cbeb8392f30d49dcb0026e14264d0a1`
 
-This filing's own commit SHA is filled in a follow-up commit after the first commit exists. The first commit does not amend itself.
+This filing's first commit SHA is . That SHA was written into this section in a follow-up commit; the first commit was not amended.
 
 ## RELAYED t73u Cray-1 facts (verbatim)
 
