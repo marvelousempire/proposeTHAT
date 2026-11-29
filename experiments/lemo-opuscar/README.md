@@ -1,3 +1,13 @@
+# Lemo Opuscar — bounded method audition
+
+November29,2026: the existing Compute That renderer produced and decoded a five-second,120-frame original clip under a sandbox that denied network and an out-of-scope synthetic file read. A static control, three extracted frames and content hashes were verified. This ships the experiment adapter and measured research result; upstream Lemo is not installed, and no99-style parity, art approval, Studio integration or video-engine adoption is claimed.
+
+`make check`, `make test`, `make go`, `make status`, `make stop` exercise the actual bounded path. `OUTPUT` must be a new direct child of the declared private experiment directory. A recorded result re-verifies on `go`; existing or partial files are never replaced. `stop` preserves artifacts and affects no service. Read `audition-receipt.json` and the dated review before receiving. Source identity and deployed result are separate evidence.
+
+The upstream pin has split licensing: code MIT, Markdown CC BY-NC4.0 with additional film-project permission, and separate media/voice/mark restrictions. No upstream code, style prose, assets, model or installer is used by this adapter. It invokes the existing pinned Compute That source and existing FFmpeg only.
+
+## Preserved original proposal
+
 # Lemo-Opuscar — proposeTHAT first research experiment
 **Date:** 2026-11-19. **Stage:** source research; no film rendered and no installation proven.
 

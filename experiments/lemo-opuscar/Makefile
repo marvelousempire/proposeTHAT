@@ -1,18 +1,20 @@
 .DEFAULT_GOAL := help
 SHELL := /bin/bash
 .SHELLFLAGS := -eu -o pipefail -c
+ROOT := $(abspath ../..)
+OUTPUT ?= $(HOME)/.local/share/hermes-proposethat-watch/lemo-audition-20261129/installed-$(shell git rev-parse --short=12 HEAD)
 .PHONY: help check go start test status stop
 help:
-	@printf '%s\n' 'make check  - validate research records' 'make test   - run source-evidence contract tests' 'make go     - NOT READY until installation is approved' 'make start  - NOT READY until installation is approved' 'make status - show actual supported stage' 'make stop   - no unrelated processes touched'
+	@printf '%s\n' 'check: source contracts' 'go: bounded offline Compute That audition; saved result re-verifies' 'test: refusal and evidence tests' 'status: actual saved result' 'stop: no resident process; preserve artifacts'
 check:
 	@python3 scripts/verify.py --check
 test:
 	@python3 scripts/verify.py --test
+	@cd "$(ROOT)" && python3 -m unittest discover -s tests -p test_lemo_audition.py -v
 go: start
 start:
-	@echo "HOLD: Lemo-Opuscar is not installed or admitted here; no process started."
-	@exit 2
+	@if [[ -f "$(OUTPUT)/receipt.json" ]]; then python3 scripts/audition.py "$(OUTPUT)" --verify; else python3 scripts/audition.py "$(OUTPUT)" --write; fi
 status:
-	@echo "research-source-reviewed-runtime-unverified; installed=false; render_tested=false"
+	@if [[ -f "$(OUTPUT)/receipt.json" ]]; then python3 scripts/audition.py "$(OUTPUT)" --verify; else printf '%s\n' 'No qualified result at the declared output; no process is started by status.'; fi
 stop:
-	@echo "No experiment-owned process registered; nothing stopped."
+	@printf '%s\n' 'No resident process, service, model or port is created; all result artifacts retained.'

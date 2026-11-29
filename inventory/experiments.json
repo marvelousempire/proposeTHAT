@@ -256,10 +256,10 @@
       "category": "Tools & applications",
       "kind": "software",
       "source": "https://github.com/lemomo-ai/lemo-opuscar",
-      "review_date": "2026-11-19",
-      "decision": "hold",
+      "review_date": "2026-11-29",
+      "decision": "test",
       "installed": false,
-      "tested": false,
+      "tested": true,
       "folder": "experiments/lemo-opuscar/",
       "record": "records/lemo-opuscar.v2.json"
     },

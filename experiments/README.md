@@ -36,7 +36,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [heretic](../experiments/heretic/) · [record](../records/heretic.v2.json) | [upstream](https://github.com/p-e-w/heretic) | HOLD | Unverified | Unverified |
 | Tools & applications | [hermes cua driver](../experiments/hermes-cua-driver/) · [record](../records/hermes-cua-driver.v2.json) | [upstream](https://github.com/NousResearch/hermes-agent) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [kitesurf](../experiments/kitesurf/) · [record](../records/kitesurf.v2.json) | [upstream](https://github.com/cloudflare/kitesurf) | HOLD | Unverified | Unverified |
-| Tools & applications | [lemo opuscar](../experiments/lemo-opuscar/) · [record](../records/lemo-opuscar.v2.json) | [upstream](https://github.com/lemomo-ai/lemo-opuscar) | HOLD | Unverified | Unverified |
+| Tools & applications | [lemo opuscar](../experiments/lemo-opuscar/) · [record](../records/lemo-opuscar.v2.json) | [upstream](https://github.com/lemomo-ai/lemo-opuscar) | TEST | Unverified | Verified |
 | Tools & applications | [meep squared spark](../experiments/meep-squared-spark/) · [record](../records/meep-squared-spark.v2.json) | [upstream](https://github.com/thinkube/meepsquared) | HOLD | Unverified | Unverified |
 | Tools & applications | [mlx tune 0 6 0](../experiments/mlx-tune-0-6-0/) · [record](../records/mlx-tune-0-6-0.v2.json) | [upstream](https://github.com/ARahim3/mlx-tune) | HOLD | Unverified | Unverified |
 | Tools & applications | [nas preferred gateway eth0](../experiments/nas-preferred-gateway-eth0/) · [record](../records/nas-preferred-gateway-eth0.v2.json) | [upstream](https://gitmore.app/averygoodman/yousirjuan) | HOLD | Unverified | Unverified |

@@ -1,14 +1,14 @@
 {
   "schema": "proposethat.experiment/v1",
   "id": "lemo-opuscar",
-  "review_date": "2026-11-19",
-  "state": "research-source-reviewed-runtime-unverified",
+  "review_date": "2026-11-29",
+  "state": "offline-method-audition-tested-upstream-not-installed",
   "upstream": {
     "repository": "lemomo-ai/lemo-opuscar",
     "url": "https://github.com/lemomo-ai/lemo-opuscar",
-    "revision": null,
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
     "readme_blob_sha": "fe19bc34ac00f1aff95a1ccffcdbc97e1434f711",
-    "license": "not-verified-by-this-experiment"
+    "license": "Code MIT; Markdown CC BY-NC4.0 with additional film-project permission; media/marks/voices separately restricted"
   },
   "features": {
     "film_styles": 99,
@@ -33,16 +33,18 @@
   ],
   "target_machine": null,
   "installed": false,
-  "render_tested": false,
+  "render_tested": true,
   "door": null,
   "port": null,
   "decision": "isolated-evaluation",
-  "claims_verified_only_from": "GitHub upstream README",
+  "claims_verified_only_from": "Pinned upstream source for publisher claims; actual sandboxed Compute That method artifacts and receipt for local execution",
   "limits": [
-    "No complete live stackTHAT fleet inventory",
-    "No third-party executable run",
-    "No film rendered",
-    "No pinned upstream commit verified",
-    "No Studio Door commissioned"
-  ]
+    "Upstream renderer and99style library not installed or executed",
+    "Original owner cube qualifies a local frame method, not low-poly-island style parity",
+    "No live Studio integration or replacement of Standard Video Stack",
+    "One-host measurements only; original failed codec assumption preserved privately"
+  ],
+  "method_owner": "Compute That",
+  "method_owner_revision": "a9a4807fcd4e5ea5f9175b082a7c63a3602b8532",
+  "proof": "audition-receipt.json"
 }

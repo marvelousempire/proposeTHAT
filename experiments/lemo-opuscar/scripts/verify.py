@@ -11,8 +11,9 @@ def validate():
     assert m["id"] == "lemo-opuscar"
     assert m["upstream"]["repository"] == "lemomo-ai/lemo-opuscar"
     assert m["features"]["film_styles"] == 99
-    assert m["installed"] is False and m["render_tested"] is False
-    assert m["upstream"]["revision"] is None
+    assert m["installed"] is False and m["render_tested"] is True
+    assert m["method_owner"] == "Compute That"
+    assert len(m["upstream"]["revision"]) == 40
     assert m["door"] is None and m["port"] is None
     for path in ("README.md","review.md","Makefile"):
         assert (ROOT/path).is_file() and (ROOT/path).stat().st_size > 0
@@ -28,5 +29,10 @@ if __name__ == "__main__":
         review=(ROOT/"review.md").read_text()
         for label in ("Super Rick","Scrappy-Doo","Queen Yeah Right","Ace Roundup","Why Guide","Declaration of Intent"):
             assert label in review, f"missing required review: {label}"
-        assert m["state"].endswith("runtime-unverified")
-        print("PASS: review-role and non-installation safeguards. NO render test executed.")
+        assert m["state"] == "offline-method-audition-tested-upstream-not-installed"
+        receipt=json.loads((ROOT/m["proof"]).read_text())
+        assert receipt["upstream_executed"] is False
+        assert receipt["sandbox"] == {"private_read_denied": True, "network_denied": True}
+        assert receipt["frames"] == 120 and receipt["fps"] == 24
+        assert receipt["comparison"]["candidate_unique_decoded_frames"] > receipt["comparison"]["baseline_unique_decoded_frames"]
+        print("PASS: dated method receipt and non-adoption safeguards; saved media verifies separately.")
