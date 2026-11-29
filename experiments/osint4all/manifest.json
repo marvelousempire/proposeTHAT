@@ -1,0 +1,23 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "osint4all",
+  "review_date": "2026-11-19",
+  "state": "research-only-runtime-unverified",
+  "upstream": {
+    "url": "https://osint4all.com/",
+    "repository": "osint4all/osint4all.github.io",
+    "revision": null,
+    "license": "unverified"
+  },
+  "existing_comparison": [
+    "Stack That",
+    "That App Studio",
+    "Automata",
+    "Briefcase",
+    "Hermes",
+    "Nephew",
+    "Cluster That"
+  ],
+  "installed": false,
+  "decision": "isolated-evaluation"
+}

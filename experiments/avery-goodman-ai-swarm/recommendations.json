@@ -1,0 +1,203 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "avery-goodman-ai-swarm",
+  "recorded_at": "2026-11-19",
+  "provenance": "User-requested AVERY Swarm source inventory; prior GitHub readback confirms committed source only, not live model-backed execution",
+  "recommendations": [
+    {
+      "id": "avery-goodman-ai-swarm-r01",
+      "title": "Four-worker orchestration",
+      "role": "Dispatch four independent approved coding jobs",
+      "result": "Concurrent, evidenced completion",
+      "owners": [
+        "Hello",
+        "Nephew",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "receiving": {
+        "function_owner": "Nephew One / Hello",
+        "result_owner": "Niece One / independent accepted receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r02",
+      "title": "actorTHAT Comp Card admission",
+      "role": "Validate official actor identities",
+      "result": "No unregistered actors run",
+      "owners": [
+        "actorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "receiving": {
+        "function_owner": "Nephew One / actorTHAT",
+        "result_owner": "Niece One / independent accepted receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r03",
+      "title": "Automata approvals",
+      "role": "Gate protected effects through existing owner",
+      "result": "Unapproved effects denied",
+      "owners": [
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "receiving": {
+        "function_owner": "Nephew One / Automata",
+        "result_owner": "Niece One / independent accepted receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r04",
+      "title": "Cluster That routing",
+      "role": "Route to proven available hardware",
+      "result": "Measured capacity without oversubscription",
+      "owners": [
+        "Cluster That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "receiving": {
+        "function_owner": "Nephew One / Cluster That",
+        "result_owner": "Niece One / independent accepted receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r05",
+      "title": "DGX local inference",
+      "role": "Serve private local models",
+      "result": "Model-backed four-worker throughput and no egress",
+      "owners": [
+        "Cluster That",
+        "Nephew"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "receiving": {
+        "function_owner": "Nephew One / Cluster That",
+        "result_owner": "Niece One / independent accepted receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r06",
+      "title": "Hermes entry",
+      "role": "Receive bounded job requests",
+      "result": "Authenticated requests without bypass",
+      "owners": [
+        "Hermes"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "receiving": {
+        "function_owner": "Nephew One / Hermes",
+        "result_owner": "Niece One / independent accepted receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r07",
+      "title": "Historia receipts",
+      "role": "Preserve redacted event provenance",
+      "result": "Recoverable independently readable evidence",
+      "owners": [
+        "Historia"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "receiving": {
+        "function_owner": "Nephew One / Historia",
+        "result_owner": "Niece One / independent accepted receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r08",
+      "title": "That App Studio catalog",
+      "role": "Show accurate status and relationships",
+      "result": "Live source/runtime distinction in ACT",
+      "owners": [
+        "That App Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "receiving": {
+        "function_owner": "Nephew One / That App Studio",
+        "result_owner": "Niece One / independent accepted receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r09",
+      "title": "Niece independent acceptance",
+      "role": "Review evidence separately",
+      "result": "Accepted or held with proof",
+      "owners": [
+        "Niece",
+        "actorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "receiving": {
+        "function_owner": "Nephew One / Niece",
+        "result_owner": "Niece One / independent accepted receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r10",
+      "title": "Canonical inventory generation",
+      "role": "File one parent and children",
+      "result": "Generated indexes pass checks",
+      "owners": [
+        "proposeTHAT",
+        "skillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "receiving": {
+        "function_owner": "Nephew One / proposeTHAT",
+        "result_owner": "Niece One / independent accepted receiver"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

@@ -24,7 +24,7 @@ permissions:
 
 jobs:
   validate-inventory:
-    runs-on: ubuntu-latest
+    runs-on: isolated
     container:
       image: nephew/act-runner-toolchain:0.4.2
     steps:

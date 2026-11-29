@@ -1,0 +1,18 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "brain2qwerty",
+  "kind": "software",
+  "review_date": "2026-11-19",
+  "state": "research-proposed-runtime-unverified",
+  "upstream": {
+    "repository": "facebookresearch/brain2qwerty",
+    "url": "https://github.com/facebookresearch/brain2qwerty",
+    "revision": null,
+    "readme_blob_sha": null,
+    "license": "not-yet-verified"
+  },
+  "installed": false,
+  "tested": false,
+  "decision": "hold",
+  "scope": "Laboratory decoding of typed language from specialized brain scanner recordings; not equipment-free or remote mind reading"
+}

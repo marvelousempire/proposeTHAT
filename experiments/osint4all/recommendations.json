@@ -1,0 +1,140 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "osint4all",
+  "recorded_at": "2026-11-19",
+  "recommendations": [
+    {
+      "id": "osint4all-r01",
+      "title": "Catalog",
+      "role": "Catalog",
+      "result": "Prove catalog with local evidence",
+      "owners": [
+        "Stack That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "receiving": {
+        "function_owner": "Nephew One",
+        "result_owner": "Niece One"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r02",
+      "title": "Investigation console",
+      "role": "Investigation console",
+      "result": "Prove investigation console with local evidence",
+      "owners": [
+        "That App Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "receiving": {
+        "function_owner": "Nephew One",
+        "result_owner": "Niece One"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r03",
+      "title": "Evidence vault",
+      "role": "Evidence vault",
+      "result": "Prove evidence vault with local evidence",
+      "owners": [
+        "NAS / Stack That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "receiving": {
+        "function_owner": "Nephew One",
+        "result_owner": "Niece One"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r04",
+      "title": "Scoped isolated runner",
+      "role": "Scoped isolated runner",
+      "result": "Prove scoped isolated runner with local evidence",
+      "owners": [
+        "Automata / Cluster That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "receiving": {
+        "function_owner": "Nephew One",
+        "result_owner": "Niece One"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r05",
+      "title": "Local AI correlation",
+      "role": "Local AI correlation",
+      "result": "Prove local ai correlation with local evidence",
+      "owners": [
+        "DGX / Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "receiving": {
+        "function_owner": "Nephew One",
+        "result_owner": "Niece One"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r06",
+      "title": "Voice and approvals",
+      "role": "Voice and approvals",
+      "result": "Prove voice and approvals with local evidence",
+      "owners": [
+        "Hermes / Briefcase"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "receiving": {
+        "function_owner": "Nephew One",
+        "result_owner": "Niece One"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r07",
+      "title": "Real-hardware acceptance",
+      "role": "Real-hardware acceptance",
+      "result": "Prove real-hardware acceptance with local evidence",
+      "owners": [
+        "FiveMac / Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "receiving": {
+        "function_owner": "Nephew One",
+        "result_owner": "Niece One"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

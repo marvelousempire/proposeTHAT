@@ -1,0 +1,81 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "id": "osint4all",
+  "sections": [
+    {
+      "number": 1,
+      "name": "identity",
+      "status": "pending-verification"
+    },
+    {
+      "number": 2,
+      "name": "intent",
+      "status": "pending-verification"
+    },
+    {
+      "number": 3,
+      "name": "source",
+      "status": "pending-verification"
+    },
+    {
+      "number": 4,
+      "name": "license",
+      "status": "pending-verification"
+    },
+    {
+      "number": 5,
+      "name": "capabilities",
+      "status": "pending-verification"
+    },
+    {
+      "number": 6,
+      "name": "dependencies",
+      "status": "pending-verification"
+    },
+    {
+      "number": 7,
+      "name": "existing owners",
+      "status": "pending-verification"
+    },
+    {
+      "number": 8,
+      "name": "privacy",
+      "status": "pending-verification"
+    },
+    {
+      "number": 9,
+      "name": "security",
+      "status": "pending-verification"
+    },
+    {
+      "number": 10,
+      "name": "hardware",
+      "status": "pending-verification"
+    },
+    {
+      "number": 11,
+      "name": "recommendations",
+      "status": "pending-verification"
+    },
+    {
+      "number": 12,
+      "name": "evidence",
+      "status": "pending-verification"
+    },
+    {
+      "number": 13,
+      "name": "decision",
+      "status": "pending-verification"
+    }
+  ],
+  "recommendation_ids": [
+    "osint4all-r01",
+    "osint4all-r02",
+    "osint4all-r03",
+    "osint4all-r04",
+    "osint4all-r05",
+    "osint4all-r06",
+    "osint4all-r07"
+  ],
+  "runtime_verified": false
+}

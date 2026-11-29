@@ -1,0 +1,12 @@
+Wed Nov 25 07:05:26 EST 2026
+Apple M5 Max
+Mac17,6
+27.2.1
+$ pmset -g therm
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+$ JXA NSProcessInfo.processInfo.thermalState (0=nominal,1=fair,2=serious,3=critical)
+0
+$ powermetrics -n 1 (no sudo)
+powermetrics must be invoked as the superuser
