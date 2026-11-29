@@ -8,7 +8,8 @@
     "upstream_revision": "e89b8d38f09a8442186880dc1a9f005da14a5da0",
     "license": "internal proposal; third-party component licenses must be separately checked",
     "prior_reviews": [
-      "experiments/drone-that-private-flying-scout/review.md"
+      "experiments/drone-that-private-flying-scout/review.md",
+      "records/history/drone-that-private-flying-scout.before-20261129-schema-repair.json"
     ]
   },
   "function_result": {
@@ -44,10 +45,24 @@
   },
   "uniqueness": {
     "external_advantages": [
-      "Documented open-source Crazyflie flight platform"
+      {
+        "statement": "Documented open-source Crazyflie flight platform",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "our_advantages": [
-      "Existing local Macs DGX and NAS for offboard processing"
+      {
+        "statement": "Existing local Macs DGX and NAS for offboard processing",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
     ],
     "overlap": [
       "Open-source flight controllers must retain their own flight authority"
@@ -227,12 +242,12 @@
       "No verified hardware procurement or flight"
     ],
     "data_boundary": "Local-only by default; no unauthorized cloud storage, hosted AI or external video sharing",
-    "authorization": "human approval required before purchase, launch and recording",
+    "authorization": "pending",
     "protect_running_services": true
   },
   "experiment": {
     "folder": "experiments/drone-that-private-flying-scout",
-    "setup_state": "concept-documented-no-hardware",
+    "setup_state": "prepared",
     "test_state": "not-run",
     "test_plan": [
       "Inspect and calibrate Snapmaker",
@@ -246,12 +261,12 @@
   },
   "decision": {
     "state": "research",
-    "reason": "Original concept source merged; live hardware and safety verification pending",
+    "reason": "Original concept source merged; live hardware and safety verification pending; original exact scope words retained in records/history; hardware/purchase/flight/recording still unapproved",
     "next_action": "Verify physical Snapmaker model and first-stage Crazyflie kit before any spending",
-    "human_acceptance": "idea-kept; purchase-and-flight-not-accepted"
+    "human_acceptance": "pending"
   },
   "presentation": {
-    "mode": "source-catalog",
+    "mode": "none",
     "receiver_verified": false,
     "stage_verified": false
   },

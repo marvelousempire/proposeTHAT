@@ -7,7 +7,7 @@ inventory:
 inventory-check:
 	@python3 tools/build_inventory.py --check
 check: inventory-check
-	@python3 engine/validate_research.py records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json
+	@for file in records/*.v2.json; do python3 engine/validate_research.py "$$file" || exit 1; done
 test: inventory-check
 	@python3 -m unittest discover -s tests -v
 	@python3 -m unittest discover -s routing -v  # verifies market/trading intake modes

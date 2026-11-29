@@ -8,7 +8,8 @@
     "upstream_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
     "license": "Code MIT; Markdown CC BY-NC4.0 with additional film-project permission; media/marks/voices separately restricted",
     "prior_reviews": [
-      "experiments/lemo-opuscar/review.md"
+      "experiments/lemo-opuscar/review.md",
+      "records/history/lemo-opuscar.before-20261129-schema-repair.json"
     ]
   },
   "function_result": {
@@ -29,7 +30,14 @@
       "ACT V5"
     ],
     "existing_capabilities": [
-      "Compute That pinned original cube-frame renderer; Standard Video Stack client remains its owner"
+      {
+        "statement": "Compute That pinned original cube-frame renderer; Standard Video Stack client remains its owner",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/lemo-opuscar/audition-receipt.json",
+          "observed_at": "2026-11-29T13:54:00.617747+00:00"
+        }
+      }
     ],
     "open_owners": [
       "Exact live owner and existing capability review outstanding"
@@ -37,12 +45,40 @@
   },
   "uniqueness": {
     "external_advantages": [
-      "no orthographic island terrain",
-      "no scene construction sequence",
-      "no ambient occlusion, original score or narration"
+      {
+        "statement": "no orthographic island terrain",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/lemo-opuscar/audition-receipt.json",
+          "observed_at": "2026-11-29T13:54:00.617747+00:00"
+        }
+      },
+      {
+        "statement": "no scene construction sequence",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/lemo-opuscar/audition-receipt.json",
+          "observed_at": "2026-11-29T13:54:00.617747+00:00"
+        }
+      },
+      {
+        "statement": "no ambient occlusion, original score or narration",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/lemo-opuscar/audition-receipt.json",
+          "observed_at": "2026-11-29T13:54:00.617747+00:00"
+        }
+      }
     ],
     "our_advantages": [
-      "Existing local renderer avoids a second engine and350MB upstream dependency installation for this narrow method"
+      {
+        "statement": "Existing local renderer avoids a second engine and350MB upstream dependency installation for this narrow method",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/lemo-opuscar/audition-receipt.json",
+          "observed_at": "2026-11-29T13:54:00.617747+00:00"
+        }
+      }
     ],
     "overlap": [
       "procedural primitive geometry",
