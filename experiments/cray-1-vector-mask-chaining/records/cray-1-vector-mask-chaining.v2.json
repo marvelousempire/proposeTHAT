@@ -1,0 +1,415 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "cray-1-vector-mask-chaining",
+    "kind": "document",
+    "source": "https://gitmore.app/nephew/philosophy-particular-frequency-node-model/src/commit/50c38984357d34acf3b5f0e32f37afcc294a4954/docs/historical-simd-vector-mapping.md",
+    "reviewed_at": "2026-11-29",
+    "upstream_revision": null,
+    "license": "Documentation of historical public architecture and RELAYED t73u research; no new software license is claimed",
+    "prior_reviews": [
+      "experiments/cray-1-vector-mask-chaining/review.md",
+      "nephew/philosophy-particular-frequency-node-model docs/historical-simd-vector-mapping.md at 50c38984357d34acf3b5f0e32f37afcc294a4954"
+    ]
+  },
+  "function_result": {
+    "role": "Record Cray-1 vector mask and chaining as a formal ProposeTHAT experiment, with Bootstrap language as the surface syntax, and hold any code change",
+    "expected_result": "A schema-complete 13-section research record that keeps the RELAYED t73u Cray-1 facts exact, labels the four mappings as proposed, pending Aces audit, decides HOLD for code and RESEARCH for handbook cross-reference, and is never marked approved",
+    "acceptance": [
+      "The ten RELAYED t73u Cray-1 facts appear verbatim in the README and as structured text in this record",
+      "The four mappings appear verbatim and each is labeled proposed, pending Aces audit",
+      "Section 11 states HOLD for any code change and RESEARCH for handbook cross-reference; human_acceptance remains pending",
+      "engine/validate_research.py and the v2 schema accept this record",
+      "make inventory-check passes after the living inventory is regenerated",
+      "No production system, service, or source code is changed by this filing"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "FrequencyNodePanel",
+      "Oh Negative",
+      "ternary kernel",
+      "Presidential Q Card / cue cards",
+      "DetermineTHAT",
+      "TWO",
+      "proposeTHAT",
+      "ClusterTHAT",
+      "Pineal"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "The FrequencyNodePanel is a 594-hole grid, 297 Nephew + 297 Niece, holes 0 to 296 Nephew and 297 to 593 Niece, documented in oh-negative-node docs/13-frequency-node-panel.md and the philosophy model page docs/Particular-Frequency-Node-Model.md:276",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://gitmore.app/averygoodman/oh-negative-node/src/commit/ba789f4ad9c07ad02dbaaf9106fb9f2fbc572b98/docs/13-frequency-node-panel.md",
+          "observed_at": "2026-11-29"
+        }
+      },
+      {
+        "statement": "Ternary operating state is Off/On/Auxiliary as TERN.ZERO, TERN.ONE, TERN.TWO (philosophy model docs/Particular-Frequency-Node-Model.md:212-220); CRUA verbs are CRUA.CREATE, CRUA.READ, CRUA.UPDATE, CRUA.ABOLISH (same file :254-261)",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://gitmore.app/nephew/philosophy-particular-frequency-node-model/src/branch/main/docs/Particular-Frequency-Node-Model.md",
+          "observed_at": "2026-11-29"
+        }
+      },
+      {
+        "statement": "DetermineTHAT supplies reproducible decisions and stationary pads/moving aliases; TWO observes the source, coverage, corrections and open work (boss/clusterthat handbook/ilit-frequency-receiving.md:7)",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://gitmore.app/boss/clusterthat/src/branch/main/handbook/ilit-frequency-receiving.md",
+          "observed_at": "2026-11-29"
+        }
+      }
+    ],
+    "open_owners": [
+      "Aces audit of the four proposed mappings remains outstanding",
+      "Formal TWO office definition beyond the I-LIT receiving line is GAP in the surveyed target repos",
+      "Exact repo phrases 'std-only chassis', 'cue-card stub', and 'TWO heroes' are GAP"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Cray-1 has a 64-bit VM, one bit per element, with Merge selecting from two sources by VM bit, and Test/set of VM bits from element conditions (RELAYED t73u). Our ternary kernel is 0/1/2 per hole, not a 64-bit one-bit-per-element register, and no repo rule implements Merge or Test/set.",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Cray-1 VL is 7-bit, 0–64 practical, with longer vectors segmented (RELAYED t73u). The surveyed repos do not define a 7-bit vector-length register or a segmentation rule on the 594-hole grid.",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Cray-1 lifts the result reservation at the chain slot (functional unit latency + 2) so the next instruction can consume the first element; intermediate results stay in registers with no memory round-trip; automatic chaining can involve multiple units (RELAYED t73u). The panel is an in-memory 594-hole grid; a chain-slot timing rule is not in the repo record.",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "statement": "Classic MIN via LESS-THAN + MERGE is a named Cray-1 pattern (RELAYED t73u). No equivalent Bootstrap verb or panel operation is in the surveyed record.",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "FrequencyNodePanel keeps 594 fixed addresses (297 Nephew + 297 Niece) that never grow, shrink, or move, with one receipt per CRUA action and a tombstone on Abolish, which the Cray-1 vector set does not itself define.",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://gitmore.app/averygoodman/oh-negative-node/src/commit/ba789f4ad9c07ad02dbaaf9106fb9f2fbc572b98/docs/13-frequency-node-panel.md",
+          "observed_at": "2026-11-29"
+        }
+      },
+      {
+        "statement": "Oh Negative is a std-only Rust node (repo words: std-only, std-only discipline; the phrase std-only chassis is GAP) that already holds the panel in server/src/state.rs as documentation records. Cray-1 does not provide that std-only chassis or node server.",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://gitmore.app/averygoodman/oh-negative-node/src/commit/ba789f4ad9c07ad02dbaaf9106fb9f2fbc572b98/docs/12-particular-frequency-node-model-into-oh-negative.md",
+          "observed_at": "2026-11-29"
+        }
+      },
+      {
+        "statement": "The ternary kernel has three operating states (TERN.ZERO, TERN.ONE, TERN.TWO), not a single activity bit, and CRUA is four actions rather than a mask register. The Presidential Q Card is the short view (Who, What, When, Where, Why, How, Which, Whose, What If) under the Prisoner of War Single Communication Effort; the phrase cue-card stub is GAP.",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://gitmore.app/nephew/philosophy-particular-frequency-node-model/src/branch/main/docs/Particular-Frequency-Node-Model.md",
+          "observed_at": "2026-11-29"
+        }
+      },
+      {
+        "statement": "DetermineTHAT records inputs, source, policy revision, evidence and result, and unknown variants hold; TWO observes source, coverage, corrections and open work. The phrase TWO heroes is GAP. Cray-1 has no DetermineTHAT or TWO layer.",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://gitmore.app/boss/clusterthat/src/branch/main/handbook/ilit-frequency-receiving.md",
+          "observed_at": "2026-11-29"
+        }
+      }
+    ],
+    "overlap": [
+      "Both name a mask over a fixed-width set of lanes or holes (Cray-1 VM is 64 bits, one bit per element, RELAYED t73u; our grid is 594 holes with a ternary value and access state per hole, REPO-RECORD)",
+      "Both talk about length or how many positions participate (Cray-1 VL; a proposed mapping to an active subset of holes, pending Aces audit)",
+      "Both talk about handing a first result to the next step without a full write to a slower store (Cray-1 chain slot and register-to-register intermediates, RELAYED t73u; a proposed hole-to-hole handoff on the 594-hole grid, pending Aces audit)"
+    ],
+    "reusable_parts": [
+      "The ten RELAYED t73u Cray-1 facts, kept verbatim",
+      "The four mappings, each labeled proposed, pending Aces audit",
+      "Existing FrequencyNodePanel, ternary, CRUA, Presidential Q Card, DetermineTHAT, and TWO citations from the historical-simd-vector-mapping survey",
+      "Bootstrap language as the surface syntax for later handbook research, not as implemented verbs"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required for any live host; Cray-1 facts below are RELAYED t73u historical research, not a live inventory",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "cray-1-historical",
+        "identity_evidence": "RELAYED t73u historical research only; no live machine is claimed",
+        "configured_runtime": [
+          "8 V registers × 64 elements × 64 bits",
+          "VL (7-bit, 0–64 practical; longer vectors segmented)",
+          "VM (64-bit, one bit per element)"
+        ],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "RELAYED t73u: 8 V registers × 64 elements × 64 bits; chain slot time = functional unit latency + 2; automatic chaining; no live clock or MFLOPS is claimed in this t73u record",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "GB10 exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Documentation only; no runtime is installed by this experiment",
+      "If a later implementation is authorized, Rust leads every job; that authorization is not granted here"
+    ],
+    "installed_runtime_evidence": [],
+    "format": null,
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "docs-only-no-dispatch",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "This filing is documentation only; no cluster nomination or dispatch is requested"
+      },
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current hardware and installed runtime proof; code remains on HOLD"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current custom NVIDIA runtime and service budget proof; code remains on HOLD"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No measured workload split; code remains on HOLD"
+      },
+      {
+        "id": "pipeline-handoff",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "A Cray-1-style chain slot is only a proposed mapping, pending Aces audit; no real pipeline test"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Cross-vendor single-model sharding is unproved and is not this experiment"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "All modes require current owner-backed evidence; this experiment does not select a host or authorize dispatch"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Treating proposed mappings as implemented fact before an Aces audit",
+      "Starting code work while the decision is HOLD for any code change",
+      "Inventing fleet performance numbers; our measurements are GAP"
+    ],
+    "data_boundary": "Private and local by default; no automatic credentials or uploads; documentation only",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/cray-1-vector-mask-chaining",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Keep the ten RELAYED t73u Cray-1 facts verbatim: 8 V registers × 64 elements × 64 bits; VL (7-bit, 0–64 practical; longer vectors segmented); VM (64-bit, one bit per element); Merge: select from two sources by VM bit; Test/set: VM bits from element conditions; Chain slot time = functional unit latency + 2; Result reservation lifted at chain slot so next instruction can consume first element; Intermediate results stay in registers; no memory round-trip; Automatic chaining; up to multiple units chained; Classic MIN example via LESS-THAN + MERGE",
+      "Keep the four mappings verbatim, each labeled proposed, pending Aces audit",
+      "Validate this v2 record with engine/validate_research.py and the official schema",
+      "Regenerate and check the living inventory; do not hand-edit inventory tables",
+      "Add short pointers on the existing unmerged historical-simd-vector-mapping chapters; do not merge; do not change production code"
+    ],
+    "rollback": "No production changes; remove or close this documentation branch if the filing is refused; running services are not touched"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "HOLD for any code change. RESEARCH for handbook cross-reference. The v2 record can store only one decision.state; hold is recorded here because no code, test, or adoption is authorized. Handbook research is the next documentation step, not approval.",
+    "next_action": "Keep code on HOLD. Use this folder as the formal ProposeTHAT record for the Cray-1 portion in handbook cross-references. Wait for an Aces audit of the four proposed mappings. Do not mark accepted.",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": "Historical-simd-vector-mapping chapter SHAs (t72u), this filing SHA to be filled in a follow-up commit (never amended): philosophy-particular-frequency-node-model 50c38984357d34acf3b5f0e32f37afcc294a4954; oh-negative-node ba789f4ad9c07ad02dbaaf9106fb9f2fbc572b98; pineal-kernel b0093a43f8cc56ccd03d23f324cdf4c1b308421c; pineal-live eab9ec9098ee038aac63355fb6fe5961f179cf2f; cluster-that-pineal 90b5822ba481be3870c88e367c2d886113a376ff; clusterthat 6b13aaf93cbeb8392f30d49dcb0026e14264d0a1",
+      "observed_at": "2026-11-29"
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

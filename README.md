@@ -98,7 +98,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**41 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**42 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -123,6 +123,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [avery eye setting to actor](experiments/avery-eye-setting-to-actor/) · [record](records/avery-eye-setting-to-actor.v2.json) | [upstream](https://github.com/marvelousempire/ai-skills-library/pull/162) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [avery goodman ai swarm](experiments/avery-goodman-ai-swarm/) · [record](records/avery-goodman-ai-swarm.v2.json) | [upstream](https://github.com/marvelousempire/hello-averygoodman/pull/5) | HOLD | Unverified | Unverified |
 | Tools & applications | [brain2qwerty](experiments/brain2qwerty/) · [record](records/brain2qwerty.v2.json) | [upstream](https://github.com/facebookresearch/brain2qwerty) | HOLD | Unverified | Unverified |
+| Tools & applications | [cray 1 vector mask chaining](experiments/cray-1-vector-mask-chaining/) · [record](records/cray-1-vector-mask-chaining.v2.json) | [upstream](https://gitmore.app/nephew/philosophy-particular-frequency-node-model/src/commit/50c38984357d34acf3b5f0e32f37afcc294a4954/docs/historical-simd-vector-mapping.md) | HOLD | Unverified | Unverified |
 | Tools & applications | [drone that private flying scout](experiments/drone-that-private-flying-scout/) · [record](records/drone-that-private-flying-scout.v2.json) | [upstream](https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [gitea broken push mirrors 8](experiments/gitea-broken-push-mirrors-8/) · [record](records/gitea-broken-push-mirrors-8.v2.json) | [upstream](https://gitmore.app/) | HOLD | Unverified | Unverified |
 | Tools & applications | [gods eye view](experiments/gods-eye-view/) · [record](records/gods-eye-view.v2.json) | [upstream](https://github.com/bilawalsidhu/gods-eye-view) | HOLD | Unverified | Unverified |
@@ -154,7 +155,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**219 tracked recommendations** linked to **41 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
+**220 tracked recommendations** linked to **42 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -212,6 +213,7 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [comfyui-photoshoot](experiments/comfyui-photoshoot/) | [Repeatable photoshoot session presets](experiments/comfyui-photoshoot/recommendations.json) · `comfyui-photoshoot-r01` | CameraTHAT, Creative Canvas, MakeTHAT | PROPOSED / unverified | Render identical-session variations locally |
 | [comfyui-photoshoot](experiments/comfyui-photoshoot/) | [Contact sheet and batch review](experiments/comfyui-photoshoot/recommendations.json) · `comfyui-photoshoot-r02` | ACT V5 Creative, RecapTHAT, TableTHAT | PROPOSED / unverified | Inspect one synthetic batch and provenance |
 | [comfyui-photoshoot](experiments/comfyui-photoshoot/) | [ComfyUI cassette integration](experiments/comfyui-photoshoot/recommendations.json) · `comfyui-photoshoot-r03` | CameraTHAT, Automata, ACT V5 | PROPOSED / unverified | Prove ComfyUI path and one approved workflow |
+| [cray-1-vector-mask-chaining](experiments/cray-1-vector-mask-chaining/) | [Formal Cray-1 vector mask and chaining research record](experiments/cray-1-vector-mask-chaining/recommendations.json) · `cray-1-vector-mask-chaining-r01` | proposeTHAT, DetermineTHAT, TWO | HOLD / unverified | Complete an Aces audit of the four proposed mappings; do not start code |
 | [crowdstrike-falcon-local-security](experiments/crowdstrike-falcon-local-security/) | [Local detection center](experiments/crowdstrike-falcon-local-security/recommendations.json) · `crowdstrike-falcon-local-security-r01` | Wazuh, MonitorTHAT | PROPOSED / unverified | Check Wazuh manager installation, signature, local transport and alert pipeline |
 | [crowdstrike-falcon-local-security](experiments/crowdstrike-falcon-local-security/) | [Forensic evidence collection](experiments/crowdstrike-falcon-local-security/recommendations.json) · `crowdstrike-falcon-local-security-r02` | Velociraptor, DiagnoseTHAT | PROPOSED / unverified | Run collection on isolated host with access and data-retention review |
 | [crowdstrike-falcon-local-security](experiments/crowdstrike-falcon-local-security/) | [Host inventory](experiments/crowdstrike-falcon-local-security/recommendations.json) · `crowdstrike-falcon-local-security-r03` | osquery, ClusterTHAT | PROPOSED / unverified | Qualify osquery plus an OSI-compliant local manager |

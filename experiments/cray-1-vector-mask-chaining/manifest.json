@@ -1,0 +1,29 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "cray-1-vector-mask-chaining",
+  "kind": "document",
+  "review_date": "2026-11-29",
+  "status": "documentation-only-hold-for-code-research-for-handbook",
+  "upstream": {
+    "repository": "nephew/philosophy-particular-frequency-node-model",
+    "url": "https://gitmore.app/nephew/philosophy-particular-frequency-node-model/src/commit/50c38984357d34acf3b5f0e32f37afcc294a4954/docs/historical-simd-vector-mapping.md",
+    "revision": "50c38984357d34acf3b5f0e32f37afcc294a4954",
+    "license": "Documentation of historical public architecture and RELAYED t73u research; no new software license is claimed"
+  },
+  "owned_sources": [
+    "nephew/philosophy-particular-frequency-node-model",
+    "averygoodman/oh-negative-node",
+    "averygoodman/pineal-kernel",
+    "averygoodman/pineal-live",
+    "averygoodman/cluster-that-pineal",
+    "boss/clusterthat",
+    "averygoodman/proposeTHAT"
+  ],
+  "distinction": "Formal ProposeTHAT v2 record for the Cray-1 vector mask and chaining portion of the t72u/t73u historical mappings; not an implementation",
+  "installed": false,
+  "tested": false,
+  "owner_runtime_verified": false,
+  "door": null,
+  "port": null,
+  "privacy_review_required": true
+}
