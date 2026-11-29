@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**34 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**35 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -36,6 +36,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [mlx tune 0 6 0](../experiments/mlx-tune-0-6-0/) · [record](../records/mlx-tune-0-6-0.v2.json) | [upstream](https://github.com/ARahim3/mlx-tune) | HOLD | Unverified | Unverified |
 | Tools & applications | [nas preferred gateway eth0](../experiments/nas-preferred-gateway-eth0/) · [record](../records/nas-preferred-gateway-eth0.v2.json) | [upstream](https://gitmore.app/averygoodman/yousirjuan) | HOLD | Unverified | Unverified |
 | Tools & applications | [omarchy](../experiments/omarchy/) · [record](../records/omarchy.v2.json) | [upstream](https://github.com/omacom/omarchy) | RESEARCH | Unverified | Unverified |
+| Tools & applications | [pineal hw verification 20261125](../experiments/pineal-hw-verification-20261125/) · [record](../records/pineal-hw-verification-20261125.v2.json) | [upstream](https://gitmore.app/boss/clusterthat) | HOLD | Unverified | Unverified |
 | Tools & applications | [project nomad offline knowledge](../experiments/project-nomad-offline-knowledge/) · [record](../records/project-nomad-offline-knowledge.v2.json) | [upstream](https://github.com/Crosstalk-Solutions/project-nomad) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [rag anything](../experiments/rag-anything/) · [record](../records/rag-anything.v2.json) | [upstream](https://github.com/HKUDS/RAG-Anything) | HOLD | Unverified | Unverified |
 | Tools & applications | [reverse engineer anything rea](../experiments/reverse-engineer-anything-rea/) · [record](../records/reverse-engineer-anything-rea.v2.json) | [upstream](https://github.com/morluto/rea) | RESEARCH | Unverified | Unverified |

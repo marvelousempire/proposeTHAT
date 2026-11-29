@@ -1,0 +1,8 @@
+Wed Nov 25 07:05:27 AM EST 2026
+name, compute_cap, driver_version, temperature.gpu, utilization.gpu [%], clocks_event_reasons.active
+NVIDIA GB10, 12.1, 580.178.04, 50, 0 %, 0x0000000000000000
+2.12.0+cu130 {"name": "NVIDIA GB10", "major": 12, "minor": 1, "multi_processor_count": 48, "shared_memory_per_block": 49152, "shared_memory_per_block_optin": 101376, "shared_memory_per_multiprocessor": 102400, "L2_cache_size": 25165824}
+-rwxr-xr-x 1 root root 24513032 Aug 20  2025 /usr/local/cuda/bin/nvcc
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+cargo: absent

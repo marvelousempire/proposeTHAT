@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 167,
-  "experiment_count": 34,
+  "count": 173,
+  "experiment_count": 35,
   "entries": [
     {
       "id": "act-v2-wordpress-watch-retarget-r01",
@@ -1656,6 +1656,115 @@
       "next_test": "Run read-only synthetic findings comparison",
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r01",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "Name the Pineal repo and path that owns the pulse sender",
+      "role": "FiveMac chooses which living Pineal repo emits pineal.pulse.sahs/v1 (or declines the schema).",
+      "result": "A written owner path in cluster-that-pineal, pineal-live, pineal-kernel or pineal-memory, or a written decline. No emitter is written in this filing.",
+      "owners": [
+        "FiveMac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "ClusterThat already merged the schema and router on main 1e503d1, but no Pineal repo sends the object. The PINEAL-SAHS-PROPOSAL.md ask to name the owner path is still open.",
+      "next_test": "On the owner's word only: name the repo and path, then a later slice can add a sender. Do not invent a new Pulse repo.",
+      "function_owner": "FiveMac / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r02",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "Decide whether Pineal may adopt macmon 0.12.1 as a long-running reader",
+      "role": "Turn the existing no-sudo CLPC/SMC reader into a scheduled Pineal sampler, or keep it as a ClusterThat probe only.",
+      "result": "A yes or no. If yes, a later slice would run macmon 0.12.1 already at ~/.clusterthat/power-rails-20261124/macmon-root/bin/macmon under a jobtokend lease, without sudo and without powermetrics.",
+      "owners": [
+        "FiveMac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "PR 112 proved the counters are readable without sudo. At 7:04 AM ET on November 25, 2026 no macmon process was running, so live watts are not on any pulse today.",
+      "next_test": "On the owner's word only: measure the sampler's own cost (idle package watts with and without it, five minutes each) as already written in docs/sahs/NEXT-MICRO-SLICE-POWER.md. Do not install a new reader.",
+      "function_owner": "FiveMac / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r03",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "Add a measure step to Pineal measure-decide-route-record",
+      "role": "Put CLPC energy counters and no-sudo thermal readings on a pulse, then feed decide-route-record and the existing ledger.",
+      "result": "A pulse JSON with power_measured true that validates with referee/check_schema.py, and package_mw within 1 W of macmon over a 60 s idle window (the acceptance already written in the ClusterThat proposal).",
+      "owners": [
+        "FiveMac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "Auxiliary pulse lines are documented only (cluster-that-pineal wiki). pineal-live (19300, pid 40832) has a CTP-09 dedup ledger and no measure step, power fields or thermal fields. The live server is not to be restarted without a separate go.",
+      "next_test": "On the owner's word only, after r01 and r02: emit one sahs object per pulse from the chosen repo. Do not restart 19300 in this proposal.",
+      "function_owner": "FiveMac / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r04",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "ANE placement as a Core ML compute-unit hint, not a direct kernel",
+      "role": "When thermal state is nominal or fair, prefer Core ML CPU_AND_NE for sensing ops that SAHS already routes to the ANE (gated-delta state, FFN, pulse). Fall back to GPU or CPU when thermal is serious or critical, or when telemetry is missing.",
+      "result": "A placement decision plus an MLComputeUnits hint, with MLComputePlan used to record the actual device. No direct ANE kernel API is claimed.",
+      "owners": [
+        "FiveMac",
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "From Rust the only path is Core ML. Every ANE run so far used Python coremltools 9.0. The labels GDN_FAST and a Language Pie Rust-tip dispatcher were not found in living code (GAP). SAHS already has the thermal fallback rule in sahs-router, which is a CLI and is not deployed.",
+      "next_test": "On the owner's word only: keep the SAHS decide rule, add a Core ML hint on the chosen Pineal or ClusterThat path, and record MLComputePlan device placement. Do not invent a GDN_FAST kernel.",
+      "function_owner": "FiveMac / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r05",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "GB10 99 KiB shared-memory cap with a chunked FlashQLA fallback",
+      "role": "On Spark, if a chunk's shared-memory need exceeds the measured per-block opt-in limit of 101,376 bytes (99 KiB), take a chunked path.",
+      "result": "A placement rule that uses the measured 101,376-byte cap. The FlashQLA-Blackwell chunked path is the intended fallback only if that code is present; on the Spark host it is absent (GAP inside vLLM containers, which were not opened because 8003 is off-limits).",
+      "owners": [
+        "FiveMac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "The cap was measured twice today (7:03:59 and 7:05:27 AM ET) with torch.cuda.get_device_properties on nephew-spark. Upstream FlashQLA-Blackwell claims a shrink-to-99-KiB port and a 2.76x speedup; that speedup is Measured-upstream only and was not reproduced here. Spark has nvcc but no cargo or rustc.",
+      "next_test": "On the owner's word only: confirm whether FlashQLA is inside a Spark vLLM container without touching port 8003, or install nothing until that is named. Do not claim a speedup without a measured run on this Spark.",
+      "function_owner": "FiveMac / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r06",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "Keep fixed-size Gated DeltaNet residency and bank-conflict-free strides in SAHS",
+      "role": "SAHS already has a fixed d-by-d GatedDeltaState (no realloc after new) and a stride-pad rule (pad one granule when row stride is a multiple of banks times granule). A later slice would add a unit test that proves the stride math against the claimed 64-by-16 layout, without treating that layout as measured.",
+      "result": "No code in this filing. If approved, a ClusterThat docs-and-test slice on a new branch, unmerged, leaving existing golden files and test expectations unchanged unless a new test is added.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "Residency at d=1024 fp16 in Core ML MLState is Measured-on-your-machine (0.273 ms vs 0.847 ms). The 2 MB / 4.7 MB SRAM cliffs and the 64-bank, 16-byte granule layout remain GAP. The worktree feat/sahs-gdn-residency-strides-20261125 was cut from main before the coding hold, has no commits, and stays unpushed.",
+      "next_test": "On the owner's word only: add a stride-math unit test and handbook line in boss/clusterthat. Do not merge, and do not change existing test expectations.",
+      "function_owner": "ClusterThat / accepted source owner",
+      "result_owner": "owner / accepted result owner",
       "adoption_receipt": null
     },
     {

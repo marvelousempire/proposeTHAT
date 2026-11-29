@@ -1,14 +1,14 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 34,
+  "count": 35,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 5,
     "Security": 3,
-    "Tools & applications": 21
+    "Tools & applications": 22
   },
   "entries": [
     {
@@ -286,6 +286,18 @@
       "tested": false,
       "folder": "experiments/pentest-agent-suite-claude/",
       "record": "records/pentest-agent-suite-claude.v2.json"
+    },
+    {
+      "id": "pineal-hw-verification-20261125",
+      "category": "Tools & applications",
+      "kind": "hardware",
+      "source": "https://gitmore.app/boss/clusterthat",
+      "review_date": "2026-11-25",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/pineal-hw-verification-20261125/",
+      "record": "records/pineal-hw-verification-20261125.v2.json"
     },
     {
       "id": "private-open-source-security-stack",
