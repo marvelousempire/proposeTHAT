@@ -1,0 +1,35 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "avery-eye-setting-to-actor",
+  "kind": "software",
+  "review_date": "2026-11-19",
+  "state": "partial-five-mac-blender-proved-stage-visual-unverified",
+  "upstream": {
+    "repository": "marvelousempire/ai-skills-library",
+    "url": "https://github.com/marvelousempire/ai-skills-library/pull/162",
+    "revision": "cd6681877d3699a54b06fa54410ee443c3f6b72a",
+    "license": "internal-private-project; existing owners retain their original licenses"
+  },
+  "source_history": {
+    "original_intent": "Founder conversations on 2026-11-18–19: interpretation → settings → CCK/TableTHAT → micro-slices → actorTHAT and Grand Canvas; no new global rules",
+    "linked_work": [
+      "https://github.com/marvelousempire/act-v5/pull/69",
+      "https://github.com/marvelousempire/skillTHAT/pull/45",
+      "https://github.com/marvelousempire/actorTHAT/pull/39",
+      "https://github.com/marvelousempire/actorTHAT/pull/40",
+      "https://github.com/marvelousempire/skillTHAT/pull/46",
+      "https://github.com/marvelousempire/ai-skills-library/pull/166"
+    ],
+    "evidence": "Founder-supplied FiveMac Terminal receipt 2026-11-19: source and Blender model verified; startup blocked on unregistered Stage port; subsequent local rerun not observed"
+  },
+  "installed": false,
+  "feature_tested": false,
+  "decision": "research",
+  "limits": [
+    "Not a live autonomous agent or officially issued Comp Card",
+    "ACT V5 browser had stalled on Preparing; allowlisted review-port source repair unverified on FiveMac",
+    "CI checks and canonical merges outstanding; all linked candidate PRs remain non-production",
+    "Private camera, biometric, tracking, speech and user identity processing are not commissioned",
+    "Market demand and financial value are research hypotheses, not customer evidence"
+  ]
+}

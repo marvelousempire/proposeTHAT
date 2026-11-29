@@ -1,14 +1,14 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 35,
+  "count": 41,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 5,
     "Security": 3,
-    "Tools & applications": 22
+    "Tools & applications": 28
   },
   "entries": [
     {
@@ -60,6 +60,30 @@
       "record": "records/artcraft-adobe-suite.v2.json"
     },
     {
+      "id": "avery-eye-setting-to-actor",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/marvelousempire/ai-skills-library/pull/162",
+      "review_date": "2026-11-19",
+      "decision": "research",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/avery-eye-setting-to-actor/",
+      "record": "records/avery-eye-setting-to-actor.v2.json"
+    },
+    {
+      "id": "avery-goodman-ai-swarm",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+      "review_date": "2026-11-19",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/avery-goodman-ai-swarm/",
+      "record": "records/avery-goodman-ai-swarm.v2.json"
+    },
+    {
       "id": "awesome-gamedev-agent-skills",
       "category": "Games",
       "kind": "skill",
@@ -70,6 +94,18 @@
       "tested": false,
       "folder": "experiments/awesome-gamedev-agent-skills/",
       "record": "records/awesome-gamedev-agent-skills.v2.json"
+    },
+    {
+      "id": "brain2qwerty",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/facebookresearch/brain2qwerty",
+      "review_date": "2026-11-19",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/brain2qwerty/",
+      "record": "records/brain2qwerty.v2.json"
     },
     {
       "id": "comfyui-photoshoot",
@@ -120,6 +156,18 @@
       "record": "records/gitea-broken-push-mirrors-8.v2.json"
     },
     {
+      "id": "gods-eye-view",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/bilawalsidhu/gods-eye-view",
+      "review_date": "2026-11-19",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/gods-eye-view/",
+      "record": "records/gods-eye-view.v2.json"
+    },
+    {
       "id": "grand-canvas-physics-stack",
       "category": "Tools & applications",
       "kind": "software",
@@ -130,6 +178,18 @@
       "tested": false,
       "folder": "experiments/grand-canvas-physics-stack/",
       "record": "records/grand-canvas-physics-stack.v2.json"
+    },
+    {
+      "id": "heretic",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/p-e-w/heretic",
+      "review_date": "2026-11-19",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/heretic/",
+      "record": "records/heretic.v2.json"
     },
     {
       "id": "hermes-cua-driver",
@@ -262,6 +322,18 @@
       "tested": false,
       "folder": "experiments/omarchy/",
       "record": "records/omarchy.v2.json"
+    },
+    {
+      "id": "osint4all",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://osint4all.com/",
+      "review_date": "2026-11-19",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/osint4all/",
+      "record": "records/osint4all.v2.json"
     },
     {
       "id": "penclaw-glm-5-3-offensive-cyber",

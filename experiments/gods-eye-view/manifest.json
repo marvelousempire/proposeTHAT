@@ -1,0 +1,18 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "gods-eye-view",
+  "kind": "software",
+  "review_date": "2026-11-19",
+  "state": "research-proposed-runtime-unverified",
+  "upstream": {
+    "repository": "bilawalsidhu/gods-eye-view",
+    "url": "https://github.com/bilawalsidhu/gods-eye-view",
+    "revision": null,
+    "readme_blob_sha": null,
+    "license": "not-yet-verified"
+  },
+  "installed": false,
+  "tested": false,
+  "decision": "hold",
+  "scope": "Displays a mixture of public, modeled and simulated world data; not classified tracking, private CCTV or arbitrary live satellite video"
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "heretic",
+  "kind": "software",
+  "review_date": "2026-11-19",
+  "state": "research-proposed-runtime-unverified",
+  "upstream": {
+    "repository": "p-e-w/heretic",
+    "url": "https://github.com/p-e-w/heretic",
+    "revision": null,
+    "readme_blob_sha": null,
+    "license": "not-yet-verified"
+  },
+  "installed": false,
+  "tested": false,
+  "decision": "hold",
+  "scope": "Modifies compatible AI models to reduce some refusals; not unlimited accuracy, ability or safety"
+}
