@@ -8,7 +8,8 @@
     "upstream_revision": "ffc9ead78c09e2d63493645d001616285d968569",
     "license": "MIT code; BodyParts3D CC BY-SA 2.1 Japan",
     "prior_reviews": [
-      "experiments/xray-mirror/review.md"
+      "experiments/xray-mirror/review.md",
+      "experiments/xray-mirror/source-lock.json"
     ]
   },
   "function_result": {
@@ -98,9 +99,10 @@
   },
   "stack": {
     "runtime_requirements": [
-      "Audited static assets",
-      "Approved container provider",
-      "Isolated browser"
+      "Packaged local Three.js r160 and exact anatomical data",
+      "Qualified offline container provider and cached base",
+      "Separate offline browser for synthetic rendering",
+      "Live edition: MediaPipe Tasks Vision 0.10.14, WASM, face/hand models and consent/teardown"
     ],
     "installed_runtime_evidence": [],
     "format": null,
@@ -226,8 +228,8 @@
   },
   "decision": {
     "state": "hold",
-    "reason": "Container and camera runtime not verified",
-    "next_action": "Run approved isolated fixture and audit source on FiveMac",
+    "reason": "Source and camera-free synthetic demo packaged; actual provider, browser and live tracking unverified",
+    "next_action": "Verify source, qualify cached base and local provider, run static smoke then offline synthetic browser test; hold live camera until dependency and teardown audit",
     "human_acceptance": "pending"
   },
   "presentation": {
@@ -237,9 +239,9 @@
   },
   "receipts": {
     "source": {
-      "state": "unknown",
-      "reference": null,
-      "observed_at": null
+      "state": "verified",
+      "reference": "experiments/xray-mirror/source-lock.json (Git blob readback and source review; not runtime)",
+      "observed_at": "2026-11-30"
     },
     "installed": {
       "state": "unknown",

@@ -37,3 +37,7 @@ runtime-status:
 	@$(RUNTIME) status $(RUNTIME_ARGS)
 runtime-stop:
 	@$(RUNTIME) stop $(RUNTIME_ARGS)
+
+.PHONY: demo-source-check
+demo-source-check:
+	@python3 verify_demo.py
