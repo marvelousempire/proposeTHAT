@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Local, evidence-gated OCI lifecycle. No global runtime installation or remote dispatch."""
-import argparse, hashlib, json, os, pathlib, re, shutil, subprocess, tempfile, time, uuid
+import argparse, fcntl, hashlib, json, os, pathlib, re, shutil, subprocess, tempfile, time, uuid
 
 class Hold(RuntimeError): pass
 
@@ -40,9 +40,9 @@ def save(path, data):
 
 def validate(plan, approval, context):
     require(plan.get('schema')=='proposethat.runtime/v1','invalid plan schema')
-    require(re.fullmatch(r'[a-z0-9][a-z0-9-]{1,63}',plan.get('id','')), 'invalid experiment ID')
-    require(re.fullmatch(r'[0-9a-f]{40}',plan.get('revision','')), 'source not pinned')
-    require(re.fullmatch(r'[a-zA-Z0-9./:_-]+@sha256:[0-9a-f]{64}',plan.get('base_image','')), 'base image not pinned')
+    require(isinstance(plan.get('id'),str) and re.fullmatch(r'[a-z0-9][a-z0-9-]{1,63}',plan['id']), 'invalid experiment ID')
+    require(isinstance(plan.get('revision'),str) and re.fullmatch(r'[0-9a-f]{40}',plan['revision']), 'source not pinned')
+    require(isinstance(plan.get('base_image'),str) and re.fullmatch(r'[a-zA-Z0-9./:_-]+@sha256:[0-9a-f]{64}',plan['base_image']), 'base image not pinned')
     require(type(plan.get('cpu')) is int and 1<=plan['cpu']<=4,'invalid CPU budget')
     require(type(plan.get('memory_mb')) is int and 64<=plan['memory_mb']<=4096,'invalid memory budget')
     require(isinstance(plan.get('smoke'),list) and plan['smoke'] and all(isinstance(s,str) and s for s in plan['smoke']), 'missing smoke command')
@@ -78,6 +78,9 @@ def main():
     a.state.parent.mkdir(mode=0o700,parents=True,exist_ok=True)
     require(not a.state.is_symlink() and not a.state.parent.is_symlink(),'state must not be a symlink')
     require(a.state.parent.stat().st_mode & 0o077 == 0,'state directory must be private')
+    lockpath=a.state.with_suffix('.lock')
+    fd=os.open(lockpath,os.O_CREAT|os.O_RDWR|os.O_NOFOLLOW,0o600)
+    lock=os.fdopen(fd,'w'); fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
     if a.state.exists():
         state=read(a.state); require(state['plan_sha256']==approval['plan_sha256'] and state['context_sha256']==approval['context_sha256'] and state['provider']==provider,'state does not match approved inputs')
     else:
@@ -90,7 +93,7 @@ def main():
         start=time.monotonic()
         if action=='build':
             require(state['stage'] in ('planned','built','stopped'),'stop experiment before rebuild')
-            call([exe,'image','inspect',plan['base_image']]); call(cmds['build'],600); state['image_inspect_sha256']=sha(call(cmds['image']).encode()); state['stage']='built'
+            call([exe,'image','inspect',plan['base_image']]); call(cmds['build'],600); state['image_inspect_sha256']=sha(call(cmds['image']).encode()); state['stage']='built'; state.pop('smoke_receipt',None)
         elif action=='start':
             require(state['stage'] in ('built','stopped'),'build first or stop existing trial')
             require(state['image_inspect_sha256']==sha(call(cmds['image']).encode()),'image changed')
@@ -98,7 +101,8 @@ def main():
         elif action=='test':
             require(state['stage'] in ('running','smoke-passed'),'start first')
             out=call(cmds['test'],30); require(out.strip()==plan.get('expected_stdout'),'smoke output mismatch'); state['stage']='smoke-passed'; state['smoke_receipt']={'stdout_sha256':sha(out.encode()),'utc_epoch':time.time()}
-        elif action=='status': call(cmds['status'])
+        elif action=='status':
+            print(call(cmds['status']))  # private, actual provider inspection
         elif action=='stop':
             require(state['stage'] in ('starting','running','smoke-passed'),'no running owned trial recorded'); call(cmds['stop']); call(cmds['remove']); state['stage']='stopped'
         state['last_action']=action; state['elapsed_seconds']=round(time.monotonic()-start,3); state['utc_epoch']=time.time(); save(a.state,state)
