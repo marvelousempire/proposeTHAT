@@ -14,6 +14,7 @@ def main():
     p.add_argument("--provider",choices=["apple","docker"],required=True)
     p.add_argument("--image",required=True)
     p.add_argument("--execute",action="store_true")
+    p.add_argument("--offline-qualified",action="store_true",help="Owner attests independently verified offline provider boundary")
     a=p.parse_args()
     name="proposethat-fixture-"+uuid.uuid4().hex[:12]
     cmd=plan(a.provider,a.image,name)
@@ -28,8 +29,9 @@ def main():
     command([exe,"image","inspect",a.image])
     if a.provider=="docker": cmd.insert(2,"--pull=never")
     else:
-        if "--pull" not in helptext: raise SystemExit("HOLD: cannot enforce no implicit image pull on this Apple version")
-        cmd.insert(2,"--pull=never")
+        # Apple run does not expose Docker\'s --pull=never. Use only a cached image
+        # within a separately qualified offline provider boundary.
+        if not a.offline_qualified: raise SystemExit("HOLD: qualify Apple provider offline before executing fixture")
     try:
         out=command(cmd,30)
         if out.strip()!="FIXTURE_OK": raise RuntimeError("unexpected fixture result")
