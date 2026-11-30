@@ -38,3 +38,8 @@ delivery-audit:
 runtime-tests:
 	@python3 -m unittest discover -s tests -p 'test_experiment_runtime.py' -v
 	@python3 -m unittest discover -s tests -p 'test_container_trial.py' -v
+
+.PHONY: container-intake
+container-intake:
+	@test -n "$(EXPERIMENT)" || { echo 'Set EXPERIMENT=<slug>'; exit 1; }
+	@python3 tools/container_intake.py "$(EXPERIMENT)" --write
