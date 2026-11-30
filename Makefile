@@ -38,6 +38,7 @@ delivery-audit:
 runtime-tests:
 	@python3 -m unittest discover -s tests -p 'test_experiment_runtime.py' -v
 	@python3 -m unittest discover -s tests -p 'test_container_trial.py' -v
+	@python3 -m unittest discover -s tests -p 'test_container_intake.py' -v
 
 .PHONY: container-intake
 container-intake:
