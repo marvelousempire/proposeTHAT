@@ -12,6 +12,9 @@ class Runtime(unittest.TestCase):
             a={'plan_sha256':sha(json.dumps(plan,sort_keys=True).encode()),'context_sha256':digest_tree(p),'provider':'docker',**{k:'example' for k in ('owner','sandbox_receipt','source_audit_receipt','offline_build_receipt','provider_version')}}
             validate(plan,a,p); (p/'Dockerfile').write_text('changed')
             with self.assertRaises(Hold): validate(plan,a,p)
+    def test_unqualified_plan(self):
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaises(Hold): validate({"schema":"proposethat.runtime/v1","id":"test-app","revision":"a"*40,"base_image":None},{},pathlib.Path(d))
     def test_reject_symlink(self):
         with tempfile.TemporaryDirectory() as d:
             p=pathlib.Path(d); (p/'link').symlink_to('/etc/passwd')
