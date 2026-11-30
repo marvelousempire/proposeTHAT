@@ -391,6 +391,16 @@ Generated from all `experiments/*/recommendations.json`; do not manually edit in
 No videos imported yet. Run `python3 tools/import_video_categories.py` (dry run) then `--write`. See [intakes/video-study/README.md](intakes/video-study/README.md).
 <!-- PROPOSETHAT-VIDEO-STUDY:END -->
 
+## Near-instant live conversation · November 30, 2026
+
+Avery's direction, “We should not be waiting,” establishes near-instant foreground conversation as a requirement. The existing [HELLO latency-routing doctrine](https://gitmore.app/averygoodman/ai-skills-library/src/branch/main/docs/specifications/hello-avery-latency-routing/DOCTRINE.md) owns the shared interpretation and preserved source words. Accuracy, availability, throughput or a successful benchmark alone do not qualify a recipe for live chat. Slow or unmeasured configurations remain ineligible for that role; retain their models, historical evidence, conversations and other authorized uses.
+
+Qualify the exact model, runtime, quantization, context, reasoning/output bounds and target against actual application submit-to-first-useful-visible-answer and completion distributions (P50/P95/P99), including cold/warm operation and concurrent background work. A provider token, health reply or typing indicator is not a useful visible answer. Keep correctness, tools, approvals and safe recovery as separate gates. Preserve stricter accepted owner thresholds; the assistant's under 1s first useful answer, under 3s short completion and 5s silent-wait deadline remain proposed profile targets, not user-quoted numbers or a verified SLO.
+
+Warm resident capacity, bounded relevant context and existing routing/admission owners are candidates for implementation, using approved free/open-source local tools only. Maintenance, model switching and benchmark queues must not silently block chat. Explicit longer work needs truthful progress and existing authorization; this requirement does not start a background job, kill a shared service or permit blind retries of uncertain effects. Use the owned cancellation/recovery path and read back actual state.
+
+This documentation establishes the requirement; it does not commission an executable latency gate or certify any app/configuration. Existing dated studies retain their original scope.
+
 ## Market Compass requirements · November 30, 2026
 
 [Owner receiving and acceptance](docs/MARKET-COMPASS-REQUIREMENTS-20261130.md) records the relevant full-concept requirements (M06, R12, R13, R14). Retain the original parent, all 80 IDs, exact source revision and existing product intake. Deduplicate old PR13 already-received functionality and PR14 overlapping inventory against current canonical source. Do not make a document-only parent appear researched, approved for dispatch, installed or accepted. Use the existing inventory/intake program when creating an actual governed parent and children. Source requirements, accepted documentation, installed receiving and performed behavior remain separate.

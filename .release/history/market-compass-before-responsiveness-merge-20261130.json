@@ -1,0 +1,78 @@
+{
+  "schema": "release.documentation-review/v1",
+  "repository": "averygoodman/proposeTHAT",
+  "source_tree_sha256": "0fc7d2cf822ba1e461eb9ed537d829595df410589c3db05b5e34e2db6641b80f",
+  "reviewer": "Codex source and owner-responsibility reconciliation",
+  "reviewed_at": "2026-11-30T14:34:10.513Z",
+  "release": {
+    "summary": "Receive bounded Market Compass full-concept requirements in the existing owner documentation",
+    "target": "Canonical source documentation; no runtime change",
+    "proof": [
+      "Every local requirement ID resolves to the preserved 80-row product register; original acceptance and baseline statuses retained.",
+      "Existing handbook entry is updated from its exact blob with compare-and-swap; prior prose is preserved."
+    ],
+    "limitations": [
+      "No implementation acceptance, installed consumer receiving, human appearance or role performance is proved by this documentation update.",
+      "Full historical transcript/source reconciliation remains open before no-missed-intent acceptance."
+    ]
+  },
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "24a14e3642d8a2f63b1206e70cc7df9de908143d09962e91e4e930738f995928",
+      "disposition": "updated",
+      "reason": "Source-linked owner-specific requirements; preserve original guidance and honest unperformed acceptance."
+    },
+    {
+      "path": "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md",
+      "sha256": "1a69cdba2ae5dab1e4bd6d566805e15ef5242c2547572ff62d271f5de4f97889",
+      "disposition": "updated",
+      "reason": "Source-linked owner-specific requirements; preserve original guidance and honest unperformed acceptance."
+    }
+  ],
+  "areas": [
+    {
+      "id": "docs",
+      "disposition": "updated",
+      "reason": "Owner documentation and existing book entry receive relevant requirements only.",
+      "documents": [
+        "README.md",
+        "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md"
+      ]
+    },
+    {
+      "id": "wiring-guides",
+      "disposition": "updated",
+      "reason": "Owner boundaries and separate future receiving/readback gates clarified.",
+      "documents": [
+        "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md"
+      ]
+    },
+    {
+      "id": "white-papers",
+      "disposition": "not-applicable",
+      "reason": "No mathematical, financial, model-quality or architecture validity claim is changed by source intake.",
+      "documents": []
+    },
+    {
+      "id": "building-skills",
+      "disposition": "current",
+      "reason": "Existing reusable owner workflow is retained; no skill/rule/schema execution binding is changed.",
+      "documents": [
+        "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "Requirement reference and preserved-book source check",
+      "status": "pass",
+      "evidence": "4 unique source IDs checked; exact original handbook blob 331a09e4a988232acd0e4f906792e21a5ce6d63f; no runtime file changes."
+    }
+  ],
+  "consumer_sync": {
+    "required": false,
+    "reason": "Canonical documentation intake only; future installed adoption and actual owner performance remain separate work.",
+    "targets": []
+  }
+}

@@ -26,7 +26,7 @@ jobs:
     name: nephew-verify ship gate
     # Portable metadata checks use the existing disposable Linux toolchain.
     # Keep the exact ship-gate name and all source checks.
-    runs-on: isolated
+    runs-on: ubuntu-latest
     container:
       image: nephew/act-runner-toolchain:0.4.2
     defaults:
