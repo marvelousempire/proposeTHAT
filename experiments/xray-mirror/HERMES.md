@@ -1,9 +1,11 @@
-# Hermes receiving — X-Ray Mirror
-Authorized purpose: isolated local research on FiveMac. Read the canonical ProposeTHAT skill and current owner handbooks first. Run `bash prepare.sh` from this directory. Record the returned source path privately.
-1. Inspect full HTML without executing it. Enumerate remote scripts, imports, fetches, model assets, camera permissions and license notices. Pin and vendor permitted dependencies; if unresolved, HOLD.
-2. Run the isolated page on loopback only, using an allocated port. Deny external network access during camera use; confirm through browser network inspection. Never upload frames.
-3. Obtain interactive camera consent. Compare baseline with local extracted components using synthetic or consented footage. Explicitly label as simulated anatomy. Stop must release camera.
-4. Record actual startup, frame rate, latency, CPU/GPU/memory and tracking recovery. Do not invent values. Pineal and ClusterTHAT can be used only through verified installed interfaces.
-5. Read CameraTHAT, TrackThat, Eye, O Negative and Grand Canvas owner contracts. Implement replaceable adapters in owner repositories only after evidence and compatibility review.
-6. Generate canonical v2 record and indexes using repository tools. Run source tests and local acceptance. Return branch, PR, revision, redacted receipts and remaining blockers. No automatic production exposure.
-Current status: pinned source and preparation script committed; HTML body unavailable through remote connector; local dependency audit, runtime and owner wiring unverified.
+# Hermes receiving — X-Ray Mirror (container-first)
+
+Operator approved bounded local FiveMac trial. Do not invoke unknown software on the host. Read root AGENTS.md, handbook/00-INDEX.md and canonical Library skill first. Verify Gitea authority; use a clean checkout and preserve existing services.
+
+1. Prove installed Apple Container or approved local Colima/Docker isolation with benign fixture, external egress denial, no host mounts or secrets, resource bounds, cleanup. Record provider version and owner receipt. Use an approved separate acquisition boundary for pinned source and dependency downloads; run prepare.sh **inside that boundary only**, then inspect HTML and every script without executing them. Vendor exact licensed dependencies; preserve MIT and BodyParts3D notices. HOLD unresolved dependencies.
+2. Stage a minimal private build context: audited Dockerfile and site/ only; no Git history or secrets. Copy runtime.json into private storage, fill exact cached base image digest. Use make runtime-hash RUNTIME_PLAN=... CONTEXT=...; owner binds those hashes and evidence to a private approval.json (see handbook). Prove offline builder as well as runtime, not merely directory isolation.
+3. Run make go RUNTIME_PLAN=... CONTEXT=... APPROVAL=... STATE=... to build, launch, test static HTML over container-internal loopback, stop and record smoke proof. This does not launch the browser or prove webcam overlay. For inspection use make build, make start, make test, make status, make stop separately.
+4. Only after separate browser isolation, open audited static assets in an offline approved browser/VM; obtain interactive camera consent; verify live simulated anatomy, landmark recovery, stop releases camera, no egress/recording. Benchmark and compare same footage with existing owner capabilities. Do not give medical claims.
+5. Niece independently reads RESULT and receipts. Pineal/ClusterTHAT use only proven interfaces. Extract reusable components into actual owner repos after contracts verified. Regenerate official indexes, run full source suite, merge passing changes under canonical source policy. Keep Paid In Full open until local acceptance.
+
+Current status: source pinned, recipes and tools committed; dependency closure, base digest, sandbox, image, browser, camera and owner receiving unverified.
