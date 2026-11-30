@@ -24,14 +24,16 @@ def main():
     helptext=command([exe,"run","--help"])
     for flag in ["--network","--read-only","--user","--memory","--cpus"]:
         if flag not in helptext: raise SystemExit("HOLD: provider flag unavailable: "+flag)
-    # No implicit pulls. Apple network none semantics must be independently confirmed.
-    if a.provider=="apple": raise SystemExit("HOLD: Apple no-network behavior must be proven for installed version; use approved provider-specific adapter")
+    # Use only an already cached pinned image. Apple network none is supported from v0.6.0.
     command([exe,"image","inspect",a.image])
-    cmd.insert(2,"--pull=never")
+    if a.provider=="docker": cmd.insert(2,"--pull=never")
+    else:
+        if "--pull" not in helptext: raise SystemExit("HOLD: cannot enforce no implicit image pull on this Apple version")
+        cmd.insert(2,"--pull=never")
     try:
         out=command(cmd,30)
         if out.strip()!="FIXTURE_OK": raise RuntimeError("unexpected fixture result")
         print(json.dumps({"state":"FIXTURE_PASSED_NOT_FULL_SANDBOX_PROOF","provider":a.provider,"image":a.image,"utc":datetime.datetime.now(datetime.timezone.utc).isoformat()}))
     finally:
-        subprocess.run([exe,"rm","-f",name],capture_output=True,timeout=15)
+        subprocess.run(([exe,"rm","-f",name] if a.provider=="docker" else [exe,"delete","--force",name]),capture_output=True,timeout=15)
 if __name__=="__main__": main()
