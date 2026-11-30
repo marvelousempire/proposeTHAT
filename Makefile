@@ -33,3 +33,8 @@ video-intake-write:
 .PHONY: delivery-audit
 delivery-audit:
 	@python3 tools/delivery_gate.py
+
+.PHONY: runtime-tests
+runtime-tests:
+	@python3 -m unittest discover -s tests -p 'test_experiment_runtime.py' -v
+	@python3 -m unittest discover -s tests -p 'test_container_trial.py' -v
