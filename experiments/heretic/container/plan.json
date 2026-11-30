@@ -1,0 +1,30 @@
+{
+  "schema": "proposethat.container-plan/v1",
+  "experiment": "heretic",
+  "source_revision": null,
+  "source_url": "https://github.com/p-e-w/heretic",
+  "source_manifest_blob": "ebf644112bc8932499627036863983b6112ee045",
+  "kind": "software",
+  "provider_candidates": [
+    "apple",
+    "docker",
+    "owner-qualified-native-or-physical"
+  ],
+  "base_image": null,
+  "network": "none by default; separate approval for any required connection",
+  "memory_mb": null,
+  "cpu": null,
+  "host_mounts": [],
+  "public_ports": [],
+  "state": "hold",
+  "approval": "unknown",
+  "existing_installation_claim": false,
+  "existing_test_claim": false,
+  "blockers": [
+    "owner verifies workload and selects isolation boundary",
+    "immutable source and dependency closure",
+    "qualified host/provider and resource limits",
+    "candidate-specific build recipe and acceptance",
+    "local independent receipt; preserve any existing installation"
+  ]
+}
