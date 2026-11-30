@@ -15,6 +15,7 @@ receipt="$(mktemp "$receipt_dir/container-first.XXXXXXXX")"
   printf 'source_commit=%s\n' "$(git rev-parse HEAD)"
   printf 'utc=%s\n' "$(date -u +%FT%TZ)"
   make runtime-tests
+  make -C experiments/xray-mirror demo-source-check
   make delivery-audit
   make inventory
   make check
