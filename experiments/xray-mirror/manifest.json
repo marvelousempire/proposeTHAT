@@ -3,7 +3,7 @@
   "status": "hold",
   "upstream": {
     "url": "https://github.com/Hashem-Al-Ghaili/xray-mirror",
-    "revision": null,
+    "revision": "ffc9ead78c09e2d63493645d001616285d968569",
     "license": "MIT code; BodyParts3D CC BY-SA 2.1 Japan"
   },
   "target_machine": "FiveMac (proposed)",
