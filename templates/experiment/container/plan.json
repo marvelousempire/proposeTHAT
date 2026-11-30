@@ -1,0 +1,19 @@
+{
+  "schema": "proposethat.container-plan/v1",
+  "experiment": null,
+  "source_revision": null,
+  "provider_candidates": [
+    "apple",
+    "docker"
+  ],
+  "base_image": null,
+  "network": "deny by default",
+  "memory_mb": null,
+  "cpu": null,
+  "host_mounts": [],
+  "public_ports": [],
+  "state": "hold",
+  "blockers": [
+    "fill source and runtime evidence before execution"
+  ]
+}
