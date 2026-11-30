@@ -1,0 +1,14 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": "https://github.com/Hashem-Al-Ghaili/xray-mirror",
+    "revision": null,
+    "license": "MIT code; BodyParts3D CC BY-SA 2.1 Japan"
+  },
+  "target_machine": "FiveMac (proposed)",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false
+}
