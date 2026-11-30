@@ -1,0 +1,23 @@
+{
+  "schema": "proposethat.container-plan/v1",
+  "experiment": "xray-mirror",
+  "source_revision": "ffc9ead78c09e2d63493645d001616285d968569",
+  "provider_candidates": [
+    "apple",
+    "docker"
+  ],
+  "base_image": null,
+  "network": "deny external egress; browser isolated separately",
+  "memory_mb": 512,
+  "cpu": 1,
+  "host_mounts": [],
+  "public_ports": [],
+  "state": "hold",
+  "blockers": [
+    "verified provider",
+    "audited dependencies",
+    "approved pinned base image",
+    "browser isolation",
+    "camera acceptance"
+  ]
+}
