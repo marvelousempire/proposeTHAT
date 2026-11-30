@@ -9,6 +9,13 @@ check:
 	@python3 -m json.tool manifest.json >/dev/null
 	@python3 -m json.tool recommendations.json >/dev/null
 	@echo "Metadata valid; runtime not verified."
+ifneq ($(wildcard container/runtime.json),)
+go: runtime-go
+start: runtime-start
+test: runtime-test
+status: runtime-status
+stop: runtime-stop
+else
 go: start
 start:
 	@test -x scripts/start.sh || { echo "HOLD: start adapter not connected"; exit 1; }
@@ -22,6 +29,8 @@ status:
 stop:
 	@test -x scripts/stop.sh || { echo "HOLD: stop adapter not connected"; exit 1; }
 	@./scripts/stop.sh
+
+endif
 
 # OCI path: use separately prepared private audited context and approval.
 RUNTIME_PLAN ?= container/runtime.json
