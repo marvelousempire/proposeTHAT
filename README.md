@@ -390,3 +390,7 @@ Generated from all `experiments/*/recommendations.json`; do not manually edit in
 
 No videos imported yet. Run `python3 tools/import_video_categories.py` (dry run) then `--write`. See [intakes/video-study/README.md](intakes/video-study/README.md).
 <!-- PROPOSETHAT-VIDEO-STUDY:END -->
+
+## Market Compass requirements · November 30, 2026
+
+[Owner receiving and acceptance](docs/MARKET-COMPASS-REQUIREMENTS-20261130.md) records the relevant full-concept requirements (M06, R12, R13, R14). Retain the original parent, all 80 IDs, exact source revision and existing product intake. Deduplicate old PR13 already-received functionality and PR14 overlapping inventory against current canonical source. Do not make a document-only parent appear researched, approved for dispatch, installed or accepted. Use the existing inventory/intake program when creating an actual governed parent and children. Source requirements, accepted documentation, installed receiving and performed behavior remain separate.

@@ -1,118 +1,78 @@
 {
   "schema": "release.documentation-review/v1",
   "repository": "averygoodman/proposeTHAT",
-  "source_tree_sha256": "ea27857fea81c7204fe9a4c26e6913749bb7042823cbbd8ffa7adb5d62079018",
-  "reviewer": "Codex / current task agent",
-  "reviewed_at": "2026-11-27T13:11:41.810348+00:00",
+  "source_tree_sha256": "0fc7d2cf822ba1e461eb9ed537d829595df410589c3db05b5e34e2db6641b80f",
+  "reviewer": "Codex source and owner-responsibility reconciliation",
+  "reviewed_at": "2026-11-30T14:34:10.513Z",
   "release": {
-    "summary": "Record the bounded installed Inkling 2 Mini local trial and retained comparison limits",
-    "target": "FiveMac local trial; canonical proposeTHAT documentation",
+    "summary": "Receive bounded Market Compass full-concept requirements in the existing owner documentation",
+    "target": "Canonical source documentation; no runtime change",
     "proof": [
-      "runtime-receipt.json records actual local model and Hermes responses",
-      "All 1260 blobs independently SHA-256 verified",
-      "Six generated-code checks passed in offline sandbox",
-      "Metadata checks remain separate from runtime proof"
+      "Every local requirement ID resolves to the preserved 80-row product register; original acceptance and baseline statuses retained.",
+      "Existing handbook entry is updated from its exact blob with compare-and-swap; prior prose is preserved."
     ],
     "limitations": [
-      "No Qwen comparison, vision or long-context proof",
-      "Reboot not tested",
-      "Canonical and GitHub mirror remain divergent; no full inventory-generator claim"
+      "No implementation acceptance, installed consumer receiving, human appearance or role performance is proved by this documentation update.",
+      "Full historical transcript/source reconciliation remains open before no-missed-intent acceptance."
     ]
   },
   "documents": [
     {
       "path": "README.md",
-      "sha256": "a4e511d36c1ce2c009e6579137850249e0ea4829f0c2b8579c704a24b545fa5f",
+      "sha256": "24a14e3642d8a2f63b1206e70cc7df9de908143d09962e91e4e930738f995928",
       "disposition": "updated",
-      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
+      "reason": "Source-linked owner-specific requirements; preserve original guidance and honest unperformed acceptance."
     },
     {
-      "path": "experiments/inkling-2-mini/README.md",
-      "sha256": "3af81bc23f6c7911996ee20d240f6d261dd035fedc8723164d1d3272b8257734",
+      "path": "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md",
+      "sha256": "1a69cdba2ae5dab1e4bd6d566805e15ef5242c2547572ff62d271f5de4f97889",
       "disposition": "updated",
-      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
-    },
-    {
-      "path": "experiments/inkling-2-mini/review.md",
-      "sha256": "d3b375b4bc31f73a41ff60641af4e87deb0ac4e866c3aa29c582c4be8884bec6",
-      "disposition": "updated",
-      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
-    },
-    {
-      "path": "experiments/inkling-2-mini/manifest.json",
-      "sha256": "3aa1ea448c24298bea3f5304f171a75ff36127389dd90a0a133cf3f75eb7d487",
-      "disposition": "updated",
-      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
-    },
-    {
-      "path": "experiments/inkling-2-mini/recommendations.json",
-      "sha256": "1ba3b2257c0e67afb7259c3aa5ef46c0d30478236c1f5b2e165419302194d3a0",
-      "disposition": "updated",
-      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
-    },
-    {
-      "path": "experiments/inkling-2-mini/runtime-receipt.json",
-      "sha256": "5c2cb6aad9386ecb7395d2151d2ee193e8cbd85792a8e737e658a3b5586bd4a7",
-      "disposition": "updated",
-      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
-    },
-    {
-      "path": "experiments/inkling-2-mini/Makefile",
-      "sha256": "f5e55d6620292defa4b4afbb927c4ba79bd2ca6740bb03439116f62321367b84",
-      "disposition": "updated",
-      "reason": "Matches the installed bounded local trial and explicit untested capabilities"
+      "reason": "Source-linked owner-specific requirements; preserve original guidance and honest unperformed acceptance."
     }
   ],
   "areas": [
     {
       "id": "docs",
       "disposition": "updated",
-      "reason": "Current root summary, source pins, decisions and non-sensitive runtime evidence updated",
+      "reason": "Owner documentation and existing book entry receive relevant requirements only.",
       "documents": [
         "README.md",
-        "experiments/inkling-2-mini/review.md",
-        "experiments/inkling-2-mini/manifest.json",
-        "experiments/inkling-2-mini/recommendations.json",
-        "experiments/inkling-2-mini/runtime-receipt.json"
+        "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md"
       ]
     },
     {
       "id": "wiring-guides",
       "disposition": "updated",
-      "reason": "Exact local profile/endpoint and bounded source-check behavior documented",
+      "reason": "Owner boundaries and separate future receiving/readback gates clarified.",
       "documents": [
-        "experiments/inkling-2-mini/README.md",
-        "experiments/inkling-2-mini/Makefile"
+        "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md"
       ]
     },
     {
       "id": "white-papers",
       "disposition": "not-applicable",
-      "reason": "No architecture white paper is changed by this isolated model trial",
+      "reason": "No mathematical, financial, model-quality or architecture validity claim is changed by source intake.",
       "documents": []
     },
     {
       "id": "building-skills",
-      "disposition": "not-applicable",
-      "reason": "Existing proposeTHAT intake and delivery skills cover this trial; no shared skill or executable teaching changed",
-      "documents": []
+      "disposition": "current",
+      "reason": "Existing reusable owner workflow is retained; no skill/rule/schema execution binding is changed.",
+      "documents": [
+        "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md"
+      ]
     }
   ],
   "checks": [
     {
-      "name": "experiment make check",
+      "name": "Requirement reference and preserved-book source check",
       "status": "pass",
-      "evidence": "Manifest and recommendations JSON parsed; required experiment files present"
-    },
-    {
-      "name": "git diff --check",
-      "status": "pass",
-      "evidence": "Passed before source commits; final metadata-only wording reviewed"
+      "evidence": "4 unique source IDs checked; exact original handbook blob 331a09e4a988232acd0e4f906792e21a5ce6d63f; no runtime file changes."
     }
   ],
   "consumer_sync": {
     "required": false,
-    "reason": "No shared teaching projection changed; installed model receiving is independently recorded in the runtime receipt",
+    "reason": "Canonical documentation intake only; future installed adoption and actual owner performance remain separate work.",
     "targets": []
   }
 }
