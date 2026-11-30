@@ -1,0 +1,16 @@
+{
+  "schema": "proposethat.runtime/v1",
+  "id": "xray-mirror",
+  "revision": "ffc9ead78c09e2d63493645d001616285d968569",
+  "base_image": null,
+  "cpu": 1,
+  "memory_mb": 512,
+  "network": "none",
+  "smoke": [
+    "python3",
+    "-I",
+    "-c",
+    "import urllib.request; r=urllib.request.urlopen('http://127.0.0.1:8080/index.html',timeout=5); assert r.status==200 and r.read(64); print('STATIC_HTTP_OK')"
+  ],
+  "expected_stdout": "STATIC_HTTP_OK"
+}
