@@ -1,0 +1,84 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "xray-mirror",
+  "recorded_at": "2026-11-29",
+  "recommendations": [
+    {
+      "id": "xray-mirror-r01",
+      "title": "Camera capture and consent",
+      "role": "Camera capture and consent",
+      "result": "Independently measured local capability",
+      "owners": [
+        "CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/xray-mirror/review.md",
+      "why": "Reuse existing owner capabilities rather than duplicate them",
+      "next_test": "Apply review gates on consented local footage",
+      "adoption_receipt": null
+    },
+    {
+      "id": "xray-mirror-r02",
+      "title": "Landmark and pose alignment",
+      "role": "Landmark and pose alignment",
+      "result": "Independently measured local capability",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/xray-mirror/review.md",
+      "why": "Reuse existing owner capabilities rather than duplicate them",
+      "next_test": "Apply review gates on consented local footage",
+      "adoption_receipt": null
+    },
+    {
+      "id": "xray-mirror-r03",
+      "title": "Anatomy mesh rendering",
+      "role": "Anatomy mesh rendering",
+      "result": "Independently measured local capability",
+      "owners": [
+        "Avery Goodman Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/xray-mirror/review.md",
+      "why": "Reuse existing owner capabilities rather than duplicate them",
+      "next_test": "Apply review gates on consented local footage",
+      "adoption_receipt": null
+    },
+    {
+      "id": "xray-mirror-r04",
+      "title": "O Negative portable canvas",
+      "role": "O Negative portable canvas",
+      "result": "Independently measured local capability",
+      "owners": [
+        "O Negative",
+        "Grand Canvas"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/xray-mirror/review.md",
+      "why": "Reuse existing owner capabilities rather than duplicate them",
+      "next_test": "Apply review gates on consented local footage",
+      "adoption_receipt": null
+    },
+    {
+      "id": "xray-mirror-r05",
+      "title": "Offline fleet acceptance",
+      "role": "Offline fleet acceptance",
+      "result": "Independently measured local capability",
+      "owners": [
+        "Pineal",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/xray-mirror/review.md",
+      "why": "Reuse existing owner capabilities rather than duplicate them",
+      "next_test": "Apply review gates on consented local footage",
+      "adoption_receipt": null
+    }
+  ]
+}
