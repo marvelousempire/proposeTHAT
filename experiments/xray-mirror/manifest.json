@@ -10,5 +10,9 @@
   "door": null,
   "port": null,
   "installed": false,
-  "tested": false
+  "tested": false,
+  "id": "xray-mirror",
+  "kind": "software",
+  "review_date": "2026-11-29",
+  "approval": "approved bounded trial"
 }
