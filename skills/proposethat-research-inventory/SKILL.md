@@ -82,3 +82,6 @@ When an **outside trading source** is shown, perform a **two-way** source-and-ca
 
 ## Container-first execution (pending canonical v1.4 approval)
 See AI Skills Library PR #215 and root AGENTS.md. Each proposal requires its own isolated environment plan and approved executable trials, not paperwork alone. Use tools/container_trial.py for a bounded fixture; never mistake it for full isolation proof.
+
+### Container-first executable workflow (canonical v1.4 PR #215)
+See root AGENTS.md and handbook/00-INDEX.md. Run `make delivery-audit`, `make container-intake EXPERIMENT=<slug>` for absent plans, `make runtime-tests`, and experiment `make runtime-go` after verified private owner approval and isolation. No runtime or independent receipt means open gates. The compatibility copy is not an alternate canonical authority.
