@@ -16,7 +16,11 @@
       "source_ref": "experiments/xray-mirror/review.md",
       "why": "Reuse existing owner capabilities rather than duplicate them",
       "next_test": "Apply review gates on consented local footage",
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "receiving": {
+        "function_owner": "Nephew One / CameraTHAT",
+        "result_owner": "Niece One / independent receiver"
+      }
     },
     {
       "id": "xray-mirror-r02",
@@ -31,7 +35,11 @@
       "source_ref": "experiments/xray-mirror/review.md",
       "why": "Reuse existing owner capabilities rather than duplicate them",
       "next_test": "Apply review gates on consented local footage",
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "receiving": {
+        "function_owner": "Nephew One / TrackThat",
+        "result_owner": "Niece One / independent receiver"
+      }
     },
     {
       "id": "xray-mirror-r03",
@@ -46,7 +54,11 @@
       "source_ref": "experiments/xray-mirror/review.md",
       "why": "Reuse existing owner capabilities rather than duplicate them",
       "next_test": "Apply review gates on consented local footage",
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "receiving": {
+        "function_owner": "Nephew One / Avery Goodman Eye",
+        "result_owner": "Niece One / independent receiver"
+      }
     },
     {
       "id": "xray-mirror-r04",
@@ -62,7 +74,11 @@
       "source_ref": "experiments/xray-mirror/review.md",
       "why": "Reuse existing owner capabilities rather than duplicate them",
       "next_test": "Apply review gates on consented local footage",
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "receiving": {
+        "function_owner": "Nephew One / O Negative",
+        "result_owner": "Niece One / independent receiver"
+      }
     },
     {
       "id": "xray-mirror-r05",
@@ -78,7 +94,11 @@
       "source_ref": "experiments/xray-mirror/review.md",
       "why": "Reuse existing owner capabilities rather than duplicate them",
       "next_test": "Apply review gates on consented local footage",
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "receiving": {
+        "function_owner": "Nephew One / Pineal",
+        "result_owner": "Niece One / independent receiver"
+      }
     }
   ]
 }
