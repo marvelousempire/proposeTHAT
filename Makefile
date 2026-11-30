@@ -29,3 +29,7 @@ video-intake:
 	@python3 tools/import_video_categories.py
 video-intake-write:
 	@python3 tools/import_video_categories.py --write
+
+.PHONY: delivery-audit
+delivery-audit:
+	@python3 tools/delivery_gate.py
