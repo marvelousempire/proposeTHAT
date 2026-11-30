@@ -10,7 +10,7 @@
     "python3",
     "-I",
     "-c",
-    "import urllib.request; r=urllib.request.urlopen('http://127.0.0.1:8080/index.html',timeout=5); assert r.status==200 and r.read(64); print('STATIC_HTTP_OK')"
+    "import urllib.request,time\nfor i in range(10):\n try:\n  with urllib.request.urlopen('http://127.0.0.1:8080/index.html',timeout=1) as r:\n   assert r.status==200 and r.read(64)\n  break\n except OSError:\n  if i==9: raise\n  time.sleep(.5)\nprint('STATIC_HTTP_OK')"
   ],
   "expected_stdout": "STATIC_HTTP_OK"
 }
