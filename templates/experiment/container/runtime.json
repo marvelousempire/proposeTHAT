@@ -1,0 +1,11 @@
+{
+  "schema": "proposethat.runtime/v1",
+  "id": null,
+  "revision": null,
+  "base_image": null,
+  "cpu": 1,
+  "memory_mb": 512,
+  "network": "none",
+  "smoke": [],
+  "expected_stdout": null
+}
