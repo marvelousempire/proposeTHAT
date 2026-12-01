@@ -1,0 +1,30 @@
+{
+  "schema": "proposethat.container-plan/v1",
+  "experiment": "unsloth-studio-mac-mlx-gap",
+  "source_revision": "docs fetched 2026-11-23; related merge unslothai/unsloth#5265 (2026-05-06)",
+  "source_url": "https://unsloth.ai/docs/new/studio/install",
+  "source_manifest_blob": "bd4b842440ff6005694ccbd9d67e6e23851320d0",
+  "kind": "unspecified",
+  "provider_candidates": [
+    "apple",
+    "docker",
+    "owner-qualified-native-or-physical"
+  ],
+  "base_image": null,
+  "network": "none by default; separate approval for any required connection",
+  "memory_mb": null,
+  "cpu": null,
+  "host_mounts": [],
+  "public_ports": [],
+  "state": "hold",
+  "approval": "unknown",
+  "existing_installation_claim": false,
+  "existing_test_claim": false,
+  "blockers": [
+    "owner verifies workload and selects isolation boundary",
+    "immutable source and dependency closure",
+    "qualified host/provider and resource limits",
+    "candidate-specific build recipe and acceptance",
+    "local independent receipt; preserve any existing installation"
+  ]
+}

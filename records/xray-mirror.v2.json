@@ -1,0 +1,272 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "xray-mirror",
+    "kind": "software",
+    "source": "https://github.com/Hashem-Al-Ghaili/xray-mirror",
+    "reviewed_at": "2026-11-29",
+    "upstream_revision": "ffc9ead78c09e2d63493645d001616285d968569",
+    "license": "MIT code; BodyParts3D CC BY-SA 2.1 Japan",
+    "prior_reviews": [
+      "experiments/xray-mirror/review.md",
+      "experiments/xray-mirror/source-lock.json"
+    ]
+  },
+  "function_result": {
+    "role": "Evaluate locally isolated simulated anatomy overlay",
+    "expected_result": "Demonstrate consented offline camera overlay and reusable components",
+    "acceptance": [
+      "Verify isolation and dependency closure",
+      "Demonstrate camera overlay and cleanup",
+      "Independent receiver verifies result"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "CameraTHAT",
+      "TrackThat",
+      "Avery Goodman Eye",
+      "O Negative",
+      "Grand Canvas",
+      "Pineal",
+      "ClusterTHAT"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Owner contracts and runtime unverified"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      "Single HTML distribution per upstream README"
+    ],
+    "our_advantages": [],
+    "overlap": [],
+    "reusable_parts": [
+      "Camera alignment and rendering candidates"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Packaged local Three.js r160 and exact anatomical data",
+      "Qualified offline container provider and cached base",
+      "Separate offline browser for synthetic rendering",
+      "Live edition: MediaPipe Tasks Vision 0.10.14, WASM, face/hand models and consent/teardown"
+    ],
+    "installed_runtime_evidence": [],
+    "format": null,
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current hardware and installed runtime proof"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current custom NVIDIA runtime and service budget proof"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No measured workload split or effect ownership"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No real network throughput and task-partition test"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Cross-vendor single-model sharding unproved; irrelevant without model work"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "All modes require current owner-backed evidence"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Camera consent",
+      "Unreviewed dependencies"
+    ],
+    "data_boundary": "Private and local by default; no automatic credentials or uploads",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/xray-mirror",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Prove sandbox",
+      "Audit pinned source and dependencies",
+      "Build and demonstrate offline with consent",
+      "Measure and independently verify"
+    ],
+    "rollback": "Stop experiment-owned resources only"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Source and camera-free synthetic demo packaged; actual provider, browser and live tracking unverified",
+    "next_action": "Verify source, qualify cached base and local provider, run static smoke then offline synthetic browser test; hold live camera until dependency and teardown audit",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "experiments/xray-mirror/source-lock.json (Git blob readback and source review; not runtime)",
+      "observed_at": "2026-11-30"
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

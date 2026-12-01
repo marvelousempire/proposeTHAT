@@ -1,0 +1,31 @@
+{
+  "schema": "proposethat.xray-demo-source/v1",
+  "source_revision": "ffc9ead78c09e2d63493645d001616285d968569",
+  "three_revision": "d04539a76736ff500cae883d6a38b3dd8643c548",
+  "base_image_candidate": "docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+  "base_image_reference": "https://hub.docker.com/layers/library/python/3.12-alpine",
+  "base_image_status": "published index digest; local cache, platform, security and license review pending",
+  "files": {
+    "upstream/index.html": "7aeaa3644e51d97b50f92f78b4d312aee2b31828",
+    "upstream/LICENSE": "f3a3bd2f3bf84175de0ada1d1d4dd2de2742dea8",
+    "upstream/README.md": "584ea2866c91789706bf709630b3276a8a55937a",
+    "container/site/index.html": "775e3a5ff02f00e732fc0c5560f70b82694f6a9e",
+    "container/site/demo.mjs": "1807600b66caf055021dc9f58c275ab03a8271f3",
+    "container/site/vendor/three.module.js": "0bcc7a286da2c115853ceec9deea19923e10ddc1",
+    "container/site/vendor/THREE-LICENSE.txt": "d07e209686512b9ac93d7df5481a4a6f622093e7",
+    "container/site/UPSTREAM-LICENSE.txt": "f3a3bd2f3bf84175de0ada1d1d4dd2de2742dea8"
+  },
+  "live_camera_status": "HOLD",
+  "unresolved_live_dependencies": [
+    "@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs",
+    "@mediapipe/tasks-vision@0.10.14/wasm/ (runtime and WASM assets)",
+    "face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+    "hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task"
+  ],
+  "live_source_risks": [
+    "Original starts camera before dependency loading; no explicit teardown on failure or stop control",
+    "Original demo permits a URL query parameter to override Three.js import",
+    "Original saves settings in localStorage; camera frames must not leave the device"
+  ],
+  "demo_status": "source packaged; browser and actual container tests not run"
+}

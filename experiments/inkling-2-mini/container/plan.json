@@ -1,0 +1,30 @@
+{
+  "schema": "proposethat.container-plan/v1",
+  "experiment": "inkling-2-mini",
+  "source_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+  "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "source_manifest_blob": "4576b4ae55e6447c7e741771ae128abfa7b3be30",
+  "kind": "model",
+  "provider_candidates": [
+    "apple",
+    "docker",
+    "owner-qualified-native-or-physical"
+  ],
+  "base_image": null,
+  "network": "none by default; separate approval for any required connection",
+  "memory_mb": null,
+  "cpu": null,
+  "host_mounts": [],
+  "public_ports": [],
+  "state": "hold",
+  "approval": "unknown",
+  "existing_installation_claim": true,
+  "existing_test_claim": true,
+  "blockers": [
+    "owner verifies workload and selects isolation boundary",
+    "immutable source and dependency closure",
+    "qualified host/provider and resource limits",
+    "candidate-specific build recipe and acceptance",
+    "local independent receipt; preserve any existing installation"
+  ]
+}

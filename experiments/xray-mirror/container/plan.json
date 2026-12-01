@@ -1,0 +1,23 @@
+{
+  "schema": "proposethat.container-plan/v1",
+  "experiment": "xray-mirror",
+  "source_revision": "ffc9ead78c09e2d63493645d001616285d968569",
+  "provider_candidates": [
+    "apple",
+    "docker"
+  ],
+  "base_image": "docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+  "network": "deny external egress; browser isolated separately",
+  "memory_mb": 512,
+  "cpu": 1,
+  "host_mounts": [],
+  "public_ports": [],
+  "state": "hold",
+  "blockers": [
+    "qualified provider and offline builder",
+    "approve cached digest for local platform",
+    "browser render and teardown receipt",
+    "live camera edition: vendor MediaPipe WASM and models; audit license; add consent and teardown"
+  ],
+  "source_stage": "byte-exact upstream received; camera-free demo packaged"
+}

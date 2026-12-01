@@ -59,3 +59,7 @@ These never download a model, probe a machine, open a port, modify a service, in
 `engine/new_record.py` converts any existing experiment v1 manifest into a schema-complete HOLD state, and the existing seven folders have been recorded as individual `records/*.v2.json` files. This guarantees a consistent *record shape*, not equal research depth or live execution. `engine/render_report.py` is an escaped, fully self-contained HTML presentation, respecting system dark/light mode, mobile fit and Reduced Motion. It does not execute untrusted source and is not yet an accepted running ACT receiver.
 
 [Read-only FiveMac/DGX host snapshot handoff](HOST-AND-CLUSTER-READBACK.md) provides an owner-safe next step. Further source validators need actual CI/local Python receipt and the accepted host-source readback before status can be upgraded beyond SOURCE BUILT.
+
+## Container-first delivery extension
+
+The [owner handbook](../handbook/00-INDEX.md) adds individual environment plans, approval-bound OCI lifecycle, independent runtime gates and backlog audit. Research records and runtime receipts remain distinct.

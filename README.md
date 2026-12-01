@@ -1,3 +1,7 @@
+## Container-first delivery — ProposeTHAT handbook
+
+[Handbook and lifecycle](handbook/00-INDEX.md) · [Agent instructions](AGENTS.md) · [X-Ray Mirror worked trial](experiments/xray-mirror/HERMES.md). Run `make delivery-audit` for outstanding gates and `make runtime-tests` for isolated source tests. Source implementation is not live container or camera proof.
+
 ## ARC-SORT 0.1.1 and TrackThat Live Vision Mixer — current-source research
 
 [Tracking and detection research](experiments/trackthat-live-vision-mixer/) and [isolated ARC-SORT 0.1.1 proposal](experiments/arc-sort-0-1-1/) now join the official generated proposeTHAT index without replacing later experiment records. The Live Mixer source is [CameraTHAT](https://github.com/marvelousempire/camera-that); TrackThat remains its tracking capability. Neither proposed tracking worker nor ARC-SORT is installed or camera-verified by this catalog.

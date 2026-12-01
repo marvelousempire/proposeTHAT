@@ -1,0 +1,16 @@
+{
+  "schema": "proposethat.runtime/v1",
+  "id": "xray-mirror",
+  "revision": "ffc9ead78c09e2d63493645d001616285d968569",
+  "base_image": "docker.io/library/python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89",
+  "cpu": 1,
+  "memory_mb": 512,
+  "network": "none",
+  "smoke": [
+    "python3",
+    "-I",
+    "-c",
+    "import urllib.request,time\nbase='http://127.0.0.1:8080/'\nfor i in range(10):\n try:\n  for path in ('index.html','demo.mjs','vendor/three.module.js','ATTRIBUTION.txt'):\n   with urllib.request.urlopen(base+path,timeout=2) as r:\n    assert r.status==200 and r.read(64)\n    assert 'camera=()' in r.headers.get('Permissions-Policy','')\n    assert \"connect-src 'none'\" in r.headers.get('Content-Security-Policy','')\n  break\n except OSError:\n  if i==9: raise\n  time.sleep(.5)\nprint('STATIC_DEMO_HTTP_OK')"
+  ],
+  "expected_stdout": "STATIC_DEMO_HTTP_OK"
+}

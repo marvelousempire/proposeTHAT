@@ -1,0 +1,30 @@
+{
+  "schema": "proposethat.container-plan/v1",
+  "experiment": "hermes-local-model-lineup",
+  "source_revision": null,
+  "source_url": "https://github.com/unslothai/unsloth",
+  "source_manifest_blob": "fb38929f1dd3fd89564a609ac0359af0b6284de4",
+  "kind": "model",
+  "provider_candidates": [
+    "apple",
+    "docker",
+    "owner-qualified-native-or-physical"
+  ],
+  "base_image": null,
+  "network": "none by default; separate approval for any required connection",
+  "memory_mb": null,
+  "cpu": null,
+  "host_mounts": [],
+  "public_ports": [],
+  "state": "hold",
+  "approval": "unknown",
+  "existing_installation_claim": false,
+  "existing_test_claim": false,
+  "blockers": [
+    "owner verifies workload and selects isolation boundary",
+    "immutable source and dependency closure",
+    "qualified host/provider and resource limits",
+    "candidate-specific build recipe and acceptance",
+    "local independent receipt; preserve any existing installation"
+  ]
+}
