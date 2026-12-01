@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 219,
-  "experiment_count": 41,
+  "count": 220,
+  "experiment_count": 42,
   "entries": [
     {
       "id": "act-v2-wordpress-watch-retarget-r01",
@@ -1023,6 +1023,26 @@
       "why": "Earlier proposeTHAT assessment of comfyui-photoshoot; recommendation to validate, not installed feature",
       "next_test": "Prove ComfyUI path and one approved workflow",
       "function_owner": "Nephew One / named implementation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "cray-1-vector-mask-chaining-r01",
+      "parent_id": "cray-1-vector-mask-chaining",
+      "title": "Formal Cray-1 vector mask and chaining research record",
+      "role": "Keep the RELAYED t73u facts and the four proposed mappings in one ProposeTHAT experiment",
+      "result": "A validated v2 record and handbook pointer path, with code on HOLD and handbook work on RESEARCH, not approved",
+      "owners": [
+        "proposeTHAT",
+        "DetermineTHAT",
+        "TWO"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/cray-1-vector-mask-chaining/review.md",
+      "why": "t73u asked for a formal ProposeTHAT experiment for the Cray-1 portion; mappings stay proposed, pending Aces audit",
+      "next_test": "Complete an Aces audit of the four proposed mappings; do not start code",
+      "function_owner": "Nephew One / named documentation owner",
       "result_owner": "Niece One / named result owner",
       "adoption_receipt": null
     },

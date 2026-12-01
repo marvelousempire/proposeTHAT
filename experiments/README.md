@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**41 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**42 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -29,6 +29,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [avery eye setting to actor](../experiments/avery-eye-setting-to-actor/) · [record](../records/avery-eye-setting-to-actor.v2.json) | [upstream](https://github.com/marvelousempire/ai-skills-library/pull/162) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [avery goodman ai swarm](../experiments/avery-goodman-ai-swarm/) · [record](../records/avery-goodman-ai-swarm.v2.json) | [upstream](https://github.com/marvelousempire/hello-averygoodman/pull/5) | HOLD | Unverified | Unverified |
 | Tools & applications | [brain2qwerty](../experiments/brain2qwerty/) · [record](../records/brain2qwerty.v2.json) | [upstream](https://github.com/facebookresearch/brain2qwerty) | HOLD | Unverified | Unverified |
+| Tools & applications | [cray 1 vector mask chaining](../experiments/cray-1-vector-mask-chaining/) · [record](../records/cray-1-vector-mask-chaining.v2.json) | [upstream](https://gitmore.app/nephew/philosophy-particular-frequency-node-model/src/commit/50c38984357d34acf3b5f0e32f37afcc294a4954/docs/historical-simd-vector-mapping.md) | HOLD | Unverified | Unverified |
 | Tools & applications | [drone that private flying scout](../experiments/drone-that-private-flying-scout/) · [record](../records/drone-that-private-flying-scout.v2.json) | [upstream](https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [gitea broken push mirrors 8](../experiments/gitea-broken-push-mirrors-8/) · [record](../records/gitea-broken-push-mirrors-8.v2.json) | [upstream](https://gitmore.app/) | HOLD | Unverified | Unverified |
 | Tools & applications | [gods eye view](../experiments/gods-eye-view/) · [record](../records/gods-eye-view.v2.json) | [upstream](https://github.com/bilawalsidhu/gods-eye-view) | HOLD | Unverified | Unverified |

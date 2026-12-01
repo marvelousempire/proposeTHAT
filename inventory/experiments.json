@@ -1,14 +1,14 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 41,
+  "count": 42,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
     "Models": 5,
     "Security": 3,
-    "Tools & applications": 28
+    "Tools & applications": 29
   },
   "entries": [
     {
@@ -118,6 +118,18 @@
       "tested": false,
       "folder": "experiments/comfyui-photoshoot/",
       "record": "records/comfyui-photoshoot.v2.json"
+    },
+    {
+      "id": "cray-1-vector-mask-chaining",
+      "category": "Tools & applications",
+      "kind": "document",
+      "source": "https://gitmore.app/nephew/philosophy-particular-frequency-node-model/src/commit/50c38984357d34acf3b5f0e32f37afcc294a4954/docs/historical-simd-vector-mapping.md",
+      "review_date": "2026-11-29",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/cray-1-vector-mask-chaining/",
+      "record": "records/cray-1-vector-mask-chaining.v2.json"
     },
     {
       "id": "crowdstrike-falcon-local-security",
