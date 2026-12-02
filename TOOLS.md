@@ -1,0 +1,3 @@
+# Research tool selection
+
+Use existing approved public archives, patent records, scientific databases, independent guidelines, local calculation tools and repository validators. Record actual access, failed retrieval, dates, source provenance, assumptions and uncertainty; no fabricated tool receipts. Canonical coverage checker and regression fixtures are proposed in [AI Skills Library PR #220](https://github.com/marvelousempire/ai-skills-library/pull/220); do not treat it as installed. On approved local receiving, run its Node read-only packet validator and fixtures plus existing proposeTHAT inventory and source tests. Independent reviewer checks substance. No private data egress or automatic dispatch.
