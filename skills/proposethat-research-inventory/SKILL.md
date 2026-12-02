@@ -85,3 +85,6 @@ Load [AGENT.md](../../AGENT.md) and [TOOLS.md](../../TOOLS.md). Follow the canon
 
 ## Mandatory Research Council
 For every intake, use ResearchTHAT as evidence owner, TWO as the existing Watcher Office and House of Cue Cards as the nine-question owner, under https://github.com/marvelousempire/ai-skills-library/pull/220. ProposeTHAT owns the parent and delivery. Join actual owner receipts to the same investigation and exact evidence revision; never mark complete with missing participation, open material gaps, stale review, or missing POW checks. Run the canonical depth and council gates; independent native readback remains mandatory. No new runtime or authority is implied.
+
+## Single investigation and independent review
+The canonical source proposal https://github.com/marvelousempire/ai-skills-library/pull/220 includes one owner map, work planning and unified research review. Use actual accepted current receipts before reusing results; no blind retries, stale dependency reuse, self-review or duplicate research parents. No new registry, runtime, or authority. Local skill receiving remains separate.
