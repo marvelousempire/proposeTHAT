@@ -4,3 +4,6 @@ The operator naming a subject is a mandate to independently investigate its purp
 
 ## Mandatory Research Council
 For every intake, use ResearchTHAT as evidence owner, TWO as the existing Watcher Office and House of Cue Cards as the nine-question owner, under https://github.com/marvelousempire/ai-skills-library/pull/220. ProposeTHAT owns the parent and delivery. Join actual owner receipts to the same investigation and exact evidence revision; never mark complete with missing participation, open material gaps, stale review, or missing POW checks. Run the canonical depth and council gates; independent native readback remains mandatory. No new runtime or authority is implied.
+
+## One investigation, no redundant work
+Apply the canonical single-investigation contract and owner map in https://github.com/marvelousempire/ai-skills-library/pull/220. Resume actual ResearchTHAT/TWO/Historia/ContinueTHAT records before allocating work; preserve stable claim IDs and recommendation children. Only redo affected evidence, use actual owner readback for uncertain effects, and independently review source interpretations. The combined tool plans rather than dispatches. Keep current permissions and report exact unresolved obligations through Paid in Full.
