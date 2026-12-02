@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.state-read",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/state-read.json"
+  ],
+  "input": "admitted entity ID; existing account-bound local adapter handle",
+  "output": "reported value and units; source and observation time; availability and evidence reference",
+  "recovery": "Reconnect through the existing adapter and obtain a fresh read; keep the last value visibly stale."
+}

@@ -1,0 +1,504 @@
+{
+  "schema": "proposethat.oh-negative-preparation/v1",
+  "id": "home-assistant",
+  "reviewed_at": "2026-12-02",
+  "scope": "source-preparation",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "intent_ref": "../04-oh-negative-and-microslices.md",
+  "owner_source": {
+    "repository": "https://github.com/marvelousempire/oh-negative-node",
+    "canonical_repository": "https://gitmore.app/averygoodman/oh-negative-node",
+    "revision": "1d2cbb80942b20a0698efee3aaf248068740ad7c",
+    "verification": "github-mirror-read",
+    "canonical_state": "unverified",
+    "refresh_before_receiving": true,
+    "paths": [
+      "server/src/compiler/anatomy.rs",
+      "docs/25-frequency-cartridge-compiler.md",
+      "docs/13-frequency-node-panel.md",
+      "docs/15-json-compiler.md",
+      "settings/manifest.json",
+      "handbook/order-machine/000-index.md",
+      "capabilities/cinematic/README.md",
+      "capabilities/cinematic/micro-slice-matrix.csv",
+      "capabilities/cinematic/MICRO-SLICE-RECEIVING.md",
+      "capabilities/cinematic/attendance.csv",
+      "capabilities/cinematic/ADVANCED-MAKE-HANDBOOK.md"
+    ]
+  },
+  "candidate_reviews": [
+    {
+      "pr": 8,
+      "revision": "0efcb0021aacde7ea7dc36f6315f63e4f17bd11a",
+      "title": "Portable sandbox inventory and lifecycle contract",
+      "state": "open-draft",
+      "disposition": "review-before-receiving",
+      "gap": "Platform inventory is source only; qualify the actual lifecycle and host through ClusterTHAT before controller receiving."
+    },
+    {
+      "pr": 9,
+      "revision": "7b3b2b60d385353ffc68ce5cd0cb23aa5e2bd2c2",
+      "title": "Cinematic atomic visual field",
+      "state": "open-draft",
+      "disposition": "review-before-receiving",
+      "gap": "Owner qualification of realistic humans, neural rendering, materials and graphics memory is still separate from this packet."
+    },
+    {
+      "pr": 10,
+      "revision": "0d662d82f0aa330de9974e1677134d4974c31005",
+      "title": "Living CCQ DART atomic editing",
+      "state": "open-draft",
+      "disposition": "review-before-receiving",
+      "gap": "Inspect current nested settings, lexical inspection and editing contracts before selecting an accepted receiver; no candidate is installed here."
+    },
+    {
+      "pr": 11,
+      "revision": "f08b406b4099ec57e0494424aa4e930260ad28d3",
+      "title": "Scientific Digital Realities",
+      "state": "open-draft",
+      "disposition": "review-before-receiving",
+      "gap": "Reconcile the architectural research through its owner before claiming physics, realism or performance parity."
+    }
+  ],
+  "recommendations_path": "../recommendations.json",
+  "settings_partitions": [
+    "identity",
+    "appearance",
+    "layout",
+    "behavior",
+    "function",
+    "distribution"
+  ],
+  "composition": {
+    "book": {
+      "id": "home-assistant.book",
+      "title": "Home Assistant"
+    },
+    "page": {
+      "id": "home-assistant.environment",
+      "title": "Physical environment"
+    },
+    "cards": [
+      {
+        "id": "home-assistant.devices",
+        "title": "Devices",
+        "slices": [
+          "home-assistant.device-register",
+          "home-assistant.homekit-expose",
+          "home-assistant.camera-source"
+        ]
+      },
+      {
+        "id": "home-assistant.observations",
+        "title": "Observations",
+        "slices": [
+          "home-assistant.state-read",
+          "home-assistant.event-subscribe",
+          "home-assistant.observation-normalize",
+          "home-assistant.sensor-ingest"
+        ]
+      },
+      {
+        "id": "home-assistant.control",
+        "title": "Control",
+        "slices": [
+          "home-assistant.voice-intent",
+          "home-assistant.command-authorize",
+          "home-assistant.result-verify"
+        ]
+      },
+      {
+        "id": "home-assistant.views",
+        "title": "Views",
+        "slices": [
+          "home-assistant.instrument-present",
+          "home-assistant.device-register"
+        ]
+      },
+      {
+        "id": "home-assistant.recovery",
+        "title": "Recovery",
+        "slices": [
+          "home-assistant.controller-recovery",
+          "home-assistant.result-verify"
+        ]
+      }
+    ],
+    "counts": {
+      "slice_definitions": 12,
+      "slice_references": 14,
+      "mounted_instances": 0,
+      "verified_executions": 0
+    }
+  },
+  "slices": [
+    {
+      "id": "home-assistant.state-read",
+      "folder": "state-read",
+      "recommendation_ids": [
+        "home-assistant-r01"
+      ]
+    },
+    {
+      "id": "home-assistant.event-subscribe",
+      "folder": "event-subscribe",
+      "recommendation_ids": [
+        "home-assistant-r02"
+      ]
+    },
+    {
+      "id": "home-assistant.observation-normalize",
+      "folder": "observation-normalize",
+      "recommendation_ids": [
+        "home-assistant-r02"
+      ]
+    },
+    {
+      "id": "home-assistant.command-authorize",
+      "folder": "command-authorize",
+      "recommendation_ids": [
+        "home-assistant-r03"
+      ]
+    },
+    {
+      "id": "home-assistant.result-verify",
+      "folder": "result-verify",
+      "recommendation_ids": [
+        "home-assistant-r03"
+      ]
+    },
+    {
+      "id": "home-assistant.camera-source",
+      "folder": "camera-source",
+      "recommendation_ids": [
+        "home-assistant-r04"
+      ]
+    },
+    {
+      "id": "home-assistant.voice-intent",
+      "folder": "voice-intent",
+      "recommendation_ids": [
+        "home-assistant-r05"
+      ]
+    },
+    {
+      "id": "home-assistant.device-register",
+      "folder": "device-register",
+      "recommendation_ids": [
+        "home-assistant-r06"
+      ]
+    },
+    {
+      "id": "home-assistant.instrument-present",
+      "folder": "instrument-present",
+      "recommendation_ids": [
+        "home-assistant-r06"
+      ]
+    },
+    {
+      "id": "home-assistant.homekit-expose",
+      "folder": "homekit-expose",
+      "recommendation_ids": [
+        "home-assistant-r06"
+      ]
+    },
+    {
+      "id": "home-assistant.controller-recovery",
+      "folder": "controller-recovery",
+      "recommendation_ids": [
+        "home-assistant-r07"
+      ]
+    },
+    {
+      "id": "home-assistant.sensor-ingest",
+      "folder": "sensor-ingest",
+      "recommendation_ids": [
+        "home-assistant-r08"
+      ]
+    }
+  ],
+  "capability_reviews": [
+    {
+      "id": "cinematic/01-physics",
+      "title": "Physics",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/1d2cbb80942b20a0698efee3aaf248068740ad7c/capabilities/cinematic/01-physics/node.json",
+      "disposition": "adapt",
+      "runtime_state": "unverified",
+      "planned_use": "Plan reusable motion for visible instruments and inspectable physical examples; simulated state stays distinct from measured home state.",
+      "next_proof": "Qualify the original numerical source and actual receiver; real sensing is not inferred from a simulation.",
+      "source_slices": [
+        {
+          "id": "spring-acceleration",
+          "donor_path": "runtime/motion/src/physical.rs",
+          "donor_blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
+          "symbol": "acceleration",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "spring-step",
+          "donor_path": "runtime/motion/src/physical.rs",
+          "donor_blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
+          "symbol": "step",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "contact-position",
+          "donor_path": "runtime/motion/src/cinematic.rs",
+          "donor_blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
+          "symbol": "scene_step_position",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "contact-velocity",
+          "donor_path": "runtime/motion/src/cinematic.rs",
+          "donor_blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
+          "symbol": "scene_step_velocity",
+          "state": "source located; receiving pending"
+        }
+      ],
+      "reason": "Reuse the existing owner implementation through a qualified receiver; the Home Assistant binding and runtime proof are pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
+    },
+    {
+      "id": "cinematic/02-materials",
+      "title": "Materials",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/1d2cbb80942b20a0698efee3aaf248068740ad7c/capabilities/cinematic/02-materials/node.json",
+      "disposition": "adapt",
+      "runtime_state": "unverified",
+      "planned_use": "Retain existing material and fluid ingredients as selectable room/instrument views where useful.",
+      "next_proof": "Prove the chosen material, bounded memory and reduced-cost mode; water simulations cannot stand in for sensor readings.",
+      "source_slices": [
+        {
+          "id": "water-initialize",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_init",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "water-impulse",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_impulse",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "water-advance",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_step",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "water-resize",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_aspect",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "water-pixels",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_pixels",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "water-stat",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_stat",
+          "state": "source located; receiving pending"
+        }
+      ],
+      "reason": "Reuse the existing owner implementation through a qualified receiver; the Home Assistant binding and runtime proof are pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
+    },
+    {
+      "id": "cinematic/03-cinematography",
+      "title": "Cinematography",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/1d2cbb80942b20a0698efee3aaf248068740ad7c/capabilities/cinematic/03-cinematography/node.json",
+      "disposition": "adapt",
+      "runtime_state": "unverified",
+      "planned_use": "Use qualified lighting, optics and material presentation for spatial views through the existing owner.",
+      "next_proof": "Qualify exact renderer/dependencies and actual device appearance; current optics declarations are not a full lighting or neural-rendering engine.",
+      "source_slices": [
+        {
+          "id": "refraction",
+          "donor_path": "runtime/material/liquid-optics.mjs",
+          "donor_blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
+          "symbol": "refractedHit",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "fresnel",
+          "donor_path": "runtime/material/liquid-optics.mjs",
+          "donor_blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
+          "symbol": "fresnel",
+          "state": "source located; receiving pending"
+        }
+      ],
+      "reason": "Reuse the existing owner implementation through a qualified receiver; the Home Assistant binding and runtime proof are pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
+    },
+    {
+      "id": "cinematic/04-motion",
+      "title": "Motion",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/1d2cbb80942b20a0698efee3aaf248068740ad7c/capabilities/cinematic/04-motion/node.json",
+      "disposition": "adapt",
+      "runtime_state": "unverified",
+      "planned_use": "Preserve morph continuity, measured cadence, interruption behavior and Reduced Motion in the real instrument.",
+      "next_proof": "Measure the receiving surface under load and show actual timing; source targets are not promised frame rates.",
+      "source_slices": [
+        {
+          "id": "morph-retarget",
+          "donor_path": "runtime/material/cinematic.mjs",
+          "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+          "symbol": "retargetMorph",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "scene-measure",
+          "donor_path": "runtime/material/cinematic.mjs",
+          "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+          "symbol": "measure",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "scene-frame",
+          "donor_path": "runtime/material/cinematic.mjs",
+          "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+          "symbol": "frame",
+          "state": "source located; receiving pending"
+        }
+      ],
+      "reason": "Reuse the existing owner implementation through a qualified receiver; the Home Assistant binding and runtime proof are pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
+    },
+    {
+      "id": "cinematic/05-behavior-emotion",
+      "title": "Behavior and emotion",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/1d2cbb80942b20a0698efee3aaf248068740ad7c/capabilities/cinematic/05-behavior-emotion/node.json",
+      "disposition": "adapt",
+      "runtime_state": "unverified",
+      "planned_use": "Use contextual form and state transitions through Chromatophore/Morph Law; preserve human-directed meaning.",
+      "next_proof": "Qualify actual context/transition bindings; expressive presentation cannot diagnose a person or authorize a device.",
+      "source_slices": [
+        {
+          "id": "preferred-context",
+          "donor_path": "runtime/material/dual-rate-bridge.mjs",
+          "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+          "symbol": "setPreferredContext",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "advance-morph",
+          "donor_path": "runtime/material/dual-rate-bridge.mjs",
+          "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+          "symbol": "advanceFrame",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "read-morph",
+          "donor_path": "runtime/material/dual-rate-bridge.mjs",
+          "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+          "symbol": "getMorphState",
+          "state": "source located; receiving pending"
+        }
+      ],
+      "reason": "Reuse the existing owner implementation through a qualified receiver; the Home Assistant binding and runtime proof are pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
+    },
+    {
+      "id": "cinematic/06-pixel-intelligence",
+      "title": "Pixel intelligence",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/1d2cbb80942b20a0698efee3aaf248068740ad7c/capabilities/cinematic/06-pixel-intelligence/node.json",
+      "disposition": "adapt",
+      "runtime_state": "unverified",
+      "planned_use": "Receive bounded image/field transfers for an admitted CameraTHAT view without moving camera ownership.",
+      "next_proof": "Prove buffer lifetime, source identity, transfer bounds and actual camera owner receiving.",
+      "source_slices": [
+        {
+          "id": "field-publish",
+          "donor_path": "runtime/web/fluid-worker.mjs",
+          "donor_blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
+          "symbol": "publish",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "field-stats",
+          "donor_path": "runtime/web/fluid-worker.mjs",
+          "donor_blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
+          "symbol": "stats",
+          "state": "source located; receiving pending"
+        }
+      ],
+      "reason": "Reuse the existing owner implementation through a qualified receiver; the Home Assistant binding and runtime proof are pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
+    },
+    {
+      "id": "cinematic/07-sound-frequency",
+      "title": "Sound and frequency",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/1d2cbb80942b20a0698efee3aaf248068740ad7c/capabilities/cinematic/07-sound-frequency/node.json",
+      "disposition": "adapt",
+      "runtime_state": "unverified",
+      "planned_use": "Keep qualified local audio feedback and accessible sound settings available through their existing owner.",
+      "next_proof": "Measure actual local audio behavior, gain/bypass and user consent; no assumed connection to Hello or a speaker.",
+      "source_slices": [
+        {
+          "id": "eq-initialize",
+          "donor_path": "runtime/motion/src/equalizer.rs",
+          "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+          "symbol": "eq_init",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "eq-gain",
+          "donor_path": "runtime/motion/src/equalizer.rs",
+          "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+          "symbol": "eq_gain",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "eq-bypass",
+          "donor_path": "runtime/motion/src/equalizer.rs",
+          "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+          "symbol": "eq_bypass",
+          "state": "source located; receiving pending"
+        },
+        {
+          "id": "eq-process",
+          "donor_path": "runtime/motion/src/equalizer.rs",
+          "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+          "symbol": "eq_process",
+          "state": "source located; receiving pending"
+        }
+      ],
+      "reason": "Reuse the existing owner implementation through a qualified receiver; the Home Assistant binding and runtime proof are pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
+    }
+  ],
+  "boundaries": {
+    "engine": "Home Assistant remains the physical-device engine; its upstream runtime is preserved.",
+    "surface": "Oh Negative leads the system/surface preparation; ACT V5 is separately supported.",
+    "intelligence": "Pineal owns intelligence, matrices, synesthesia and atomic coordinates. The existing o-negative-node implements local Particular Frequency alias/CRUA panel resolution and its receipts; broader intelligence remains with Pineal.",
+    "placement": "ClusterTHAT owns placement/admission and actual host qualification.",
+    "settings": "TableTHAT/CCKTHAT and the actual receiving owner keep settings and schemas; these are proposed bindings, not new fields injected into fixed Oh Negative settings.",
+    "identity": "Existing Family/Briefcase identity and Approval Engine gates remain authoritative.",
+    "assembly": "Use existing MakeWAY/Oh Negative assembly and Service Pack receiving; this source composition is not a registered delivery order.",
+    "data": "Credentials, device state, recordings and user settings stay with their current private owners."
+  },
+  "receiving": {
+    "oh_negative": "unverified",
+    "act_v5": "unverified",
+    "home_assistant_runtime": "unverified",
+    "registered_order": null,
+    "installed": false,
+    "production_accepted": false,
+    "five_star_complete": false
+  },
+  "next_proof": "Refresh canonical owner sources, complete exact adapter and receiver contracts, then use the existing registered owner delivery route and test real behavior separately."
+}

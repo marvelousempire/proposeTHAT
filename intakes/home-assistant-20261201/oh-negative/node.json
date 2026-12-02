@@ -1,0 +1,86 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.preparation",
+  "kind": "source-preparation",
+  "source": "preparation.json",
+  "children": [
+    {
+      "name": "state-read",
+      "folder": "state-read",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "event-subscribe",
+      "folder": "event-subscribe",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "observation-normalize",
+      "folder": "observation-normalize",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "command-authorize",
+      "folder": "command-authorize",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "result-verify",
+      "folder": "result-verify",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "camera-source",
+      "folder": "camera-source",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "voice-intent",
+      "folder": "voice-intent",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "device-register",
+      "folder": "device-register",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "instrument-present",
+      "folder": "instrument-present",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "homekit-expose",
+      "folder": "homekit-expose",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "controller-recovery",
+      "folder": "controller-recovery",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "sensor-ingest",
+      "folder": "sensor-ingest",
+      "required": true,
+      "inline": false
+    }
+  ],
+  "targets": [
+    "cartridge/home-assistant/preparation.json"
+  ],
+  "input": "Founder direction and pinned existing Oh Negative source contracts; no live credentials or devices.",
+  "output": "Inert preparation record and bounded slice contracts, with compiler integrity receipt only.",
+  "recovery": "Keep prior prepared outputs and create a new destination if source changes; no live service is affected."
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.controller-recovery",
+  "title": "Inspect controller health and recovery",
+  "recommendation_ids": [
+    "home-assistant-r07"
+  ],
+  "owners": [
+    "ClusterTHAT",
+    "NetworkTHAT",
+    "MonitorTHAT"
+  ],
+  "inputs": [
+    "existing host identity",
+    "owned service health and state",
+    "protected service reservations"
+  ],
+  "outputs": [
+    "fresh readiness or held result",
+    "single-controller custody",
+    "owner-specific recovery evidence"
+  ],
+  "settings": [
+    "approved host",
+    "availability policy",
+    "backup and recovery destinations"
+  ],
+  "dependencies": [
+    "Current ClusterTHAT admitted host and placement receipt",
+    "Existing NetworkTHAT and MonitorTHAT observations",
+    "Home Assistant state retention and reconnect behavior"
+  ],
+  "refusal": "Unknown host state or unresolved controller custody prevents new placement or replay.",
+  "recovery": "Use only the existing service owner, preserve state and resolve uncertain effects before resuming.",
+  "acceptance": "Restart/offline fixtures preserve pending requests and shared services; the actual host owner proves restoration independently.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.controller-recovery",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.voice-intent",
+  "title": "Resolve a local home request",
+  "recommendation_ids": [
+    "home-assistant-r05"
+  ],
+  "owners": [
+    "Hello",
+    "Nephew One",
+    "Pineal"
+  ],
+  "inputs": [
+    "local user request",
+    "approved capability vocabulary",
+    "existing principal context"
+  ],
+  "outputs": [
+    "read request, proposed command or clarification",
+    "owner and evidence references"
+  ],
+  "settings": [
+    "local voice route",
+    "allowed intents",
+    "confirmation settings"
+  ],
+  "dependencies": [
+    "Existing Hello/Nephew local request route",
+    "Pineal intent resolution and accepted entity identity",
+    "home-assistant.command-authorize for effects; home-assistant.state-read for observations"
+  ],
+  "refusal": "Ambiguous intent or an unavailable local route requests clarification without fallback or device effects.",
+  "recovery": "Retain the original request and offer the existing direct controls.",
+  "acceptance": "Read, ambiguous and proposed-write utterances stay distinct; the model never receives the raw Home Assistant token.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.voice-intent",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}
