@@ -1,0 +1,10 @@
+# Synthetic helper only: no default_config, discovery, physical device, or cloud integration.
+homeassistant:
+  name: ProposeTHAT Isolated Trial
+http:
+api:
+frontend:
+input_boolean:
+  proposethat_trial:
+    name: ProposeTHAT Virtual Test Switch
+    initial: false
