@@ -22,7 +22,11 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / independent result receiver"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "preparation_ref": "oh-negative/preparation.json",
+      "microslice_ids": [
+        "home-assistant.state-read"
+      ]
     },
     {
       "id": "home-assistant-r02",
@@ -43,7 +47,12 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / independent result receiver"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "preparation_ref": "oh-negative/preparation.json",
+      "microslice_ids": [
+        "home-assistant.event-subscribe",
+        "home-assistant.observation-normalize"
+      ]
     },
     {
       "id": "home-assistant-r03",
@@ -64,7 +73,12 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / independent result receiver"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "preparation_ref": "oh-negative/preparation.json",
+      "microslice_ids": [
+        "home-assistant.command-authorize",
+        "home-assistant.result-verify"
+      ]
     },
     {
       "id": "home-assistant-r04",
@@ -84,7 +98,11 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / independent result receiver"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "preparation_ref": "oh-negative/preparation.json",
+      "microslice_ids": [
+        "home-assistant.camera-source"
+      ]
     },
     {
       "id": "home-assistant-r05",
@@ -104,7 +122,11 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / independent result receiver"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "preparation_ref": "oh-negative/preparation.json",
+      "microslice_ids": [
+        "home-assistant.voice-intent"
+      ]
     },
     {
       "id": "home-assistant-r06",
@@ -113,6 +135,8 @@
       "result": "Structured device/area/capability entries and approved display",
       "owners": [
         "CCKTHAT",
+        "TableTHAT",
+        "Oh Negative",
         "ACT V5 Grand Canvas",
         "That App Studio"
       ],
@@ -120,12 +144,18 @@
       "evidence_state": "unverified",
       "source_ref": "intakes/home-assistant-20261201/02-owners-and-devices.md",
       "why": "Primary source and existing owner boundary described in numbered intake; no live effect asserted",
-      "next_test": "Verify schema owner and local read-only rendering",
+      "next_test": "Verify schema owner and actual Oh Negative instrument/settings receiving, then supported ACT V5 receiving separately",
       "receiving": {
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / independent result receiver"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "preparation_ref": "oh-negative/preparation.json",
+      "microslice_ids": [
+        "home-assistant.device-register",
+        "home-assistant.instrument-present",
+        "home-assistant.homekit-expose"
+      ]
     },
     {
       "id": "home-assistant-r07",
@@ -146,7 +176,11 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / independent result receiver"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "preparation_ref": "oh-negative/preparation.json",
+      "microslice_ids": [
+        "home-assistant.controller-recovery"
+      ]
     },
     {
       "id": "home-assistant-r08",
@@ -166,7 +200,22 @@
         "function_owner": "Nephew One / accepted source owner",
         "result_owner": "Niece One / independent result receiver"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "preparation_ref": "oh-negative/preparation.json",
+      "microslice_ids": [
+        "home-assistant.sensor-ingest"
+      ]
     }
-  ]
+  ],
+  "preparation": {
+    "revised_at": "2026-12-02",
+    "primary_target": "Oh Negative",
+    "supported_targets": [
+      "ACT V5"
+    ],
+    "policy": "../../docs/OH-NEGATIVE-PREPARATION.md",
+    "manifest": "oh-negative/preparation.json",
+    "state": "source-preparation",
+    "receiver_verified": false
+  }
 }

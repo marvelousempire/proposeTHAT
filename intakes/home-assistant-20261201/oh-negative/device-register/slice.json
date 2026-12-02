@@ -1,0 +1,49 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.device-register",
+  "title": "Map one device into the existing register",
+  "recommendation_ids": [
+    "home-assistant-r06"
+  ],
+  "owners": [
+    "CCKTHAT",
+    "TableTHAT",
+    "Family"
+  ],
+  "inputs": [
+    "existing stable device identity",
+    "area",
+    "capabilities",
+    "principal-owned settings"
+  ],
+  "outputs": [
+    "one referenced device record",
+    "owner and source mapping",
+    "same identity in each view"
+  ],
+  "settings": [
+    "visible fields",
+    "area mapping",
+    "principal-specific preferences"
+  ],
+  "dependencies": [
+    "Existing Family identity mapping",
+    "CCKTHAT/TableTHAT accepted device and area schema",
+    "Home Assistant existing entity/device registry"
+  ],
+  "refusal": "Missing owner or conflicting identity refuses; a visible duplicate must not create a second authoritative device.",
+  "recovery": "Preserve the old record and pending edits until the owning register resolves the conflict.",
+  "acceptance": "Folder, table and instrument views refer to the same device and preserve selection, draft and permissions.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.device-register",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

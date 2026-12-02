@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.result-verify",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/result-verify.json"
+  ],
+  "input": "admitted request reference; acknowledgement; fresh independent state observation",
+  "output": "confirmed, contradicted or unresolved result; supporting evidence and measured elapsed time",
+  "recovery": "Inspect the current state through the owner; do not blindly repeat an uncertain physical command."
+}

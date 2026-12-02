@@ -16,6 +16,12 @@ The [20-item current-owner and missing-solver audit](intakes/eye-world-physics-2
 
 **Research workflow:** [SkillTHAT Technology Research, Comparison & Proving PR #44](https://github.com/marvelousempire/skillTHAT/pull/44) and [AI Skills Library PR #165](https://github.com/marvelousempire/ai-skills-library/pull/165). Both source-specification pull requests were merged on 2026-11-19; that does not mean an executable integration has been installed.
 
+## Prepare for Oh Negative first
+
+New and revised proposals follow the [Oh Negative preparation policy](docs/OH-NEGATIVE-PREPARATION.md): use the current system, MicroSlices, Particular Frequency, settings, composition and relevant advanced capabilities. **Oh Negative is the primary preparation target; ACT V5 remains supported.** Templates and the record generator carry this requirement forward. Historical receipts retain their dated evidence.
+
+The [Home Assistant intake](intakes/home-assistant-20261201/README.md) applies this direction with twelve source contracts under five cue cards, all eight original recommendations, and a source-bound review of the seven current cinematic groups and 24 donor slice declarations. Run `make preparation-check` for declaration checks. Actual Oh Negative source compilation is a separate proof; adapter implementation, receiving, installation and physical-device behavior remain unverified.
+
 ## Repository layout
 
 - `experiments/<slug>/` — one self-contained folder per external project or study.
@@ -24,7 +30,7 @@ The [20-item current-owner and missing-solver audit](intakes/eye-world-physics-2
 - `inventory/` — source-bound references to stackTHAT, MonitorTHAT, NetworkTHAT, ClusterTHAT and Automata; no invented live state.
 - `receipts/` — redacted or non-sensitive verification records. Private operational data and models remain local.
 
-ResearchTHAT investigates, ClassifyTHAT classifies, ExtractTHAT and DNAThat identify reusable structures, SkillTHAT governs the method, stackTHAT inventories actual qualified resources, Automata coordinates authorized actions, and ACT V5 Grand Canvas presents verified outcomes. MakeTHAT and SequenceTHAT assemble eligible micro-slices. Super Rick, Scrappy-Doo, Queen Yeah Right, Ace Roundup and existing Briefcase reviewer slots are evidence-bearing roles, not assumed deployed agents.
+ResearchTHAT investigates, ClassifyTHAT classifies, ExtractTHAT and DNAThat identify reusable structures, SkillTHAT governs the method, stackTHAT inventories actual qualified resources, and Automata coordinates authorized actions. Prepare verified outcomes for Oh Negative first, with ACT V5 Grand Canvas supported through its own receiver. MakeTHAT, SequenceTHAT and existing MakeWAY/Oh Negative assembly owners retain their actual roles. Super Rick, Scrappy-Doo, Queen Yeah Right, Ace Roundup and existing Briefcase reviewer slots are evidence-bearing roles, not assumed deployed agents.
 
 ## Standard experiment operations
 
@@ -45,7 +51,7 @@ The template starts in **HOLD** for start/test/status/stop until actual owner-sp
 
 Copy `templates/experiment/` to `experiments/<slug>/`, set the pinned upstream source and license, fill `review.md` and `manifest.json`, and implement real authorized scripts. Avoid copying gigabytes of models or private data into Git.
 
-Repository initialization does not install third-party software, provision machines, connect ACT V5 or prove a running experiment.
+Repository initialization does not install third-party software, provision machines, connect Oh Negative or ACT V5, or prove a running experiment.
 
 ## Drafted experiments (2026-11-23)
 
@@ -78,7 +84,7 @@ To validate the exact accepted local checkout (Gitea canonical when applicable):
 
 [Full engine method, hardware authority and remaining runtime gates](docs/RESEARCH-AND-PROVING-ENGINE-V2.md) · [13-section typed schema](schemas/research-record.v2.schema.json) · [Qwen3.8 model evidence example](records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json).
 
-The original general R&D contract now has a **real source auditor, 13-section machine-readable reports, five single/cluster topology alternatives, and a dependency-free HTML report renderer**. The human report separates source, install, running, benchmark and application proof. The reusable teaching is in [AI Skills Library](https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/technology-research-comparison-proving/SKILL.md).
+The original general R&D contract now has a **real source auditor, 13-section machine-readable reports, five single/cluster topology alternatives, and a dependency-free HTML report renderer**. The human report separates source, install, running, benchmark and application proof. The shared [instruction specification](https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/technology-research-comparison-proving/INSTRUCTION-SPECIFICATION.md) remains in AI Skills Library.
 
 ```sh
 make check
@@ -87,7 +93,7 @@ make cluster
 make report          # creates a new static report once, refuses overwrite
 ```
 
-A passing source test is not live Fleet/ClusterTHAT placement, a deployed proposal app, or an installed ACT V5 renderer. Next: approved read-only owner probes, independently measured model/hardware evidence, source-bound benching and actual receiving.
+A passing source test is not live Fleet/ClusterTHAT placement, a deployed proposal app, or an installed Oh Negative or ACT V5 receiver. Next: approved read-only owner probes, independently measured model/hardware evidence, source-bound benching and actual receiving.
 
 ## Uniform v2 records for every current experiment
 
