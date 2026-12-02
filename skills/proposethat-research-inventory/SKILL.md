@@ -82,3 +82,6 @@ When an **outside trading source** is shown, perform a **two-way** source-and-ca
 
 ## Prudence-first deep research (2026-12-02)
 Load [AGENT.md](../../AGENT.md) and [TOOLS.md](../../TOOLS.md). Follow the canonical depth proposal [AI Skills Library PR #220](https://github.com/marvelousempire/ai-skills-library/pull/220) pending acceptance. Recover what, why, mechanism, claim-by-claim direct and contrary evidence, meaningful calculations and practical family value without repeated prompting. Preserve source gaps, independent review, and verified receiving as distinct gates. The Boyd addendum is a partial study, not proof of treatment.
+
+## Mandatory Research Council
+For every intake, use ResearchTHAT as evidence owner, TWO as the existing Watcher Office and House of Cue Cards as the nine-question owner, under https://github.com/marvelousempire/ai-skills-library/pull/220. ProposeTHAT owns the parent and delivery. Join actual owner receipts to the same investigation and exact evidence revision; never mark complete with missing participation, open material gaps, stale review, or missing POW checks. Run the canonical depth and council gates; independent native readback remains mandatory. No new runtime or authority is implied.
