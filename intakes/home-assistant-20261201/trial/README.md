@@ -1,0 +1,3 @@
+# Isolated candidate — not started
+
+Do not launch from this source alone. Obtain the host owner's approval, resolve exact image digest and verify the approved OCI engine supports this configuration. No published port, host network or external device is declared. Named volume is project-owned. This intentionally requires a separate approved loopback onboarding/access plan before authenticated API tests. Avoid adding default_config, vendor integrations or broad discovery to the trial. Verify no private egress and record actual effects independently; see ../03-trial-and-acceptance.md. Stop only the exact experiment project; preserve its data by default. Do not use down -v.
