@@ -1,0 +1,54 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.instrument-present",
+  "title": "Present the device in Oh Negative",
+  "recommendation_ids": [
+    "home-assistant-r06"
+  ],
+  "owners": [
+    "Oh Negative",
+    "Particular Frequency",
+    "TableTHAT",
+    "ACT V5"
+  ],
+  "inputs": [
+    "typed observations and command results",
+    "qualified existing surface bindings",
+    "principal-owned settings"
+  ],
+  "outputs": [
+    "inspectable instrument with evidence and controls",
+    "stable return state",
+    "separate receiver evidence per surface"
+  ],
+  "settings": [
+    "identity",
+    "appearance",
+    "layout",
+    "behavior",
+    "function",
+    "distribution"
+  ],
+  "dependencies": [
+    "home-assistant.device-register",
+    "home-assistant.observation-normalize",
+    "home-assistant.result-verify",
+    "Current Oh Negative settings, Particular Frequency panel and qualified instrument receiver",
+    "Existing ACT V5 receiver for separately supported rendering"
+  ],
+  "refusal": "An unknown binding, unqualified renderer or missing owner source stays visibly held; ACT-only display is not Oh Negative receiving.",
+  "recovery": "Keep the caller, focus, drafts and last observed state; restore the previously accepted owner binding.",
+  "acceptance": "The real Oh Negative surface proves view, inspect, settings, keyboard/Return and recovery; ACT V5 performs its own receiving test.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.instrument-present",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.observation-normalize",
+  "title": "Normalize an observation",
+  "recommendation_ids": [
+    "home-assistant-r02"
+  ],
+  "owners": [
+    "CCKTHAT",
+    "Pineal"
+  ],
+  "inputs": [
+    "owner-reported value",
+    "units",
+    "stable device/entity identity",
+    "event and receipt times"
+  ],
+  "outputs": [
+    "typed observation",
+    "freshness and provenance",
+    "explicit unknown state"
+  ],
+  "settings": [
+    "accepted units",
+    "source clock tolerance",
+    "freshness limit"
+  ],
+  "dependencies": [
+    "home-assistant.state-read",
+    "home-assistant.event-subscribe",
+    "CCKTHAT schema and Pineal observation receiver"
+  ],
+  "refusal": "Missing identity, incompatible units or unknown source time holds the observation instead of inventing a value.",
+  "recovery": "Retain the source evidence and request a corrected fresh reading from its owner.",
+  "acceptance": "Known, stale, unavailable and malformed fixtures retain distinct states and exact source identity.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.observation-normalize",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

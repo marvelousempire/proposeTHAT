@@ -1,0 +1,48 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.sensor-ingest",
+  "title": "Receive an invention sensor reading",
+  "recommendation_ids": [
+    "home-assistant-r08"
+  ],
+  "owners": [
+    "ESPHome or MQTT owner",
+    "Home Assistant",
+    "Pineal"
+  ],
+  "inputs": [
+    "approved sensor identity",
+    "local protocol reading",
+    "declared unit and timestamp"
+  ],
+  "outputs": [
+    "bounded typed observation",
+    "source/protocol identity",
+    "availability and evidence"
+  ],
+  "settings": [
+    "approved transport",
+    "sensor allowlist",
+    "sampling and stale limits"
+  ],
+  "dependencies": [
+    "Qualified existing ESPHome native API or MQTT receiver",
+    "Home Assistant entity mapping and current device firmware evidence",
+    "Pineal observation receiver and freshness rules"
+  ],
+  "refusal": "Unexpected devices, invalid units or stale samples stay unresolved; preparation never flashes firmware.",
+  "recovery": "Reconnect through the admitted protocol owner and accept a new measured sample.",
+  "acceptance": "Synthetic valid, missing and stale readings retain their meanings; the exact physical sensor needs a separate bench witness.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.sensor-ingest",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

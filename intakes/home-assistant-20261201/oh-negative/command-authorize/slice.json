@@ -1,0 +1,47 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.command-authorize",
+  "title": "Check permission for one command",
+  "recommendation_ids": [
+    "home-assistant-r03"
+  ],
+  "owners": [
+    "Approval Engine",
+    "Automata"
+  ],
+  "inputs": [
+    "existing Family principal",
+    "named device capability",
+    "requested value",
+    "current owner approval"
+  ],
+  "outputs": [
+    "admitted bounded request or refusal",
+    "approval and request references"
+  ],
+  "settings": [
+    "allowed capability and value bounds",
+    "approval lifetime",
+    "read-only default"
+  ],
+  "dependencies": [
+    "Existing Approval Engine permission decision",
+    "Family/Briefcase principal identity",
+    "Existing Automata command dispatcher and narrowly selected Home Assistant capability"
+  ],
+  "refusal": "A missing, expired, wrong-principal or wrong-device grant refuses before the device service is called.",
+  "recovery": "Preserve the request as unexecuted and return it to the existing approval owner.",
+  "acceptance": "A denied synthetic request causes zero service invocations; an admitted request preserves its exact scope.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.command-authorize",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

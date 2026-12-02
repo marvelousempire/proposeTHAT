@@ -1,0 +1,45 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.event-subscribe",
+  "title": "Receive a state event",
+  "recommendation_ids": [
+    "home-assistant-r02"
+  ],
+  "owners": [
+    "Home Assistant",
+    "Automata"
+  ],
+  "inputs": [
+    "admitted entity IDs",
+    "existing authenticated subscription handle"
+  ],
+  "outputs": [
+    "bounded event with source identity",
+    "event and receipt times",
+    "connection generation"
+  ],
+  "settings": [
+    "event filter",
+    "queue limit",
+    "reconnect policy"
+  ],
+  "dependencies": [
+    "Home Assistant authenticated WebSocket subscription and reconnect behavior",
+    "Existing Automata adapter owner and event identity/ordering policy"
+  ],
+  "refusal": "Events outside the allowlist, an obsolete connection or an overflowing queue are refused or marked incomplete.",
+  "recovery": "Start a new connection generation and reread current state before accepting subsequent events.",
+  "acceptance": "Disconnect, duplicate and out-of-order fixtures preserve uncertainty; no event is counted as a confirmed physical action.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.event-subscribe",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

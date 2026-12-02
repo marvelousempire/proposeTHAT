@@ -1,0 +1,45 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.state-read",
+  "title": "Read one device state",
+  "recommendation_ids": [
+    "home-assistant-r01"
+  ],
+  "owners": [
+    "Home Assistant",
+    "Automata"
+  ],
+  "inputs": [
+    "admitted entity ID",
+    "existing account-bound local adapter handle"
+  ],
+  "outputs": [
+    "reported value and units",
+    "source and observation time",
+    "availability and evidence reference"
+  ],
+  "settings": [
+    "entity allowlist",
+    "read timeout",
+    "maximum observation age"
+  ],
+  "dependencies": [
+    "Home Assistant authenticated state API and approved entity selection",
+    "Existing private credential owner and availability/freshness policy"
+  ],
+  "refusal": "Unknown entity, unavailable owner, denied access or stale observation returns an explicit unresolved result.",
+  "recovery": "Reconnect through the existing adapter and obtain a fresh read; keep the last value visibly stale.",
+  "acceptance": "One synthetic helper read matches an independently retrieved value; unavailable is never displayed as off.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.state-read",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

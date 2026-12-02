@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.camera-source",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/camera-source.json"
+  ],
+  "input": "explicitly admitted camera source; exact device capability record",
+  "output": "owner-provided stream reference and availability; scope and retention information",
+  "recovery": "Release only the owned source and preserve CameraTHAT controls and current user work."
+}
