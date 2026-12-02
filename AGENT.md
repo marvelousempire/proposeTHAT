@@ -7,3 +7,7 @@ For every intake, use ResearchTHAT as evidence owner, TWO as the existing Watche
 
 ## One investigation, no redundant work
 Apply the canonical single-investigation contract and owner map in https://github.com/marvelousempire/ai-skills-library/pull/220. Resume actual ResearchTHAT/TWO/Historia/ContinueTHAT records before allocating work; preserve stable claim IDs and recommendation children. Only redo affected evidence, use actual owner readback for uncertain effects, and independently review source interpretations. The combined tool plans rather than dispatches. Keep current permissions and report exact unresolved obligations through Paid in Full.
+
+## One command for voice and text
+
+**ResearchTHAT** and its ordinary spoken transcription **"Research that"** invoke this entire process through the existing accepted agent/Hello entry. Follow the canonical [shared trigger contract](https://github.com/marvelousempire/ai-skills-library/blob/research/proposethat-prudence-20261202/skills/research/proposethat-research-inventory/references/research-trigger.md) in Library PR #220 pending acceptance. Resolve a named or clear current subject once, preserve the operator's question, reuse the canonical investigation and current evidence, and include ResearchTHAT, TWO and House of Cue Cards without separate commands. A repeated request reads back/resumes that work. Mere mentions or negations do not launch it. Report actual owner acceptance separately from source teaching; never invent a live route.
