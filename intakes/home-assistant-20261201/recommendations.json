@@ -1,0 +1,172 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "home-assistant",
+  "recorded_at": "2026-12-01",
+  "provenance": "Staged source intake; owner interfaces and runtime unverified; official index admission pending",
+  "recommendations": [
+    {
+      "id": "home-assistant-r01",
+      "title": "Private physical integration engine",
+      "role": "Private physical integration engine",
+      "result": "One virtual read and approved virtual write, confirmed independently",
+      "owners": [
+        "stackTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/home-assistant-20261201/02-owners-and-devices.md",
+      "why": "Primary source and existing owner boundary described in numbered intake; no live effect asserted",
+      "next_test": "Same-work local control and restart comparison",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / independent result receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "home-assistant-r02",
+      "title": "Read-only live state adapter",
+      "role": "Read-only live state adapter",
+      "result": "Live state and events with stale/reconnect refusal",
+      "owners": [
+        "Pineal",
+        "Automata",
+        "CCKTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/home-assistant-20261201/02-owners-and-devices.md",
+      "why": "Primary source and existing owner boundary described in numbered intake; no live effect asserted",
+      "next_test": "Test synthetic event and disconnected readback",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / independent result receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "home-assistant-r03",
+      "title": "Physical device authority",
+      "role": "Physical device authority",
+      "result": "Denied unapproved commands and confirmed authorized harmless action",
+      "owners": [
+        "Approval Engine",
+        "Automata",
+        "Architecture of Truth"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/home-assistant-20261201/02-owners-and-devices.md",
+      "why": "Primary source and existing owner boundary described in numbered intake; no live effect asserted",
+      "next_test": "Negative permission and independent state checks",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / independent result receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "home-assistant-r04",
+      "title": "Camera and vision boundary",
+      "role": "Camera and vision boundary",
+      "result": "Approved compatible stream, no replacement of CameraTHAT",
+      "owners": [
+        "CameraTHAT",
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/home-assistant-20261201/02-owners-and-devices.md",
+      "why": "Primary source and existing owner boundary described in numbered intake; no live effect asserted",
+      "next_test": "Verify exact model and privacy scope first",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / independent result receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "home-assistant-r05",
+      "title": "Private voice",
+      "role": "Private voice",
+      "result": "Local Hello request mapped to approved capability without raw token exposure",
+      "owners": [
+        "Hello",
+        "Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/home-assistant-20261201/02-owners-and-devices.md",
+      "why": "Primary source and existing owner boundary described in numbered intake; no live effect asserted",
+      "next_test": "Compare existing model routes with Assist; read-only first",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / independent result receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "home-assistant-r06",
+      "title": "Device register and Apple surface",
+      "role": "Device register and Apple surface",
+      "result": "Structured device/area/capability entries and approved display",
+      "owners": [
+        "CCKTHAT",
+        "ACT V5 Grand Canvas",
+        "That App Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/home-assistant-20261201/02-owners-and-devices.md",
+      "why": "Primary source and existing owner boundary described in numbered intake; no live effect asserted",
+      "next_test": "Verify schema owner and local read-only rendering",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / independent result receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "home-assistant-r07",
+      "title": "Always-on controller and recovery",
+      "role": "Always-on controller and recovery",
+      "result": "Qualified Pi/VM/NAS placement, recovery without duplicate effects",
+      "owners": [
+        "ClusterTHAT",
+        "NetworkTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/home-assistant-20261201/02-owners-and-devices.md",
+      "why": "Primary source and existing owner boundary described in numbered intake; no live effect asserted",
+      "next_test": "Measure host capacity and isolated restart",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / independent result receiver"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "home-assistant-r08",
+      "title": "ESPHome and MQTT inventions",
+      "role": "ESPHome and MQTT inventions",
+      "result": "Bench virtual/physical sensor with approved local event",
+      "owners": [
+        "stackTHAT",
+        "Pineal"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/home-assistant-20261201/02-owners-and-devices.md",
+      "why": "Primary source and existing owner boundary described in numbered intake; no live effect asserted",
+      "next_test": "Qualify exact hardware and local interface before flash",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / independent result receiver"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
