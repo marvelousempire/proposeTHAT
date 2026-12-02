@@ -1,0 +1,50 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "crowdstrike-falcon-local-security",
+  "review_date": "2026-11-20",
+  "kind": "security-architecture",
+  "status": "research-open-source-options-not-installed",
+  "upstream": {
+    "repository": "CrowdStrike Falcon commercial platform",
+    "url": "https://www.crowdstrike.com/en-us/platform/",
+    "revision": null,
+    "license": "Proprietary; each alternative reviewed separately"
+  },
+  "related_sources": [
+    "https://documentation.wazuh.com/current/",
+    "https://docs.velociraptor.app/",
+    "https://github.com/osquery/osquery",
+    "https://falco.org/docs/getting-started/",
+    "https://suricata.io/"
+  ],
+  "owner": "marvelousempire/proposeTHAT",
+  "receiving_owners": [
+    "AI Skills Library",
+    "skillTHAT",
+    "stackTHAT",
+    "MakeTHAT",
+    "Systems Activity Health Studio",
+    "MonitorTHAT",
+    "DiagnoseTHAT",
+    "NetworkTHAT",
+    "ClusterTHAT",
+    "BenchmarkTHAT",
+    "ACT V5",
+    "Automata",
+    "Nephew One",
+    "Niece One",
+    "Paid In Full"
+  ],
+  "host_candidates": [
+    "Disposable isolated Linux test host, NOT SELECTED",
+    "Existing production Macs, DGX, and NAS EXCLUDED from initial installation"
+  ],
+  "access_policy": "Private LAN, least privileges, synthetic data only before acceptance",
+  "source_integrity": "Review versioned releases, signatures and advisory history",
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "door": null,
+  "port": null
+}

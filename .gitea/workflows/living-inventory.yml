@@ -1,0 +1,68 @@
+name: Living proposeTHAT inventory
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/**'
+      - 'records/**'
+      - 'inventory/**'
+      - 'tools/build_inventory.py'
+      - 'tools/recommendations_index.py'
+      - 'README.md'
+      - 'tests/test_inventory.py'
+      - 'tests/test_living_index_acceptance.py'
+      - '.github/workflows/living-inventory.yml'
+  pull_request:
+    types: [opened, reopened, synchronize]
+    branches: [main]
+  workflow_dispatch:
+
+# GitHub is a mirror when Gitea is canonical.
+# Never let an unattended GitHub bot create source commits over the Gitea owner.
+permissions:
+  contents: read
+
+jobs:
+  validate-inventory:
+    runs-on: ubuntu-latest
+    container:
+      image: nephew/act-runner-toolchain:0.4.2
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Checkout (git)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "${GITHUB_WORKSPACE}"
+          git config --global --add safe.directory "${GITHUB_WORKSPACE}"
+          git config --global http.lowSpeedLimit 1000
+          git config --global http.lowSpeedTime 60
+          export GIT_TERMINAL_PROMPT=0
+          if [ -z "${GITHUB_TOKEN:-}" ]; then echo "::error::GITHUB_TOKEN is empty"; exit 1; fi
+          AUTHED="$(printf '%s' "${GITHUB_SERVER_URL}" | sed -E "s#^(https?)://#\\1://oauth2:${GITHUB_TOKEN}@#")/${GITHUB_REPOSITORY}.git"
+          if ! git rev-parse HEAD >/dev/null 2>&1; then
+            git init .
+            git remote add origin "${AUTHED}"
+          fi
+          ok=0
+          for attempt in 1 2 3; do
+            if timeout 180 git fetch --depth=1 origin "${GITHUB_SHA}"; then ok=1; break; fi
+            echo "::warning::git fetch attempt ${attempt} timed out; retrying"
+            sleep 5
+          done
+          [ "$ok" = "1" ] || { echo "::error::checkout failed after 3 attempts"; exit 1; }
+          git checkout -f FETCH_HEAD
+      - name: Verify registered Python toolchain
+        run: python3 -c "import sys; assert sys.version_info >= (3,11); print(sys.version)"
+      - name: Verify canonical generated README and JSON indexes
+        run: python3 tools/build_inventory.py --check
+      - name: Prove one added child changes both indexes in a disposable fixture
+        run: make acceptance
+      - name: Test full source inventory refusal paths
+        run: python3 -m unittest discover -s tests -p 'test_inventory.py' -v
+      - name: Run source record and rendering gates
+        run: make test

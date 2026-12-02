@@ -1,0 +1,267 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "arc-sort-0-1-1",
+    "kind": "software",
+    "source": "https://github.com/Athlitix/arcsort",
+    "reviewed_at": "2026-11-20",
+    "upstream_revision": null,
+    "license": "Apache-2.0, published; checkout verification required",
+    "prior_reviews": [
+      "experiments/arc-sort-0-1-1/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Evaluate ARC-SORT 0.1.1 against existing owners",
+    "expected_result": "Isolated source-backed value with proof limits; no invented installation",
+    "acceptance": [
+      "Review source and license",
+      "Compare existing owner behavior",
+      "Run independent safe source test and device proof before adoption"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "TrackThat",
+      "CameraTHAT",
+      "READYPLAY",
+      "ELSE",
+      "ACT V3 M1",
+      "ACT V4",
+      "ACT V5",
+      "stackTHAT",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "SkillTHAT"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Fresh device runtime and camera acceptance pending"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [],
+    "our_advantages": [],
+    "overlap": [],
+    "reusable_parts": [
+      "ARC-SORT 0.1.1 may supply reuse after test"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [],
+    "installed_runtime_evidence": [],
+    "format": null,
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current hardware and installed runtime proof"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current custom NVIDIA runtime and service budget proof"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No measured workload split or effect ownership"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No real network throughput and task-partition test"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Cross-vendor single-model sharding unproved; irrelevant without model work"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "All modes require current owner-backed evidence"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Camera/identity privacy must be explicitly approved",
+      "No current on-device baseline"
+    ],
+    "data_boundary": "Private and local by default; no automatic credentials or uploads",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/arc-sort-0-1-1",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Check original source and license",
+      "Use existing TrackThat controls",
+      "Run a real local test and preserve receipts"
+    ],
+    "rollback": "No production changes; stop experiment-owned work only"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Owner-specific installed execution not yet verified",
+    "next_action": "Run the accepted physical and integration gate",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

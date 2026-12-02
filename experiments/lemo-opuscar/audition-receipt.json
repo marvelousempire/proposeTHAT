@@ -1,0 +1,87 @@
+{
+  "schema": "proposethat.lemo-method-audition/v1",
+  "child": "lemo-opuscar-r04",
+  "upstream_pin": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+  "upstream_executed": false,
+  "render_owner": "Compute That",
+  "owner_revision": "a9a4807fcd4e5ea5f9175b082a7c63a3602b8532",
+  "owner_source_sha256": "70323b72a3a01d32fa92b610610be464c2cf2e645d02fd40aaeb5a16c73ebcbf",
+  "recipe": "cube",
+  "frames": 120,
+  "fps": 24,
+  "seconds": 5,
+  "width": 640,
+  "height": 360,
+  "sandbox": {
+    "private_read_denied": true,
+    "network_denied": true
+  },
+  "comparison": {
+    "candidate_unique_decoded_frames": 120,
+    "baseline_unique_decoded_frames": 5,
+    "candidate_render_wall_seconds": 0.29974324999784585,
+    "baseline_render_wall_seconds": 0.09022325000114506,
+    "baseline_raw_frame_sha256": "464a3ba07817faf497d1442c65170145900b8bc8154458c6c3e26bc3b035d6a3",
+    "baseline_input_identical_frames": 120
+  },
+  "artifacts": [
+    {
+      "name": "baseline.framemd5",
+      "bytes": 9815,
+      "sha256": "04c6e6e70d6c3a1c18be3d0a0c2a8d387e3352015ec9e41e88f1e6edba1bfbd6"
+    },
+    {
+      "name": "baseline.mp4",
+      "bytes": 6910,
+      "sha256": "e7e77dfdcfaab0aa1b6a9c13c12ee06f9ea83dd59ba0c0bbb7a5ed14a0fe1847"
+    },
+    {
+      "name": "candidate.framemd5",
+      "bytes": 9815,
+      "sha256": "001d8634810605ee05f8eef311658505b6abe33b3d32ce74a65009059a9069ec"
+    },
+    {
+      "name": "candidate.mp4",
+      "bytes": 80754,
+      "sha256": "f9a51dde71f2bdba4dc3dfa2db2d596aa6615be903601521c5d1f4ba67320a61"
+    },
+    {
+      "name": "frame-0.png",
+      "bytes": 9290,
+      "sha256": "67bb0fbf5b81a1236008145d49cfa71007c28713cdccee8982513ffde95d3fbe"
+    },
+    {
+      "name": "frame-1.png",
+      "bytes": 10718,
+      "sha256": "c4237eeda8624419342bd32c11153f0863bf76b20f154c17991349aa94c4ad08"
+    },
+    {
+      "name": "frame-2.png",
+      "bytes": 13227,
+      "sha256": "8139c486a6f842817198c40b79313d8f0c408b869c5de7c7cf56dc48424c4bdb"
+    }
+  ],
+  "limits": [
+    "Method audition using existing original owner geometry; no upstream style parity or art approval",
+    "No99-style installation, voice/music/model load, new service or video-engine adoption",
+    "Lossy H264 may give identical baseline inputs several decoded frame hashes; compare observed counts, not an assumed single hash",
+    "Wall times measured once on this host; no general performance claim"
+  ],
+  "observed_at": "2026-11-29T13:54:00.617747+00:00",
+  "source": "Hermes actual sandboxed adapter command exit0; private original tool trace retained",
+  "style_comparison": {
+    "source": "styles/lowpoly-island/STYLE.md at pinned upstream",
+    "existing_owner_result": "Flat-shaded original rotating cube with perspective, five-second single shot; no imported media",
+    "overlap": [
+      "procedural primitive geometry",
+      "frame-addressable code",
+      "local FFmpeg output"
+    ],
+    "not_equivalent": [
+      "no orthographic island terrain",
+      "no scene construction sequence",
+      "no ambient occlusion, original score or narration"
+    ],
+    "decision": "Reusable deterministic audition method passes. Existing cube is not a substitute for the complete upstream style; no full-library adoption."
+  }
+}

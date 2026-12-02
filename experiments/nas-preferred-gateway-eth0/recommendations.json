@@ -1,0 +1,28 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "nas-preferred-gateway-eth0",
+  "recorded_at": "2026-11-23",
+  "provenance": "Boss t48u close-out approval (2026-11-23) and ClusterThat read-only measurements the same day. No historical quotation invented.",
+  "recommendations": [
+    {
+      "id": "nas-preferred-gateway-eth0-r01",
+      "title": "Set eth0 as preferred gateway in UGOS",
+      "role": "Remove the NAS's internet dependency on Spark.",
+      "result": "NAS default route via the LAN router, GitHub reachable, a mirror sync succeeds with Spark's NAT disabled.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nas-preferred-gateway-eth0/review.md",
+      "why": "Since about 2026-11-11 the NAS default route is via 10.77.0.2 on eth1 (Spark's 10GbE link), so NAS internet depends on Spark's nas-egress-via-dgx NAT service.",
+      "next_test": "Owner changes the gateway order in the UGOS UI; ClusterThat then verifies read-only and, if clean, disables nas-egress-via-dgx with a backup.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null,
+      "prior_evidence_state": "measured-gap"
+    }
+  ]
+}

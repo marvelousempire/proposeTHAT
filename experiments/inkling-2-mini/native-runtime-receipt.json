@@ -1,0 +1,98 @@
+{
+  "schema": "proposethat.native-trial-receipt/v1",
+  "observed_at": "2026-11-27T16:15:40.105123+00:00",
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "source_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+  "target": [
+    "FiveMac",
+    "DGX Spark"
+  ],
+  "runtime": {
+    "name": "mlx-vlm",
+    "version": "0.8.1",
+    "mlx_version": "0.32.5",
+    "runner": "direct Metal GPU",
+    "weight_format": "native NVFP4/MXFP8 safetensors",
+    "context_length": 65536,
+    "dspark": true
+  },
+  "checks": {
+    "arithmetic": true,
+    "grounded_json": true,
+    "executable_code_semantics": true,
+    "tool_format_no_effects": true,
+    "sandbox_private_read_refused": true,
+    "sandbox_outside_write_refused": true,
+    "sandbox_external_network_refused": true,
+    "sandbox_local_health": true
+  },
+  "benchmarks": [
+    {
+      "inkling_dspark": false,
+      "cases_per_lane": 8,
+      "inkling_passed": 8,
+      "qwen_passed": 8,
+      "inkling_median_s": 8.7214509165,
+      "qwen_median_s": 2.5457800415,
+      "context_length": 8192
+    },
+    {
+      "inkling_dspark": true,
+      "cases_per_lane": 8,
+      "inkling_passed": 8,
+      "qwen_passed": 8,
+      "inkling_median_s": 6.959342792,
+      "qwen_median_s": 3.7217839165,
+      "context_length": 8192
+    },
+    {
+      "context_length": 65536,
+      "target": "FiveMac",
+      "inkling_dspark": true,
+      "cases_per_lane": 8,
+      "inkling_passed": 8,
+      "qwen_passed": 8,
+      "inkling_median_s": 4.3598462705,
+      "qwen_median_s": 2.562868291999999
+    },
+    {
+      "context_length": 65536,
+      "target": "DGX Spark",
+      "inkling_dspark": true,
+      "cases_per_lane": 8,
+      "inkling_passed": 8,
+      "qwen_passed": 6,
+      "inkling_median_s": 7.1408918125,
+      "qwen_median_s": null,
+      "qwen_failure": "Both grounded factual answers wrapped JSON in Markdown fences; strict format failed."
+    }
+  ],
+  "baseline": "mlx-community/Qwen3-Coder-Next-4bit",
+  "integration": {
+    "clusterthat_go": "Accepted PR181 fea5b83ceac56617f6fbc64ca1ca44643bd2b71a; 8/8 actual routed fixtures per native lane",
+    "pineal_live": "Actual existing owner search references received by both native engines; working first-wave runtime preserved",
+    "dgx_vllm": "Actual native DSpark7 vLLM inference and Hermes passed; original Qwen container restored, Inkling stopped standby",
+    "mac_mlx": "Named service installed, DSpark8 inference and actual Hermes profile default passed; original Qwen restored healthy with identical arguments/preset; capacity guard holds when occupied"
+  },
+  "limitations": [
+    "Short public mechanical fixtures, sequential shared-load and cache differences; no universal quality/speed or long-context quality claim",
+    "No ANE generation, GGUF, default promotion or whole-product Rust/Go purity claim",
+    "Both original Qwen owners restored after explicitly authorized temporary unloads; no co-resident/automatic lifecycle promise"
+  ],
+  "historical_trial": "runtime-receipt.json; Ollama model unloaded; cache and chat retained",
+  "publisher_checkpoint": {
+    "target_sha256": "65e60f51aa1284d4fb022584908c315270334d991828bb774af60584523539d1",
+    "draft_sha256": "7c3b651317f01f73bcf4e1dceba66ef8b7e1a1eac6bc171e882e690a4b10a1d2",
+    "method": "Exact publisher bytes reconstructed from verified cache payloads; no numerical conversion"
+  },
+  "raw_receipts": {
+    "benchmark-dspark-64k.json": "025f38f84054fca9b098a859850c3ff0fbbaf25e4c509503d346cfaf82854e12",
+    "benchmark-dgx-inkling.json": "99fb456218fbb16551d15cd1d6e6897cb1390ce64d20d86a678cdd06ef3f4fca",
+    "benchmark-dgx-qwen.json": "1f8eec95cb40c98ca50200298fd2b1d4f9b8bbbcedb25d6356d20d1ee3b1e68d",
+    "mlx-go-pineal-routed-fixtures.json": "fb69844067d918d2a280331999198ca13f8def38b7bfce603b47317588949ca2",
+    "dgx-go-pineal-routed-fixtures.json": "bdb9d1c9fd99c7697408487dcd1643f0fd76a0a74387f630a2f00548151acf49",
+    "hermes-mlx-native.json": "f6c997738f3a3fb0719182fa6f6882135025668b8bfb2f9a7c3d15f007084ec7",
+    "hermes-dgx-native.json": "aad01d73c23c83a30e2375db32553f87688412258aa85ca00a7714a93e6a2a3c",
+    "mac-maintenance-state.json": "a32bb3a0d0c1287bfdfec29bcdfafe68901e9c7409b1a0d027221d028b54033b"
+  }
+}

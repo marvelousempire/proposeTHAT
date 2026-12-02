@@ -1,0 +1,47 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.result-verify",
+  "title": "Verify the reported result",
+  "recommendation_ids": [
+    "home-assistant-r03"
+  ],
+  "owners": [
+    "Home Assistant",
+    "Architecture of Truth",
+    "Automata"
+  ],
+  "inputs": [
+    "admitted request reference",
+    "acknowledgement",
+    "fresh independent state observation"
+  ],
+  "outputs": [
+    "confirmed, contradicted or unresolved result",
+    "supporting evidence and measured elapsed time"
+  ],
+  "settings": [
+    "readback deadline",
+    "value tolerance",
+    "physical witness requirement"
+  ],
+  "dependencies": [
+    "home-assistant.command-authorize",
+    "home-assistant.state-read",
+    "Architecture of Truth independent evidence receiver"
+  ],
+  "refusal": "A successful HTTP reply alone is unresolved; missing or contradictory readback cannot become confirmed.",
+  "recovery": "Inspect the current state through the owner; do not blindly repeat an uncertain physical command.",
+  "acceptance": "Acknowledged-but-unchanged, timeout and matching-readback fixtures produce different results; physical action claims need the declared physical witness.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.result-verify",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

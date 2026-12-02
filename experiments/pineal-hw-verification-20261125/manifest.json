@@ -1,0 +1,17 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": "https://gitmore.app/boss/clusterthat",
+    "revision": "1e503d1c358e0bf994de94f9e17efbb1c97a84cb",
+    "license": null
+  },
+  "target_machine": "FiveMac, DGX Spark",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false,
+  "id": "pineal-hw-verification-20261125",
+  "review_date": "2026-11-25",
+  "kind": "hardware"
+}

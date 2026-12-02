@@ -1,0 +1,256 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "inkling-2-mini",
+    "kind": "model",
+    "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "reviewed_at": "2026-11-27",
+    "upstream_revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+    "license": "Apache-2.0",
+    "prior_reviews": [
+      "experiments/inkling-2-mini/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Evaluate the original Inkling native trial using its preserved owner evidence",
+    "expected_result": "Keep exact model, mechanical checks and dated trial results visible without changing protected model defaults",
+    "acceptance": [
+      "Compare against actual existing owners and observe one reproducible useful output"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "stackTHAT",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "Automata",
+      "ACT V5"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Verify all original product owners and accepted runtime evidence"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [],
+    "our_advantages": [],
+    "overlap": [],
+    "reusable_parts": []
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT must provide fresh owner observations",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured Apple Silicon runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured NVIDIA GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [],
+    "installed_runtime_evidence": [],
+    "format": null,
+    "model_training": "unverified"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current toolchain and host availability unverified"
+      },
+      {
+        "id": "dgx-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current configuration and service contention unverified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Workload partition and service coordination unverified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Network, staged transfer and owner outputs unmeasured"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No verified cross-vendor model sharding; irrelevant to non-model candidates unless later justified"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No model or program placement qualified from source metadata"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Unreviewed source and dependencies",
+      "Unknown current hardware capacity and permission scope"
+    ],
+    "data_boundary": "Private by default; no model execution or public service exposure",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/inkling-2-mini",
+    "setup_state": "installed",
+    "test_state": "passed",
+    "test_plan": [
+      "Preserve dated native owner receipt; current service availability requires fresh owner readback",
+      "Do not load or retarget any model during source reconciliation"
+    ],
+    "rollback": "No production effect; abandon isolated experiment only"
+  },
+  "decision": {
+    "state": "test",
+    "reason": "Dated canonical native-trial receipt records installed and tested lanes; live capacity and production default promotion remain separate",
+    "next_action": "Read current owner capacity and actual receiving before any further inference; preserve historical benchmarks",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "experiments/inkling-2-mini/native-runtime-receipt.json",
+      "observed_at": "2026-11-27T16:15:40.105123+00:00"
+    },
+    "installed": {
+      "state": "verified",
+      "reference": "experiments/inkling-2-mini/native-runtime-receipt.json",
+      "observed_at": "2026-11-27T16:15:40.105123+00:00"
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "verified",
+      "reference": "experiments/inkling-2-mini/native-runtime-receipt.json",
+      "observed_at": "2026-11-27T16:15:40.105123+00:00"
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

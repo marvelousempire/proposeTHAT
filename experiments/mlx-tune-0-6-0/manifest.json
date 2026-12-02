@@ -1,0 +1,16 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": "https://github.com/ARahim3/mlx-tune",
+    "revision": "v0.6.0",
+    "license": "Apache-2.0"
+  },
+  "target_machine": "FiveMac",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false,
+  "id": "mlx-tune-0-6-0",
+  "review_date": "2026-11-23"
+}

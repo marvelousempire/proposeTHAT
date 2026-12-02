@@ -1,0 +1,28 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "act-v2-wordpress-watch-retarget",
+  "recorded_at": "2026-11-23",
+  "provenance": "Boss t48u close-out approval (2026-11-23) and ClusterThat read-only measurements the same day. No historical quotation invented.",
+  "recommendations": [
+    {
+      "id": "act-v2-wordpress-watch-retarget-r01",
+      "title": "Retarget the routine to Gitea",
+      "role": "Stop daily GitHub-only commits that the mirror reverts.",
+      "result": "The routine's next run lands on gitmore.app averygoodman/act-v2 main, and GitHub gets it via the mirror.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/act-v2-wordpress-watch-retarget/review.md",
+      "why": "The routine commits straight to github.com/marvelousempire/act-v2 main; the Gitea push mirror from averygoodman/act-v2 then reverts GitHub main on its next sync, so each day's run is dropped from GitHub.",
+      "next_test": "Owner opens the agent that runs wordpress-development-watch and changes its repo target from GitHub marvelousempire/act-v2 to Gitea averygoodman/act-v2.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null,
+      "prior_evidence_state": "measured-gap"
+    }
+  ]
+}

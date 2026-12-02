@@ -1,0 +1,29 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "cray-1-vector-mask-chaining",
+  "recorded_at": "2026-11-29",
+  "provenance": "Filed from request t73u and the committed historical-simd-vector-mapping chapters; not a claim of implemented chaining or a live Cray-1 measurement",
+  "recommendations": [
+    {
+      "id": "cray-1-vector-mask-chaining-r01",
+      "title": "Formal Cray-1 vector mask and chaining research record",
+      "role": "Keep the RELAYED t73u facts and the four proposed mappings in one ProposeTHAT experiment",
+      "result": "A validated v2 record and handbook pointer path, with code on HOLD and handbook work on RESEARCH, not approved",
+      "owners": [
+        "proposeTHAT",
+        "DetermineTHAT",
+        "TWO"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/cray-1-vector-mask-chaining/review.md",
+      "why": "t73u asked for a formal ProposeTHAT experiment for the Cray-1 portion; mappings stay proposed, pending Aces audit",
+      "next_test": "Complete an Aces audit of the four proposed mappings; do not start code",
+      "receiving": {
+        "function_owner": "Nephew One / named documentation owner",
+        "result_owner": "Niece One / named result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

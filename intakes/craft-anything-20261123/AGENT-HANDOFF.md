@@ -1,0 +1,36 @@
+# Craft Anything — approved intake and FiveMac sandbox handoff
+Date: 2026-11-23
+Decision: APPROVED FOR CONTROLLED LOCAL INTAKE by operator; not approved for unrestricted host execution.
+
+Upstream: https://github.com/storytold/craft-anything
+Owner: proposeTHAT (research and receipts)
+Teaching owner: ai-skills-library / SkillTHAT
+Runtime owners: Automata and selected sandbox provider; Starter Box is a disposable build workflow, NOT proof of process isolation.
+Consumer candidates: makeWAY, ACT V5 Grand Canvas, SliceTHAT/StubTHAT, BenchmarkTHAT, DiagnoseTHAT.
+Machine: FiveMac, verify current live inventory before allocating any resources.
+
+## Mandatory automatic behavior after operator approves a proposal
+1. Immediately inspect real existing repos and canonical Gitea first. Reuse existing experiment, capability, sandbox owner, and install infrastructure. No new duplicate project.
+2. Open and populate an executable handoff PR in proposeTHAT and a teaching PR in ai-skills-library, with links and owner responsibilities. A written PR is not itself an agent dispatch.
+3. Verify upstream identity, license, exact immutable git commit/tag, checksums for release binaries, host compatibility, permissions and provenance. Do NOT execute unknown downloaded code during discovery.
+4. Verify an actual OS-level containment method is present and works; prefer an existing owned sandbox provider, otherwise implement/test one in its proper owner repo. Craft Anything clean-room mode is NOT an OS sandbox. Starter Box `make spin` only creates directories and does NOT isolate programs.
+5. Sandbox requirements: disposable filesystem; separate unprivileged identity or VM/container with verified boundaries; no access to private home, SSH keys, Git credentials, NAS volumes or host sockets; deny network by default, allow only strictly needed pinned upstream download through a controlled staging step; no privileged Docker socket; limited CPU/RAM/disk/time; explicit exit cleanup and receipts; keep owner repo intact. For macOS, do not claim Docker/Podman/Linux image alone proves macOS GUI or Apple APIs compatibility. If no suitable provider exists, HOLD execution while creating one, never fake isolation.
+6. Acquire approved pinned upstream source into quarantine within the established boundary; check dependencies and licenses. Do not commit vendor source as our own, and do not auto-install global binaries, auto-add MCP entries or let a third-party setup overwrite existing `--all-tools` configuration.
+7. Test source/CLI first with read-only tools, then separately permissioned agent operation using a benign owned test application. Run a practical end-to-end study, build, compare, and refine, capturing artifacts and screenshots in private test storage.
+8. Benchmark Rust, Go, Python, Node.js and Bash independently on representative integration workloads, measure tool-call overhead, then pick the strongest specialist(s) without replacing upstream Rust for ideological reasons. Benchmark on FiveMac, optionally DGX Spark only after explicit placement.
+9. Deliver source and acceptance receipt, PR URLs, failure/rollback steps, exact machine state (source / sandbox provisioned / downloaded / installed / running / verified). Deliver a simple local command after the real installation is accepted. Keep Gitea authority; GitHub mirrors only where authorized. Never overwrite a dirty checkout.
+10. Paid In Full tracks unfinished gates. Agent dispatch via Automata only after its existing authorization and worker-binding rules; creating a GitHub PR does not prove the workers were notified or ran.
+
+## Immediate FiveMac agent work order
+- Locate existing sandbox service, `starterbox`, `woocomm-sandbox`, Automata, stackTHAT, and current makeWAY/ACT V5 boundaries.
+- Produce a real containment smoke test: from inside the guest, accessing a secret fixture at an unmounted host path MUST fail, contacting an unapproved network address MUST fail, and resource/stop/cleanup test MUST pass. Never put an actual secret in the fixture.
+- If sandbox absent or ineffective, implement the minimum secure owned provider and test it before upstream execution.
+- Pin the commit of `storytold/craft-anything`, inspect `README.md`, `LICENSE*`, installer/CLI and agent setup documentation. Do not assume Claude Code is available or that Hermes/Codex integrations already work.
+- Run `craft-anything-cli doctor` and `craft-anything-cli setup --dry-run` ONLY inside the approved test boundary after source/binary validation. Do not run setup writes without an agent config diff and owner approval.
+- Prefer existing local models/agent clients and validate compatibility honestly; developer documentation prioritizes Claude Code, so log any unproven Hermes/Codex pathway.
+- Prove first with our own small UI, no private or third-party game assets.
+- Feed acceptance into proposeTHAT inventory via generator, not hand-edited indexes. Publish reusable skill through AI Skills Library owner.
+- Produce a live FiveMac receipt, negative findings, rollback proof and linked PR/commit references.
+
+## Distinctions
+APPROVED means operator authorized the controlled trial. This document does not mean the software was downloaded, installed, isolated, integrated, or accepted. Do not mark complete without independent FiveMac readback.

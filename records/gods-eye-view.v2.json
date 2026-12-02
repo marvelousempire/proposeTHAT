@@ -1,0 +1,291 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "gods-eye-view",
+    "kind": "software",
+    "source": "https://github.com/bilawalsidhu/gods-eye-view",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": "not-yet-verified",
+    "prior_reviews": [
+      "experiments/gods-eye-view/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Nephew One assesses God's Eye View",
+    "expected_result": "Niece One independently verifies suitability and actual result without changing production",
+    "acceptance": [
+      "Check upstream source/license",
+      "Compare whole owned ecosystem",
+      "Run one isolated accepted test"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "stackTHAT",
+      "MakeTHAT",
+      "ACT V5",
+      "Automata",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "ACT V5 Grand Canvas",
+      "CameraTHAT",
+      "MonitorTHAT"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Current owner-side inventory and authority unverified"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Displays a mixture of public, modeled and simulated world data; not classified tracking, private CCTV or arbitrary live satellite video",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Local-first existing THAT owners",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "ACT V5 Grand Canvas",
+      "CameraTHAT",
+      "MonitorTHAT"
+    ],
+    "reusable_parts": [
+      "World-watch canvas fit",
+      "Public-feed freshness and privacy audit",
+      "Reuse of globe and timeline MicroSlices"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Exact upstream requirements not yet pinned"
+    ],
+    "installed_runtime_evidence": [],
+    "format": null,
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current hardware and installed runtime proof"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current custom NVIDIA runtime and service budget proof"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No measured workload split or effect ownership"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No real network throughput and task-partition test"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Cross-vendor single-model sharding unproved; irrelevant without model work"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No observed compute evidence; distributed resources not assumed"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Displays a mixture of public, modeled and simulated world data; not classified tracking, private CCTV or arbitrary live satellite video",
+      "No confirmed license or machine-state receipt"
+    ],
+    "data_boundary": "Local-private by default; public external feed terms require permission",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/gods-eye-view",
+    "setup_state": "not-started",
+    "test_state": "not-run",
+    "test_plan": [
+      "Pin actual source and license",
+      "Compare current owner inventory",
+      "Perform authorized isolated benchmark and independent readback"
+    ],
+    "rollback": "No production services changed"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Unpinned source and no installation, machine test or independent receiver receipt",
+    "next_action": "Audit upstream and locally compare only after owner approval",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

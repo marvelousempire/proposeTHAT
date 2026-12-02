@@ -1,0 +1,104 @@
+{
+  "schema": "release.documentation-review/v1",
+  "repository": "averygoodman/proposeTHAT",
+  "source_tree_sha256": "e15256330ab77092b818519ae3bc877e29641c8604b7299ee0ec6eab667e6be4",
+  "reviewer": "Codex scoped foreground responsiveness documentation review",
+  "reviewed_at": "2026-11-30T15:45:53.603149+00:00",
+  "release": {
+    "summary": "Establish near-instant live-chat qualification separately from accuracy, availability and benchmark certification. Reuse existing exact-SHA authenticated checkout so all existing hosted checks can execute.",
+    "target": "Existing maintained owner documentation",
+    "proof": [
+      "make test and build_inventory.py --check passed.",
+      "git diff --check passed; source evidence and preserved historical cohorts reviewed.",
+      "Both failing task logs show implicit checkout action authentication failure; existing native checkout passed. Two workflow steps reuse it exactly, all remaining steps unchanged; synchronize events explicitly retained. YAML parsed, inventory check, make acceptance, make audit-experiments and whitespace pass.",
+      "Three portable jobs receive existing global ubuntu-latest overflow while retaining explicit0.4.2 toolchain, exact-SHA authentication, timeouts and every check. YAML parsed and diff checked; no runner or capacity changes.",
+      "Recipient jobs retain the existing checkout owner Bash default, required for pipefail. Actual failed task145442/3 logs preserved; all three checkout scripts pass bash -n and YAML defaults/image invariants.",
+      "Merged accepted e9c8fff Market Compass documentation without subtraction; both README sections retained and accepted prior review archived. Inventory and make test rerun pass. Prior6456a8e all three exact-head hosted checks passed; this refreshed head still requires its own hosted checks."
+    ],
+    "limitations": [
+      "Documentation is not an executable admission gate or measured app SLO. Proposed numeric targets do not weaken stricter thresholds.",
+      "No runtime, model, conversation, draft, service or settings changes."
+    ]
+  },
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "54e202d4e3d9d651ad6d24e46ccea0fae4ec1a06e00b7376a475fc7ab391e70a",
+      "disposition": "updated",
+      "reason": "Reviewed requirement, canonical doctrine, owner boundaries, retained work and source/runtime proof limits."
+    },
+    {
+      "path": "templates/experiment/review.md",
+      "sha256": "7115718001fc79c9ee9e5ad5d8554149953764a6f030092fbffa1cdd579b96fe",
+      "disposition": "updated",
+      "reason": "Reviewed requirement, canonical doctrine, owner boundaries, retained work and source/runtime proof limits."
+    },
+    {
+      "path": "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md",
+      "sha256": "1a69cdba2ae5dab1e4bd6d566805e15ef5242c2547572ff62d271f5de4f97889",
+      "disposition": "current",
+      "reason": "Read accepted source requirements and preserved them unchanged during README merge; no new implementation acceptance."
+    }
+  ],
+  "areas": [
+    {
+      "id": "docs",
+      "disposition": "updated",
+      "reason": "Owner documentation only, no new skill, theory or runtime binding.",
+      "documents": [
+        "README.md",
+        "templates/experiment/review.md",
+        "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md"
+      ]
+    },
+    {
+      "id": "wiring-guides",
+      "disposition": "updated",
+      "reason": "Owner documentation only, no new skill, theory or runtime binding.",
+      "documents": [
+        "README.md",
+        "templates/experiment/review.md",
+        "docs/MARKET-COMPASS-REQUIREMENTS-20261130.md"
+      ]
+    },
+    {
+      "id": "white-papers",
+      "disposition": "not-applicable",
+      "reason": "Owner documentation only, no new skill, theory or runtime binding.",
+      "documents": []
+    },
+    {
+      "id": "building-skills",
+      "disposition": "not-applicable",
+      "reason": "Owner documentation only, no new skill, theory or runtime binding.",
+      "documents": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "Owned documentation validation",
+      "status": "pass",
+      "evidence": "make test and build_inventory.py --check passed. Whitespace check passed."
+    },
+    {
+      "name": "Owned CI checkout repair validation",
+      "status": "pass",
+      "evidence": "Both YAML files parse, native checkout matches existing Verify step, original checks retained; generated inventory, acceptance, audit-experiments and diff checks pass."
+    },
+    {
+      "name": "Portable placement invariant review",
+      "status": "pass",
+      "evidence": "All three YAML jobs retain identical0.4.2 image and steps; only existing runs-on route changed; original review archived."
+    },
+    {
+      "name": "Recipient shell validation",
+      "status": "pass",
+      "evidence": "All three workflows parse, declare Bash, preserve explicit0.4.2 and unchanged checkout scripts; bash -n and whitespace pass."
+    }
+  ],
+  "consumer_sync": {
+    "required": false,
+    "reason": "Documentation source only; no installed consumer, skill or runtime enforcement claimed.",
+    "targets": []
+  }
+}

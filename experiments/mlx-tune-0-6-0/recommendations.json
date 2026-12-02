@@ -1,0 +1,27 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "mlx-tune-0-6-0",
+  "recorded_at": "2026-11-23",
+  "provenance": "Boss t44u filing ask (2026-11-23) and public mlx-tune 0.6.0 / ARahim3 sources fetched the same day. No historical quotation invented.",
+  "recommendations": [
+    {
+      "id": "mlx-tune-0-6-0-r01",
+      "title": "Bake off mlx-tune 0.6.0 against official Unsloth MLX on FiveMac",
+      "role": "Decide whether mlx-tune should remain a bleeding Mac option or is redundant now that official Unsloth MLX exists.",
+      "result": "One short LoRA job on the same model, data, rank, and sequence length, with recorded peak unified memory, tok/s, and whether export to GGUF/safetensors works.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/mlx-tune-0-6-0/review.md",
+      "why": "Official Unsloth MLX landed in May\u2013July 2026; mlx-tune's original reason (Unsloth required Triton/CUDA) is partly obsolete, but the drop-in API and extra modalities are still advertised.",
+      "next_test": "On the boss's word only: create an isolated venv on FiveMac, pip or uv install mlx-tune==0.6.0, run a tiny LoRA (for example Qwen3 8B QLoRA rank 16 seq 2048, a few dozen steps), then the same job with official Unsloth MLX. Do not retarget Hermes.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

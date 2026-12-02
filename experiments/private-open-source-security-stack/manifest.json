@@ -1,0 +1,50 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "private-open-source-security-stack",
+  "review_date": "2026-11-20",
+  "kind": "security-architecture",
+  "status": "open-source-private-security-research-only-not-installed",
+  "upstream": {
+    "repository": "wazuh/wazuh (primary); secondary: velocidex/velociraptor, osquery/osquery, falcosecurity/falco, OISF/suricata",
+    "url": "https://github.com/wazuh/wazuh",
+    "revision": null,
+    "license": "Composite independently licensed open-source components; audit exact selected release/license"
+  },
+  "related_sources": [
+    "https://github.com/wazuh/wazuh",
+    "https://github.com/Velocidex/velociraptor",
+    "https://github.com/osquery/osquery",
+    "https://github.com/falcosecurity/falco",
+    "https://github.com/OISF/suricata"
+  ],
+  "owner": "marvelousempire/proposeTHAT",
+  "receiving_owners": [
+    "AI Skills Library",
+    "skillTHAT",
+    "stackTHAT",
+    "MakeTHAT",
+    "Systems Activity Health Studio",
+    "MonitorTHAT",
+    "DiagnoseTHAT",
+    "NetworkTHAT",
+    "ClusterTHAT",
+    "BenchmarkTHAT",
+    "ACT V5",
+    "Automata",
+    "Nephew One",
+    "Niece One",
+    "Paid In Full"
+  ],
+  "host_candidates": [
+    "Disposable isolated Linux test host, NOT SELECTED",
+    "Existing production Macs, DGX, and NAS EXCLUDED from initial installation"
+  ],
+  "access_policy": "Private LAN, least privileges, synthetic data only before acceptance",
+  "source_integrity": "Review versioned releases, signatures and advisory history",
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "door": null,
+  "port": null
+}

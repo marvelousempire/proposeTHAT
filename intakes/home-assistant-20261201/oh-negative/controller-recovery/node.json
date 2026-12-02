@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.controller-recovery",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/controller-recovery.json"
+  ],
+  "input": "existing host identity; owned service health and state; protected service reservations",
+  "output": "fresh readiness or held result; single-controller custody; owner-specific recovery evidence",
+  "recovery": "Use only the existing service owner, preserve state and resolve uncertain effects before resuming."
+}

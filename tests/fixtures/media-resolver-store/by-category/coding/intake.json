@@ -1,0 +1,57 @@
+{
+  "schema": "media-resolver.study-intake/v1",
+  "adapted_from": "proposethat.full-tool-intake/v1",
+  "id": "media-resolver-coding",
+  "category": "coding",
+  "label": "Coding",
+  "recorded_at": "2026-11-23T16:00:00.000Z",
+  "authority": {
+    "producer": "media-resolver"
+  },
+  "entries": [
+    {
+      "id": "media-resolver-aaa111aaa111",
+      "label": "Local voice models for agents",
+      "source_url": "https://www.youtube.com/watch?v=abc123XYZ&t=42s",
+      "role": "secondary",
+      "confidence": null,
+      "matched_keywords": [
+        "python",
+        "repository"
+      ],
+      "evidence": {
+        "item": "../../items/aaa111aaa111.json",
+        "dossier": null,
+        "media_dir": null
+      },
+      "current_state": "CAPTURED_AND_SORTED_NOT_STUDIED",
+      "next_test": "fixture"
+    },
+    {
+      "id": "media-resolver-bbb222bbb222",
+      "label": "Refactoring a TypeScript repo",
+      "source_url": "https://x.com/someone/status/1234567890",
+      "role": "primary",
+      "confidence": 0.69,
+      "matched_keywords": [
+        "refactor",
+        "repository",
+        "typescript"
+      ],
+      "evidence": {
+        "item": "../../items/bbb222bbb222.json",
+        "dossier": null,
+        "media_dir": null
+      },
+      "current_state": "CAPTURED_AND_SORTED_NOT_STUDIED",
+      "next_test": "fixture"
+    },
+    {
+      "id": "media-resolver-zzz999zzz999",
+      "label": "ghost",
+      "source_url": null,
+      "role": "primary",
+      "matched_keywords": []
+    }
+  ]
+}

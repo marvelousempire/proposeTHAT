@@ -1,9 +1,27 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 140,
-  "experiment_count": 23,
+  "count": 220,
+  "experiment_count": 42,
   "entries": [
+    {
+      "id": "act-v2-wordpress-watch-retarget-r01",
+      "parent_id": "act-v2-wordpress-watch-retarget",
+      "title": "Retarget the routine to Gitea",
+      "role": "Stop daily GitHub-only commits that the mirror reverts.",
+      "result": "The routine's next run lands on gitmore.app averygoodman/act-v2 main, and GitHub gets it via the mirror.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/act-v2-wordpress-watch-retarget/review.md",
+      "why": "The routine commits straight to github.com/marvelousempire/act-v2 main; the Gitea push mirror from averygoodman/act-v2 then reverts GitHub main on its next sync, so each day's run is dropped from GitHub.",
+      "next_test": "Owner opens the agent that runs wordpress-development-watch and changes its repo target from GitHub marvelousempire/act-v2 to Gitea averygoodman/act-v2.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
     {
       "id": "agent-reach-r01",
       "parent_id": "agent-reach",
@@ -62,6 +80,25 @@
       "next_test": "Compare receipts against original public source",
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "arc-sort-0-1-1-r01",
+      "parent_id": "arc-sort-0-1-1",
+      "title": "ARC-SORT 0.1.1",
+      "role": "Attach training-free ARC-SORT 0.1.1 downstream of one actual detector to maintain track identities across fast motion and camera pan",
+      "result": "Stable measured multi-object tracks with explicit ID switch and loss/reacquisition receipts; no private person identity inferred",
+      "owners": [
+        "TrackThat",
+        "ARC-SORT/Athlitix"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/arc-sort-0-1-1/review.md",
+      "why": "Upstream verified at https://github.com/Athlitix/arcsort and PyPI 0.1.1. Training-free tracking-by-detection for fast motion; external leaderboard results not ours.",
+      "next_test": "Pin tag and verify Apache-2.0 LICENSE; run isolated CPU ARCTracker on consent-safe clip using the exact existing EfficientDet boxes; measure baseline against current IoU/CSRT with identical detections; review ReID extras privacy",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
       "adoption_receipt": null
     },
     {
@@ -645,6 +682,191 @@
       "adoption_receipt": null
     },
     {
+      "id": "avery-goodman-ai-swarm-r01",
+      "parent_id": "avery-goodman-ai-swarm",
+      "title": "Four-worker orchestration",
+      "role": "Dispatch four independent approved coding jobs",
+      "result": "Concurrent, evidenced completion",
+      "owners": [
+        "Hello",
+        "Nephew",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "function_owner": "Nephew One / Hello",
+      "result_owner": "Niece One / independent accepted receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r02",
+      "parent_id": "avery-goodman-ai-swarm",
+      "title": "actorTHAT Comp Card admission",
+      "role": "Validate official actor identities",
+      "result": "No unregistered actors run",
+      "owners": [
+        "actorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "function_owner": "Nephew One / actorTHAT",
+      "result_owner": "Niece One / independent accepted receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r03",
+      "parent_id": "avery-goodman-ai-swarm",
+      "title": "Automata approvals",
+      "role": "Gate protected effects through existing owner",
+      "result": "Unapproved effects denied",
+      "owners": [
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "function_owner": "Nephew One / Automata",
+      "result_owner": "Niece One / independent accepted receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r04",
+      "parent_id": "avery-goodman-ai-swarm",
+      "title": "Cluster That routing",
+      "role": "Route to proven available hardware",
+      "result": "Measured capacity without oversubscription",
+      "owners": [
+        "Cluster That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "function_owner": "Nephew One / Cluster That",
+      "result_owner": "Niece One / independent accepted receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r05",
+      "parent_id": "avery-goodman-ai-swarm",
+      "title": "DGX local inference",
+      "role": "Serve private local models",
+      "result": "Model-backed four-worker throughput and no egress",
+      "owners": [
+        "Cluster That",
+        "Nephew"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "function_owner": "Nephew One / Cluster That",
+      "result_owner": "Niece One / independent accepted receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r06",
+      "parent_id": "avery-goodman-ai-swarm",
+      "title": "Hermes entry",
+      "role": "Receive bounded job requests",
+      "result": "Authenticated requests without bypass",
+      "owners": [
+        "Hermes"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "function_owner": "Nephew One / Hermes",
+      "result_owner": "Niece One / independent accepted receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r07",
+      "parent_id": "avery-goodman-ai-swarm",
+      "title": "Historia receipts",
+      "role": "Preserve redacted event provenance",
+      "result": "Recoverable independently readable evidence",
+      "owners": [
+        "Historia"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "function_owner": "Nephew One / Historia",
+      "result_owner": "Niece One / independent accepted receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r08",
+      "parent_id": "avery-goodman-ai-swarm",
+      "title": "That App Studio catalog",
+      "role": "Show accurate status and relationships",
+      "result": "Live source/runtime distinction in ACT",
+      "owners": [
+        "That App Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "function_owner": "Nephew One / That App Studio",
+      "result_owner": "Niece One / independent accepted receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r09",
+      "parent_id": "avery-goodman-ai-swarm",
+      "title": "Niece independent acceptance",
+      "role": "Review evidence separately",
+      "result": "Accepted or held with proof",
+      "owners": [
+        "Niece",
+        "actorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "function_owner": "Nephew One / Niece",
+      "result_owner": "Niece One / independent accepted receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "avery-goodman-ai-swarm-r10",
+      "parent_id": "avery-goodman-ai-swarm",
+      "title": "Canonical inventory generation",
+      "role": "File one parent and children",
+      "result": "Generated indexes pass checks",
+      "owners": [
+        "proposeTHAT",
+        "skillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/avery-goodman-ai-swarm/review.md",
+      "why": "Required part of the four-worker local-only swarm proposal",
+      "next_test": "Verify actual owner adapter, local pilot and receipts",
+      "function_owner": "Nephew One / proposeTHAT",
+      "result_owner": "Niece One / independent accepted receiver",
+      "adoption_receipt": null
+    },
+    {
       "id": "awesome-gamedev-agent-skills-r01",
       "parent_id": "awesome-gamedev-agent-skills",
       "title": "Selective game-engine skill router",
@@ -705,6 +927,46 @@
       "adoption_receipt": null
     },
     {
+      "id": "brain2qwerty-r01",
+      "parent_id": "brain2qwerty",
+      "title": "Research reproducibility and apparatus review",
+      "role": "Evaluate Research reproducibility and apparatus review without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "ResearchTHAT",
+        "StudyTHAT",
+        "AI Skills Library"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/brain2qwerty/review.md",
+      "why": "Owner-requested three-project review: Laboratory decoding of typed language from specialized brain scanner recordings; not equipment-free or remote mind reading",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "brain2qwerty-r02",
+      "parent_id": "brain2qwerty",
+      "title": "Mind-reading claim and privacy review",
+      "role": "Evaluate Mind-reading claim and privacy review without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "ResearchTHAT",
+        "StudyTHAT",
+        "AI Skills Library"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/brain2qwerty/review.md",
+      "why": "Owner-requested three-project review: Laboratory decoding of typed language from specialized brain scanner recordings; not equipment-free or remote mind reading",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
       "id": "comfyui-photoshoot-r01",
       "parent_id": "comfyui-photoshoot",
       "title": "Repeatable photoshoot session presets",
@@ -762,6 +1024,216 @@
       "next_test": "Prove ComfyUI path and one approved workflow",
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "cray-1-vector-mask-chaining-r01",
+      "parent_id": "cray-1-vector-mask-chaining",
+      "title": "Formal Cray-1 vector mask and chaining research record",
+      "role": "Keep the RELAYED t73u facts and the four proposed mappings in one ProposeTHAT experiment",
+      "result": "A validated v2 record and handbook pointer path, with code on HOLD and handbook work on RESEARCH, not approved",
+      "owners": [
+        "proposeTHAT",
+        "DetermineTHAT",
+        "TWO"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/cray-1-vector-mask-chaining/review.md",
+      "why": "t73u asked for a formal ProposeTHAT experiment for the Cray-1 portion; mappings stay proposed, pending Aces audit",
+      "next_test": "Complete an Aces audit of the four proposed mappings; do not start code",
+      "function_owner": "Nephew One / named documentation owner",
+      "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "crowdstrike-falcon-local-security-r01",
+      "parent_id": "crowdstrike-falcon-local-security",
+      "title": "Local detection center",
+      "role": "Local detection center",
+      "result": "Receive an authorized synthetic alert with host/time evidence",
+      "owners": [
+        "Wazuh",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/crowdstrike-falcon-local-security/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Check Wazuh manager installation, signature, local transport and alert pipeline",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "crowdstrike-falcon-local-security-r02",
+      "parent_id": "crowdstrike-falcon-local-security",
+      "title": "Forensic evidence collection",
+      "role": "Forensic evidence collection",
+      "result": "Reconstruct a synthetic incident with bounded collection",
+      "owners": [
+        "Velociraptor",
+        "DiagnoseTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/crowdstrike-falcon-local-security/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Run collection on isolated host with access and data-retention review",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "crowdstrike-falcon-local-security-r03",
+      "parent_id": "crowdstrike-falcon-local-security",
+      "title": "Host inventory",
+      "role": "Host inventory",
+      "result": "Compare known local hosts and query outputs",
+      "owners": [
+        "osquery",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/crowdstrike-falcon-local-security/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Qualify osquery plus an OSI-compliant local manager",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "crowdstrike-falcon-local-security-r04",
+      "parent_id": "crowdstrike-falcon-local-security",
+      "title": "Linux runtime detection",
+      "role": "Linux runtime detection",
+      "result": "Report container/host runtime simulation with verified rule",
+      "owners": [
+        "Falco",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/crowdstrike-falcon-local-security/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Test Linux-only support, kernel privilege and false alarms",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "crowdstrike-falcon-local-security-r05",
+      "parent_id": "crowdstrike-falcon-local-security",
+      "title": "Network threat detection",
+      "role": "Network threat detection",
+      "result": "Identify permitted test traffic without exposing private payloads",
+      "owners": [
+        "Suricata",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/crowdstrike-falcon-local-security/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Test on a legally observable isolated network segment",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "crowdstrike-falcon-local-security-r06",
+      "parent_id": "crowdstrike-falcon-local-security",
+      "title": "Unified security view",
+      "role": "Unified security view",
+      "result": "Display traceable incident evidence and tool provenance",
+      "owners": [
+        "Systems Activity Health Studio",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/crowdstrike-falcon-local-security/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Use synthetic events before any live integration",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "crowdstrike-falcon-local-security-r07",
+      "parent_id": "crowdstrike-falcon-local-security",
+      "title": "Response approval and rollback",
+      "role": "Response approval and rollback",
+      "result": "Refuse remediation without authorization and restore test endpoint",
+      "owners": [
+        "Automata",
+        "Paid In Full"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/crowdstrike-falcon-local-security/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Simulate policy gate and rollback without real host isolation",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "crowdstrike-falcon-local-security-r08",
+      "parent_id": "crowdstrike-falcon-local-security",
+      "title": "Privacy and licensing audit",
+      "role": "Privacy and licensing audit",
+      "result": "Record each component license, mandatory SaaS and outbound destinations",
+      "owners": [
+        "ResearchTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/crowdstrike-falcon-local-security/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Inspect all individual component repositories and network captures",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "crowdstrike-falcon-local-security-r09",
+      "parent_id": "crowdstrike-falcon-local-security",
+      "title": "Performance and reliability",
+      "role": "Performance and reliability",
+      "result": "Measure benign-event overhead, false positives, recovery and retention",
+      "owners": [
+        "BenchmarkTHAT",
+        "Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/crowdstrike-falcon-local-security/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Establish on-device baseline and isolated before/after",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "crowdstrike-falcon-local-security-r10",
+      "parent_id": "crowdstrike-falcon-local-security",
+      "title": "Commercial gap analysis",
+      "role": "Commercial gap analysis",
+      "result": "Document remaining Falcon capabilities and license-cost gaps honestly",
+      "owners": [
+        "TableTHAT",
+        "proposeTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/crowdstrike-falcon-local-security/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Compare documented prevention/response outcomes, not marketing claims",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
       "adoption_receipt": null
     },
     {
@@ -927,6 +1399,270 @@
       "adoption_receipt": null
     },
     {
+      "id": "gitea-broken-push-mirrors-8-r01",
+      "parent_id": "gitea-broken-push-mirrors-8",
+      "title": "Import GitHub-only refs before any mirror repair",
+      "role": "For each diverged repo, import GitHub-only and different refs into Gitea (github-restore/<name>-<sha8> when a name is taken), then decide per repo which side owns main.",
+      "result": "Per-repo refdiff showing 0 GitHub-only refs, then a recreated mirror with a boss-provided credential and a verified sync with 0 deletions.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
+      "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
+      "next_test": "Run refdiff for the 4 diverged repos; import with plain pushes only; ask the boss for the credential source before recreating any mirror.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gitea-broken-push-mirrors-8-r02",
+      "parent_id": "gitea-broken-push-mirrors-8",
+      "title": "Decide the archived ReadyPlay repos",
+      "role": "The 3 GitHub repos are archived, so pushes fail by design; GitHub also holds refs Gitea lacks.",
+      "result": "Either unarchive on GitHub and import first, or remove the 3 mirrors after importing GitHub's refs into Gitea.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
+      "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
+      "next_test": "Boss decision: keep archived (remove mirrors after import) or unarchive.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gitea-broken-push-mirrors-8-r03",
+      "parent_id": "gitea-broken-push-mirrors-8",
+      "title": "Give pockithub a credential",
+      "role": "Refs are identical; only the push credential is missing.",
+      "result": "A recreated mirror with a boss-approved GitHub token and a clean sync.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gitea-broken-push-mirrors-8/review.md",
+      "why": "Close out the remaining broken GitHub push mirrors without deleting GitHub-only work.",
+      "next_test": "Boss to name which GitHub token Gitea mirrors should use; never copy the gh keyring token without that approval.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gods-eye-view-r01",
+      "parent_id": "gods-eye-view",
+      "title": "World-watch canvas fit",
+      "role": "Evaluate World-watch canvas fit without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "ACT V5 Grand Canvas",
+        "CameraTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gods-eye-view/review.md",
+      "why": "Owner-requested three-project review: Displays a mixture of public, modeled and simulated world data; not classified tracking, private CCTV or arbitrary live satellite video",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gods-eye-view-r02",
+      "parent_id": "gods-eye-view",
+      "title": "Public-feed freshness and privacy audit",
+      "role": "Evaluate Public-feed freshness and privacy audit without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "ACT V5 Grand Canvas",
+        "CameraTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gods-eye-view/review.md",
+      "why": "Owner-requested three-project review: Displays a mixture of public, modeled and simulated world data; not classified tracking, private CCTV or arbitrary live satellite video",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gods-eye-view-r03",
+      "parent_id": "gods-eye-view",
+      "title": "Reuse of globe and timeline MicroSlices",
+      "role": "Evaluate Reuse of globe and timeline MicroSlices without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "ACT V5 Grand Canvas",
+        "CameraTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gods-eye-view/review.md",
+      "why": "Owner-requested three-project review: Displays a mixture of public, modeled and simulated world data; not classified tracking, private CCTV or arbitrary live satellite video",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "grand-canvas-physics-stack-r01",
+      "parent_id": "grand-canvas-physics-stack",
+      "title": "Rapier3D joint trial",
+      "role": "Evaluate rigid bodies, hinge and contact sensing alongside existing ACT motion",
+      "result": "Reproducible elbow-joint traces and measured step-time, constraint error and energy drift",
+      "owners": [
+        "ACT V5 / Avery Goodman Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/grand-canvas-physics-stack/REVIEW-2026-11-20.md",
+      "why": "Distinct candidate and acceptance task explicitly preserved in the November20 original review; no new upstream verification claimed",
+      "next_test": "Pin official revision/license, qualify isolation and run one recorded elbow-joint fixture",
+      "function_owner": "Existing declared product implementation owner; not yet dispatched",
+      "result_owner": "Independent target receiver; no runtime witness yet",
+      "adoption_receipt": null
+    },
+    {
+      "id": "grand-canvas-physics-stack-r02",
+      "parent_id": "grand-canvas-physics-stack",
+      "title": "Jolt alternative",
+      "role": "Compare the preserved Jolt alternative if Rapier misses constraints",
+      "result": "Same-workload timing and constraint comparison",
+      "owners": [
+        "Avery Goodman Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/grand-canvas-physics-stack/REVIEW-2026-11-20.md",
+      "why": "Distinct candidate and acceptance task explicitly preserved in the November20 original review; no new upstream verification claimed",
+      "next_test": "Pin source/license and compare the identical fixture only after the Rapier baseline",
+      "function_owner": "Existing declared product implementation owner; not yet dispatched",
+      "result_owner": "Independent target receiver; no runtime witness yet",
+      "adoption_receipt": null
+    },
+    {
+      "id": "grand-canvas-physics-stack-r03",
+      "parent_id": "grand-canvas-physics-stack",
+      "title": "NASA Trick framework study",
+      "role": "Research scheduling and recording integration, preserving the license-review requirement",
+      "result": "Owner-grounded framework fit and license decision",
+      "owners": [
+        "ResearchTHAT / SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/grand-canvas-physics-stack/REVIEW-2026-11-20.md",
+      "why": "Distinct candidate and acceptance task explicitly preserved in the November20 original review; no new upstream verification claimed",
+      "next_test": "Verify exact NASA project identity and license before any execution",
+      "function_owner": "Existing declared product implementation owner; not yet dispatched",
+      "result_owner": "Independent target receiver; no runtime witness yet",
+      "adoption_receipt": null
+    },
+    {
+      "id": "grand-canvas-physics-stack-r04",
+      "parent_id": "grand-canvas-physics-stack",
+      "title": "Newton and Isaac Lab compatibility",
+      "role": "Assess ARM64/CUDA compatibility for headless robotics experiments",
+      "result": "Exact-host compatibility and isolated workload receipt",
+      "owners": [
+        "ClusterTHAT / NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/grand-canvas-physics-stack/REVIEW-2026-11-20.md",
+      "why": "Distinct candidate and acceptance task explicitly preserved in the November20 original review; no new upstream verification claimed",
+      "next_test": "Verify official requirements against current DGX owner facts without changing protected services",
+      "function_owner": "Existing declared product implementation owner; not yet dispatched",
+      "result_owner": "Independent target receiver; no runtime witness yet",
+      "adoption_receipt": null
+    },
+    {
+      "id": "grand-canvas-physics-stack-r05",
+      "parent_id": "grand-canvas-physics-stack",
+      "title": "Three.js presentation bridge",
+      "role": "Present independently simulated geometry through the existing renderer",
+      "result": "Measured render-frame and export readback separate from physics proof",
+      "owners": [
+        "ACT V5 / Avery Goodman Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/grand-canvas-physics-stack/REVIEW-2026-11-20.md",
+      "why": "Distinct candidate and acceptance task explicitly preserved in the November20 original review; no new upstream verification claimed",
+      "next_test": "Bind one existing simulation output to the owned renderer and measure frame timing",
+      "function_owner": "Existing declared product implementation owner; not yet dispatched",
+      "result_owner": "Independent target receiver; no runtime witness yet",
+      "adoption_receipt": null
+    },
+    {
+      "id": "heretic-r01",
+      "parent_id": "heretic",
+      "title": "Original-versus-modified model benchmark",
+      "role": "Evaluate Original-versus-modified model benchmark without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "Hello Avery Goodman",
+        "ClusterTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/heretic/review.md",
+      "why": "Owner-requested three-project review: Modifies compatible AI models to reduce some refusals; not unlimited accuracy, ability or safety",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "heretic-r02",
+      "parent_id": "heretic",
+      "title": "Reliability and behavior regression review",
+      "role": "Evaluate Reliability and behavior regression review without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "Hello Avery Goodman",
+        "ClusterTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/heretic/review.md",
+      "why": "Owner-requested three-project review: Modifies compatible AI models to reduce some refusals; not unlimited accuracy, ability or safety",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "heretic-r03",
+      "parent_id": "heretic",
+      "title": "Isolated hardware fit and rollback",
+      "role": "Evaluate Isolated hardware fit and rollback without replacing current owners",
+      "result": "Independent source and isolated test receipt with measured limitations",
+      "owners": [
+        "Hello Avery Goodman",
+        "ClusterTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/heretic/review.md",
+      "why": "Owner-requested three-project review: Modifies compatible AI models to reduce some refusals; not unlimited accuracy, ability or safety",
+      "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
+      "function_owner": "Nephew One / accepted implementation owner",
+      "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
       "id": "hermes-cua-driver-r01",
       "parent_id": "hermes-cua-driver",
       "title": "Existing Hermes native computer use",
@@ -1065,6 +1801,69 @@
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
       "adoption_receipt": null
+    },
+    {
+      "id": "inkling-2-mini-r01",
+      "parent_id": "inkling-2-mini",
+      "title": "Local Inkling coding trial",
+      "role": "Offer Inkling as a separate local coding candidate",
+      "result": "A verified local response and coding fixture without changing Hermes defaults",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT",
+        "BenchmarkTHAT"
+      ],
+      "status": "test",
+      "evidence_state": "verified",
+      "source_ref": "experiments/inkling-2-mini/review.md",
+      "why": "Advance the existing weekly-six proposal under the operator’s November 27 request; retain the existing local-model study as its comparison owner.",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
+      "function_owner": "Hermes local-model integration",
+      "result_owner": "Independent fixture validation",
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
+    },
+    {
+      "id": "inkling-2-mini-r02",
+      "parent_id": "inkling-2-mini",
+      "title": "Qwen comparison",
+      "role": "Compare against the existing Qwen coding lane",
+      "result": "Measured same-task quality, latency and memory before any promotion",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT",
+        "BenchmarkTHAT"
+      ],
+      "status": "test",
+      "evidence_state": "verified",
+      "source_ref": "experiments/inkling-2-mini/review.md",
+      "why": "Advance the existing weekly-six proposal under the operator’s November 27 request; retain the existing local-model study as its comparison owner.",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
+      "function_owner": "Hermes local-model integration",
+      "result_owner": "Independent fixture validation",
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
+    },
+    {
+      "id": "inkling-2-mini-r03",
+      "parent_id": "inkling-2-mini",
+      "title": "Offline inference boundary",
+      "role": "Run the candidate without private filesystem or external network access",
+      "result": "Demonstrated private-file and external-network refusal with local API retained",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "ClusterTHAT",
+        "BenchmarkTHAT"
+      ],
+      "status": "test",
+      "evidence_state": "verified",
+      "source_ref": "experiments/inkling-2-mini/review.md",
+      "why": "Advance the existing weekly-six proposal under the operator’s November 27 request; retain the existing local-model study as its comparison owner.",
+      "next_test": "Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity.",
+      "function_owner": "Hermes local-model integration",
+      "result_owner": "Independent fixture validation",
+      "adoption_receipt": "experiments/inkling-2-mini/native-runtime-receipt.json"
     },
     {
       "id": "kitesurf-r01",
@@ -1341,13 +2140,31 @@
         "SequenceTHAT",
         "Automata"
       ],
-      "status": "proposed",
-      "evidence_state": "unverified",
+      "status": "test",
+      "evidence_state": "verified",
       "source_ref": "experiments/lemo-opuscar/review.md",
       "why": "The earlier Lemo Opuscar review identified a code-generated source-to-video path and 99 advertised film styles, but no actual film render or side-by-side visual proof. A bounded frame audition provides an objective intermediate result without inventing a second media engine.",
-      "next_test": "On qualified FiveMac, produce a 3–5 second synthetic local clip with the approved current FFmpeg/video owner, extract timed frame thumbnails, compare one Lemo style against current owned tools, verify hashes and retain source-only privacy receipts",
+      "next_test": "Bounded method result delivered; a full style-specific implementation remains a separately scoped owner decision.",
       "function_owner": "Nephew One / ACT V5 existing creative and video implementation owner",
       "result_owner": "Niece One / ACT V5 accepted visual result receiver",
+      "adoption_receipt": "experiments/lemo-opuscar/audition-receipt.json"
+    },
+    {
+      "id": "meep-squared-spark-r01",
+      "parent_id": "meep-squared-spark",
+      "title": "Keep Meep Squared as a Spark-only side quest until a fleet receipt exists",
+      "role": "Avoid promoting a second Spark trainer into dual-track doctrine before this box measures it.",
+      "result": "A written doctrine decision (this review) plus, only if the boss later authorizes it, a same-data bake-off on 192.168.5.205 against the pinned Unsloth playbook.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/meep-squared-spark/review.md",
+      "why": "Author claims 2.2–2.9× on Gemma 4 E4B and Qwen 3.5 9B at the same loss, but a tie on Llama 3.1 8B, on one Unsloth pin, for padding-sensitive data. Official playbook standardizes on Unsloth.",
+      "next_test": "Do not install today. If later authorized: in a disposable directory on the Spark, install meepsquared beside a copy of the 25.11 Unsloth playbook (not instead of it), rerun one short job on a model we actually use, and record minutes, peak GiB, and held-out loss with the same evaluation.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
       "adoption_receipt": null
     },
     {
@@ -1431,6 +2248,42 @@
       "adoption_receipt": null
     },
     {
+      "id": "mlx-tune-0-6-0-r01",
+      "parent_id": "mlx-tune-0-6-0",
+      "title": "Bake off mlx-tune 0.6.0 against official Unsloth MLX on FiveMac",
+      "role": "Decide whether mlx-tune should remain a bleeding Mac option or is redundant now that official Unsloth MLX exists.",
+      "result": "One short LoRA job on the same model, data, rank, and sequence length, with recorded peak unified memory, tok/s, and whether export to GGUF/safetensors works.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/mlx-tune-0-6-0/review.md",
+      "why": "Official Unsloth MLX landed in May–July 2026; mlx-tune's original reason (Unsloth required Triton/CUDA) is partly obsolete, but the drop-in API and extra modalities are still advertised.",
+      "next_test": "On the boss's word only: create an isolated venv on FiveMac, pip or uv install mlx-tune==0.6.0, run a tiny LoRA (for example Qwen3 8B QLoRA rank 16 seq 2048, a few dozen steps), then the same job with official Unsloth MLX. Do not retarget Hermes.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nas-preferred-gateway-eth0-r01",
+      "parent_id": "nas-preferred-gateway-eth0",
+      "title": "Set eth0 as preferred gateway in UGOS",
+      "role": "Remove the NAS's internet dependency on Spark.",
+      "result": "NAS default route via the LAN router, GitHub reachable, a mirror sync succeeds with Spark's NAT disabled.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nas-preferred-gateway-eth0/review.md",
+      "why": "Since about 2026-11-11 the NAS default route is via 10.77.0.2 on eth1 (Spark's 10GbE link), so NAS internet depends on Spark's nas-egress-via-dgx NAT service.",
+      "next_test": "Owner changes the gateway order in the UGOS UI; ClusterThat then verifies read-only and, if clean, disables nas-egress-via-dgx with a backup.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
       "id": "omarchy-r01",
       "parent_id": "omarchy",
       "title": "Keyboard-driven launcher and window focus",
@@ -1511,6 +2364,132 @@
       "adoption_receipt": null
     },
     {
+      "id": "osint4all-r01",
+      "parent_id": "osint4all",
+      "title": "Catalog",
+      "role": "Catalog",
+      "result": "Prove catalog with local evidence",
+      "owners": [
+        "Stack That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "function_owner": "Nephew One",
+      "result_owner": "Niece One",
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r02",
+      "parent_id": "osint4all",
+      "title": "Investigation console",
+      "role": "Investigation console",
+      "result": "Prove investigation console with local evidence",
+      "owners": [
+        "That App Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "function_owner": "Nephew One",
+      "result_owner": "Niece One",
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r03",
+      "parent_id": "osint4all",
+      "title": "Evidence vault",
+      "role": "Evidence vault",
+      "result": "Prove evidence vault with local evidence",
+      "owners": [
+        "NAS / Stack That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "function_owner": "Nephew One",
+      "result_owner": "Niece One",
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r04",
+      "parent_id": "osint4all",
+      "title": "Scoped isolated runner",
+      "role": "Scoped isolated runner",
+      "result": "Prove scoped isolated runner with local evidence",
+      "owners": [
+        "Automata / Cluster That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "function_owner": "Nephew One",
+      "result_owner": "Niece One",
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r05",
+      "parent_id": "osint4all",
+      "title": "Local AI correlation",
+      "role": "Local AI correlation",
+      "result": "Prove local ai correlation with local evidence",
+      "owners": [
+        "DGX / Nephew One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "function_owner": "Nephew One",
+      "result_owner": "Niece One",
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r06",
+      "parent_id": "osint4all",
+      "title": "Voice and approvals",
+      "role": "Voice and approvals",
+      "result": "Prove voice and approvals with local evidence",
+      "owners": [
+        "Hermes / Briefcase"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "function_owner": "Nephew One",
+      "result_owner": "Niece One",
+      "adoption_receipt": null
+    },
+    {
+      "id": "osint4all-r07",
+      "parent_id": "osint4all",
+      "title": "Real-hardware acceptance",
+      "role": "Real-hardware acceptance",
+      "result": "Prove real-hardware acceptance with local evidence",
+      "owners": [
+        "FiveMac / Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/osint4all/review.md",
+      "why": "Founder-requested private OSINT capability; no installation claimed",
+      "next_test": "Perform one approved synthetic local test and retain independent receipt",
+      "function_owner": "Nephew One",
+      "result_owner": "Niece One",
+      "adoption_receipt": null
+    },
+    {
       "id": "penclaw-glm-5-3-offensive-cyber-r01",
       "parent_id": "penclaw-glm-5-3-offensive-cyber",
       "title": "Exact model access and provenance watch",
@@ -1588,6 +2567,305 @@
       "next_test": "Run read-only synthetic findings comparison",
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r01",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "Name the Pineal repo and path that owns the pulse sender",
+      "role": "FiveMac chooses which living Pineal repo emits pineal.pulse.sahs/v1 (or declines the schema).",
+      "result": "A written owner path in cluster-that-pineal, pineal-live, pineal-kernel or pineal-memory, or a written decline. No emitter is written in this filing.",
+      "owners": [
+        "FiveMac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "ClusterThat already merged the schema and router on main 1e503d1, but no Pineal repo sends the object. The PINEAL-SAHS-PROPOSAL.md ask to name the owner path is still open.",
+      "next_test": "On the owner's word only: name the repo and path, then a later slice can add a sender. Do not invent a new Pulse repo.",
+      "function_owner": "FiveMac / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r02",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "Decide whether Pineal may adopt macmon 0.12.1 as a long-running reader",
+      "role": "Turn the existing no-sudo CLPC/SMC reader into a scheduled Pineal sampler, or keep it as a ClusterThat probe only.",
+      "result": "A yes or no. If yes, a later slice would run macmon 0.12.1 already at ~/.clusterthat/power-rails-20261124/macmon-root/bin/macmon under a jobtokend lease, without sudo and without powermetrics.",
+      "owners": [
+        "FiveMac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "PR 112 proved the counters are readable without sudo. At 7:04 AM ET on November 25, 2026 no macmon process was running, so live watts are not on any pulse today.",
+      "next_test": "On the owner's word only: measure the sampler's own cost (idle package watts with and without it, five minutes each) as already written in docs/sahs/NEXT-MICRO-SLICE-POWER.md. Do not install a new reader.",
+      "function_owner": "FiveMac / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r03",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "Add a measure step to Pineal measure-decide-route-record",
+      "role": "Put CLPC energy counters and no-sudo thermal readings on a pulse, then feed decide-route-record and the existing ledger.",
+      "result": "A pulse JSON with power_measured true that validates with referee/check_schema.py, and package_mw within 1 W of macmon over a 60 s idle window (the acceptance already written in the ClusterThat proposal).",
+      "owners": [
+        "FiveMac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "Auxiliary pulse lines are documented only (cluster-that-pineal wiki). pineal-live (19300, pid 40832) has a CTP-09 dedup ledger and no measure step, power fields or thermal fields. The live server is not to be restarted without a separate go.",
+      "next_test": "On the owner's word only, after r01 and r02: emit one sahs object per pulse from the chosen repo. Do not restart 19300 in this proposal.",
+      "function_owner": "FiveMac / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r04",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "ANE placement as a Core ML compute-unit hint, not a direct kernel",
+      "role": "When thermal state is nominal or fair, prefer Core ML CPU_AND_NE for sensing ops that SAHS already routes to the ANE (gated-delta state, FFN, pulse). Fall back to GPU or CPU when thermal is serious or critical, or when telemetry is missing.",
+      "result": "A placement decision plus an MLComputeUnits hint, with MLComputePlan used to record the actual device. No direct ANE kernel API is claimed.",
+      "owners": [
+        "FiveMac",
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "From Rust the only path is Core ML. Every ANE run so far used Python coremltools 9.0. The labels GDN_FAST and a Language Pie Rust-tip dispatcher were not found in living code (GAP). SAHS already has the thermal fallback rule in sahs-router, which is a CLI and is not deployed.",
+      "next_test": "On the owner's word only: keep the SAHS decide rule, add a Core ML hint on the chosen Pineal or ClusterThat path, and record MLComputePlan device placement. Do not invent a GDN_FAST kernel.",
+      "function_owner": "FiveMac / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r05",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "GB10 99 KiB shared-memory cap with a chunked FlashQLA fallback",
+      "role": "On Spark, if a chunk's shared-memory need exceeds the measured per-block opt-in limit of 101,376 bytes (99 KiB), take a chunked path.",
+      "result": "A placement rule that uses the measured 101,376-byte cap. The FlashQLA-Blackwell chunked path is the intended fallback only if that code is present; on the Spark host it is absent (GAP inside vLLM containers, which were not opened because 8003 is off-limits).",
+      "owners": [
+        "FiveMac"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "The cap was measured twice today (7:03:59 and 7:05:27 AM ET) with torch.cuda.get_device_properties on nephew-spark. Upstream FlashQLA-Blackwell claims a shrink-to-99-KiB port and a 2.76x speedup; that speedup is Measured-upstream only and was not reproduced here. Spark has nvcc but no cargo or rustc.",
+      "next_test": "On the owner's word only: confirm whether FlashQLA is inside a Spark vLLM container without touching port 8003, or install nothing until that is named. Do not claim a speedup without a measured run on this Spark.",
+      "function_owner": "FiveMac / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "pineal-hw-verification-20261125-r06",
+      "parent_id": "pineal-hw-verification-20261125",
+      "title": "Keep fixed-size Gated DeltaNet residency and bank-conflict-free strides in SAHS",
+      "role": "SAHS already has a fixed d-by-d GatedDeltaState (no realloc after new) and a stride-pad rule (pad one granule when row stride is a multiple of banks times granule). A later slice would add a unit test that proves the stride math against the claimed 64-by-16 layout, without treating that layout as measured.",
+      "result": "No code in this filing. If approved, a ClusterThat docs-and-test slice on a new branch, unmerged, leaving existing golden files and test expectations unchanged unless a new test is added.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/pineal-hw-verification-20261125/review.md",
+      "why": "Residency at d=1024 fp16 in Core ML MLState is Measured-on-your-machine (0.273 ms vs 0.847 ms). The 2 MB / 4.7 MB SRAM cliffs and the 64-bank, 16-byte granule layout remain GAP. The worktree feat/sahs-gdn-residency-strides-20261125 was cut from main before the coding hold, has no commits, and stays unpushed.",
+      "next_test": "On the owner's word only: add a stride-math unit test and handbook line in boss/clusterthat. Do not merge, and do not change existing test expectations.",
+      "function_owner": "ClusterThat / accepted source owner",
+      "result_owner": "owner / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "private-open-source-security-stack-r01",
+      "parent_id": "private-open-source-security-stack",
+      "title": "Wazuh — self-hosted monitoring",
+      "role": "Local detection center",
+      "result": "Receive an authorized synthetic alert with host/time evidence",
+      "owners": [
+        "Wazuh",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/private-open-source-security-stack/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Check Wazuh manager installation, signature, local transport and alert pipeline",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "private-open-source-security-stack-r02",
+      "parent_id": "private-open-source-security-stack",
+      "title": "Velociraptor — local endpoint investigation",
+      "role": "Forensic evidence collection",
+      "result": "Reconstruct a synthetic incident with bounded collection",
+      "owners": [
+        "Velociraptor",
+        "DiagnoseTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/private-open-source-security-stack/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Run collection on isolated host with access and data-retention review",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "private-open-source-security-stack-r03",
+      "parent_id": "private-open-source-security-stack",
+      "title": "osquery — local endpoint inventory",
+      "role": "Host inventory",
+      "result": "Compare known local hosts and query outputs",
+      "owners": [
+        "osquery",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/private-open-source-security-stack/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Qualify osquery plus an OSI-compliant local manager",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "private-open-source-security-stack-r04",
+      "parent_id": "private-open-source-security-stack",
+      "title": "Falco — Linux runtime alerts",
+      "role": "Linux runtime detection",
+      "result": "Report container/host runtime simulation with verified rule",
+      "owners": [
+        "Falco",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/private-open-source-security-stack/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Test Linux-only support, kernel privilege and false alarms",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "private-open-source-security-stack-r05",
+      "parent_id": "private-open-source-security-stack",
+      "title": "Suricata — network IDS",
+      "role": "Network threat detection",
+      "result": "Identify permitted test traffic without exposing private payloads",
+      "owners": [
+        "Suricata",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/private-open-source-security-stack/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Test on a legally observable isolated network segment",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "private-open-source-security-stack-r06",
+      "parent_id": "private-open-source-security-stack",
+      "title": "Unified security view",
+      "role": "Unified security view",
+      "result": "Display traceable incident evidence and tool provenance",
+      "owners": [
+        "Systems Activity Health Studio",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/private-open-source-security-stack/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Use synthetic events before any live integration",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "private-open-source-security-stack-r07",
+      "parent_id": "private-open-source-security-stack",
+      "title": "Response approval and rollback",
+      "role": "Response approval and rollback",
+      "result": "Refuse remediation without authorization and restore test endpoint",
+      "owners": [
+        "Automata",
+        "Paid In Full"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/private-open-source-security-stack/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Simulate policy gate and rollback without real host isolation",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "private-open-source-security-stack-r08",
+      "parent_id": "private-open-source-security-stack",
+      "title": "Privacy and licensing audit",
+      "role": "Privacy and licensing audit",
+      "result": "Record each component license, mandatory SaaS and outbound destinations",
+      "owners": [
+        "ResearchTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/private-open-source-security-stack/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Inspect all individual component repositories and network captures",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "private-open-source-security-stack-r09",
+      "parent_id": "private-open-source-security-stack",
+      "title": "Performance and reliability",
+      "role": "Performance and reliability",
+      "result": "Measure benign-event overhead, false positives, recovery and retention",
+      "owners": [
+        "BenchmarkTHAT",
+        "Niece One"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/private-open-source-security-stack/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Establish on-device baseline and isolated before/after",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "private-open-source-security-stack-r10",
+      "parent_id": "private-open-source-security-stack",
+      "title": "Optional proprietary feature comparator (no purchase)",
+      "role": "Commercial gap analysis",
+      "result": "Document remaining Falcon capabilities and license-cost gaps honestly",
+      "owners": [
+        "TableTHAT",
+        "proposeTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/private-open-source-security-stack/review.md",
+      "why": "Private self-hosted engineering candidate; feature equivalence and suitability require independently observed evidence",
+      "next_test": "Compare documented prevention/response outcomes, not marketing claims",
+      "function_owner": "Nephew One / named engineering owner",
+      "result_owner": "Niece One / independent receiver",
       "adoption_receipt": null
     },
     {
@@ -2808,6 +4086,222 @@
       "next_test": "Unsupported route refusals, energy per task, device coverage",
       "function_owner": "Nephew One or named owner",
       "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r01",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "Live Vision Mixer",
+      "role": "Per-tool source-backed controls and overlays",
+      "result": "UI opens within real TrackThat Live stage",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-live-mixer from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Serve Live page and test controls",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r02",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "EfficientDet-Lite0 detector",
+      "role": "Class boxes, confidences and receipts",
+      "result": "Real observed boxes accurately match camera objects",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-efficientdet from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Run real moving multiclass clip with hash",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r03",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "OpenCV CSRT pixel tracking",
+      "role": "Selected box follows pixels",
+      "result": "Loss and re-lock measured",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-csrt from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Test long occlusion and re-lock",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r04",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "YOLO isolated adapter",
+      "role": "Optionally run a specific licensed YOLO model",
+      "result": "Independent actual model proof and overlay",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-yolo from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Identify licensed weights and benchmark",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r05",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "Approved personal labels / recognition",
+      "role": "Manual pet alias and consent-governed household identity",
+      "result": "Reviewable correction, deletion and uncertainty",
+      "owners": [
+        "TrackThat / CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-face-profiles from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Define privacy and explicit enrollment",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r06",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "Crossing-target identity continuity",
+      "role": "Track fast people/cats/balls crossing paths",
+      "result": "Measured ID switches and recovery",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-multi-crossings from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Run labeled real crossings",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r07",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "Discovered instrument registry",
+      "role": "Distinguish configured from actual loadable/running workers",
+      "result": "No fabricated count",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-instrument-inventory from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Query live registry and reconcile",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r08",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "Per-worker evidence receipts",
+      "role": "Record model version/frame provenance/uncertainty",
+      "result": "Receipt readback and valid tracking state",
+      "owners": [
+        "TrackThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-receipts from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Test stale/restart/no camera",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r09",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "Exact audit archive + ACT consumers",
+      "role": "Immutable byte source, line-map, renderer projections",
+      "result": "Exact bytes plus separate real UI parity",
+      "owners": [
+        "TrackThat / ACT V3 M1 / ACT V4"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-arc-audit from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Pin canonical hash and test Settings per build",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r10",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "Live Mixer CI repair",
+      "role": "Fix failed test and preserve diagnostics",
+      "result": "Actual green run on exact head",
+      "owners": [
+        "TrackThat / GitHub Actions"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-ci-repair from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Reproduce and fix, record run",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "trackthat-live-vision-mixer-r11",
+      "parent_id": "trackthat-live-vision-mixer",
+      "title": "OneMac/ FiveMac GIT THAT handoff",
+      "role": "Fetch, reconcile, test, launch and receive",
+      "result": "Running app with independent receiver evidence",
+      "owners": [
+        "Nephew One / Gitea"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/trackthat-live-vision-mixer/review.md",
+      "why": "Preserve trackthat-git-that from Oct 2026 TrackThat delivery with exact historical proof boundaries; no current runtime claim",
+      "next_test": "Run real owner commands",
+      "function_owner": "Nephew One / TrackThat named source implementation",
+      "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "unsloth-studio-mac-mlx-gap-r01",
+      "parent_id": "unsloth-studio-mac-mlx-gap",
+      "title": "Prove or disprove Studio MLX training on FiveMac before treating the UI as a training path",
+      "role": "Close the gap between current Unsloth Studio docs (training claimed available on Mac) and the lack of a fleet receipt.",
+      "result": "A dated FiveMac receipt: Studio launched on 127.0.0.1:8888, one short MLX LoRA or QLoRA job finished, adapter exported, peak memory recorded. Or a dated failure with logs.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/unsloth-studio-mac-mlx-gap/review.md",
+      "why": "Docs and PR #5265 say Studio can train on Apple Silicon; this fleet has not verified that on FiveMac. Script-level Unsloth MLX remains the default so a UI gap cannot stall training doctrine.",
+      "next_test": "On the boss's word only: install or update via `brew install --cask unsloth` or the official install script, launch `unsloth studio -p 8888`, try one tiny training job, and file a receipt. Do not expose Studio off-machine (`-H 0.0.0.0` or `--secure`) unless separately authorized.",
+      "function_owner": "Nephew One / accepted source owner",
+      "result_owner": "Niece One / accepted result owner",
       "adoption_receipt": null
     }
   ]

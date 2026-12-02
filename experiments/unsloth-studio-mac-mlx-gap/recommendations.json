@@ -1,0 +1,27 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "unsloth-studio-mac-mlx-gap",
+  "recorded_at": "2026-11-23",
+  "provenance": "Boss t44u filing ask (2026-11-23) and Unsloth Studio / Mac install docs plus unsloth PR #5265 fetched the same day. The 'coming soon' phrase in the ask is marked stale against those docs. No historical quotation invented.",
+  "recommendations": [
+    {
+      "id": "unsloth-studio-mac-mlx-gap-r01",
+      "title": "Prove or disprove Studio MLX training on FiveMac before treating the UI as a training path",
+      "role": "Close the gap between current Unsloth Studio docs (training claimed available on Mac) and the lack of a fleet receipt.",
+      "result": "A dated FiveMac receipt: Studio launched on 127.0.0.1:8888, one short MLX LoRA or QLoRA job finished, adapter exported, peak memory recorded. Or a dated failure with logs.",
+      "owners": [
+        "ClusterThat"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/unsloth-studio-mac-mlx-gap/review.md",
+      "why": "Docs and PR #5265 say Studio can train on Apple Silicon; this fleet has not verified that on FiveMac. Script-level Unsloth MLX remains the default so a UI gap cannot stall training doctrine.",
+      "next_test": "On the boss's word only: install or update via `brew install --cask unsloth` or the official install script, launch `unsloth studio -p 8888`, try one tiny training job, and file a receipt. Do not expose Studio off-machine (`-H 0.0.0.0` or `--secure`) unless separately authorized.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.homekit-expose",
+  "title": "Prepare a bounded Apple Home exposure",
+  "recommendation_ids": [
+    "home-assistant-r06"
+  ],
+  "owners": [
+    "Home Assistant HomeKit Bridge",
+    "Family",
+    "Approval Engine"
+  ],
+  "inputs": [
+    "explicitly selected eligible entities",
+    "existing user authorization"
+  ],
+  "outputs": [
+    "reviewable exposure plan",
+    "actual bridge receipt only after owner receiving"
+  ],
+  "settings": [
+    "entity filter",
+    "capability filter",
+    "pairing initiated by operator"
+  ],
+  "dependencies": [
+    "home-assistant.device-register",
+    "Existing Home Assistant HomeKit Bridge owner and approved entity filter",
+    "Family/Approval Engine permission for actual pairing and exposure"
+  ],
+  "refusal": "An unselected or unsupported entity stays excluded; preparing a plan does not pair a bridge.",
+  "recovery": "Reconcile the actual owning bridge and remove only the separately authorized exposure.",
+  "acceptance": "A fixture exposure plan contains exactly the selected entities; a physical Apple Home witness is a later independent gate.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.homekit-expose",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

@@ -1,0 +1,136 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "boyds-battery",
+  "recorded_at": "2026-12-01",
+  "provenance": "Founder intake: ProposeTHAT- Boyd’s Battery. Public museum and textbook sources; proposed work, not measured device or medical claims.",
+  "recommendations": [
+    {
+      "id": "boyds-battery-r01",
+      "title": "Historical source and patent provenance",
+      "role": "Reconcile original artifact, contemporary advertisement, and patent jurisdictions/dates",
+      "result": "A sourced timeline with contradictory and unknown claims retained",
+      "owners": [
+        "ResearchTHAT",
+        "DetermineTHAT",
+        "TWO"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/boyds-battery/review.md",
+      "why": "Smithsonian says US patent office issued no patents on the advertised January 17 1878 date; NAM dates an artifact to 1879.",
+      "next_test": "Locate original US, UK and Canadian patent records; preserve jurisdiction, number and exact dates without assuming the patent exists.",
+      "receiving": {
+        "function_owner": "Nephew One / admitted owner",
+        "result_owner": "Niece One / independent reviewer"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "boyds-battery-r02",
+      "title": "Non-destructive geometry and material identification",
+      "role": "Document physical layout and distinguish actual metals from visual guesses",
+      "result": "Dimensioned specimen record and independent material identification; no unsupported composition",
+      "owners": [
+        "ExtractTHAT",
+        "DetermineTHAT",
+        "ResearchTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/boyds-battery/review.md",
+      "why": "NAM describes eleven outer disks and a central copper rosette; surviving variants and unknown alloys need identification.",
+      "next_test": "Review documented variants and request a qualified museum/materials-lab assessment; no scraping, heating, chemical treatment or skin contact with antiques.",
+      "receiving": {
+        "function_owner": "Nephew One / admitted owner",
+        "result_owner": "Niece One / independent reviewer"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "boyds-battery-r03",
+      "title": "Electrochemical proof",
+      "role": "Determine whether a documented safe replica produces repeatable electrical output under controlled conditions",
+      "result": "Raw voltage/current/load and time measurements, controls, uncertainty, repeatability and independent review",
+      "owners": [
+        "MakeTHAT",
+        "DetermineTHAT",
+        "TWO"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/boyds-battery/review.md",
+      "why": "Real galvanic cells generate electrical energy, but the pendant's topology and behavior are unverified.",
+      "next_test": "Qualified laboratory to approve isolated non-body-contact fixture using known materials; compare dry/wet and same-metal controls; record open-circuit voltage, loaded current, power and instrument noise. No human or animal testing.",
+      "receiving": {
+        "function_owner": "Nephew One / admitted owner",
+        "result_owner": "Niece One / independent reviewer"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "boyds-battery-r04",
+      "title": "Architecture of Truth evidence classification",
+      "role": "Keep physical existence, advertising, general science, device-specific output and medical efficacy as separate propositions",
+      "result": "Machine-readable evidence classifications with source, proposition, unknowns, and independent reviewer",
+      "owners": [
+        "Architecture of Truth",
+        "DetermineTHAT",
+        "TWO",
+        "TableTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/boyds-battery/review.md",
+      "why": "A historical sales claim must not be promoted to verified medical or engineering truth.",
+      "next_test": "Independent reviewer checks whether each proposition is supported; deliberately attempt to promote an unsupported cure claim and require refusal.",
+      "receiving": {
+        "function_owner": "Nephew One / admitted owner",
+        "result_owner": "Niece One / independent reviewer"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "boyds-battery-r05",
+      "title": "Modern educational energy-harvesting study",
+      "role": "Compare any measured replica output against a conventional low-power galvanic teaching cell",
+      "result": "Measured energy and corrosion comparison; explain usefulness or lack thereof",
+      "owners": [
+        "MakeTHAT",
+        "stackTHAT",
+        "ResearchTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/boyds-battery/review.md",
+      "why": "A small mixed-metal form could inspire educational hardware, but useful output and demand are unknown.",
+      "next_test": "Only after child r03 independently passes, compare same workload, geometry, cost and power against a known teaching-cell baseline; terminate if unusable.",
+      "receiving": {
+        "function_owner": "Nephew One / admitted owner",
+        "result_owner": "Niece One / independent reviewer"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "boyds-battery-r06",
+      "title": "Private evidence viewer and receiving",
+      "role": "Reuse existing local research catalog and ACT V5 presentation path rather than build a second system",
+      "result": "Source-linked local research card with correct status and reproducible receipt",
+      "owners": [
+        "proposeTHAT",
+        "ACT V5",
+        "That App Studio",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/boyds-battery/review.md",
+      "why": "Current repository documents the research inventory and stage separation; no owner runtime has been verified.",
+      "next_test": "Regenerate canonical indexes, run repository checks and confirm the actual receiver reads the exact record; no new door or deployment.",
+      "receiving": {
+        "function_owner": "Nephew One / admitted owner",
+        "result_owner": "Niece One / independent reviewer"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

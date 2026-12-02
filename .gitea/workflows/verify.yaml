@@ -1,0 +1,85 @@
+# Gitea Verify — posts nephew-verify ship gate for forge-merge (native checkout on Spark)
+
+name: Verify
+
+on:
+  push:
+    branches: [main, "docs/**", "feature/**"]
+  pull_request:
+    # Do not drop `types:`. On this Gitea build a bare `pull_request:` does NOT get the
+    # default activity set — it fires only on opened/reopened, so pushing to an already-open
+    # PR posts ZERO status and the only retrigger is close/reopen. Clinic UNATT-0074 /
+    # UNATT-0198. Necessary, though on some repos not sufficient — see
+    # nephew deploy/gitea/act-runner/README.md → Troubleshooting.
+    # synchronize = new commits pushed to an already-open PR. Without it this Gitea
+    # build fires Verify only on opened/reopened, so rebasing or pushing to an open
+    # PR posts ZERO commit status — forge-merge then reads "not green" and the merge
+    # is blocked with no way to retrigger except close/reopen.
+    # Diagnosed in nephew as Clinic UNATT-0074 (2026-07-17) and fixed there; this
+    # repo was never updated. Re-hit 2026-08-01 (UNATT-0198), costing three rebuilt
+    # branches before the prior diagnosis was found.
+    types: [opened, reopened, synchronize]
+  workflow_dispatch:
+
+jobs:
+  nephew-verify:
+    name: nephew-verify ship gate
+    # Portable metadata checks use the existing disposable Linux toolchain.
+    # Keep the exact ship-gate name and all source checks.
+    runs-on: ubuntu-latest
+    container:
+      image: nephew/act-runner-toolchain:0.4.2
+    defaults:
+      run:
+        shell: bash
+    timeout-minutes: 15
+    steps:
+      - name: Checkout (git)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "${GITHUB_WORKSPACE}"
+          git config --global --add safe.directory "${GITHUB_WORKSPACE}"
+          git config --global http.lowSpeedLimit 1000
+          git config --global http.lowSpeedTime 60
+          export GIT_TERMINAL_PROMPT=0
+          if [ -z "${GITHUB_TOKEN:-}" ]; then echo "::error::GITHUB_TOKEN is empty"; exit 1; fi
+          AUTHED="$(printf '%s' "${GITHUB_SERVER_URL}" | sed -E "s#^(https?)://#\\1://oauth2:${GITHUB_TOKEN}@#")/${GITHUB_REPOSITORY}.git"
+          if ! git rev-parse HEAD >/dev/null 2>&1; then
+            git init .
+            git remote add origin "${AUTHED}"
+          fi
+          ok=0
+          for attempt in 1 2 3; do
+            if timeout 180 git fetch --depth=1 origin "${GITHUB_SHA}"; then ok=1; break; fi
+            echo "::warning::git fetch attempt ${attempt} timed out; retrying"
+            sleep 5
+          done
+          [ "$ok" = "1" ] || { echo "::error::checkout failed after 3 attempts"; exit 1; }
+          git checkout -f FETCH_HEAD
+
+      - name: Check proposal metadata and evidence references
+        run: |
+          set -euo pipefail
+          cd "${GITHUB_WORKSPACE}"
+          python3 - <<'PYVERIFY'
+          import json, pathlib
+          root = pathlib.Path('experiments')
+          count = 0
+          for directory in sorted(root.iterdir()):
+              if not directory.is_dir():
+                  continue
+              for name in ('README.md', 'review.md', 'manifest.json', 'recommendations.json', 'Makefile'):
+                  assert (directory / name).is_file(), str(directory / name)
+              manifest = json.loads((directory / 'manifest.json').read_text())
+              json.loads((directory / 'recommendations.json').read_text())
+              proof = manifest.get('proof')
+              if proof:
+                  path = directory / proof
+                  assert path.parent == directory and path.is_file()
+                  json.loads(path.read_text())
+              count += 1
+          assert count > 0
+          print(f'Validated {count} proposal records; runtime behavior is separate.')
+          PYVERIFY

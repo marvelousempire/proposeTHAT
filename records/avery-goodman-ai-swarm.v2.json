@@ -1,0 +1,294 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "avery-goodman-ai-swarm",
+    "kind": "software",
+    "source": "https://github.com/marvelousempire/hello-averygoodman/pull/5",
+    "reviewed_at": "2026-11-19",
+    "upstream_revision": null,
+    "license": "internal-source-license-not-independently-verified",
+    "prior_reviews": [
+      "experiments/avery-goodman-ai-swarm/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Coordinate four approved independent coding actors using private local inference",
+    "expected_result": "Four real local model-backed coding workers with protected effects, independently tested results and receipts",
+    "acceptance": [
+      "Four model-backed actors concurrently execute isolated jobs",
+      "Automata protected effects and Comp Cards verified",
+      "No unapproved cloud egress or production disruption",
+      "Niece independently accepts test evidence"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "Hello",
+      "Nephew One",
+      "Niece One",
+      "actorTHAT",
+      "Automata",
+      "ClusterTHAT",
+      "Hermes",
+      "Historia",
+      "That App Studio",
+      "skillTHAT",
+      "proposeTHAT"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Actual installed adapter and owner receiving not verified"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [],
+    "our_advantages": [],
+    "overlap": [
+      "Claude Code multi-agent orchestration concept",
+      "OpenHands and LangGraph candidate orchestration methods"
+    ],
+    "reusable_parts": [
+      "Existing Comp Cards",
+      "Existing approval engine",
+      "Local inference",
+      "GitHub source fixture"
+    ]
+  },
+  "hardware": {
+    "authority": "Fresh YouSirJuan / NetworkTHAT / ClusterTHAT owner probes required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Python 3 standard library fixture",
+      "Local-only model serving for real pilot",
+      "Four isolated worker worktrees",
+      "Existing Automata owner approval"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Python fixture and planned local model API",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current hardware and installed runtime proof"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current custom NVIDIA runtime and service budget proof"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No measured workload split or effect ownership"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No real network throughput and task-partition test"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Cross-vendor single-model sharding unproved; irrelevant without model work"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "All real model-backed worker placements remain unverified"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Unapproved model egress",
+      "Prompt injection",
+      "Unauthorized effects",
+      "Worktree collisions",
+      "Resource oversubscription",
+      "False claims of acceptance"
+    ],
+    "data_boundary": "Private local inference only; no cloud fallback; secrets remain with owner",
+    "authorization": "pending",
+    "protect_running_services": true,
+    "local_first": {
+      "execution": "unknown",
+      "inference": "unknown",
+      "browser_control": "none",
+      "private_data_egress": "unknown",
+      "cloud_fallback": "disabled",
+      "endpoint_policy": "deny-by-default",
+      "proven_by": null,
+      "test_state": "unverified"
+    }
+  },
+  "experiment": {
+    "folder": "experiments/avery-goodman-ai-swarm",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Run source fixture unit tests in isolated checkout",
+      "Verify four live model-backed agents and Comp Card admission",
+      "Verify approval denial and local-only egress",
+      "Receive into ACT and independent Niece review"
+    ],
+    "rollback": "Stop only pilot-owned processes and remove disposable worktrees; preserve existing services"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Source catalog exists but live four-worker model-backed pilot and receiving not verified",
+    "next_action": "Run canonical inventory checks and accepted local pilot; collect actual receipts",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

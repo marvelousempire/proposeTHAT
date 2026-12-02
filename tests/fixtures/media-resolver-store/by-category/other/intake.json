@@ -1,0 +1,28 @@
+{
+  "schema": "media-resolver.study-intake/v1",
+  "adapted_from": "proposethat.full-tool-intake/v1",
+  "id": "media-resolver-other",
+  "category": "other",
+  "label": "Other",
+  "recorded_at": "2026-11-23T16:00:00.000Z",
+  "authority": {
+    "producer": "media-resolver"
+  },
+  "entries": [
+    {
+      "id": "media-resolver-ddd444ddd444",
+      "label": "Saved tiktok post \u00b7 11/23/2026",
+      "source_url": "https://www.tiktok.com/@a/video/987",
+      "role": "primary",
+      "confidence": 0.35,
+      "matched_keywords": [],
+      "evidence": {
+        "item": "../../items/ddd444ddd444.json",
+        "dossier": null,
+        "media_dir": null
+      },
+      "current_state": "CAPTURED_AND_SORTED_NOT_STUDIED",
+      "next_test": "fixture"
+    }
+  ]
+}

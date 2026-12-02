@@ -1,0 +1,16 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": "https://gitmore.app/averygoodman/act-v2",
+    "revision": null,
+    "license": null
+  },
+  "target_machine": "The off-host daily routine that writes docs/doctrine/WORDPRESS-DEVELOPMENT-WATCH.md in act-v2",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false,
+  "id": "act-v2-wordpress-watch-retarget",
+  "review_date": "2026-11-23"
+}

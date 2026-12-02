@@ -1,0 +1,18 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "boyds-battery",
+  "kind": "hardware",
+  "review_date": "2026-12-01",
+  "status": "research",
+  "upstream": {
+    "url": "https://www.si.edu/object/boyds-battery%3Anmah_727991",
+    "revision": "Museum accession 161047; catalog M-04999; no software revision",
+    "license": "Smithsonian record metadata CC0; artifact imagery and other sources have separate rights. Link only; no imported media or software."
+  },
+  "target_machine": null,
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false,
+  "owner_runtime_verified": false
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.device-register",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/device-register.json"
+  ],
+  "input": "existing stable device identity; area; capabilities; principal-owned settings",
+  "output": "one referenced device record; owner and source mapping; same identity in each view",
+  "recovery": "Preserve the old record and pending edits until the owning register resolves the conflict."
+}
