@@ -1,0 +1,18 @@
+# Staged source only. No automatic launch; require approved immutable image.
+services:
+  homeassistant:
+    image: "${HA_TRIAL_IMAGE:?Set approved Home Assistant image digest first}"
+    pull_policy: never
+    restart: "no"
+    networks:
+      - trial
+    volumes:
+      - state:/config
+      - ./configuration.yaml:/config/configuration.yaml:ro
+    security_opt:
+      - no-new-privileges:true
+networks:
+  trial:
+    internal: true
+volumes:
+  state:
