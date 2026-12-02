@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.event-subscribe",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/event-subscribe.json"
+  ],
+  "input": "admitted entity IDs; existing authenticated subscription handle",
+  "output": "bounded event with source identity; event and receipt times; connection generation",
+  "recovery": "Start a new connection generation and reread current state before accepting subsequent events."
+}

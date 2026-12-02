@@ -1,0 +1,44 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "home-assistant.camera-source",
+  "title": "Inspect one admitted camera source",
+  "recommendation_ids": [
+    "home-assistant-r04"
+  ],
+  "owners": [
+    "CameraTHAT",
+    "TrackThat"
+  ],
+  "inputs": [
+    "explicitly admitted camera source",
+    "exact device capability record"
+  ],
+  "outputs": [
+    "owner-provided stream reference and availability",
+    "scope and retention information"
+  ],
+  "settings": [
+    "source selection",
+    "capture enabled by operator",
+    "retention and visibility"
+  ],
+  "dependencies": [
+    "Existing CameraTHAT admitted source and exact camera protocol qualification",
+    "Existing TrackThat capability only where the requested result needs it"
+  ],
+  "refusal": "An unknown model, permission or source stays unavailable; a Home Assistant entity does not authorize capture.",
+  "recovery": "Release only the owned source and preserve CameraTHAT controls and current user work.",
+  "acceptance": "The actual CameraTHAT owner proves open, close and unavailable behavior for one consented source; no image is manufactured as a live frame.",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "home-assistant.camera-source",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent result owner named in the linked recommendation; exact receiver binding remains unverified"
+}

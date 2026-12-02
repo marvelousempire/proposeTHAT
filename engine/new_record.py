@@ -54,9 +54,18 @@ def convert(manifest,folder):
       "identity":{"id":slug,"kind":category,"source":str(source),"reviewed_at":review,
                   "upstream_revision":upstream.get("revision"),"license":upstream.get("license"),
                   "prior_reviews":[folder+"/review.md"]},
-      "function_result":{"role":"Investigate "+slug,"expected_result":"Determine whether this candidate adds verified value to the existing THAT ecosystem",
-                         "acceptance":["Compare against actual existing owners and observe one reproducible useful output"]},
-      "ecosystem":{"owners_compared":["stackTHAT","NetworkTHAT","ClusterTHAT","Automata","ACT V5"],"existing_capabilities":[],"open_owners":["Verify all original product owners and accepted runtime evidence"]},
+      "function_result":{"role":"Investigate "+slug,"expected_result":"Determine whether this candidate adds verified value to the existing THAT ecosystem and prepare it for Oh Negative as the primary system and surface, with ACT V5 supported",
+                         "acceptance":[
+                             "Compare against actual existing owners and observe one reproducible useful output",
+                             "Apply docs/OH-NEGATIVE-PREPARATION.md using freshly reviewed, pinned Oh Negative source; ACT V5 remains a supported surface",
+                             "Define bounded MicroSlices with Particular Frequency settings, owner, inputs, outputs, dependencies, refusal, recovery and observable evidence",
+                             "Review all current Oh Negative capabilities for supported reuse and record applicability, reasons and evidence; unverified receivers and behavior remain on HOLD"
+                         ]},
+      "ecosystem":{"owners_compared":["Oh Negative","ACT V5","Pineal","stackTHAT","NetworkTHAT","ClusterTHAT","Automata"],"existing_capabilities":[],"open_owners":[
+          "Verify all original product owners and accepted runtime evidence",
+          "Refresh Oh Negative source and capability inventory with exact revisions and observation dates; verify ACT V5 receiver support separately",
+          "Preserve Pineal knowledge and matrix ownership and ClusterTHAT runtime placement; preparation creates no replacement owner"
+      ]},
       "uniqueness":{"external_advantages":[],"our_advantages":[],"overlap":[],"reusable_parts":[]},
       "hardware":{"authority":"YouSirJuan/NetworkTHAT must provide fresh owner observations","inventory_observed_at":None,"machines":machines,"storage_paths":[]},
       "stack":{"runtime_requirements":[],"installed_runtime_evidence":[],"format":None,"model_training":"unverified" if category=="model" else "not-applicable"},
@@ -66,7 +75,15 @@ def convert(manifest,folder):
                      "data_boundary":"Private by default; no model execution or public service exposure",
                      "authorization":"not-requested","protect_running_services":True},
       "experiment":{"folder":folder,"setup_state":"prepared","test_state":"not-run",
-                    "test_plan":["Pin exact source, license and dependency closure","Compare current owners and hardware","Run isolated original-behavior check","Prove same-work result and rollback"],
+                    "test_plan":[
+                        "Pin exact source, license and dependency closure",
+                        "Refresh current Oh Negative owner source and capability inventory; record reuse, adapt, blocked or not-applicable with a reason and source evidence for each capability",
+                        "Prepare Oh Negative first and retain ACT V5 support under docs/OH-NEGATIVE-PREPARATION.md; keep source preparation separate from accepted receiver execution",
+                        "Describe and review each MicroSlice's Particular Frequency settings, owner, inputs, outputs, dependencies, refusal, recovery and evidence before any execution",
+                        "Compare current owners and hardware; retain Pineal knowledge and matrices and ClusterTHAT placement authority",
+                        "Run isolated original-behavior check only through an authorized existing owner",
+                        "Prove same-work result and recovery with exact output receipts before qualifying any surface or runtime"
+                    ],
                     "rollback":"No production effect; abandon isolated experiment only"},
       "decision":{"state":"hold","reason":"Owner, hardware, actual result and runtime evidence not yet qualified",
                   "next_action":"Verify existing owners and run approved read-only preflight",

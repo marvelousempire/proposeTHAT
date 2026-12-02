@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.sensor-ingest",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/sensor-ingest.json"
+  ],
+  "input": "approved sensor identity; local protocol reading; declared unit and timestamp",
+  "output": "bounded typed observation; source/protocol identity; availability and evidence",
+  "recovery": "Reconnect through the admitted protocol owner and accept a new measured sample."
+}

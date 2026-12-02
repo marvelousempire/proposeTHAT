@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.command-authorize",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/command-authorize.json"
+  ],
+  "input": "existing Family principal; named device capability; requested value; current owner approval",
+  "output": "admitted bounded request or refusal; approval and request references",
+  "recovery": "Preserve the request as unexecuted and return it to the existing approval owner."
+}

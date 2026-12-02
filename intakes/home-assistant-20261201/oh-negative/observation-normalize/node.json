@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.observation-normalize",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/observation-normalize.json"
+  ],
+  "input": "owner-reported value; units; stable device/entity identity; event and receipt times",
+  "output": "typed observation; freshness and provenance; explicit unknown state",
+  "recovery": "Retain the source evidence and request a corrected fresh reading from its owner."
+}

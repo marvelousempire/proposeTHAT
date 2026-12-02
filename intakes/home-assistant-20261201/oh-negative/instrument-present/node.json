@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.instrument-present",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/instrument-present.json"
+  ],
+  "input": "typed observations and command results; qualified existing surface bindings; principal-owned settings",
+  "output": "inspectable instrument with evidence and controls; stable return state; separate receiver evidence per surface",
+  "recovery": "Keep the caller, focus, drafts and last observed state; restore the previously accepted owner binding."
+}

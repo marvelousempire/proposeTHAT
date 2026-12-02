@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "home-assistant.homekit-expose",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/home-assistant/slices/homekit-expose.json"
+  ],
+  "input": "explicitly selected eligible entities; existing user authorization",
+  "output": "reviewable exposure plan; actual bridge receipt only after owner receiving",
+  "recovery": "Reconcile the actual owning bridge and remove only the separately authorized exposure."
+}

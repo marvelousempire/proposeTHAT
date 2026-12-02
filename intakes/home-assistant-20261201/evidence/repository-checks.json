@@ -1,0 +1,33 @@
+{
+  "schema": "proposethat.repository-checks/v1",
+  "reviewed_at": "2026-12-02",
+  "scope": "source-only",
+  "checks": [
+    {
+      "command": "make check",
+      "exit_code": 0,
+      "test_suite_counts": []
+    },
+    {
+      "command": "make test",
+      "exit_code": 0,
+      "test_suite_counts": [
+        80,
+        13
+      ]
+    },
+    {
+      "command": "make acceptance",
+      "exit_code": 0,
+      "test_suite_counts": [
+        3
+      ]
+    }
+  ],
+  "inventory": {
+    "experiments": 42,
+    "recommendations": 220
+  },
+  "installed": false,
+  "runtime_verified": false
+}

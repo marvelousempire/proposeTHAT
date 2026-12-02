@@ -1,0 +1,327 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "boyds-battery",
+    "kind": "hardware",
+    "source": "https://www.si.edu/object/boyds-battery%3Anmah_727991",
+    "reviewed_at": "2026-12-01",
+    "upstream_revision": "Museum accession 161047; catalog M-04999; no software revision",
+    "license": "Smithsonian record metadata CC0; artifact imagery and other sources have separate rights. Link only; no imported media or software.",
+    "prior_reviews": [
+      "experiments/boyds-battery/review.md",
+      "https://collection.nam.ac.uk/detail.php?acc=2003-09-16-1",
+      "https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemVersionId=27755",
+      "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells"
+    ]
+  },
+  "function_result": {
+    "role": "Investigate historical Boyd's galvanic medallion; determine artifact provenance, physical output and any educational use without assuming therapeutic effects.",
+    "expected_result": "Independent evidence ledger and reproducible non-body-contact research decision, including negative and unresolved results.",
+    "acceptance": [
+      "Historical facts and disputed claims have explicit source references",
+      "No unmeasured output or medical benefit is presented as proven",
+      "Controlled fixture design and measurements require separate lab authorization; no human or animal testing",
+      "Canonical record and recommendation indexes regenerate and pass source checks before admission"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "proposeTHAT (source README reviewed)",
+      "ResearchTHAT (candidate)",
+      "DetermineTHAT (candidate)",
+      "TWO (candidate)",
+      "Architecture of Truth (candidate)",
+      "MakeTHAT (candidate)",
+      "stackTHAT (candidate)",
+      "SkillTHAT (candidate)",
+      "ACT V5 (candidate)"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "Current proposeTHAT README specifies isolated reproducible studies, numbered children, source/runtime separation and existing research/assembly/presentation roles.",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/proposeTHAT/blob/e57b99f022e08ea849d6c6bb0073c816d6a853b7/README.md",
+          "observed_at": "2026-12-01"
+        }
+      }
+    ],
+    "open_owners": [
+      "Read current owner repos and confirm actual skills/roles before assignment",
+      "No physical laboratory owner, current machine receiving or clinical authorization is established"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Smithsonian catalogs a late-1870s marketed medallion, circa 1880 specimen, approximately 1.25 inches across; advertised US patent date disputed.",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://www.si.edu/object/boyds-battery%3Anmah_727991",
+          "observed_at": "2026-12-01"
+        }
+      },
+      {
+        "statement": "National Army Museum describes eleven peripheral disks of different metals around a central copper rosette and rejects its historical medical claims.",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://collection.nam.ac.uk/detail.php?acc=2003-09-16-1",
+          "observed_at": "2026-12-01"
+        }
+      },
+      {
+        "statement": "Galvanic cells convert chemical reaction energy into electricity under suitable circuit and electrolyte conditions.",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells",
+          "observed_at": "2026-12-01"
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "ProposeTHAT has a source-record structure and independent evidence gates; actual Boyd receiving remains unverified.",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/proposeTHAT/blob/e57b99f022e08ea849d6c6bb0073c816d6a853b7/README.md",
+          "observed_at": "2026-12-01"
+        }
+      }
+    ],
+    "overlap": [
+      "Historical wearable geometry and mixed-material arrangement could be studied as electrochemistry; this is not evidence of health effects"
+    ],
+    "reusable_parts": [
+      "Public citations and artifact identifiers",
+      "Controlled comparison method and claim/evidence separation",
+      "Potential educational geometry only after safety and measurement review"
+    ]
+  },
+  "hardware": {
+    "authority": "NetworkTHAT/YouSirJuan current host facts; independent qualified materials/electrochemistry lab for physical testing",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Current NetworkTHAT/YouSirJuan owner observation required; no live probe",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "No special compute required for initial research; actual configuration unknown",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Current NetworkTHAT/YouSirJuan owner observation required; no live probe",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "No special compute required for initial research; actual configuration unknown",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Read-only public research and local records; no upstream executable exists",
+      "Existing Python-based proposeTHAT index and validator for later owner acceptance",
+      "Independent lab and calibrated instruments only if separately approved"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Markdown / JSON; measured CSV only if later authorized",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No owner readback; simple document work requires no cluster"
+      },
+      {
+        "id": "dgx-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Unnecessary accelerator; no owner readback"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No need to dispatch; independent review is organizational, not hardware"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No approved hardware or pipeline"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Not a model workload"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No compute placement necessary for historical intake; no dispatch or installation authorized."
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Unsupported therapeutic assertions and confusion between detectable voltage and medical benefit",
+      "Unknown antique alloys, possible contamination and conservation damage",
+      "Shorted or corroding specimen and erroneous measurements",
+      "Copyright/rights for artifact photographs",
+      "Unverified owner access or consumer deployment"
+    ],
+    "data_boundary": "Public references and non-sensitive research metadata only; no personal health records or human/animal testing. Local-first evidence.",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/boyds-battery",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Locate original US, UK and Canadian patent records; preserve jurisdiction, number and exact dates without assuming the patent exists.",
+      "Review documented variants and request a qualified museum/materials-lab assessment; no scraping, heating, chemical treatment or skin contact with antiques.",
+      "Qualified laboratory to approve isolated non-body-contact fixture using known materials; compare dry/wet and same-metal controls; record open-circuit voltage, loaded current, power and instrument noise. No human or animal testing.",
+      "Independent reviewer checks whether each proposition is supported; deliberately attempt to promote an unsupported cure claim and require refusal.",
+      "Only after child r03 independently passes, compare same workload, geometry, cost and power against a known teaching-cell baseline; terminate if unusable.",
+      "Regenerate canonical indexes, run repository checks and confirm the actual receiver reads the exact record; no new door or deployment."
+    ],
+    "rollback": "No production effects; remove staged candidate only with owner approval; preserve source history and negative evidence."
+  },
+  "decision": {
+    "state": "research",
+    "reason": "Historical identity and general electrochemistry are documented; replica output, precise patent, utility, demand and medical benefit remain unverified. Physical work HOLD.",
+    "next_action": "Independent research review; receive candidate in clean local checkout, run canonical index generation and regression checks; obtain separate lab approval before physical work.",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "https://www.si.edu/object/boyds-battery%3Anmah_727991",
+      "observed_at": "2026-12-01"
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}
