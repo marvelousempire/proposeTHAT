@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.housekeeper",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Fresh approved host and service facts",
+  "output": "Qualified host condition and maintenance suggestion",
+  "settings": "Existing service boundaries; no automatic repair",
+  "owner": "Housekeeper",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "Missing exact accepted owner binding or independent witness",
+  "recovery": "Receive current owner observation; owner approves maintenance",
+  "required_witness": "Actual host receipt and controlled recovery proof",
+  "delivery_state": "HOLD"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "proposethat.home-assistant-bridge/v1",
+  "controller_id": "isolated-trial",
+  "ha_origin": "http://127.0.0.1:8123",
+  "token_file": "/absolute/private/ha-read-token",
+  "receipt_dir": "/absolute/private/receipts",
+  "entities": [{"id":"input_boolean.proposethat_trial","kind":"enum","values":["on","off"]}],
+  "host_id": "FiveMac",
+  "owners": {"sah":"http://127.0.0.1:18765","pineal":"http://127.0.0.1:19300","cluster":"http://127.0.0.1:19432"}
+}

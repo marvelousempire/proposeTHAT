@@ -1,0 +1,20 @@
+{
+  "id": "home-assistant.historia",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Exact private sample/event/result receipts",
+  "output": "Owner chronological history and source lineage",
+  "settings": "Privacy, retention, chronological time, no duplicate ledger",
+  "owner": "Historia",
+  "source_binding": "runtime/owners.mjs:writeObservations",
+  "source_state": "partial",
+  "route_refs": [
+    "sample",
+    "watch"
+  ],
+  "refusal": "Gap or unverifiable receipt",
+  "recovery": "Historia receives and independently reopens exact evidence",
+  "required_witness": "Actual Historia timeline with known event and retained failed case",
+  "delivery_state": "HOLD"
+}

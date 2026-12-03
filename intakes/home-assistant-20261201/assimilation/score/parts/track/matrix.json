@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.track",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Qualified detection sequence",
+  "output": "Persistent tracked identity and continuity",
+  "settings": "Existing tracker thresholds and identity semantics",
+  "owner": "TrackTHAT / CameraTHAT",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "Missing frames or identity uncertainty",
+  "recovery": "Use owner tracker and preserve gap",
+  "required_witness": "Actual tracking fixture and recovery with owner evidence",
+  "delivery_state": "HOLD"
+}

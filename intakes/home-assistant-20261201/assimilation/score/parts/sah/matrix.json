@@ -1,0 +1,21 @@
+{
+  "id": "home-assistant.sah",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Sanitized observations and existing local SAH snapshot",
+  "output": "Exact primary observation envelope + sidecar digest; snapshot freshness",
+  "settings": "30s observation TTL; owner source revision",
+  "owner": "SH / SAH",
+  "source_binding": "runtime/owners.mjs:writeObservations,readOwners,handoff",
+  "source_state": "fixture-tested",
+  "route_refs": [
+    "sample",
+    "watch",
+    "handoff"
+  ],
+  "refusal": "Unverified source, stale snapshot, digest mismatch",
+  "recovery": "Re-read existing owner and register adapter via SAH",
+  "required_witness": "SAH accepts/reopens exact observation in its real store; no new scheduler",
+  "delivery_state": "HOLD"
+}

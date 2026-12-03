@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.result",
+  "original_node": "oh-negative/result-verify/node.json",
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Prior state, attempted virtual command, independent state GET",
+  "output": "Verified virtual state transition or held uncertain",
+  "settings": "Separate state read after one POST",
+  "owner": "Niece / Home Assistant",
+  "source_binding": "runtime/virtual.mjs:virtualTrial",
+  "source_state": "fixture-tested",
+  "route_refs": [
+    "virtual"
+  ],
+  "refusal": "No changed state, timeout or uncertain effect",
+  "recovery": "Read independent owner proof; no automatic retry",
+  "required_witness": "Actual independent Niece witness; physical proof only when expressly authorized",
+  "delivery_state": "HOLD"
+}

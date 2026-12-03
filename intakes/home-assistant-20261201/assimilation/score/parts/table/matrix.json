@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.table",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Owner attendance, stable IDs and evidence refs",
+  "output": "Machine-readable matrix and CSV for existing owner",
+  "settings": "One identity; avoid duplicate rows",
+  "owner": "TableTHAT",
+  "source_binding": "contracts/owner-matrix.csv",
+  "source_state": "partial",
+  "route_refs": [],
+  "refusal": "Unqualified import or changed IDs",
+  "recovery": "Use exact TableTHAT workbook receiver",
+  "required_witness": "Actual TableTHAT import, save/reopen and cell/result identity",
+  "delivery_state": "HOLD"
+}

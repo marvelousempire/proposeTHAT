@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.sensor",
+  "original_node": "oh-negative/sensor-ingest/node.json",
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Approved sensor entity and declared unit",
+  "output": "Normalized sensor value and provenance",
+  "settings": "Numeric unit, local controller and supported device",
+  "owner": "ESPHome / Home Assistant",
+  "source_binding": "runtime/observation.mjs:normalize",
+  "source_state": "partial",
+  "route_refs": [
+    "sample"
+  ],
+  "refusal": "Unknown sensor or invalid unit",
+  "recovery": "Owner qualifies actual ESPHome/MQTT source; no discovery by default",
+  "required_witness": "Actual sensor read and independent measurement comparison",
+  "delivery_state": "HOLD"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.yousirjuan",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Exact enrolled host identity and measured capabilities",
+  "output": "Hardware and resource facts",
+  "settings": "No guessing from hostname or DNS",
+  "owner": "YouSirJuan",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "Missing exact accepted owner binding or independent witness",
+  "recovery": "Receive current inventory and compare independent hardware readback",
+  "required_witness": "Correct enrolled Mac/Pi/NAS/DGX host profile with provenance",
+  "delivery_state": "HOLD"
+}

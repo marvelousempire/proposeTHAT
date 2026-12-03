@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.approval",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Exact entity/action, principal and source revision",
+  "output": "Owner-issued grant, refusal or expiry",
+  "settings": "Existing Family/Briefcase approval; no self-issued grant",
+  "owner": "Approval Engine",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "Unapproved operation, identity or changed source",
+  "recovery": "Present exact owner request; no override",
+  "required_witness": "Real Approval Engine positive/refusal/revocation receipts",
+  "delivery_state": "HOLD"
+}
