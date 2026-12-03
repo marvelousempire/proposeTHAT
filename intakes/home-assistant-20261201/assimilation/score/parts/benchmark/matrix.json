@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.benchmark",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "One approved read-only entity, exact config/source",
+  "output": "Real raw latency and success gate for owner fixture",
+  "settings": "3 observation samples through owner; no certification",
+  "owner": "BenchmarkTHAT / Standard Benchmark Stack / Benchmarking Console",
+  "source_binding": "runtime/bridge.mjs:benchmark-fixture",
+  "source_state": "fixture-tested",
+  "route_refs": [
+    "benchmark-fixture"
+  ],
+  "refusal": "Read failure or invalid workload; no invented percentile",
+  "recovery": "Register actual fixture in benchmark owner, run matched plan",
+  "required_witness": "Benchlab real immutable receipt and Console readback on target; certification separately",
+  "delivery_state": "HOLD"
+}

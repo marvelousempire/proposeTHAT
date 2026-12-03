@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.pineal",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Existing Pineal machine-pulse and SH snapshot",
+  "output": "Fresh pulse, exact SHA/revision comparison; no dispatch",
+  "settings": "Admitted machine ID; TTL; no ANE claim",
+  "owner": "Pineal",
+  "source_binding": "runtime/owners.mjs:readOwners",
+  "source_state": "fixture-tested",
+  "route_refs": [
+    "sample"
+  ],
+  "refusal": "Wrong machine, stale/missing/mismatched evidence",
+  "recovery": "Refresh exact SH and Pineal sources",
+  "required_witness": "Pineal receives approved home event and returns actual useful interpretation with source",
+  "delivery_state": "HOLD"
+}

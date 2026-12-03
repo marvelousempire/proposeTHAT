@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.homekit",
+  "original_node": "oh-negative/homekit-expose/node.json",
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Approved virtual or eligible device and local owner",
+  "output": "Owner-qualified HomeKit exposure",
+  "settings": "Explicit pairing and scope; no real pairing now",
+  "owner": "Home Assistant / Apple Home",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "Missing device/pairing authority",
+  "recovery": "Existing HA HomeKit integration via owner",
+  "required_witness": "Actual approved pairing and revoke/recovery on target",
+  "delivery_state": "HOLD"
+}

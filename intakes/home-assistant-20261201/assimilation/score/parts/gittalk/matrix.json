@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.gittalk",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Exact source/evidence, unresolved work and owner",
+  "output": "Durable continuation + independent ACK",
+  "settings": "Existing full protocol and typed refs",
+  "owner": "GitTalk",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "Missing independent ACK/owner route",
+  "recovery": "Post source-bound handoff to existing owner",
+  "required_witness": "GitTalk received and independently acknowledged exact packet",
+  "delivery_state": "HOLD"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.recover",
+  "original_node": "oh-negative/controller-recovery/node.json",
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Timeout, gap, locked/uncertain result",
+  "output": "Held outcome and new safe check; prior evidence retained",
+  "settings": "Owner-defined recovery, no replay",
+  "owner": "MonitorTHAT / DiagnoseTHAT / controller owner",
+  "source_binding": "runtime/virtual.mjs:virtualTrial;runtime/watch.mjs:watch",
+  "source_state": "partial",
+  "route_refs": [
+    "virtual"
+  ],
+  "refusal": "Uncertain controller action",
+  "recovery": "Owner verifies before unlocking; actual restore drill",
+  "required_witness": "Approved controller backup/restore and verified failure recovery",
+  "delivery_state": "HOLD"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "home-assistant.normalize",
+  "original_node": "oh-negative/observation-normalize/node.json",
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Registered raw state or event",
+  "output": "Sanitized typed value, unit, timestamp and evidence",
+  "settings": "Exact enum or numeric unit",
+  "owner": "ProposeTHAT / Home Assistant",
+  "source_binding": "runtime/observation.mjs:normalize",
+  "source_state": "fixture-tested",
+  "route_refs": [
+    "sample",
+    "watch"
+  ],
+  "refusal": "Unknown, unavailable, invalid time or unit never converted to off",
+  "recovery": "Correct allowlist with owner and sample again",
+  "required_witness": "Real approved entity measurements and schema parity",
+  "delivery_state": "HOLD"
+}

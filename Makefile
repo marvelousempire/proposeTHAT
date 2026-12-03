@@ -31,3 +31,9 @@ video-intake:
 	@python3 tools/import_video_categories.py
 video-intake-write:
 	@python3 tools/import_video_categories.py --write
+
+.PHONY: home-assistant-score-check home-assistant-test
+home-assistant-score-check:
+	@$(MAKE) -C intakes/home-assistant-20261201/assimilation check
+home-assistant-test:
+	@$(MAKE) -C intakes/home-assistant-20261201/assimilation test

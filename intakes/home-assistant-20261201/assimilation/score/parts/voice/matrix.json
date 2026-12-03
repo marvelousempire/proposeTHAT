@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.voice",
+  "original_node": "oh-negative/voice-intent/node.json",
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Authorized speech or typed intent",
+  "output": "Clarified entity/action request; no execution inferred",
+  "settings": "Existing STT/Hello and permission gates",
+  "owner": "Hello / Hermes",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "Ambiguous entity or protected action",
+  "recovery": "Existing ClarifyTHAT/Hello owner resolves request",
+  "required_witness": "Actual voice/text to exact harmless admitted action; independent proof",
+  "delivery_state": "HOLD"
+}
