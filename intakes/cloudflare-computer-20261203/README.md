@@ -28,3 +28,5 @@ This review examined GitHub main trees, selected source files and relevant newer
 [09 — Pineal forensic audit and selective harvesting](09-pineal-forensic-harvest.md) joins the founder's manufacturing-industry correction, actual Pineal source and existing cherrypickTHAT skill. [71 capability rows](09-pineal-capability-attendance.csv) and [26 donor selections](09-cherrypick-attendance.csv) preserve owner identity and held work; [audit receipt](09-source-audit.json).
 
 [Selected storage donor — reproducible witness](witness/storage/README.md) preserves the exact MIT donor and actual Linux-only run; [repeat receipt](witness/storage/receipt.json). No product adoption or superiority claim.
+
+[10 — Industry implementation order](10-industry-implementation-plan.md) · [Executed derived-index witness](witness/derived-index/README.md). Actual synthetic index rebuild and independent existing Pineal C referee passed; general/native qualification remains held.

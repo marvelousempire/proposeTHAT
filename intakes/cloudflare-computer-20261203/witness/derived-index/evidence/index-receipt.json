@@ -1,0 +1,75 @@
+{
+  "scope": "synthetic lexical index only",
+  "node": "v22.16.0",
+  "checks": [
+    "bad-source-refused-before-write",
+    "missing-source-held",
+    "new-edition-visible",
+    "source-filter",
+    "explicit-empty-result",
+    "old-edition-retained",
+    "rebuild-from-original-card-references",
+    "protected-source-bytes-unchanged"
+  ],
+  "queries": [
+    {
+      "query": "topaz",
+      "source": null,
+      "rows": [
+        [
+          "alpha",
+          0.5425320417928454
+        ]
+      ]
+    },
+    {
+      "query": "amber",
+      "source": null,
+      "rows": [
+        [
+          "beta",
+          9.71608832807571e-7
+        ],
+        [
+          "gamma",
+          9.71608832807571e-7
+        ]
+      ]
+    },
+    {
+      "query": "amber",
+      "source": "fixture-b",
+      "rows": [
+        [
+          "beta",
+          9.71608832807571e-7
+        ]
+      ]
+    },
+    {
+      "query": "citrine",
+      "source": null,
+      "rows": [
+        [
+          "alpha",
+          0.5425320417928454
+        ]
+      ]
+    },
+    {
+      "query": "unmatched",
+      "source": null,
+      "rows": []
+    }
+  ],
+  "source_digests": [
+    "d2ec1e1367a69f549bb679860733b4097f2160c20e6379e44e48a8c9af053aee",
+    "c065611bea7dc4d85d74e517238528cfd3f33858e776396d52cb7acfb45076b2",
+    "2c62a56552b4997b6ff43021e13820b27715465219190b3edfbc33a320d31d0c"
+  ],
+  "revision2_digest": "75da194d30e86eedc534a088a671e49af02fa1661bb686b994844f20a7e76bbf",
+  "original_index_sha256": "8b44cb846fa6a05ec94a1d073d2deb6552e68c85927f14e36a3bbbab59522d33",
+  "revised_index_sha256": "20d6ebd52e6eb47c5f9487bfb91e644d5e436a49bb9044601112066f7bb1fc80",
+  "rebuilt_index_sha256": "20d6ebd52e6eb47c5f9487bfb91e644d5e436a49bb9044601112066f7bb1fc80",
+  "execution_authorized": false
+}
