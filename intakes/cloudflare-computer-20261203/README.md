@@ -20,3 +20,5 @@ This review examined GitHub main trees, selected source files and relevant newer
 ## December 3 founder correction — Rust database alternatives
 
 [06 — pgrust and Turso](06-rust-database-alternatives.md) adds the verified upstream source comparison, existing-work search and independent local qualification order. The [source receipt](rust-database-source-receipt.json) records exact revisions and unresolved Forge access. HOLD; no migration or runtime acceptance.
+
+[07 — Native application shells and compiled TypeScript](07-native-desktop-alternatives.md) compares existing Tauri and Electron ownership with Electrobun, Perry, Feather and Dioxus. Source study only; no replacement or install.
