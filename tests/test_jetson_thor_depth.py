@@ -3,6 +3,9 @@ import hashlib
 import json
 from pathlib import Path
 import unittest
+import shutil
+import tempfile
+from tools.check_oh_negative_preparation import PreparationError, check_packet
 
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'intakes'/'jetson-thor-20261202'
@@ -41,7 +44,9 @@ class ThorDepth(unittest.TestCase):
         self.assertEqual(ids,[f'jetson-thor-r{i:02}' for i in range(1,36)])
         self.assertEqual(p['composition']['counts'],{'slice_definitions':15,'slice_references':15,'mounted_instances':0,'verified_executions':0})
         self.assertEqual([len(page['cards']) for page in p['composition']['pages']],[5,5,5])
-        self.assertEqual(len(p['capability_reviews']),24)
+        self.assertEqual(len(p['capability_reviews']),7)
+        self.assertEqual(sum(len(g['source_slices']) for g in p['capability_reviews']),24)
+        self.assertEqual(check_packet(src), {'id':'jetson-thor','slices':15,'references':15,'recommendations':35,'capability_groups':7,'donor_slices':24})
         self.assertEqual(len(p['my_world_reviews']),18)
         self.assertEqual(p['receiving']['oh_negative'],'unverified')
         self.assertFalse(p['receiving']['installed'])
@@ -68,6 +73,23 @@ class ThorDepth(unittest.TestCase):
                 targets.add(target)
             seen+=part['recommendation_ids']
         self.assertEqual(sorted(seen),sorted(ids))
+
+    def test_multipage_and_merged_candidate_fail_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            target=Path(tmp)/'intake'
+            shutil.copytree(BASE,target)
+            path=target/'oh-negative'/'preparation.json'
+            original=path.read_text()
+            for transform, reason in (
+                (lambda v: v['composition']['pages'][1]['cards'].pop(), 'five cue cards'),
+                (lambda v: v['composition']['pages'][1].update(id=v['composition']['pages'][0]['id']), 'distinct identities'),
+                (lambda v: v['candidate_reviews'][0].update(merge_revision='0'*40), 'exact reviewed pins'),
+            ):
+                value=json.loads(original)
+                transform(value)
+                path.write_text(json.dumps(value))
+                with self.assertRaisesRegex(PreparationError,reason):
+                    check_packet(target/'oh-negative')
 
     def test_actual_arithmetic_receipt_scope(self):
         q=BASE/'qualification'

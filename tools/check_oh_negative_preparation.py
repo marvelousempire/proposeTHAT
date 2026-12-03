@@ -31,10 +31,30 @@ CAPABILITY_BASELINES = {
         "cinematic/07-sound-frequency": {"eq-initialize", "eq-gain", "eq-bypass", "eq-process"},
     }
 }
+# Reviewed mirror matrix blob 3664c7694e75485301412c35f3cb50de60224d47 at 6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82.
+CAPABILITY_BASELINES["6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82"] = {
+    "cinematic/01-physics": {"spring-acceleration", "spring-step", "contact-position", "contact-velocity"},
+    "cinematic/02-materials": {"water-initialize", "water-impulse", "water-advance", "water-resize", "water-pixels", "water-stat"},
+    "cinematic/03-cinematography": {"refraction", "fresnel"},
+    "cinematic/04-motion": {"morph-retarget", "scene-measure", "scene-frame"},
+    "cinematic/05-behavior-emotion": {"preferred-context", "advance-morph", "read-morph"},
+    "cinematic/06-pixel-intelligence": {"field-publish", "field-stats"},
+    "cinematic/07-sound-frequency": {"eq-initialize", "eq-gain", "eq-bypass", "eq-process"},
+}
 DONOR_REPOSITORY_BASELINES = {
+    "6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82": "https://github.com/marvelousempire/act-v5",
     "1d2cbb80942b20a0698efee3aaf248068740ad7c": "https://github.com/marvelousempire/act-v5",
 }
 
+# Exact merged mirror proposal pins; source merge is not receiving.
+MERGED_CANDIDATE_BASELINES = {
+    "6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82": {
+        8: ("0efcb0021aacde7ea7dc36f6315f63e4f17bd11a", "e8c5780e18e172d77eb67aabe1b93ce29c8c463e"),
+        9: ("7b3b2b60d385353ffc68ce5cd0cb23aa5e2bd2c2", "e8c5780e18e172d77eb67aabe1b93ce29c8c463e"),
+        10: ("0d662d82f0aa330de9974e1677134d4974c31005", "e8c5780e18e172d77eb67aabe1b93ce29c8c463e"),
+        11: ("f08b406b4099ec57e0494424aa4e930260ad28d3", "e8c5780e18e172d77eb67aabe1b93ce29c8c463e"),
+    },
+}
 
 class PreparationError(ValueError):
     """A source declaration is missing, inconsistent or overclaims evidence."""
@@ -248,13 +268,22 @@ def check_packet(packet):
         require(actual == expected, f"{recommendation['id']}: recommendation and slice mappings disagree")
         require(recommendation.get("preparation_ref") == packet.name + "/preparation.json", f"{recommendation['id']}: preparation reference differs")
     composition = object_at(data, "composition")
-    identities = []
-    for key in ("book", "page"):
-        view = object_at(composition, key)
-        identities.append(text(view.get("id"), "composition." + key + ".id"))
-        text(view.get("title"), "composition." + key + ".title")
-    cards = records(composition.get("cards"), "composition.cards")
-    require(len(cards) == 5, "prepared page needs its five cue cards")
+    book = object_at(composition, "book")
+    identities = [text(book.get("id"), "composition.book.id")]
+    text(book.get("title"), "composition.book.title")
+    if "pages" in composition:
+        require("page" not in composition and "cards" not in composition, "ambiguous page declarations")
+        pages = records(composition["pages"], "composition.pages")
+    else:
+        page = object_at(composition, "page")
+        pages = [dict(page, cards=composition.get("cards"))]
+    cards = []
+    for page in pages:
+        identities.append(text(page.get("id"), "composition.page.id"))
+        text(page.get("title"), "composition.page.title")
+        page_cards = records(page.get("cards"), "composition.cards")
+        require(len(page_cards) == 5, "prepared page needs its five cue cards")
+        cards.extend(page_cards)
     identities.extend(unique_by_id(cards, "cards"))
     require(len(set(identities)) == len(identities), "book, page and cards must have distinct identities")
     referenced, reference_count = set(), 0
@@ -292,7 +321,12 @@ def check_packet(packet):
             require(donor.get("state") == "source located; receiving pending", f"{donor['id']}: donor receiving remains pending")
     for candidate in records(data.get("candidate_reviews"), "candidate_reviews"):
         require(type(candidate.get("pr")) is int and candidate["pr"] > 0 and isinstance(candidate.get("revision"), str) and SHA.fullmatch(candidate["revision"]), "candidate review needs a pinned source proposal")
-        require(candidate.get("state") == "open-draft" and candidate.get("disposition") == "review-before-receiving", "candidate is not an accepted receiver")
+        require(candidate.get("disposition") == "review-before-receiving", "candidate is not an accepted receiver")
+        if candidate.get("state") == "merged-source":
+            pin = MERGED_CANDIDATE_BASELINES.get(revision, {}).get(candidate["pr"])
+            require(pin == (candidate["revision"], candidate.get("merge_revision")), "merged source candidate needs exact reviewed pins")
+        else:
+            require(candidate.get("state") == "open-draft", "candidate is not an accepted receiver")
         text(candidate.get("title"), "candidate.title")
         text(candidate.get("gap"), "candidate.gap")
     boundaries = object_at(data, "boundaries")

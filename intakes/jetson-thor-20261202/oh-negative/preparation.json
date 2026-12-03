@@ -27,13 +27,40 @@
   },
   "candidate_reviews": [
     {
-      "reference": "https://github.com/marvelousempire/ai-skills-library/pull/220",
-      "revision": "502c9b8c676b1b9e04ef8450e8131d517fb0dba4",
-      "state": "open; native owner receipt unverified"
+      "pr": 8,
+      "revision": "0efcb0021aacde7ea7dc36f6315f63e4f17bd11a",
+      "merge_revision": "e8c5780e18e172d77eb67aabe1b93ce29c8c463e",
+      "title": "Add portable sandbox inventory and lifecycle contract",
+      "state": "merged-source",
+      "disposition": "review-before-receiving",
+      "gap": "Merged mirror source only; original owner, registered receiving and native output remain unverified."
     },
     {
-      "reference": "https://github.com/marvelousempire/makeWAY/pull/21",
-      "state": "merged source, registered One-Action receiving unverified"
+      "pr": 9,
+      "revision": "7b3b2b60d385353ffc68ce5cd0cb23aa5e2bd2c2",
+      "merge_revision": "e8c5780e18e172d77eb67aabe1b93ce29c8c463e",
+      "title": "Cinematic atomic visual field: source-grounded research and qualification",
+      "state": "merged-source",
+      "disposition": "review-before-receiving",
+      "gap": "Merged mirror source only; original owner, registered receiving and native output remain unverified."
+    },
+    {
+      "pr": 10,
+      "revision": "0d662d82f0aa330de9974e1677134d4974c31005",
+      "merge_revision": "e8c5780e18e172d77eb67aabe1b93ce29c8c463e",
+      "title": "Require living CCQ DART atomic editing in Oh Negative",
+      "state": "merged-source",
+      "disposition": "review-before-receiving",
+      "gap": "Merged mirror source only; original owner, registered receiving and native output remain unverified."
+    },
+    {
+      "pr": 11,
+      "revision": "f08b406b4099ec57e0494424aa4e930260ad28d3",
+      "merge_revision": "e8c5780e18e172d77eb67aabe1b93ce29c8c463e",
+      "title": "Scientific Digital Realities — architectural reconsideration",
+      "state": "merged-source",
+      "disposition": "review-before-receiving",
+      "gap": "Merged mirror source only; original owner, registered receiving and native output remain unverified."
     }
   ],
   "recommendations_path": "../recommendations.json",
@@ -311,244 +338,311 @@
   ],
   "capability_reviews": [
     {
-      "group": "01-physics",
-      "id": "spring-acceleration",
-      "donor_path": "runtime/motion/src/physical.rs",
-      "donor_blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
-      "symbol": "acceleration",
+      "id": "cinematic/01-physics",
+      "title": "Physics",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82/capabilities/cinematic/01-physics/node.json",
       "disposition": "not-applicable",
-      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
-      "runtime": "unverified"
+      "runtime_state": "unverified",
+      "planned_use": "spring-acceleration: Physical measured motion is not a simulation; any future visualization must be separately qualified.; spring-step: Physical measured motion is not a simulation; any future visualization must be separately qualified.; contact-position: Physical measured motion is not a simulation; any future visualization must be separately qualified.; contact-velocity: Physical measured motion is not a simulation; any future visualization must be separately qualified.",
+      "next_proof": "Verify actual owner interface and independent measured result before receiving; no runtime or allocation asserted.",
+      "source_slices": [
+        {
+          "id": "spring-acceleration",
+          "donor_path": "runtime/motion/src/physical.rs",
+          "donor_blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
+          "symbol": "acceleration",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified."
+        },
+        {
+          "id": "spring-step",
+          "donor_path": "runtime/motion/src/physical.rs",
+          "donor_blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
+          "symbol": "step",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified."
+        },
+        {
+          "id": "contact-position",
+          "donor_path": "runtime/motion/src/cinematic.rs",
+          "donor_blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
+          "symbol": "scene_step_position",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified."
+        },
+        {
+          "id": "contact-velocity",
+          "donor_path": "runtime/motion/src/cinematic.rs",
+          "donor_blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
+          "symbol": "scene_step_velocity",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified."
+        }
+      ],
+      "reason": "Source-grounded applicability decisions per donor declaration; receiving remains pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
     },
     {
-      "group": "01-physics",
-      "id": "spring-step",
-      "donor_path": "runtime/motion/src/physical.rs",
-      "donor_blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
-      "symbol": "step",
+      "id": "cinematic/02-materials",
+      "title": "Materials",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82/capabilities/cinematic/02-materials/node.json",
       "disposition": "not-applicable",
-      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
-      "runtime": "unverified"
+      "runtime_state": "unverified",
+      "planned_use": "water-initialize: Material and water simulation do not improve the decode qualification.; water-impulse: Material and water simulation do not improve the decode qualification.; water-advance: Material and water simulation do not improve the decode qualification.; water-resize: Material and water simulation do not improve the decode qualification.; water-pixels: Material and water simulation do not improve the decode qualification.; water-stat: Material and water simulation do not improve the decode qualification.",
+      "next_proof": "Verify actual owner interface and independent measured result before receiving; no runtime or allocation asserted.",
+      "source_slices": [
+        {
+          "id": "water-initialize",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_init",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Material and water simulation do not improve the decode qualification."
+        },
+        {
+          "id": "water-impulse",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_impulse",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Material and water simulation do not improve the decode qualification."
+        },
+        {
+          "id": "water-advance",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_step",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Material and water simulation do not improve the decode qualification."
+        },
+        {
+          "id": "water-resize",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_aspect",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Material and water simulation do not improve the decode qualification."
+        },
+        {
+          "id": "water-pixels",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_pixels",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Material and water simulation do not improve the decode qualification."
+        },
+        {
+          "id": "water-stat",
+          "donor_path": "runtime/motion/src/water.rs",
+          "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+          "symbol": "water_stat",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Material and water simulation do not improve the decode qualification."
+        }
+      ],
+      "reason": "Source-grounded applicability decisions per donor declaration; receiving remains pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
     },
     {
-      "group": "01-physics",
-      "id": "contact-position",
-      "donor_path": "runtime/motion/src/cinematic.rs",
-      "donor_blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
-      "symbol": "scene_step_position",
+      "id": "cinematic/03-cinematography",
+      "title": "Cinematography",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82/capabilities/cinematic/03-cinematography/node.json",
       "disposition": "not-applicable",
-      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
-      "runtime": "unverified"
+      "runtime_state": "unverified",
+      "planned_use": "refraction: Do not apply optics effects to evidence pixels.; fresnel: Do not apply optics effects to evidence pixels.",
+      "next_proof": "Verify actual owner interface and independent measured result before receiving; no runtime or allocation asserted.",
+      "source_slices": [
+        {
+          "id": "refraction",
+          "donor_path": "runtime/material/liquid-optics.mjs",
+          "donor_blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
+          "symbol": "refractedHit",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Do not apply optics effects to evidence pixels."
+        },
+        {
+          "id": "fresnel",
+          "donor_path": "runtime/material/liquid-optics.mjs",
+          "donor_blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
+          "symbol": "fresnel",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Do not apply optics effects to evidence pixels."
+        }
+      ],
+      "reason": "Source-grounded applicability decisions per donor declaration; receiving remains pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
     },
     {
-      "group": "01-physics",
-      "id": "contact-velocity",
-      "donor_path": "runtime/motion/src/cinematic.rs",
-      "donor_blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
-      "symbol": "scene_step_velocity",
-      "disposition": "not-applicable",
-      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "02-materials",
-      "id": "water-initialize",
-      "donor_path": "runtime/motion/src/water.rs",
-      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
-      "symbol": "water_init",
-      "disposition": "not-applicable",
-      "reason": "Material and water simulation do not improve the decode qualification.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "02-materials",
-      "id": "water-impulse",
-      "donor_path": "runtime/motion/src/water.rs",
-      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
-      "symbol": "water_impulse",
-      "disposition": "not-applicable",
-      "reason": "Material and water simulation do not improve the decode qualification.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "02-materials",
-      "id": "water-advance",
-      "donor_path": "runtime/motion/src/water.rs",
-      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
-      "symbol": "water_step",
-      "disposition": "not-applicable",
-      "reason": "Material and water simulation do not improve the decode qualification.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "02-materials",
-      "id": "water-resize",
-      "donor_path": "runtime/motion/src/water.rs",
-      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
-      "symbol": "water_aspect",
-      "disposition": "not-applicable",
-      "reason": "Material and water simulation do not improve the decode qualification.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "02-materials",
-      "id": "water-pixels",
-      "donor_path": "runtime/motion/src/water.rs",
-      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
-      "symbol": "water_pixels",
-      "disposition": "not-applicable",
-      "reason": "Material and water simulation do not improve the decode qualification.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "02-materials",
-      "id": "water-stat",
-      "donor_path": "runtime/motion/src/water.rs",
-      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
-      "symbol": "water_stat",
-      "disposition": "not-applicable",
-      "reason": "Material and water simulation do not improve the decode qualification.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "03-cinematography",
-      "id": "refraction",
-      "donor_path": "runtime/material/liquid-optics.mjs",
-      "donor_blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
-      "symbol": "refractedHit",
-      "disposition": "not-applicable",
-      "reason": "Do not apply optics effects to evidence pixels.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "03-cinematography",
-      "id": "fresnel",
-      "donor_path": "runtime/material/liquid-optics.mjs",
-      "donor_blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
-      "symbol": "fresnel",
-      "disposition": "not-applicable",
-      "reason": "Do not apply optics effects to evidence pixels.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "04-motion",
-      "id": "morph-retarget",
-      "donor_path": "runtime/material/cinematic.mjs",
-      "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
-      "symbol": "retargetMorph",
-      "disposition": "not-applicable",
-      "reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "04-motion",
-      "id": "scene-measure",
-      "donor_path": "runtime/material/cinematic.mjs",
-      "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
-      "symbol": "measure",
+      "id": "cinematic/04-motion",
+      "title": "Motion",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82/capabilities/cinematic/04-motion/node.json",
       "disposition": "adapt",
-      "reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.",
-      "runtime": "unverified"
+      "runtime_state": "unverified",
+      "planned_use": "morph-retarget: Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.; scene-measure: Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.; scene-frame: Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.",
+      "next_proof": "Verify actual owner interface and independent measured result before receiving; no runtime or allocation asserted.",
+      "source_slices": [
+        {
+          "id": "morph-retarget",
+          "donor_path": "runtime/material/cinematic.mjs",
+          "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+          "symbol": "retargetMorph",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion."
+        },
+        {
+          "id": "scene-measure",
+          "donor_path": "runtime/material/cinematic.mjs",
+          "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+          "symbol": "measure",
+          "state": "source located; receiving pending",
+          "thor_disposition": "adapt",
+          "thor_reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion."
+        },
+        {
+          "id": "scene-frame",
+          "donor_path": "runtime/material/cinematic.mjs",
+          "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+          "symbol": "frame",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion."
+        }
+      ],
+      "reason": "Source-grounded applicability decisions per donor declaration; receiving remains pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
     },
     {
-      "group": "04-motion",
-      "id": "scene-frame",
-      "donor_path": "runtime/material/cinematic.mjs",
-      "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
-      "symbol": "frame",
+      "id": "cinematic/05-behavior-emotion",
+      "title": "Behavior and emotion",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82/capabilities/cinematic/05-behavior-emotion/node.json",
       "disposition": "not-applicable",
-      "reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.",
-      "runtime": "unverified"
+      "runtime_state": "unverified",
+      "planned_use": "preferred-context: No emotion or intent inferred from frames.; advance-morph: No emotion or intent inferred from frames.; read-morph: No emotion or intent inferred from frames.",
+      "next_proof": "Verify actual owner interface and independent measured result before receiving; no runtime or allocation asserted.",
+      "source_slices": [
+        {
+          "id": "preferred-context",
+          "donor_path": "runtime/material/dual-rate-bridge.mjs",
+          "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+          "symbol": "setPreferredContext",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "No emotion or intent inferred from frames."
+        },
+        {
+          "id": "advance-morph",
+          "donor_path": "runtime/material/dual-rate-bridge.mjs",
+          "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+          "symbol": "advanceFrame",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "No emotion or intent inferred from frames."
+        },
+        {
+          "id": "read-morph",
+          "donor_path": "runtime/material/dual-rate-bridge.mjs",
+          "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+          "symbol": "getMorphState",
+          "state": "source located; receiving pending",
+          "thor_disposition": "not-applicable",
+          "thor_reason": "No emotion or intent inferred from frames."
+        }
+      ],
+      "reason": "Source-grounded applicability decisions per donor declaration; receiving remains pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
     },
     {
-      "group": "05-behavior-emotion",
-      "id": "preferred-context",
-      "donor_path": "runtime/material/dual-rate-bridge.mjs",
-      "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
-      "symbol": "setPreferredContext",
-      "disposition": "not-applicable",
-      "reason": "No emotion or intent inferred from frames.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "05-behavior-emotion",
-      "id": "advance-morph",
-      "donor_path": "runtime/material/dual-rate-bridge.mjs",
-      "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
-      "symbol": "advanceFrame",
-      "disposition": "not-applicable",
-      "reason": "No emotion or intent inferred from frames.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "05-behavior-emotion",
-      "id": "read-morph",
-      "donor_path": "runtime/material/dual-rate-bridge.mjs",
-      "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
-      "symbol": "getMorphState",
-      "disposition": "not-applicable",
-      "reason": "No emotion or intent inferred from frames.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "06-pixel-intelligence",
-      "id": "field-publish",
-      "donor_path": "runtime/web/fluid-worker.mjs",
-      "donor_blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
-      "symbol": "publish",
+      "id": "cinematic/06-pixel-intelligence",
+      "title": "Pixel intelligence",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82/capabilities/cinematic/06-pixel-intelligence/node.json",
       "disposition": "adapt",
-      "reason": "Bounded buffer transfer and statistics may receive admitted CameraTHAT results; owner buffer lifetime and no backlog proof required.",
-      "runtime": "unverified"
+      "runtime_state": "unverified",
+      "planned_use": "field-publish: Bounded buffer transfer and statistics may receive admitted CameraTHAT results; owner buffer lifetime and no backlog proof required.; field-stats: Bounded buffer transfer and statistics may receive admitted CameraTHAT results; owner buffer lifetime and no backlog proof required.",
+      "next_proof": "Verify actual owner interface and independent measured result before receiving; no runtime or allocation asserted.",
+      "source_slices": [
+        {
+          "id": "field-publish",
+          "donor_path": "runtime/web/fluid-worker.mjs",
+          "donor_blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
+          "symbol": "publish",
+          "state": "source located; receiving pending",
+          "thor_disposition": "adapt",
+          "thor_reason": "Bounded buffer transfer and statistics may receive admitted CameraTHAT results; owner buffer lifetime and no backlog proof required."
+        },
+        {
+          "id": "field-stats",
+          "donor_path": "runtime/web/fluid-worker.mjs",
+          "donor_blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
+          "symbol": "stats",
+          "state": "source located; receiving pending",
+          "thor_disposition": "adapt",
+          "thor_reason": "Bounded buffer transfer and statistics may receive admitted CameraTHAT results; owner buffer lifetime and no backlog proof required."
+        }
+      ],
+      "reason": "Source-grounded applicability decisions per donor declaration; receiving remains pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
     },
     {
-      "group": "06-pixel-intelligence",
-      "id": "field-stats",
-      "donor_path": "runtime/web/fluid-worker.mjs",
-      "donor_blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
-      "symbol": "stats",
+      "id": "cinematic/07-sound-frequency",
+      "title": "Sound and frequency",
+      "source_ref": "https://github.com/marvelousempire/oh-negative-node/blob/6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82/capabilities/cinematic/07-sound-frequency/node.json",
       "disposition": "adapt",
-      "reason": "Bounded buffer transfer and statistics may receive admitted CameraTHAT results; owner buffer lifetime and no backlog proof required.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "07-sound-frequency",
-      "id": "eq-initialize",
-      "donor_path": "runtime/motion/src/equalizer.rs",
-      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
-      "symbol": "eq_init",
-      "disposition": "blocked",
-      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "07-sound-frequency",
-      "id": "eq-gain",
-      "donor_path": "runtime/motion/src/equalizer.rs",
-      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
-      "symbol": "eq_gain",
-      "disposition": "blocked",
-      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "07-sound-frequency",
-      "id": "eq-bypass",
-      "donor_path": "runtime/motion/src/equalizer.rs",
-      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
-      "symbol": "eq_bypass",
-      "disposition": "blocked",
-      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
-      "runtime": "unverified"
-    },
-    {
-      "group": "07-sound-frequency",
-      "id": "eq-process",
-      "donor_path": "runtime/motion/src/equalizer.rs",
-      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
-      "symbol": "eq_process",
-      "disposition": "blocked",
-      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
-      "runtime": "unverified"
+      "runtime_state": "unverified",
+      "planned_use": "eq-initialize: Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.; eq-gain: Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.; eq-bypass: Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.; eq-process: Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
+      "next_proof": "Verify actual owner interface and independent measured result before receiving; no runtime or allocation asserted.",
+      "source_slices": [
+        {
+          "id": "eq-initialize",
+          "donor_path": "runtime/motion/src/equalizer.rs",
+          "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+          "symbol": "eq_init",
+          "state": "source located; receiving pending",
+          "thor_disposition": "blocked",
+          "thor_reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial."
+        },
+        {
+          "id": "eq-gain",
+          "donor_path": "runtime/motion/src/equalizer.rs",
+          "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+          "symbol": "eq_gain",
+          "state": "source located; receiving pending",
+          "thor_disposition": "blocked",
+          "thor_reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial."
+        },
+        {
+          "id": "eq-bypass",
+          "donor_path": "runtime/motion/src/equalizer.rs",
+          "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+          "symbol": "eq_bypass",
+          "state": "source located; receiving pending",
+          "thor_disposition": "blocked",
+          "thor_reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial."
+        },
+        {
+          "id": "eq-process",
+          "donor_path": "runtime/motion/src/equalizer.rs",
+          "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+          "symbol": "eq_process",
+          "state": "source located; receiving pending",
+          "thor_disposition": "blocked",
+          "thor_reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial."
+        }
+      ],
+      "reason": "Source-grounded applicability decisions per donor declaration; receiving remains pending.",
+      "donor_repository": "https://github.com/marvelousempire/act-v5"
     }
   ],
   "my_world_reviews": [

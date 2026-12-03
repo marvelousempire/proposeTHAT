@@ -21,7 +21,11 @@
         "function_owner": "CameraTHAT / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.decode"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r02",
@@ -41,7 +45,11 @@
         "function_owner": "DetectTHAT / CameraTHAT / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.geometry"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r03",
@@ -61,7 +69,11 @@
         "function_owner": "TrackTHAT / CameraTHAT / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.geometry"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r04",
@@ -81,7 +93,11 @@
         "function_owner": "Avery Goodman's Eye / CameraTHAT / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.geometry"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r05",
@@ -101,7 +117,11 @@
         "function_owner": "SenseTHAT / CameraTHAT / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.scene"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r06",
@@ -120,7 +140,11 @@
         "function_owner": "SaidTHAT / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.speech"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r07",
@@ -140,7 +164,11 @@
         "function_owner": "Pineal / ClusterTHAT / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.sensor-clock"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r08",
@@ -160,7 +188,11 @@
         "function_owner": "Automata / existing robotics owner / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.simulation"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r09",
@@ -179,7 +211,11 @@
         "function_owner": "ClusterTHAT / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.workload-reservation"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r10",
@@ -198,7 +234,11 @@
         "function_owner": "SAH / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.health"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r11",
@@ -217,7 +257,11 @@
         "function_owner": "TWO / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.stack-compatibility"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r12",
@@ -237,7 +281,11 @@
         "function_owner": "Oh Negative / ACT V5 / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.instrument"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r13",
@@ -257,7 +305,11 @@
         "function_owner": "NetworkTHAT / Yousir Juan / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.transport"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r14",
@@ -277,7 +329,11 @@
         "function_owner": "Language Pie / ClusterTHAT / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.inference-audition"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r15",
@@ -297,7 +353,11 @@
         "function_owner": "Yousir Juan / stackTHAT / Nephew One",
         "result_owner": "Niece One / accepted result owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.host-identity"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r16",
@@ -317,7 +377,11 @@
         "function_owner": "Language Pie / ClusterTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.inference-audition"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r17",
@@ -337,7 +401,11 @@
         "function_owner": "Pineal / ClusterTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.prefix-reuse"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r18",
@@ -357,7 +425,11 @@
         "function_owner": "ClusterTHAT / Hermes / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.prefix-reuse"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r19",
@@ -377,7 +449,11 @@
         "function_owner": "Language Pie / BenchmarkTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.inference-audition"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r20",
@@ -397,7 +473,11 @@
         "function_owner": "Language Pie / ClusterTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.inference-audition"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r21",
@@ -417,7 +497,11 @@
         "function_owner": "CameraTHAT / Avery Goodman's Eye / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.scene"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r22",
@@ -438,7 +522,11 @@
         "function_owner": "SAH / Language Pie / TWO / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.stack-compatibility"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r23",
@@ -457,7 +545,11 @@
         "function_owner": "CameraTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.decode"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r24",
@@ -477,7 +569,11 @@
         "function_owner": "CameraTHAT / Pineal / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.transport"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r25",
@@ -497,7 +593,11 @@
         "function_owner": "NetworkTHAT / Pineal / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.transport"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r26",
@@ -517,7 +617,11 @@
         "function_owner": "CameraTHAT / Pineal / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.sensor-clock"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r27",
@@ -537,7 +641,11 @@
         "function_owner": "ClusterTHAT / CameraTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.workload-reservation"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r28",
@@ -557,7 +665,11 @@
         "function_owner": "SAH / BenchmarkTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.health"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r29",
@@ -577,7 +689,11 @@
         "function_owner": "SAH / SkillTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.health"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r30",
@@ -598,7 +714,11 @@
         "function_owner": "TWO / stackTHAT / Yousir Juan / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.stack-compatibility"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r31",
@@ -619,7 +739,11 @@
         "function_owner": "NetworkTHAT / Pineal / BenchmarkTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.transport"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r32",
@@ -639,7 +763,11 @@
         "function_owner": "SAH / BenchmarkTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.inference-audition"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r33",
@@ -659,7 +787,11 @@
         "function_owner": "Avery Goodman's Eye / Automata / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.simulation"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r34",
@@ -679,7 +811,11 @@
         "function_owner": "TableTHAT / Yousir Juan / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.purchase-fit"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     },
     {
       "id": "jetson-thor-r35",
@@ -699,7 +835,20 @@
         "function_owner": "Language Pie / ClusterTHAT / Nephew One",
         "result_owner": "Niece One / actual independent owner"
       },
-      "adoption_receipt": null
+      "adoption_receipt": null,
+      "microslice_ids": [
+        "jetson-thor.stack-compatibility"
+      ],
+      "preparation_ref": "oh-negative/preparation.json"
     }
-  ]
+  ],
+  "preparation": {
+    "primary_target": "Oh Negative",
+    "supported_targets": [
+      "ACT V5"
+    ],
+    "state": "source-preparation",
+    "receiver_verified": false,
+    "manifest": "oh-negative/preparation.json"
+  }
 }
