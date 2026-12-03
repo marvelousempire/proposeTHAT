@@ -1,0 +1,394 @@
+{
+  "schema": "proposethat.jetson-thor-capability-review/v1",
+  "primary": "Oh Negative",
+  "supported": [
+    "ACT V5"
+  ],
+  "source_revision": "6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82",
+  "source_blobs": {
+    "cinematic_matrix": "3664c7694e75485301412c35f3cb50de60224d47",
+    "settings": "a8b6aa816d558d0fd6736f8e1ade0bda286a1441",
+    "my_world": "1653dbf264468bdd850f00e238f7ae2cce76f4eb"
+  },
+  "scope": "Read-only mirror review of these three exact source files; not full owner authority or a compiled cartridge",
+  "canonical_state": "unverified",
+  "partitions": [
+    "identity",
+    "appearance",
+    "layout",
+    "behavior",
+    "function",
+    "distribution"
+  ],
+  "cinematic_declarations": [
+    {
+      "group": "01-physics",
+      "id": "spring-acceleration",
+      "donor_path": "runtime/motion/src/physical.rs",
+      "donor_blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
+      "symbol": "acceleration",
+      "disposition": "not-applicable",
+      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "01-physics",
+      "id": "spring-step",
+      "donor_path": "runtime/motion/src/physical.rs",
+      "donor_blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
+      "symbol": "step",
+      "disposition": "not-applicable",
+      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "01-physics",
+      "id": "contact-position",
+      "donor_path": "runtime/motion/src/cinematic.rs",
+      "donor_blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
+      "symbol": "scene_step_position",
+      "disposition": "not-applicable",
+      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "01-physics",
+      "id": "contact-velocity",
+      "donor_path": "runtime/motion/src/cinematic.rs",
+      "donor_blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
+      "symbol": "scene_step_velocity",
+      "disposition": "not-applicable",
+      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-initialize",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_init",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-impulse",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_impulse",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-advance",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_step",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-resize",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_aspect",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-pixels",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_pixels",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-stat",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_stat",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "03-cinematography",
+      "id": "refraction",
+      "donor_path": "runtime/material/liquid-optics.mjs",
+      "donor_blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
+      "symbol": "refractedHit",
+      "disposition": "not-applicable",
+      "reason": "Do not apply optics effects to evidence pixels.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "03-cinematography",
+      "id": "fresnel",
+      "donor_path": "runtime/material/liquid-optics.mjs",
+      "donor_blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
+      "symbol": "fresnel",
+      "disposition": "not-applicable",
+      "reason": "Do not apply optics effects to evidence pixels.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "04-motion",
+      "id": "morph-retarget",
+      "donor_path": "runtime/material/cinematic.mjs",
+      "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+      "symbol": "retargetMorph",
+      "disposition": "not-applicable",
+      "reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "04-motion",
+      "id": "scene-measure",
+      "donor_path": "runtime/material/cinematic.mjs",
+      "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+      "symbol": "measure",
+      "disposition": "adapt",
+      "reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "04-motion",
+      "id": "scene-frame",
+      "donor_path": "runtime/material/cinematic.mjs",
+      "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+      "symbol": "frame",
+      "disposition": "not-applicable",
+      "reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "05-behavior-emotion",
+      "id": "preferred-context",
+      "donor_path": "runtime/material/dual-rate-bridge.mjs",
+      "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+      "symbol": "setPreferredContext",
+      "disposition": "not-applicable",
+      "reason": "No emotion or intent inferred from frames.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "05-behavior-emotion",
+      "id": "advance-morph",
+      "donor_path": "runtime/material/dual-rate-bridge.mjs",
+      "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+      "symbol": "advanceFrame",
+      "disposition": "not-applicable",
+      "reason": "No emotion or intent inferred from frames.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "05-behavior-emotion",
+      "id": "read-morph",
+      "donor_path": "runtime/material/dual-rate-bridge.mjs",
+      "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+      "symbol": "getMorphState",
+      "disposition": "not-applicable",
+      "reason": "No emotion or intent inferred from frames.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "06-pixel-intelligence",
+      "id": "field-publish",
+      "donor_path": "runtime/web/fluid-worker.mjs",
+      "donor_blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
+      "symbol": "publish",
+      "disposition": "adapt",
+      "reason": "Bounded buffer transfer and statistics may receive admitted CameraTHAT results; owner buffer lifetime and no backlog proof required.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "06-pixel-intelligence",
+      "id": "field-stats",
+      "donor_path": "runtime/web/fluid-worker.mjs",
+      "donor_blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
+      "symbol": "stats",
+      "disposition": "adapt",
+      "reason": "Bounded buffer transfer and statistics may receive admitted CameraTHAT results; owner buffer lifetime and no backlog proof required.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "07-sound-frequency",
+      "id": "eq-initialize",
+      "donor_path": "runtime/motion/src/equalizer.rs",
+      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "symbol": "eq_init",
+      "disposition": "blocked",
+      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "07-sound-frequency",
+      "id": "eq-gain",
+      "donor_path": "runtime/motion/src/equalizer.rs",
+      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "symbol": "eq_gain",
+      "disposition": "blocked",
+      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "07-sound-frequency",
+      "id": "eq-bypass",
+      "donor_path": "runtime/motion/src/equalizer.rs",
+      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "symbol": "eq_bypass",
+      "disposition": "blocked",
+      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "07-sound-frequency",
+      "id": "eq-process",
+      "donor_path": "runtime/motion/src/equalizer.rs",
+      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "symbol": "eq_process",
+      "disposition": "blocked",
+      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
+      "runtime": "unverified"
+    }
+  ],
+  "my_world_features": [
+    {
+      "id": "MW-01",
+      "feature": "MW-01 Blank invitation",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-02",
+      "feature": "MW-02 Work",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-03",
+      "feature": "MW-03 Home",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-04",
+      "feature": "MW-04 Play",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-05",
+      "feature": "MW-05 Featured highlights",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-06",
+      "feature": "MW-06 Good morning",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-07",
+      "feature": "MW-07 Local weather",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-08",
+      "feature": "MW-08 Personal Radar",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-09",
+      "feature": "MW-09 Five states",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-10",
+      "feature": "MW-10 CCQ Dart",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-11",
+      "feature": "MW-11 Avery Goodman's Eye",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-12",
+      "feature": "MW-12 Four depths",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-13",
+      "feature": "MW-13 Scientist Settings",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-14",
+      "feature": "MW-14 Universal GetTHAT",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-15",
+      "feature": "MW-15 Shell history",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-16",
+      "feature": "MW-16 Construction inheritance",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-17",
+      "feature": "MW-17 Privacy and continuity",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-18",
+      "feature": "MW-18 Five Star Delivery",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    }
+  ],
+  "next": "Review ACT V5 canonical inheritance and all newer owner changes, compile exact five-file nodes, prove real receiver. No allocation or device admission."
+}
