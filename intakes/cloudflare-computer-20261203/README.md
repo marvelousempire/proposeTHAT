@@ -16,3 +16,7 @@ Founder direction: before considering Cloudflare Computer, re-study Pineal, Clus
 Start with the current owner sources rather than copying this study into their handbooks. The immediate conceptual change is **resolve before computing; retrieve before regenerating; calculate before reasoning**. An outside execution environment must demonstrate a bounded function that earns admission to the family-owned system; it does not become the architecture.
 
 This review examined GitHub main trees, selected source files and relevant newer review patches; it did not inspect every file or every branch in every repository, run product tests, access live machines or requalify old receipts. The canonical Forge returned HTTP 429. Do not upgrade a GitHub observation to canonical or installed acceptance. No outside vendor research or service invocation occurred in this foundation pass. Formal research council participation, POW gate, full capability/ACT V5 crosswalk and complete upstream review remain outstanding. No experiment index entry is created and no generated inventory is changed.
+
+## December 3 founder correction — Rust database alternatives
+
+[06 — pgrust and Turso](06-rust-database-alternatives.md) adds the verified upstream source comparison, existing-work search and independent local qualification order. The [source receipt](rust-database-source-receipt.json) records exact revisions and unresolved Forge access. HOLD; no migration or runtime acceptance.
