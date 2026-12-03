@@ -1,0 +1,303 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "jetson-thor",
+  "recorded_at": "2026-12-02",
+  "provenance": "Original request: ProposeTHAT Jetson Thor; official NVIDIA sources and current GitHub owner mirror. No purchase or installation authorized.",
+  "recommendations": [
+    {
+      "id": "jetson-thor-r01",
+      "title": "Live camera processing",
+      "role": "Decode four owned 1080p30 clips concurrently, retain timestamps and frame provenance",
+      "result": "Compare dropped frames, p95 frame-to-result latency, GPU/memory and energy to Spark and Mac",
+      "owners": [
+        "CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://developer.nvidia.com/embedded/jetpack/downloads; owner-specific implementation unverified",
+      "next_test": "Compare dropped frames, p95 frame-to-result latency, GPU/memory and energy to Spark and Mac",
+      "receiving": {
+        "function_owner": "CameraTHAT / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r02",
+      "title": "Object detection",
+      "role": "Return bounded object detections from an owned labeled clip",
+      "result": "Measure mAP, per-frame latency and dropped frames with the same model and precision",
+      "owners": [
+        "DetectTHAT",
+        "CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/; owner-specific implementation unverified",
+      "next_test": "Measure mAP, per-frame latency and dropped frames with the same model and precision",
+      "receiving": {
+        "function_owner": "DetectTHAT / CameraTHAT / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r03",
+      "title": "Continuous tracking",
+      "role": "Return tracks with continuity and reset behavior",
+      "result": "Compare IDF1, ID switches and throughput on the same recorded clip",
+      "owners": [
+        "TrackTHAT",
+        "CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://developer.nvidia.com/embedded/jetpack/downloads; owner-specific implementation unverified",
+      "next_test": "Compare IDF1, ID switches and throughput on the same recorded clip",
+      "receiving": {
+        "function_owner": "TrackTHAT / CameraTHAT / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r04",
+      "title": "Pose and skeleton",
+      "role": "Emit existing joint/pose contracts without identity changes",
+      "result": "Compare keypoint accuracy and latency, missing-joint refusal",
+      "owners": [
+        "Avery Goodman's Eye",
+        "CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://github.com/marvelousempire/camera-that/commit/a54432723b58982c31c939135bab98d0caf24e79; owner-specific implementation unverified",
+      "next_test": "Compare keypoint accuracy and latency, missing-joint refusal",
+      "receiving": {
+        "function_owner": "Avery Goodman's Eye / CameraTHAT / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r05",
+      "title": "Visual understanding",
+      "role": "Return source-linked scene observations from fixtures",
+      "result": "Score grounded answers, first useful text and error rate",
+      "owners": [
+        "SenseTHAT",
+        "CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://github.com/NVIDIA-AI-IOT/jetson-ai-lab/blob/main/src/data/benchmarks.json; owner-specific implementation unverified",
+      "next_test": "Score grounded answers, first useful text and error rate",
+      "receiving": {
+        "function_owner": "SenseTHAT / CameraTHAT / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r06",
+      "title": "Voice and transcription",
+      "role": "Return timestamped private fixture transcript",
+      "result": "Measure word error rate and time to first partial transcript",
+      "owners": [
+        "SaidTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/; owner-specific implementation unverified",
+      "next_test": "Measure word error rate and time to first partial transcript",
+      "receiving": {
+        "function_owner": "SaidTHAT / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r07",
+      "title": "Multi-sensor stream processing",
+      "role": "Return time-aligned observations and explicit stale flags",
+      "result": "Inject missing/out-of-order samples; verify refusal and recovery",
+      "owners": [
+        "Pineal",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://developer.nvidia.com/embedded/jetpack/downloads; owner-specific implementation unverified",
+      "next_test": "Inject missing/out-of-order samples; verify refusal and recovery",
+      "receiving": {
+        "function_owner": "Pineal / ClusterTHAT / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r08",
+      "title": "Supervised robotics",
+      "role": "Simulate a reversible motion request under explicit operator controls",
+      "result": "Simulation only initially: reject unapproved motion and stop on stale input",
+      "owners": [
+        "Automata",
+        "existing robotics owner"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://blogs.nvidia.com/blog/jetson-thor-robotics-edge-ai-agent/; owner-specific implementation unverified",
+      "next_test": "Simulation only initially: reject unapproved motion and stop on stale input",
+      "receiving": {
+        "function_owner": "Automata / existing robotics owner / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r09",
+      "title": "GPU workload isolation",
+      "role": "Isolate vision from text worker using qualified MIG profiles where supported",
+      "result": "Compare mixed load against single workload; report memory contention and cancellation",
+      "owners": [
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/; owner-specific implementation unverified",
+      "next_test": "Compare mixed load against single workload; report memory contention and cancellation",
+      "receiving": {
+        "function_owner": "ClusterTHAT / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r10",
+      "title": "Performance and health",
+      "role": "Report actual clock/power/thermal/memory/queue state",
+      "result": "Read-only capture; compare measured wattage, sustained p95 latency and thermal throttling",
+      "owners": [
+        "SAH"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://github.com/marvelousempire/systems-activity-health-studio/commit/d7314e1055a61ad8b95716044d578a5b4746e9a4; owner-specific implementation unverified",
+      "next_test": "Read-only capture; compare measured wattage, sustained p95 latency and thermal throttling",
+      "receiving": {
+        "function_owner": "SAH / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r11",
+      "title": "Fresh software discovery",
+      "role": "Source-linked notices for JetPack, SDKs, modules and upstream compatibility",
+      "result": "Check dated version and source; no automatic upgrades",
+      "owners": [
+        "TWO"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://developer.nvidia.com/embedded/jetpack/downloads; owner-specific implementation unverified",
+      "next_test": "Check dated version and source; no automatic upgrades",
+      "receiving": {
+        "function_owner": "TWO / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r12",
+      "title": "Instruments and settings",
+      "role": "One native control and one measurement receipt through accepted receiver",
+      "result": "Reopen actual Door; settings, refusal, retry and stale state visible",
+      "owners": [
+        "Oh Negative",
+        "ACT V5"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://github.com/marvelousempire/oh-negative-node/commit/6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82; owner-specific implementation unverified",
+      "next_test": "Reopen actual Door; settings, refusal, retry and stale state visible",
+      "receiving": {
+        "function_owner": "Oh Negative / ACT V5 / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r13",
+      "title": "Network qualification",
+      "role": "Owner-verified link, access, transfer and recovery",
+      "result": "Measure negotiated speed, p95 RTT and transfer rate; deny unapproved endpoints",
+      "owners": [
+        "NetworkTHAT",
+        "Yousir Juan"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/; owner-specific implementation unverified",
+      "next_test": "Measure negotiated speed, p95 RTT and transfer rate; deny unapproved endpoints",
+      "receiving": {
+        "function_owner": "NetworkTHAT / Yousir Juan / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r14",
+      "title": "Local model acceleration",
+      "role": "Compare identical approved model, quantization and prompt across qualified runtimes",
+      "result": "Measure single-stream first useful text, tokens/s, p95, memory and quality; no production changes",
+      "owners": [
+        "Language Pie",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://developer.nvidia.com/embedded/jetson-benchmarks; owner-specific implementation unverified",
+      "next_test": "Measure single-stream first useful text, tokens/s, p95, memory and quality; no production changes",
+      "receiving": {
+        "function_owner": "Language Pie / ClusterTHAT / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r15",
+      "title": "Inventory and deployment",
+      "role": "Admit one verified serial/model/firmware and reversible owner-approved worker",
+      "result": "Check possession, power, storage, credentials boundary, exact image digest, removal and readback",
+      "owners": [
+        "Yousir Juan",
+        "stackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/review.md",
+      "why": "Candidate evidence: https://github.com/marvelousempire/yousirjuan/blob/7b1f77bf4686e6bda7c2e7c76250ea94c7915522/docs/setup/01-hardware.md; owner-specific implementation unverified",
+      "next_test": "Check possession, power, storage, credentials boundary, exact image digest, removal and readback",
+      "receiving": {
+        "function_owner": "Yousir Juan / stackTHAT / Nephew One",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
