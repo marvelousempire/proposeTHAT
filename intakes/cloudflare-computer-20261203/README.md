@@ -1,0 +1,18 @@
+# Cloudflare Computer — foundation re-examination (December 3, 2026)
+
+**HOLD — preparatory internal source study, not a completed Cloudflare research parent, qualification, installation, or external-service approval.**
+
+Founder direction: before considering Cloudflare Computer, re-study Pineal, ClusterTHAT, Particular Frequency Node Models and all things Oh Negative from their smallest constituents to the whole system. Treat previous assistant interpretations as hypotheses, not evidence. This is a source-bound reading and structural audit, not a permanent claim of mastery or a substitute for a living handbook. Existing owners and their handbooks remain authoritative; no new registry, rule, compiler, runtime, identity owner, or cloud account is introduced.
+
+## Reading order
+
+1. [Atomic identity and Particular Frequency](01-atomic-foundation.md)
+2. [Pineal, Language Pie, and ClusterTHAT](02-intelligence-and-placement.md)
+3. [Oh Negative, manufacturing and proof](03-manufacturing-and-expression.md)
+4. [Actual evidence, conflicts, and held work](04-evidence-and-gaps.md)
+5. [Implications for the Cloudflare investigation](05-cloudflare-qualification-gate.md)
+6. [Source register and direct structural checks](source-register.json)
+
+Start with the current owner sources rather than copying this study into their handbooks. The immediate conceptual change is **resolve before computing; retrieve before regenerating; calculate before reasoning**. An outside execution environment must demonstrate a bounded function that earns admission to the family-owned system; it does not become the architecture.
+
+This review examined GitHub main trees, selected source files and relevant newer review patches; it did not inspect every file or every branch in every repository, run product tests, access live machines or requalify old receipts. The canonical Forge returned HTTP 429. Do not upgrade a GitHub observation to canonical or installed acceptance. No outside vendor research or service invocation occurred in this foundation pass. Formal research council participation, POW gate, full capability/ACT V5 crosswalk and complete upstream review remain outstanding. No experiment index entry is created and no generated inventory is changed.

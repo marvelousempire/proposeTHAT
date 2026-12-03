@@ -1,0 +1,139 @@
+{
+  "schema": "proposethat.foundation-review.observation/v1",
+  "date": "2026-12-03",
+  "scope": "GitHub main branch identities, selected source files/sections, relevant PR metadata and patches, direct structural comparisons; not exhaustive, not canonical receiving",
+  "main_heads": {
+    "oh-negative-node": "8f7bc8b0421a3f822d1ff30ad7d8125340a7d25d",
+    "philosophy-particular-frequency-node-model": "2d7da2473a358da1605f4de4776e6726074a96be",
+    "cluster-that-pineal": "f5b8a6c71cd2978b265e823755a0fb24e4b07c80",
+    "pineal-kernel": "e69d3e0b2fa15c07ed373cb9ec166051027b77eb",
+    "pineal-memory": "a408499ab7748bcbad386091ff668a23f7ed8815",
+    "pineal-live": "7538b7f7cfd796ba064700154e9323a8e59d3665",
+    "clusterthat": "2b1c5af8766e2421f95546e7eb2924230609301e",
+    "cluster-that": "53a1e153db45c8135848640f4e5fa1f218862b1b",
+    "philosophy-micro-slices": "86db471c14c1ec6feeacd3daeae4e6e943c834f4",
+    "philosophy-bootstrap-english": "7926ff5f8abe644301eb008001867c406e61f660",
+    "philosophy-semantic-node-framework": "44de93ef3bdc719bd65b0329cc88eaee9ac45d31",
+    "master-nodes": "7eff1ad546bd63088b9c8a16a7eab263734e29d5",
+    "language-pie": "062691c3ae0716ccf4ed71897b21620591d4715a",
+    "philosophy-language-pie": "e3464345880a7d3a47fcb2daf5400a4d0eee787a",
+    "makeWAY": "fad51866ae18ab1c2d5a1ff08bd6b9e0d27eebf6",
+    "philosophy-workflow-manifesto": "452337fdbc6962cfccc1ff7ba505e11064122d7c",
+    "ai-skills-library": "34c3c943900d04f9047f0a11697a05be7696168e",
+    "proposeTHAT": "d5f4f8463f8c4a50c80fe739e154891f500db1bb"
+  },
+  "structural_checks": {
+    "pf": {
+      "model_blob": "e787eaccec4177a3869fa92137573638cb0e521d",
+      "characterization_blob": "4b8333fa73617fe7c3d9de1f147dd67f6d74233c",
+      "neutral_meter_blob": "d72321fdb726ca0737a37854e550966ea78c7ab3",
+      "grammar_blob": "4003c45b3f367cf7357cf06a5fe8bafa38b3e505",
+      "reconciliation_blob": "0a1883be8a70b46228aa2a55a6bdec7aa6dffffa",
+      "receiving_blob": "28ff75babc0ca1c89f33b1c42f9727d751835ccd",
+      "groups": 6,
+      "entries_per_group": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "base_variants": 18,
+      "unique_ids": 18,
+      "characterization_settings_match": true,
+      "characterization_source_pin_match": true,
+      "receiving_source_pin_match": true,
+      "cck_base": 77,
+      "cck_authority": false,
+      "grammar_extension": 6,
+      "grammar_design_total": 24,
+      "grammar_status": "not-integrated-or-runtime-tested",
+      "reconciliation_data_rows": 27
+    },
+    "oh_negative": {
+      "tree_truncated": false,
+      "tracked_blobs": 2972,
+      "anatomy_node_declarations": 429,
+      "all_five_files_present": true,
+      "cinematic_groups": 7,
+      "cinematic_micro_slice_node_declarations": 24
+    }
+  },
+  "review_snapshots": [
+    {
+      "repository": "marvelousempire/oh-negative-node",
+      "number": 20,
+      "head": "a34c1b3116a012bb7787fcb7088cf612408f3a2b",
+      "state": "open",
+      "url": "https://github.com/marvelousempire/oh-negative-node/pull/20"
+    },
+    {
+      "repository": "marvelousempire/cluster-that-pineal",
+      "number": 21,
+      "head": "aa8a29a7179f904388b81864eb01054845c0afad",
+      "state": "open",
+      "url": "https://github.com/marvelousempire/cluster-that-pineal/pull/21"
+    },
+    {
+      "repository": "marvelousempire/pineal-kernel",
+      "number": 2,
+      "head": "07883d93be88cf2b8a92ce1d0642220d5aa07ef0",
+      "state": "open",
+      "url": "https://github.com/marvelousempire/pineal-kernel/pull/2"
+    },
+    {
+      "repository": "marvelousempire/philosophy-particular-frequency-node-model",
+      "number": 4,
+      "head": "a00178c6aa82895ea2b76efda8478690bba0c3ef",
+      "state": "open",
+      "url": "https://github.com/marvelousempire/philosophy-particular-frequency-node-model/pull/4"
+    },
+    {
+      "repository": "marvelousempire/philosophy-particular-frequency-node-model",
+      "number": 3,
+      "head": "51afb8c2bb245e1b3b9ddc77c58ba18eff01ee16",
+      "state": "open",
+      "url": "https://github.com/marvelousempire/philosophy-particular-frequency-node-model/pull/3"
+    },
+    {
+      "repository": "marvelousempire/cluster-that-pineal",
+      "number": 16,
+      "head": "4d7259459f55c8539a0a3ddb86f356c36d36d45d",
+      "state": "open",
+      "url": "https://github.com/marvelousempire/cluster-that-pineal/pull/16"
+    },
+    {
+      "repository": "marvelousempire/hermesthat",
+      "number": 13,
+      "head": "17c0eeed364fc7b78b33e3ed0f9da35d4b2d8a38",
+      "state": "open",
+      "url": "https://github.com/marvelousempire/hermesthat/pull/13"
+    },
+    {
+      "repository": "marvelousempire/clusterthat",
+      "number": 33,
+      "head": "b56e2998d978320492ac4622c620356ab0a91b63",
+      "state": "closed-unmerged",
+      "url": "https://github.com/marvelousempire/clusterthat/pull/33"
+    },
+    {
+      "repository": "marvelousempire/systems-activity-health-studio",
+      "number": 27,
+      "head": "b1e9510a6ea7f55fae0e9fd4b2cc25f708528183",
+      "state": "open",
+      "url": "https://github.com/marvelousempire/systems-activity-health-studio/pull/27"
+    }
+  ],
+  "limitations": {
+    "canonical_gitea": "HTTP 429",
+    "deeper_atomic_separate_repos": "not identified by name search",
+    "product_test_suites_run_in_this_pass": 0,
+    "live_machines_accessed": false,
+    "cloudflare_external_calls": 0,
+    "full_research_council_verified": false,
+    "full_act_v5_crosswalk_verified": false,
+    "full_inventory_updated": false,
+    "decision": "HOLD foundation research only"
+  }
+}
