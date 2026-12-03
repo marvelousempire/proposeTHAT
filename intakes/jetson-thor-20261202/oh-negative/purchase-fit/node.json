@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.purchase-fit",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/purchase-fit.json"
+  ],
+  "input": "Actual measured need and complete quotes",
+  "output": "Cost/fit decision with unknowns and no purchase action",
+  "recovery": "Keep HOLD and refresh owner evidence"
+}

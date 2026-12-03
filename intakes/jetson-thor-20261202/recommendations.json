@@ -298,6 +298,408 @@
         "result_owner": "Niece One / accepted result owner"
       },
       "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r16",
+      "title": "Edge-LLM Spark audition",
+      "role": "Run a compatible exact checkpoint on an isolated supported Spark runtime",
+      "result": "Compare current model baseline, BFCL, useful visible text p50/p95 and peak RAM; no production route switch",
+      "owners": [
+        "Language Pie",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c08, jetson-thor-c09, jetson-thor-c13; no verified runtime or adoption",
+      "next_test": "Compare current model baseline, BFCL, useful visible text p50/p95 and peak RAM; no production route switch",
+      "receiving": {
+        "function_owner": "Language Pie / ClusterTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r17",
+      "title": "Exact-prefix reuse",
+      "role": "Prove reuse of a token-identical prefix under the original owner route",
+      "result": "Measure hit/miss and cached tokens, cold/warm prefill and changed-prefix refusal",
+      "owners": [
+        "Pineal",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c10; no verified runtime or adoption",
+      "next_test": "Measure hit/miss and cached tokens, cold/warm prefill and changed-prefix refusal",
+      "receiving": {
+        "function_owner": "Pineal / ClusterTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r18",
+      "title": "Session-bound cache isolation",
+      "role": "Keep model/cache state scoped to authorized conversation and epoch",
+      "result": "Show no cross-session reuse or stale model-state response; cancel without replay",
+      "owners": [
+        "ClusterTHAT",
+        "Hermes"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c10; no verified runtime or adoption",
+      "next_test": "Show no cross-session reuse or stale model-state response; cancel without replay",
+      "receiving": {
+        "function_owner": "ClusterTHAT / Hermes / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r19",
+      "title": "NVFP4 accuracy and memory audition",
+      "role": "Compare eligible exact checkpoint variants with original quantization",
+      "result": "Record actual allocated bytes, BFCL/grounding and generation performance; reject regression",
+      "owners": [
+        "Language Pie",
+        "BenchmarkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c11; no verified runtime or adoption",
+      "next_test": "Record actual allocated bytes, BFCL/grounding and generation performance; reject regression",
+      "receiving": {
+        "function_owner": "Language Pie / BenchmarkTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r20",
+      "title": "Speculative verification audition",
+      "role": "Test a supported draft or multi-token verification mechanism",
+      "result": "Record accepted tokens per verification, draft cost, output quality and p95 with speculation disabled/enabled",
+      "owners": [
+        "Language Pie",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c12; no verified runtime or adoption",
+      "next_test": "Record accepted tokens per verification, draft cost, output quality and p95 with speculation disabled/enabled",
+      "receiving": {
+        "function_owner": "Language Pie / ClusterTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r21",
+      "title": "Visual-token pruning",
+      "role": "Compare bounded reduced visual tokens to full-image processing",
+      "result": "Measure event recall and missed small objects, prompt time and memory; preserve original evidence",
+      "owners": [
+        "CameraTHAT",
+        "Avery Goodman's Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c13, jetson-thor-c14; no verified runtime or adoption",
+      "next_test": "Measure event recall and missed small objects, prompt time and memory; preserve original evidence",
+      "receiving": {
+        "function_owner": "CameraTHAT / Avery Goodman's Eye / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r22",
+      "title": "Version regression gate",
+      "role": "Compare pinned Edge-LLM versions rather than assume latest wins",
+      "result": "Reproduce cold/warm prefill and output latency, quality and stability; retain existing working service",
+      "owners": [
+        "SAH",
+        "Language Pie",
+        "TWO"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c13, jetson-thor-c20; no verified runtime or adoption",
+      "next_test": "Reproduce cold/warm prefill and output latency, quality and stability; retain existing working service",
+      "receiving": {
+        "function_owner": "SAH / Language Pie / TWO / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r23",
+      "title": "Hardware media decode and encode",
+      "role": "Compare supported native hardware codec path against existing software fixture",
+      "result": "Exact codec/profile frames, copy counts, CPU/GPU and correctness; no live stream",
+      "owners": [
+        "CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c06, jetson-thor-c14; no verified runtime or adoption",
+      "next_test": "Exact codec/profile frames, copy counts, CPU/GPU and correctness; no live stream",
+      "receiving": {
+        "function_owner": "CameraTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r24",
+      "title": "Bounded pixel buffer handoff",
+      "role": "Reuse owner frame seam and avoid unnecessary host-device copies",
+      "result": "Verify buffer lifetime, frame identity, bounded pool, cancellation, payload parity",
+      "owners": [
+        "CameraTHAT",
+        "Pineal"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c06, jetson-thor-c07, jetson-thor-c14; no verified runtime or adoption",
+      "next_test": "Verify buffer lifetime, frame identity, bounded pool, cancellation, payload parity",
+      "receiving": {
+        "function_owner": "CameraTHAT / Pineal / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r25",
+      "title": "Observation-first network transfer",
+      "role": "Send typed observations to reasoning owner instead of raw video when suitable",
+      "result": "Measure payload bytes, source reference, actual p95 and evidence retrieval; no lost critical observations",
+      "owners": [
+        "NetworkTHAT",
+        "Pineal"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c07, jetson-thor-c19; no verified runtime or adoption",
+      "next_test": "Measure payload bytes, source reference, actual p95 and evidence retrieval; no lost critical observations",
+      "receiving": {
+        "function_owner": "NetworkTHAT / Pineal / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r26",
+      "title": "Sensor time and calibration",
+      "role": "Use clock-aligned source timestamps and explicit calibration revision",
+      "result": "Refuse stale/reordered/unsynchronized input; measure timestamp error and output continuity",
+      "owners": [
+        "CameraTHAT",
+        "Pineal"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c07, jetson-thor-c14; no verified runtime or adoption",
+      "next_test": "Refuse stale/reordered/unsynchronized input; measure timestamp error and output continuity",
+      "receiving": {
+        "function_owner": "CameraTHAT / Pineal / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r27",
+      "title": "Deadline and backpressure control",
+      "role": "Bound per-source queues and distinguish throughput from result age",
+      "result": "Measure queue wait, p95/p99 result age, dropped/deferred frames and foreground latency",
+      "owners": [
+        "ClusterTHAT",
+        "CameraTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c05, jetson-thor-c06, jetson-thor-c18; no verified runtime or adoption",
+      "next_test": "Measure queue wait, p95/p99 result age, dropped/deferred frames and foreground latency",
+      "receiving": {
+        "function_owner": "ClusterTHAT / CameraTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r28",
+      "title": "Energy and thermal qualification",
+      "role": "Measure actual wall energy and throttling in sustained approved trial",
+      "result": "Joules per correct result, ambient, power profile, clocks, p95 and safe cancellation",
+      "owners": [
+        "SAH",
+        "BenchmarkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c02, jetson-thor-c18; no verified runtime or adoption",
+      "next_test": "Joules per correct result, ambient, power profile, clocks, p95 and safe cancellation",
+      "receiving": {
+        "function_owner": "SAH / BenchmarkTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r29",
+      "title": "Read-only memory and device skills",
+      "role": "Extract applicable diagnostic method from individual source-reviewed NVIDIA skills",
+      "result": "No global install or service mutation; report actual reserved and available memory and verify negative cases",
+      "owners": [
+        "SAH",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c15; no verified runtime or adoption",
+      "next_test": "No global install or service mutation; report actual reserved and available memory and verify negative cases",
+      "receiving": {
+        "function_owner": "SAH / SkillTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r30",
+      "title": "Pinned software compatibility",
+      "role": "Bind platform, firmware, runtime, wheel/checkpoint hash and license",
+      "result": "Refuse incompatible ABI/SDK combinations and unresolved artifact rights",
+      "owners": [
+        "TWO",
+        "stackTHAT",
+        "Yousir Juan"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c08, jetson-thor-c13, jetson-thor-c14, jetson-thor-c20; no verified runtime or adoption",
+      "next_test": "Refuse incompatible ABI/SDK combinations and unresolved artifact rights",
+      "receiving": {
+        "function_owner": "TWO / stackTHAT / Yousir Juan / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r31",
+      "title": "Deterministic transport and memory budget",
+      "role": "Calculate raw bandwidth, ideal serialization, weights and generic KV footprint",
+      "result": "Use fixed arithmetic fixtures; verify invalid inputs refused and modeled values never presented as measurements",
+      "owners": [
+        "NetworkTHAT",
+        "Pineal",
+        "BenchmarkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c03, jetson-thor-c07, jetson-thor-c11; no verified runtime or adoption",
+      "next_test": "Use fixed arithmetic fixtures; verify invalid inputs refused and modeled values never presented as measurements",
+      "receiving": {
+        "function_owner": "NetworkTHAT / Pineal / BenchmarkTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r32",
+      "title": "Reproducible Edge Agentic benchmark",
+      "role": "Compare public MLCommons method with actual approved private local tasks",
+      "result": "Separate BFCL single-turn score, replay latency, useful visible first text and native receipt",
+      "owners": [
+        "SAH",
+        "BenchmarkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c09; no verified runtime or adoption",
+      "next_test": "Separate BFCL single-turn score, replay latency, useful visible first text and native receipt",
+      "receiving": {
+        "function_owner": "SAH / BenchmarkTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r33",
+      "title": "World model simulation only",
+      "role": "Investigate source-qualified world-model and VLA prediction using owned simulation",
+      "result": "Compare prediction error and abstention; no actual actuator, authority or identity mutation",
+      "owners": [
+        "Avery Goodman's Eye",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c17; no verified runtime or adoption",
+      "next_test": "Compare prediction error and abstention; no actual actuator, authority or identity mutation",
+      "receiving": {
+        "function_owner": "Avery Goodman's Eye / Automata / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r34",
+      "title": "Total cost and opportunity-cost ledger",
+      "role": "Compare existing hardware with real complete system quotes and future smaller options",
+      "result": "Calculate cost per measured successful task and break-even with actual inputs, no invented savings",
+      "owners": [
+        "TableTHAT",
+        "Yousir Juan"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c16, jetson-thor-c18, jetson-thor-c19; no verified runtime or adoption",
+      "next_test": "Calculate cost per measured successful task and break-even with actual inputs, no invented savings",
+      "receiving": {
+        "function_owner": "TableTHAT / Yousir Juan / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "jetson-thor-r35",
+      "title": "Architecture-portable inference and isolation",
+      "role": "Keep backend-specific native engines behind actual owner contracts",
+      "result": "Compare supported Spark/Thor/Apple paths; same meaning and output contract, no assumed binary compatibility or pooled RAM",
+      "owners": [
+        "Language Pie",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/jetson-thor-20261202/deep-research/review-packet.json",
+      "why": "Claim evidence jetson-thor-c03, jetson-thor-c04, jetson-thor-c08, jetson-thor-c20; no verified runtime or adoption",
+      "next_test": "Compare supported Spark/Thor/Apple paths; same meaning and output contract, no assumed binary compatibility or pooled RAM",
+      "receiving": {
+        "function_owner": "Language Pie / ClusterTHAT / Nephew One",
+        "result_owner": "Niece One / actual independent owner"
+      },
+      "adoption_receipt": null
     }
   ]
 }

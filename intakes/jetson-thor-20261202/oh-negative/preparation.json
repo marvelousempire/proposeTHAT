@@ -1,0 +1,701 @@
+{
+  "schema": "proposethat.oh-negative-preparation/v1",
+  "id": "jetson-thor",
+  "reviewed_at": "2026-12-02",
+  "scope": "source-preparation",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "intent_ref": "../deep-research/README.md",
+  "owner_source": {
+    "repository": "https://github.com/marvelousempire/oh-negative-node",
+    "canonical_repository": "https://gitmore.app/averygoodman/oh-negative-node",
+    "revision": "6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82",
+    "verification": "github-mirror-read",
+    "canonical_state": "unverified",
+    "refresh_before_receiving": true,
+    "paths": [
+      "server/src/compiler/anatomy.rs",
+      "docs/25-frequency-cartridge-compiler.md",
+      "docs/ACT-V5-RULE-INHERITANCE.md",
+      "docs/13-frequency-node-panel.md",
+      "settings/manifest.json",
+      "capabilities/cinematic/micro-slice-matrix.csv",
+      "handbook/founding-composition/24-my-world-feature-catalog.md"
+    ]
+  },
+  "candidate_reviews": [
+    {
+      "reference": "https://github.com/marvelousempire/ai-skills-library/pull/220",
+      "revision": "502c9b8c676b1b9e04ef8450e8131d517fb0dba4",
+      "state": "open; native owner receipt unverified"
+    },
+    {
+      "reference": "https://github.com/marvelousempire/makeWAY/pull/21",
+      "state": "merged source, registered One-Action receiving unverified"
+    }
+  ],
+  "recommendations_path": "../recommendations.json",
+  "settings_partitions": [
+    "identity",
+    "appearance",
+    "layout",
+    "behavior",
+    "function",
+    "distribution"
+  ],
+  "composition": {
+    "book": {
+      "id": "jetson-thor.book",
+      "title": "Physical AI research and qualification"
+    },
+    "pages": [
+      {
+        "id": "jetson-thor.page-1",
+        "title": "Machine and perception",
+        "cards": [
+          {
+            "id": "jetson-thor.card-host-identity",
+            "title": "Qualify actual host identity",
+            "slices": [
+              "jetson-thor.host-identity"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-stack-compatibility",
+            "title": "Qualify an exact software cohort",
+            "slices": [
+              "jetson-thor.stack-compatibility"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-decode",
+            "title": "Decode one bounded approved frame stream",
+            "slices": [
+              "jetson-thor.decode"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-geometry",
+            "title": "Produce bounded geometry observations",
+            "slices": [
+              "jetson-thor.geometry"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-scene",
+            "title": "Produce a grounded scene observation",
+            "slices": [
+              "jetson-thor.scene"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jetson-thor.page-2",
+        "title": "Sensing and qualified work",
+        "cards": [
+          {
+            "id": "jetson-thor.card-speech",
+            "title": "Produce timestamped text from approved audio",
+            "slices": [
+              "jetson-thor.speech"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-sensor-clock",
+            "title": "Validate observation time and calibration",
+            "slices": [
+              "jetson-thor.sensor-clock"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-simulation",
+            "title": "Evaluate prediction in an approved simulation",
+            "slices": [
+              "jetson-thor.simulation"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-workload-reservation",
+            "title": "Qualify concurrent work placement",
+            "slices": [
+              "jetson-thor.workload-reservation"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-health",
+            "title": "Measure current resource posture",
+            "slices": [
+              "jetson-thor.health"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jetson-thor.page-3",
+        "title": "Receiving, transport and value",
+        "cards": [
+          {
+            "id": "jetson-thor.card-instrument",
+            "title": "Present one existing owner measurement",
+            "slices": [
+              "jetson-thor.instrument"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-transport",
+            "title": "Calculate and compare data movement",
+            "slices": [
+              "jetson-thor.transport"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-inference-audition",
+            "title": "Compare one approved inference workload",
+            "slices": [
+              "jetson-thor.inference-audition"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-prefix-reuse",
+            "title": "Validate exact reusable conversational state",
+            "slices": [
+              "jetson-thor.prefix-reuse"
+            ]
+          },
+          {
+            "id": "jetson-thor.card-purchase-fit",
+            "title": "Compare measured capacity gap to alternatives",
+            "slices": [
+              "jetson-thor.purchase-fit"
+            ]
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "slice_definitions": 15,
+      "slice_references": 15,
+      "mounted_instances": 0,
+      "verified_executions": 0
+    }
+  },
+  "slices": [
+    {
+      "id": "jetson-thor.host-identity",
+      "folder": "host-identity",
+      "recommendation_ids": [
+        "jetson-thor-r15"
+      ]
+    },
+    {
+      "id": "jetson-thor.stack-compatibility",
+      "folder": "stack-compatibility",
+      "recommendation_ids": [
+        "jetson-thor-r11",
+        "jetson-thor-r22",
+        "jetson-thor-r30",
+        "jetson-thor-r35"
+      ]
+    },
+    {
+      "id": "jetson-thor.decode",
+      "folder": "decode",
+      "recommendation_ids": [
+        "jetson-thor-r01",
+        "jetson-thor-r23"
+      ]
+    },
+    {
+      "id": "jetson-thor.geometry",
+      "folder": "geometry",
+      "recommendation_ids": [
+        "jetson-thor-r02",
+        "jetson-thor-r03",
+        "jetson-thor-r04"
+      ]
+    },
+    {
+      "id": "jetson-thor.scene",
+      "folder": "scene",
+      "recommendation_ids": [
+        "jetson-thor-r05",
+        "jetson-thor-r21"
+      ]
+    },
+    {
+      "id": "jetson-thor.speech",
+      "folder": "speech",
+      "recommendation_ids": [
+        "jetson-thor-r06"
+      ]
+    },
+    {
+      "id": "jetson-thor.sensor-clock",
+      "folder": "sensor-clock",
+      "recommendation_ids": [
+        "jetson-thor-r07",
+        "jetson-thor-r26"
+      ]
+    },
+    {
+      "id": "jetson-thor.simulation",
+      "folder": "simulation",
+      "recommendation_ids": [
+        "jetson-thor-r08",
+        "jetson-thor-r33"
+      ]
+    },
+    {
+      "id": "jetson-thor.workload-reservation",
+      "folder": "workload-reservation",
+      "recommendation_ids": [
+        "jetson-thor-r09",
+        "jetson-thor-r27"
+      ]
+    },
+    {
+      "id": "jetson-thor.health",
+      "folder": "health",
+      "recommendation_ids": [
+        "jetson-thor-r10",
+        "jetson-thor-r28",
+        "jetson-thor-r29"
+      ]
+    },
+    {
+      "id": "jetson-thor.instrument",
+      "folder": "instrument",
+      "recommendation_ids": [
+        "jetson-thor-r12"
+      ]
+    },
+    {
+      "id": "jetson-thor.transport",
+      "folder": "transport",
+      "recommendation_ids": [
+        "jetson-thor-r13",
+        "jetson-thor-r24",
+        "jetson-thor-r25",
+        "jetson-thor-r31"
+      ]
+    },
+    {
+      "id": "jetson-thor.inference-audition",
+      "folder": "inference-audition",
+      "recommendation_ids": [
+        "jetson-thor-r14",
+        "jetson-thor-r16",
+        "jetson-thor-r19",
+        "jetson-thor-r20",
+        "jetson-thor-r32"
+      ]
+    },
+    {
+      "id": "jetson-thor.prefix-reuse",
+      "folder": "prefix-reuse",
+      "recommendation_ids": [
+        "jetson-thor-r17",
+        "jetson-thor-r18"
+      ]
+    },
+    {
+      "id": "jetson-thor.purchase-fit",
+      "folder": "purchase-fit",
+      "recommendation_ids": [
+        "jetson-thor-r34"
+      ]
+    }
+  ],
+  "capability_reviews": [
+    {
+      "group": "01-physics",
+      "id": "spring-acceleration",
+      "donor_path": "runtime/motion/src/physical.rs",
+      "donor_blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
+      "symbol": "acceleration",
+      "disposition": "not-applicable",
+      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "01-physics",
+      "id": "spring-step",
+      "donor_path": "runtime/motion/src/physical.rs",
+      "donor_blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
+      "symbol": "step",
+      "disposition": "not-applicable",
+      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "01-physics",
+      "id": "contact-position",
+      "donor_path": "runtime/motion/src/cinematic.rs",
+      "donor_blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
+      "symbol": "scene_step_position",
+      "disposition": "not-applicable",
+      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "01-physics",
+      "id": "contact-velocity",
+      "donor_path": "runtime/motion/src/cinematic.rs",
+      "donor_blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
+      "symbol": "scene_step_velocity",
+      "disposition": "not-applicable",
+      "reason": "Physical measured motion is not a simulation; any future visualization must be separately qualified.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-initialize",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_init",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-impulse",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_impulse",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-advance",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_step",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-resize",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_aspect",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-pixels",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_pixels",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "02-materials",
+      "id": "water-stat",
+      "donor_path": "runtime/motion/src/water.rs",
+      "donor_blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "symbol": "water_stat",
+      "disposition": "not-applicable",
+      "reason": "Material and water simulation do not improve the decode qualification.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "03-cinematography",
+      "id": "refraction",
+      "donor_path": "runtime/material/liquid-optics.mjs",
+      "donor_blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
+      "symbol": "refractedHit",
+      "disposition": "not-applicable",
+      "reason": "Do not apply optics effects to evidence pixels.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "03-cinematography",
+      "id": "fresnel",
+      "donor_path": "runtime/material/liquid-optics.mjs",
+      "donor_blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
+      "symbol": "fresnel",
+      "disposition": "not-applicable",
+      "reason": "Do not apply optics effects to evidence pixels.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "04-motion",
+      "id": "morph-retarget",
+      "donor_path": "runtime/material/cinematic.mjs",
+      "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+      "symbol": "retargetMorph",
+      "disposition": "not-applicable",
+      "reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "04-motion",
+      "id": "scene-measure",
+      "donor_path": "runtime/material/cinematic.mjs",
+      "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+      "symbol": "measure",
+      "disposition": "adapt",
+      "reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "04-motion",
+      "id": "scene-frame",
+      "donor_path": "runtime/material/cinematic.mjs",
+      "donor_blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+      "symbol": "frame",
+      "disposition": "not-applicable",
+      "reason": "Only scene-measure is relevant to instrument performance; other motion is optional presentation, not measured physical motion.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "05-behavior-emotion",
+      "id": "preferred-context",
+      "donor_path": "runtime/material/dual-rate-bridge.mjs",
+      "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+      "symbol": "setPreferredContext",
+      "disposition": "not-applicable",
+      "reason": "No emotion or intent inferred from frames.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "05-behavior-emotion",
+      "id": "advance-morph",
+      "donor_path": "runtime/material/dual-rate-bridge.mjs",
+      "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+      "symbol": "advanceFrame",
+      "disposition": "not-applicable",
+      "reason": "No emotion or intent inferred from frames.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "05-behavior-emotion",
+      "id": "read-morph",
+      "donor_path": "runtime/material/dual-rate-bridge.mjs",
+      "donor_blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+      "symbol": "getMorphState",
+      "disposition": "not-applicable",
+      "reason": "No emotion or intent inferred from frames.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "06-pixel-intelligence",
+      "id": "field-publish",
+      "donor_path": "runtime/web/fluid-worker.mjs",
+      "donor_blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
+      "symbol": "publish",
+      "disposition": "adapt",
+      "reason": "Bounded buffer transfer and statistics may receive admitted CameraTHAT results; owner buffer lifetime and no backlog proof required.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "06-pixel-intelligence",
+      "id": "field-stats",
+      "donor_path": "runtime/web/fluid-worker.mjs",
+      "donor_blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
+      "symbol": "stats",
+      "disposition": "adapt",
+      "reason": "Bounded buffer transfer and statistics may receive admitted CameraTHAT results; owner buffer lifetime and no backlog proof required.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "07-sound-frequency",
+      "id": "eq-initialize",
+      "donor_path": "runtime/motion/src/equalizer.rs",
+      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "symbol": "eq_init",
+      "disposition": "blocked",
+      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "07-sound-frequency",
+      "id": "eq-gain",
+      "donor_path": "runtime/motion/src/equalizer.rs",
+      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "symbol": "eq_gain",
+      "disposition": "blocked",
+      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "07-sound-frequency",
+      "id": "eq-bypass",
+      "donor_path": "runtime/motion/src/equalizer.rs",
+      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "symbol": "eq_bypass",
+      "disposition": "blocked",
+      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
+      "runtime": "unverified"
+    },
+    {
+      "group": "07-sound-frequency",
+      "id": "eq-process",
+      "donor_path": "runtime/motion/src/equalizer.rs",
+      "donor_blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "symbol": "eq_process",
+      "disposition": "blocked",
+      "reason": "Voice proposal needs an approved audio fixture and actual audio owner path; no audio in this decode trial.",
+      "runtime": "unverified"
+    }
+  ],
+  "my_world_reviews": [
+    {
+      "id": "MW-01",
+      "feature": "MW-01 Blank invitation",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-02",
+      "feature": "MW-02 Work",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-03",
+      "feature": "MW-03 Home",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-04",
+      "feature": "MW-04 Play",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-05",
+      "feature": "MW-05 Featured highlights",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-06",
+      "feature": "MW-06 Good morning",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-07",
+      "feature": "MW-07 Local weather",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-08",
+      "feature": "MW-08 Personal Radar",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-09",
+      "feature": "MW-09 Five states",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-10",
+      "feature": "MW-10 CCQ Dart",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-11",
+      "feature": "MW-11 Avery Goodman's Eye",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-12",
+      "feature": "MW-12 Four depths",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-13",
+      "feature": "MW-13 Scientist Settings",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-14",
+      "feature": "MW-14 Universal GetTHAT",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-15",
+      "feature": "MW-15 Shell history",
+      "disposition": "not-needed-for-decode-pilot",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-16",
+      "feature": "MW-16 Construction inheritance",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-17",
+      "feature": "MW-17 Privacy and continuity",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    },
+    {
+      "id": "MW-18",
+      "feature": "MW-18 Five Star Delivery",
+      "disposition": "candidate-owner-review",
+      "reason": "No new shell, identity, permission or runtime; only adapt applicable existing owner controls after approval",
+      "runtime": "unverified"
+    }
+  ],
+  "boundaries": {
+    "engine": "Existing qualified engines; no reimplementation",
+    "surface": "Oh Negative primary; ACT V5 separate support",
+    "intelligence": "Pineal owns semantic and Particular Frequency intelligence; no coordinates allocated",
+    "placement": "ClusterTHAT admission; SAH observes",
+    "settings": "Existing TableTHAT/CCKTHAT and compiler owner; no fixed-schema injection",
+    "identity": "Existing Approval Engine and private custody; no new grants",
+    "assembly": "MakeWAY and existing compiler, no new registered order",
+    "data": "Local approved fixtures only; private evidence stays with actual owners"
+  },
+  "receiving": {
+    "oh_negative": "unverified",
+    "act_v5": "unverified",
+    "registered_order": null,
+    "installed": false,
+    "production_accepted": false,
+    "five_star_complete": false
+  },
+  "next_proof": "Run actual owner check-cartridge and compile-cartridge on qualified exact source binary; independently compare emitted payloads; reconcile canonical Gitea, full ACT inheritance, actual registration and native receiving. Rust compiler not available in hosted environment; no compile receipt claimed."
+}

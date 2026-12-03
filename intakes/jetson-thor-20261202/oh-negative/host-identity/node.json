@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.host-identity",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/host-identity.json"
+  ],
+  "input": "Current owner probe; device identity and reservations",
+  "output": "Verified hardware/firmware identity or explicit unknown",
+  "recovery": "Refresh existing owner; do not guess"
+}

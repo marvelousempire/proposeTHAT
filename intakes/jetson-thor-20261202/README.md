@@ -7,3 +7,7 @@ This packet deliberately lives outside the generated inventory until canonical G
 ## Executable qualification
 
 [First bounded synthetic decode gate](qualification/README.md) · [actual sandbox tool test](qualification/sandbox-tool-test.json) · [current Oh Negative capability review](qualification/oh-negative-capability-review.json). Only the utility has been run in a hosted Linux environment; physical fleet and runtime receipt gates remain open. The staged record is now explicitly included in the source regression suite; check exact-head CI before claiming that gate.
+
+## Prudence-first continuation
+
+[Deep investigation](deep-research/README.md) · [shared research packet](deep-research/review-packet.json) · [pinned structural review receipt](deep-research/structural-receipt.json) · [15 five-file Oh Negative source contracts](oh-negative/README.md) · [Go arithmetic receipt](qualification/budget-test.md). 20 claims, 18 calculations, 35 recommendation children (original 15 unchanged), 9 draft Presidential Q Cards, 10 open material gaps. Current council pure functions accepted PARTIAL structure, refused false completion and tampering. Native ResearchTHAT/TWO/HOCC receipts, actual compiler, canonical Gitea and fleet benchmarks remain HOLD. No new parent or generated inventory.

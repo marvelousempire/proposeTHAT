@@ -1,0 +1,5 @@
+ASKED: Produce a grounded scene observation as one bounded reusable MicroSlice.
+
+DO: Preserve named inputs, outputs, settings, owner and refusal/recovery contract. Use parent checks and the existing source compiler. Do not execute physical or production work.
+
+EVIDENCE: Compare reduced/full input and missed-event rate. Required proof, not observed. Source-only composition until native owner receiving.

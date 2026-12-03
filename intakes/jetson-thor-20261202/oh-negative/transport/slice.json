@@ -1,0 +1,44 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "jetson-thor.transport",
+  "title": "Calculate and compare data movement",
+  "recommendation_ids": [
+    "jetson-thor-r13",
+    "jetson-thor-r24",
+    "jetson-thor-r25",
+    "jetson-thor-r31"
+  ],
+  "owners": [
+    "NetworkTHAT",
+    "Pineal",
+    "CameraTHAT"
+  ],
+  "inputs": [
+    "Bounded camera scenario and approved transfer receipts"
+  ],
+  "outputs": [
+    "Calculated budget plus separately labeled observed results"
+  ],
+  "settings": [
+    "payload limit, mode, link rate"
+  ],
+  "dependencies": [
+    "Existing authorized owner interface; exact source and runtime readback required",
+    "Current private evidence and approved receipt boundary"
+  ],
+  "refusal": "Invalid dimensions, unsupported transfer or stale source",
+  "recovery": "Refuse invalid input; compare prior qualified path",
+  "acceptance": "Go arithmetic smoke then actual throughput and zero-copy/custody proof",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "jetson-thor.transport",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent Niece/owner result receiver; exact binding unverified"
+}

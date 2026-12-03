@@ -1,0 +1,40 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "jetson-thor.decode",
+  "title": "Decode one bounded approved frame stream",
+  "recommendation_ids": [
+    "jetson-thor-r01",
+    "jetson-thor-r23"
+  ],
+  "owners": [
+    "CameraTHAT"
+  ],
+  "inputs": [
+    "Owned fixture and codec profile"
+  ],
+  "outputs": [
+    "Timestamped decoded frame or refusal; separate software/hardware receipts"
+  ],
+  "settings": [
+    "size, format, stream count"
+  ],
+  "dependencies": [
+    "Existing authorized owner interface; exact source and runtime readback required",
+    "Current private evidence and approved receipt boundary"
+  ],
+  "refusal": "Unsupported codec, expired permission or stale source",
+  "recovery": "Close only trial and preserve fixture",
+  "acceptance": "Same fixture bytes; full frame count and actual decode path",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "jetson-thor.decode",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent Niece/owner result receiver; exact binding unverified"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "jetson-thor.prefix-reuse",
+  "title": "Validate exact reusable conversational state",
+  "recommendation_ids": [
+    "jetson-thor-r17",
+    "jetson-thor-r18"
+  ],
+  "owners": [
+    "Pineal",
+    "ClusterTHAT",
+    "Hermes"
+  ],
+  "inputs": [
+    "Token sequence, model and scope-bound cache reference"
+  ],
+  "outputs": [
+    "Match/recompute decision and measured receipt"
+  ],
+  "settings": [
+    "session/model scope, epoch, freshness"
+  ],
+  "dependencies": [
+    "Existing authorized owner interface; exact source and runtime readback required",
+    "Current private evidence and approved receipt boundary"
+  ],
+  "refusal": "Changed prefix, scope mismatch or uncertain cache",
+  "recovery": "Recompute only authorized work; no cross-scope sharing",
+  "acceptance": "Cold/warm matched/mismatched prefix and privacy tests",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "jetson-thor.prefix-reuse",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent Niece/owner result receiver; exact binding unverified"
+}

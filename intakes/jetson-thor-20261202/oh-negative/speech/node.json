@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.speech",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/speech.json"
+  ],
+  "input": "Owned audio fixture and exact recognizer",
+  "output": "Partial/final text with timestamps, uncertainty",
+  "recovery": "Stop only trial; retain no unauthorized recording"
+}

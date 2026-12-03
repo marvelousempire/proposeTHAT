@@ -19,7 +19,7 @@ class JetsonThorIntake(unittest.TestCase):
     def test_recommendations_and_review(self):
         recommendations = json.loads((INTAKE / 'recommendations.json').read_text())
         ids = [r['id'] for r in recommendations['recommendations']]
-        self.assertEqual(ids, [f'jetson-thor-r{i:02}' for i in range(1, 16)])
+        self.assertEqual(ids, [f'jetson-thor-r{i:02}' for i in range(1, 36)])
         review = json.loads((INTAKE / 'qualification' / 'oh-negative-capability-review.json').read_text())
         rows = review['cinematic_declarations']
         self.assertEqual(len(rows), 24)

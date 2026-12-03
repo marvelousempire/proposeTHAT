@@ -1,0 +1,41 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "jetson-thor.sensor-clock",
+  "title": "Validate observation time and calibration",
+  "recommendation_ids": [
+    "jetson-thor-r07",
+    "jetson-thor-r26"
+  ],
+  "owners": [
+    "Pineal",
+    "CameraTHAT"
+  ],
+  "inputs": [
+    "Typed observations and clock/calibration provenance"
+  ],
+  "outputs": [
+    "Time-aligned observation or stale/error state"
+  ],
+  "settings": [
+    "age budget, clock tolerance, calibration revision"
+  ],
+  "dependencies": [
+    "Existing authorized owner interface; exact source and runtime readback required",
+    "Current private evidence and approved receipt boundary"
+  ],
+  "refusal": "Missing/reordered/stale sample",
+  "recovery": "Wait for fresh observation; never replay physical effect",
+  "acceptance": "Inject missing/reordered samples; explicit refusal",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "jetson-thor.sensor-clock",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent Niece/owner result receiver; exact binding unverified"
+}

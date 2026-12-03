@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.simulation",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/simulation.json"
+  ],
+  "input": "Owned simulation state, candidate prediction",
+  "output": "Predicted state and error, explicitly simulated",
+  "recovery": "Stop simulation only"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.prefix-reuse",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/prefix-reuse.json"
+  ],
+  "input": "Token sequence, model and scope-bound cache reference",
+  "output": "Match/recompute decision and measured receipt",
+  "recovery": "Recompute only authorized work; no cross-scope sharing"
+}

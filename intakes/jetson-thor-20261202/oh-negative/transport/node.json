@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.transport",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/transport.json"
+  ],
+  "input": "Bounded camera scenario and approved transfer receipts",
+  "output": "Calculated budget plus separately labeled observed results",
+  "recovery": "Refuse invalid input; compare prior qualified path"
+}
