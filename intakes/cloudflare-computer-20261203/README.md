@@ -24,3 +24,5 @@ This review examined GitHub main trees, selected source files and relevant newer
 [07 — Native application shells and compiled TypeScript](07-native-desktop-alternatives.md) compares existing Tauri and Electron ownership with Electrobun, Perry, Feather and Dioxus. Source study only; no replacement or install.
 
 [08 — Outperform the component stack by fulfilling Oh Negative's promise](08-oh-negative-whole-system-qualification.md) preserves the December 3 founder direction, existing owner gates, first integrated witness and [TableTHAT-ready qualification attendance](08-qualification-attendance.csv). No benchmark superiority or production adoption claimed.
+
+[09 — Pineal forensic audit and selective harvesting](09-pineal-forensic-harvest.md) joins the founder's manufacturing-industry correction, actual Pineal source and existing cherrypickTHAT skill. [71 capability rows](09-pineal-capability-attendance.csv) and [26 donor selections](09-cherrypick-attendance.csv) preserve owner identity and held work; [audit receipt](09-source-audit.json).
