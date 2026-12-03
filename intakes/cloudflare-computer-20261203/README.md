@@ -22,3 +22,5 @@ This review examined GitHub main trees, selected source files and relevant newer
 [06 — pgrust and Turso](06-rust-database-alternatives.md) adds the verified upstream source comparison, existing-work search and independent local qualification order. The [source receipt](rust-database-source-receipt.json) records exact revisions and unresolved Forge access. HOLD; no migration or runtime acceptance.
 
 [07 — Native application shells and compiled TypeScript](07-native-desktop-alternatives.md) compares existing Tauri and Electron ownership with Electrobun, Perry, Feather and Dioxus. Source study only; no replacement or install.
+
+[08 — Outperform the component stack by fulfilling Oh Negative's promise](08-oh-negative-whole-system-qualification.md) preserves the December 3 founder direction, existing owner gates, first integrated witness and [TableTHAT-ready qualification attendance](08-qualification-attendance.csv). No benchmark superiority or production adoption claimed.
