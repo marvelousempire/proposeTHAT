@@ -7,6 +7,8 @@ on:
       - 'schemas/**'
       - 'tests/**'
       - 'Makefile'
+      - 'intakes/home-assistant-20261201/assimilation/**'
+      - 'intakes/home-assistant-20261201/oh-negative/**'
       - '.github/workflows/research-v2.yml'
   pull_request:
     types: [opened, reopened, synchronize]
@@ -50,3 +52,6 @@ jobs:
       - run: make audit-experiments
       - name: Test actual evidence qualification
         run: cd tools/qualification-proof && go test ./...
+
+      - name: Verify registered Node 22 toolchain and qualify Home Assistant expression
+        run: make home-assistant-test
