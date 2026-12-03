@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import net from 'node:net';
+import assert from 'node:assert/strict';
+assert.equal(fs.existsSync('/mnt/data'), false);
+assert.equal(fs.existsSync('/proc/self'), false);
+assert.equal(fs.existsSync('/etc/passwd'), false);
+assert.equal(process.env.CF_LAB_HOST_SENTINEL, undefined);
+assert.throws(()=>fs.writeFileSync('/input/probe.mjs','mutate'),e=>e.code==='EROFS');
+fs.writeFileSync('/output/isolation-witness','ok');
+const denied=await new Promise((resolve,reject)=>{const s=net.connect({host:'192.0.2.1',port:80});s.setTimeout(1500,()=>{s.destroy();reject(Error('network timeout, not refusal'))});s.on('connect',()=>{s.destroy();reject(Error('network unexpectedly connected'))});s.on('error',e=>resolve(e.code));});
+assert.ok(['ENETUNREACH','EHOSTUNREACH','EACCES','EPERM'].includes(denied),denied);
+console.log(JSON.stringify({host_paths_hidden:true,proc_absent:true,host_environment_hidden:true,inputs_readonly:true,output_writable:true,network_refused:denied}));
