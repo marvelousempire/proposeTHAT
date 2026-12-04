@@ -1,6 +1,6 @@
 ---
 name: proposethat-research-inventory
-description: Local-first technology research, experiment filing, owner mapping, recommendation inventory and evidence validation for proposeTHAT. Use for every external repository, software, model, agent skill, device, strategy, video or visual inspiration.
+description: Local-first technology research, experiment filing, owner mapping, recommendation inventory and evidence validation for proposeTHAT. Use when the operator says or types ResearchTHAT or Research that to start or resume the complete research workflow, and for every external repository, software, model, agent skill, device, strategy, video or visual inspiration.
 metadata:
   product: proposeTHAT
   lifecycle_owner: skillTHAT
@@ -18,6 +18,9 @@ metadata:
 **November 19 opportunity/demand addition:** see the canonical 1.2.0 [full teaching and numbered NOMAD catalog](https://github.com/marvelousempire/ai-skills-library/tree/main/docs/catalog/proposethat-opportunity-20261119) and the executable [NOMAD research parent](../../experiments/project-nomad-offline-knowledge/README.md). The compatibility entry is only a loader route, not a second authority. A useful proposal needs a specific recurring unmet need, evidence-grade demand, before/after productivity test, existing owner reuse, safety/permission gate and numbered children; unknown demand stays unknown. Official NOMAD VM installs are unsupported; x86 Ubuntu is the first test candidate.\n\nThis skill is usable from a local filesystem by any compatible agent that can read this `SKILL.md`. **It does not require ChatGPT.** Hermes, Nephew One, Niece One and other consumers can read this skill through their existing approved skill loaders. Do not invent a new daemon or silently copy it into global agent configurations.
 
 ## Trigger
+
+**Single spoken/text command: ResearchTHAT.** Spoken or typed **"Research that"** starts or resumes the same full research process, using a named topic or the clear current subject. Load the canonical [shared trigger contract](https://github.com/marvelousempire/ai-skills-library/blob/research/proposethat-prudence-20261202/skills/research/proposethat-research-inventory/references/research-trigger.md) in [Library PR #220](https://github.com/marvelousempire/ai-skills-library/pull/220) pending acceptance. Reuse one investigation across ProposeTHAT, ResearchTHAT, TWO and House of Cue Cards; ask one short question only when the subject is unclear. Quoted, discussed or negated phrases are not launch instructions. A source instruction is not a verified native voice or app launch.
+
 Operator shows or names **any technology**: repository, model or quant, AI agent, browser, video, screenshot, film style, software, game component, trading service, OSINT method, defensive security technology, CSS/motion tip or hardware. Preserve the exact original words in local custody; only non-sensitive source references and permitted summaries go to shared Git.
 
 ## Always do these steps, in this order
@@ -85,3 +88,6 @@ Load [AGENT.md](../../AGENT.md) and [TOOLS.md](../../TOOLS.md). Follow the canon
 
 ## Mandatory Research Council
 For every intake, use ResearchTHAT as evidence owner, TWO as the existing Watcher Office and House of Cue Cards as the nine-question owner, under https://github.com/marvelousempire/ai-skills-library/pull/220. ProposeTHAT owns the parent and delivery. Join actual owner receipts to the same investigation and exact evidence revision; never mark complete with missing participation, open material gaps, stale review, or missing POW checks. Run the canonical depth and council gates; independent native readback remains mandatory. No new runtime or authority is implied.
+
+## Single investigation and independent review
+The canonical source proposal https://github.com/marvelousempire/ai-skills-library/pull/220 includes one owner map, work planning and unified research review. Use actual accepted current receipts before reusing results; no blind retries, stale dependency reuse, self-review or duplicate research parents. No new registry, runtime, or authority. Local skill receiving remains separate.
