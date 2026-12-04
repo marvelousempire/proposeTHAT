@@ -1,0 +1,304 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "colibri-2-3",
+    "kind": "software",
+    "source": "https://github.com/JustVugg/colibri",
+    "reviewed_at": "2026-12-04",
+    "upstream_revision": "2a89b1db88c2dac71d365c11385522da45e2e3b3",
+    "license": "Apache-2.0",
+    "prior_reviews": [
+      "experiments/colibri-2-3/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Evaluate a local inference runtime against existing Inkling and Qwen owners",
+    "expected_result": "Measured useful-answer improvements without disrupting current services",
+    "acceptance": [
+      "Fixed public correctness and strict-tool fixtures pass",
+      "Measure cold/warm application-visible P50/P95/P99 latency and memory",
+      "Prove isolation and experiment-only rollback"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "stackTHAT",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "Automata",
+      "ACT V5",
+      "Hermes",
+      "ModelTHAT",
+      "BenchmarkTHAT",
+      "Pineal",
+      "MakeTHAT"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "Existing Inkling MLX/vLLM study and Hermes local-model lineup; dated evidence, fresh host state required",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "open_owners": [
+      "Verify all original product owners and accepted runtime evidence"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Publisher reports hierarchical expert placement and Metal/CUDA/Vulkan backends; local advantage unverified",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Existing owner routing, protected defaults and application acceptance requirements",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Local model serving and tool-compatible inference"
+    ],
+    "reusable_parts": [
+      "Inkling runtime comparison",
+      "Qwen coding runtime comparison",
+      "Bounded MoE offload",
+      "Strict tool compatibility",
+      "Cross-platform acceleration",
+      "Image editing adapter evaluation"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT must provide fresh owner observations",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured Apple Silicon runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured NVIDIA GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "C toolchain and selected platform GPU backend; exact dependency closure not yet reviewed",
+      "Compatible separately licensed model weights; no downloads performed"
+    ],
+    "installed_runtime_evidence": [],
+    "format": null,
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current toolchain and host availability unverified"
+      },
+      {
+        "id": "dgx-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current configuration and service contention unverified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Workload partition and service coordination unverified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Network, staged transfer and owner outputs unmeasured"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No verified cross-vendor model sharding; irrelevant to non-model candidates unless later justified"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No model or program placement qualified from source metadata"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Unreviewed source and dependencies",
+      "Unknown current hardware capacity and permission scope"
+    ],
+    "data_boundary": "Authorized isolated execution using local fixed fixtures; no private-data egress, network changes or shared service replacement",
+    "authorization": "verified-effect",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/colibri-2-3",
+    "setup_state": "prepared",
+    "test_state": "passed",
+    "test_plan": [
+      "Pin exact source, license and dependency closure",
+      "Compare current owners and hardware",
+      "Run isolated original-behavior check",
+      "Prove same-work result and rollback"
+    ],
+    "rollback": "No production effect; abandon isolated experiment only"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Isolated local CLI arithmetic only; no app, routing or speed qualification. Product receiving and end-to-end acceptance remain unverified.",
+    "next_action": "Fresh eligible model capacity, qualified ClusterTHAT/Pineal integration and same-chat latency comparison",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "verified",
+      "reference": "experiments/colibri-2-3/component-proof.json",
+      "observed_at": "2026-12-04"
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

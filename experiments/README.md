@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**42 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**45 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -23,12 +23,14 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Security | [crowdstrike falcon local security](../experiments/crowdstrike-falcon-local-security/) · [record](../records/crowdstrike-falcon-local-security.v2.json) | [upstream](https://www.crowdstrike.com/en-us/platform/) | RESEARCH | Unverified | Unverified |
 | Security | [pentest agent suite claude](../experiments/pentest-agent-suite-claude/) · [record](../records/pentest-agent-suite-claude.v2.json) | [upstream](https://github.com/H-mmer/pentest-agents) | HOLD | Unverified | Unverified |
 | Security | [private open source security stack](../experiments/private-open-source-security-stack/) · [record](../records/private-open-source-security-stack.v2.json) | [upstream](https://github.com/wazuh/wazuh) | RESEARCH | Unverified | Unverified |
+| Skills | [netops skill](../experiments/netops-skill/) · [record](../records/netops-skill.v2.json) | [upstream](https://github.com/Con-Benksl/NetOps) | HOLD | Unverified | Verified |
 | Tools & applications | [act v2 wordpress watch retarget](../experiments/act-v2-wordpress-watch-retarget/) · [record](../records/act-v2-wordpress-watch-retarget.v2.json) | [upstream](https://gitmore.app/averygoodman/act-v2) | HOLD | Unverified | Unverified |
 | Tools & applications | [agent reach](../experiments/agent-reach/) · [record](../records/agent-reach.v2.json) | [upstream](https://github.com/Panniantong/Agent-Reach) | HOLD | Unverified | Unverified |
 | Tools & applications | [arc sort 0 1 1](../experiments/arc-sort-0-1-1/) · [record](../records/arc-sort-0-1-1.v2.json) | [upstream](https://github.com/Athlitix/arcsort) | HOLD | Unverified | Unverified |
 | Tools & applications | [avery eye setting to actor](../experiments/avery-eye-setting-to-actor/) · [record](../records/avery-eye-setting-to-actor.v2.json) | [upstream](https://github.com/marvelousempire/ai-skills-library/pull/162) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [avery goodman ai swarm](../experiments/avery-goodman-ai-swarm/) · [record](../records/avery-goodman-ai-swarm.v2.json) | [upstream](https://github.com/marvelousempire/hello-averygoodman/pull/5) | HOLD | Unverified | Unverified |
 | Tools & applications | [brain2qwerty](../experiments/brain2qwerty/) · [record](../records/brain2qwerty.v2.json) | [upstream](https://github.com/facebookresearch/brain2qwerty) | HOLD | Unverified | Unverified |
+| Tools & applications | [colibri 2 3](../experiments/colibri-2-3/) · [record](../records/colibri-2-3.v2.json) | [upstream](https://github.com/JustVugg/colibri) | HOLD | Unverified | Verified |
 | Tools & applications | [cray 1 vector mask chaining](../experiments/cray-1-vector-mask-chaining/) · [record](../records/cray-1-vector-mask-chaining.v2.json) | [upstream](https://gitmore.app/nephew/philosophy-particular-frequency-node-model/src/commit/50c38984357d34acf3b5f0e32f37afcc294a4954/docs/historical-simd-vector-mapping.md) | HOLD | Unverified | Unverified |
 | Tools & applications | [drone that private flying scout](../experiments/drone-that-private-flying-scout/) · [record](../records/drone-that-private-flying-scout.v2.json) | [upstream](https://github.com/marvelousempire/imaginethat/tree/main/programs/2026-11-16-drone-that-private-scout) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [gitea broken push mirrors 8](../experiments/gitea-broken-push-mirrors-8/) · [record](../records/gitea-broken-push-mirrors-8.v2.json) | [upstream](https://gitmore.app/) | HOLD | Unverified | Unverified |
@@ -51,6 +53,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [rust anything](../experiments/rust-anything/) · [record](../records/rust-anything.v2.json) | [upstream](https://github.com/erkamyaman/rust-anything) | HOLD | Unverified | Unverified |
 | Tools & applications | [stackthat productivity value opportunities](../experiments/stackthat-productivity-value-opportunities/) · [record](../records/stackthat-productivity-value-opportunities.v2.json) | [upstream](https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/references/stackthat-productivity-opportunities.v1.json) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [trackthat live vision mixer](../experiments/trackthat-live-vision-mixer/) · [record](../records/trackthat-live-vision-mixer.v2.json) | [upstream](https://github.com/marvelousempire/camera-that) | HOLD | Unverified | Unverified |
+| Tools & applications | [unkernel](../experiments/unkernel/) · [record](../records/unkernel.v2.json) | [upstream](https://github.com/pithings/unkernel) | HOLD | Unverified | Verified |
 | Tools & applications | [unsloth studio mac mlx gap](../experiments/unsloth-studio-mac-mlx-gap/) · [record](../records/unsloth-studio-mac-mlx-gap.v2.json) | [upstream](https://unsloth.ai/docs/new/studio/install) | HOLD | Unverified | Unverified |
 
 [Machine-readable inventory](../inventory/experiments.json) · [Research method](../docs/RESEARCH-AND-PROVING-ENGINE-V2.md)

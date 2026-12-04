@@ -1,0 +1,88 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "netops-skill",
+  "recorded_at": "2026-12-04",
+  "provenance": "https://github.com/Con-Benksl/NetOps/tree/7f5a5d62d0f1900a72808064d1c535e7646d9061",
+  "recommendations": [
+    {
+      "id": "netops-skill-r01",
+      "title": "Segment diagnosis",
+      "role": "Attribute observed failures to client, local network, VPS ingress, proxy routing, exit or destination",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "NetworkTHAT",
+        "YouSirJuan"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/netops-skill/review.md",
+      "why": "Upstream supplies a root NetOps router and five workflows: start, scan, build, fix and manage, plus a Python standard-library CLI. Its principal value is diagnosis of the failing connection segment while preserving the agent's own path. This overlaps NetworkTHAT/YouSirJuan and MonitorTHAT; reuse evidence and control-channel concepts through those owners rather than introducing a second network authority. README requires Python 3.10\u20133.14 for CLI; optional skill installer requires Node 22.20+. No installer is needed for source review. README recommends v0.6.0, but this intake pins the inspected source commit, not a verified release artifact. The gate returns allow/warn, not an unconditional deny; a risk acknowledgment is not our execution authorization. Local DNS, routes, firewall, TUN and proxy changes remain outside this research request. First test synthetic redaction, attribution, target scope and same-path recovery fixtures in proven isolation; later bounded observations need explicit target scope. No scan, SSH, scheduled monitor or network mutation was performed. Independent security and effectiveness evidence remains absent.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "receiving": {
+        "function_owner": "NetworkTHAT",
+        "result_owner": "Independent owner readback"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "netops-skill-r02",
+      "title": "Control-channel protection",
+      "role": "Evaluate dependency detection and explicit recovery contracts before network changes",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "NetworkTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/netops-skill/review.md",
+      "why": "Upstream supplies a root NetOps router and five workflows: start, scan, build, fix and manage, plus a Python standard-library CLI. Its principal value is diagnosis of the failing connection segment while preserving the agent's own path. This overlaps NetworkTHAT/YouSirJuan and MonitorTHAT; reuse evidence and control-channel concepts through those owners rather than introducing a second network authority. README requires Python 3.10\u20133.14 for CLI; optional skill installer requires Node 22.20+. No installer is needed for source review. README recommends v0.6.0, but this intake pins the inspected source commit, not a verified release artifact. The gate returns allow/warn, not an unconditional deny; a risk acknowledgment is not our execution authorization. Local DNS, routes, firewall, TUN and proxy changes remain outside this research request. First test synthetic redaction, attribution, target scope and same-path recovery fixtures in proven isolation; later bounded observations need explicit target scope. No scan, SSH, scheduled monitor or network mutation was performed. Independent security and effectiveness evidence remains absent.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "receiving": {
+        "function_owner": "NetworkTHAT",
+        "result_owner": "Independent owner readback"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "netops-skill-r03",
+      "title": "Redacted diagnostic bundles",
+      "role": "Preserve vantage, time, confidence and limitations in private JSON evidence",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "MonitorTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/netops-skill/review.md",
+      "why": "Upstream supplies a root NetOps router and five workflows: start, scan, build, fix and manage, plus a Python standard-library CLI. Its principal value is diagnosis of the failing connection segment while preserving the agent's own path. This overlaps NetworkTHAT/YouSirJuan and MonitorTHAT; reuse evidence and control-channel concepts through those owners rather than introducing a second network authority. README requires Python 3.10\u20133.14 for CLI; optional skill installer requires Node 22.20+. No installer is needed for source review. README recommends v0.6.0, but this intake pins the inspected source commit, not a verified release artifact. The gate returns allow/warn, not an unconditional deny; a risk acknowledgment is not our execution authorization. Local DNS, routes, firewall, TUN and proxy changes remain outside this research request. First test synthetic redaction, attribution, target scope and same-path recovery fixtures in proven isolation; later bounded observations need explicit target scope. No scan, SSH, scheduled monitor or network mutation was performed. Independent security and effectiveness evidence remains absent.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "receiving": {
+        "function_owner": "MonitorTHAT",
+        "result_owner": "Independent owner readback"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "netops-skill-r04",
+      "title": "Exact-plan change review",
+      "role": "Compare upstream planned-change receipts with existing owner authorization and rollback",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "Automata",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/netops-skill/review.md",
+      "why": "Upstream supplies a root NetOps router and five workflows: start, scan, build, fix and manage, plus a Python standard-library CLI. Its principal value is diagnosis of the failing connection segment while preserving the agent's own path. This overlaps NetworkTHAT/YouSirJuan and MonitorTHAT; reuse evidence and control-channel concepts through those owners rather than introducing a second network authority. README requires Python 3.10\u20133.14 for CLI; optional skill installer requires Node 22.20+. No installer is needed for source review. README recommends v0.6.0, but this intake pins the inspected source commit, not a verified release artifact. The gate returns allow/warn, not an unconditional deny; a risk acknowledgment is not our execution authorization. Local DNS, routes, firewall, TUN and proxy changes remain outside this research request. First test synthetic redaction, attribution, target scope and same-path recovery fixtures in proven isolation; later bounded observations need explicit target scope. No scan, SSH, scheduled monitor or network mutation was performed. Independent security and effectiveness evidence remains absent.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "receiving": {
+        "function_owner": "Automata",
+        "result_owner": "Independent owner readback"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

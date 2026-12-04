@@ -1,0 +1,14 @@
+{
+  "scope": "Isolated local CLI arithmetic only; no app, routing or speed qualification",
+  "runtime": "Colibri2.3.0 macOS arm64 qwen36 CPU; existing local Qwen3 8B Q8 GGUF; differs from MLX production model",
+  "result": "57",
+  "process_wall_seconds": 9.157926415995462,
+  "includes_load": true,
+  "archive_sha256": "979c2ee33e6e272de11769e7c96820bf1c16ca06256978f8fce35f6da8878fb3",
+  "dependency": "Official Homebrew libomp23.1.7 arm64_sequoia bottle, SHA256fb1add8ed517bc2a4af1e2e370f88dadb1fb89e453d9869bb875e9a9b2134ad5; isolated binary load path adapted and ad-hoc signed; original retained",
+  "capacity_hold": "Fresh FiveMac SAH reading:356.8MiB free swap below existing950MiB guard; own candidate stopped. DGX GPU95% utilized and17346MiB available; no model placed.",
+  "same_chat_speed_verified": false,
+  "schema": "proposethat.component-proof/v1",
+  "observed_at": "2026-12-04",
+  "production_changed": false
+}

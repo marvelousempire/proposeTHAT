@@ -1,0 +1,66 @@
+{
+  "scope": "Offline Node worker guest with no host mounts, network or device bridges; no app bridge",
+  "npm_package": "unkernel@0.3.0-261202-b033dc7",
+  "npm_integrity_verified": true,
+  "source_difference": "Published npm package predates reviewed mainb5d17268ce93aabc30aa846c31b27b343575cd12; not claimed identical",
+  "smoke": {
+    "package": "0.3.0-261202-b033dc7",
+    "network": false,
+    "host_mounts": false,
+    "devices": false,
+    "complete": true,
+    "boot_ms": 65.37549999999999,
+    "identity": {
+      "stdout": "Linux\naarch64\n",
+      "stderr": "",
+      "exitCode": 0,
+      "signal": null,
+      "wall_ms": 128.313125
+    },
+    "work": {
+      "stdout": "57",
+      "stderr": "",
+      "exitCode": 0,
+      "signal": null,
+      "wall_ms": 2.2653329999999983
+    },
+    "boundary": {
+      "stdout": "",
+      "stderr": "",
+      "exitCode": 0,
+      "signal": null,
+      "wall_ms": 2.316207999999989
+    },
+    "shutdown": {
+      "code": 0,
+      "reason": "halt",
+      "kind": "halt"
+    }
+  },
+  "snapshot": {
+    "package": "0.3.0-261202-b033dc7",
+    "complete": true,
+    "network": false,
+    "host_mounts": false,
+    "snapshot_bytes": 16844289,
+    "snapshot_sha256": "a94265f7997aff3786dd3f492f6aaad3d5ddab2ac614b01104c6617fa298e9ab",
+    "restored": {
+      "stdout": "retained-work-57",
+      "stderr": "",
+      "exitCode": 0,
+      "signal": null
+    },
+    "master_unchanged": true,
+    "changed_kernel_refused": true,
+    "refusal": "BootError: snapshot: saved by another kernel build (\"wrong-kernel\", this one is \"Linux version 7.3.4+ (unkernel@unkernel) (Ubuntu clang version 22.1.8 (++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80), LLD 22.1.8 (https://github.com/llvm/llvm-project.git 7e959b5dadcfdde3162f33655eb8ee05d0817873)) #c7a405545d92 Tue Dec  1 05:18:16 UTC 2026\")",
+    "shutdown": {
+      "code": 0,
+      "reason": "halt",
+      "kind": "halt"
+    }
+  },
+  "app_receiving_verified": false,
+  "schema": "proposethat.component-proof/v1",
+  "observed_at": "2026-12-04",
+  "production_changed": false
+}

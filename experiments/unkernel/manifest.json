@@ -1,0 +1,20 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "unkernel",
+  "kind": "software",
+  "review_date": "2026-12-04",
+  "status": "component-tested-adoption-held",
+  "upstream": {
+    "url": "https://github.com/pithings/unkernel",
+    "revision": "b5d17268ce93aabc30aa846c31b27b343575cd12",
+    "license": "GPL-2.0 kernel; MIT SDK; component review required"
+  },
+  "installed": false,
+  "tested": true,
+  "default_service_changed": false,
+  "cloud_inference_allowed": false,
+  "private_data_egress_allowed": false,
+  "door": null,
+  "port": null,
+  "proof": "component-proof.json"
+}

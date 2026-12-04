@@ -1,0 +1,14 @@
+{
+  "scope": "23 upstream control-channel tests and one declared local ClusterTHAT diagnostic; no repairs or network mutations",
+  "tests_passed": 23,
+  "target": "Existing ClusterTHAT loopback19432 /healthz",
+  "dns": "passed",
+  "tcp": "passed",
+  "http_head": 404,
+  "independent_http_get": 200,
+  "interpretation": "Method mismatch; not a transport outage. Upstream HEAD behavior differs from GET.",
+  "network_owner_receiving_verified": false,
+  "schema": "proposethat.component-proof/v1",
+  "observed_at": "2026-12-04",
+  "production_changed": false
+}

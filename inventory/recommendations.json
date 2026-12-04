@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 220,
-  "experiment_count": 42,
+  "count": 233,
+  "experiment_count": 45,
   "entries": [
     {
       "id": "act-v2-wordpress-watch-retarget-r01",
@@ -964,6 +964,122 @@
       "next_test": "Verify source license, owner overlap, actual requirements and run bounded approved local test",
       "function_owner": "Nephew One / accepted implementation owner",
       "result_owner": "Niece One / independent result receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "colibri-2-3-r01",
+      "parent_id": "colibri-2-3",
+      "title": "Inkling runtime comparison",
+      "role": "Compare Colibri with existing MLX/vLLM Inkling lanes",
+      "result": "Same-task correctness, prompt processing, first useful answer, completion and peak memory",
+      "owners": [
+        "Hermes",
+        "ModelTHAT",
+        "BenchmarkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/colibri-2-3/review.md",
+      "why": "Release adds a potentially reusable capability; no local superiority is established.",
+      "next_test": "Fresh owner capacity probe, reviewed dependency closure, proven OS sandbox and fixed public fixture; no production switch.",
+      "function_owner": "Hermes",
+      "result_owner": "BenchmarkTHAT independent readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "colibri-2-3-r02",
+      "parent_id": "colibri-2-3",
+      "title": "Qwen coding runtime comparison",
+      "role": "Evaluate the supported Qwen3-Coder GGUF separately from existing Qwen variants",
+      "result": "Quality and P50/P95/P99 visible latency under equal context/output limits",
+      "owners": [
+        "Hermes",
+        "BenchmarkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/colibri-2-3/review.md",
+      "why": "Release adds a potentially reusable capability; no local superiority is established.",
+      "next_test": "Fresh owner capacity probe, reviewed dependency closure, proven OS sandbox and fixed public fixture; no production switch.",
+      "function_owner": "Hermes",
+      "result_owner": "BenchmarkTHAT independent readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "colibri-2-3-r03",
+      "parent_id": "colibri-2-3",
+      "title": "Bounded MoE offload",
+      "role": "Evaluate CPU/RAM/SSD expert placement only when resident inference cannot fit",
+      "result": "Measured cold/warm stalls, storage reads, memory and useful response time",
+      "owners": [
+        "ClusterTHAT",
+        "Pineal",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/colibri-2-3/review.md",
+      "why": "Release adds a potentially reusable capability; no local superiority is established.",
+      "next_test": "Fresh owner capacity probe, reviewed dependency closure, proven OS sandbox and fixed public fixture; no production switch.",
+      "function_owner": "ClusterTHAT",
+      "result_owner": "BenchmarkTHAT independent readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "colibri-2-3-r04",
+      "parent_id": "colibri-2-3",
+      "title": "Strict tool compatibility",
+      "role": "Exercise nullable strict arguments, valid JSON, seeds and exact-prefix cache behavior",
+      "result": "Valid tool arguments, no unintended effects, reproducible refusal and recovery",
+      "owners": [
+        "Hermes",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/colibri-2-3/review.md",
+      "why": "Release adds a potentially reusable capability; no local superiority is established.",
+      "next_test": "Fresh owner capacity probe, reviewed dependency closure, proven OS sandbox and fixed public fixture; no production switch.",
+      "function_owner": "Hermes",
+      "result_owner": "BenchmarkTHAT independent readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "colibri-2-3-r05",
+      "parent_id": "colibri-2-3",
+      "title": "Cross-platform acceleration",
+      "role": "Qualify Metal, CUDA and Vulkan independently on actual available hosts",
+      "result": "Per-host backend identity, output parity and throughput with no shared-VRAM assumption",
+      "owners": [
+        "ClusterTHAT",
+        "MonitorTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/colibri-2-3/review.md",
+      "why": "Release adds a potentially reusable capability; no local superiority is established.",
+      "next_test": "Fresh owner capacity probe, reviewed dependency closure, proven OS sandbox and fixed public fixture; no production switch.",
+      "function_owner": "ClusterTHAT",
+      "result_owner": "BenchmarkTHAT independent readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "colibri-2-3-r06",
+      "parent_id": "colibri-2-3",
+      "title": "Image editing adapter evaluation",
+      "role": "Assess the upstream local image-edit endpoint against existing image owners",
+      "result": "Fixture fidelity, latency, privacy and exact owner receiving before adoption",
+      "owners": [
+        "MakeTHAT",
+        "That Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/colibri-2-3/review.md",
+      "why": "Release adds a potentially reusable capability; no local superiority is established.",
+      "next_test": "Fresh owner capacity probe, reviewed dependency closure, proven OS sandbox and fixed public fixture; no production switch.",
+      "function_owner": "MakeTHAT",
+      "result_owner": "BenchmarkTHAT independent readback",
       "adoption_receipt": null
     },
     {
@@ -2281,6 +2397,82 @@
       "next_test": "Owner changes the gateway order in the UGOS UI; ClusterThat then verifies read-only and, if clean, disables nas-egress-via-dgx with a backup.",
       "function_owner": "Nephew One / accepted source owner",
       "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "netops-skill-r01",
+      "parent_id": "netops-skill",
+      "title": "Segment diagnosis",
+      "role": "Attribute observed failures to client, local network, VPS ingress, proxy routing, exit or destination",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "NetworkTHAT",
+        "YouSirJuan"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/netops-skill/review.md",
+      "why": "Upstream supplies a root NetOps router and five workflows: start, scan, build, fix and manage, plus a Python standard-library CLI. Its principal value is diagnosis of the failing connection segment while preserving the agent's own path. This overlaps NetworkTHAT/YouSirJuan and MonitorTHAT; reuse evidence and control-channel concepts through those owners rather than introducing a second network authority. README requires Python 3.10–3.14 for CLI; optional skill installer requires Node 22.20+. No installer is needed for source review. README recommends v0.6.0, but this intake pins the inspected source commit, not a verified release artifact. The gate returns allow/warn, not an unconditional deny; a risk acknowledgment is not our execution authorization. Local DNS, routes, firewall, TUN and proxy changes remain outside this research request. First test synthetic redaction, attribution, target scope and same-path recovery fixtures in proven isolation; later bounded observations need explicit target scope. No scan, SSH, scheduled monitor or network mutation was performed. Independent security and effectiveness evidence remains absent.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "function_owner": "NetworkTHAT",
+      "result_owner": "Independent owner readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "netops-skill-r02",
+      "parent_id": "netops-skill",
+      "title": "Control-channel protection",
+      "role": "Evaluate dependency detection and explicit recovery contracts before network changes",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "NetworkTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/netops-skill/review.md",
+      "why": "Upstream supplies a root NetOps router and five workflows: start, scan, build, fix and manage, plus a Python standard-library CLI. Its principal value is diagnosis of the failing connection segment while preserving the agent's own path. This overlaps NetworkTHAT/YouSirJuan and MonitorTHAT; reuse evidence and control-channel concepts through those owners rather than introducing a second network authority. README requires Python 3.10–3.14 for CLI; optional skill installer requires Node 22.20+. No installer is needed for source review. README recommends v0.6.0, but this intake pins the inspected source commit, not a verified release artifact. The gate returns allow/warn, not an unconditional deny; a risk acknowledgment is not our execution authorization. Local DNS, routes, firewall, TUN and proxy changes remain outside this research request. First test synthetic redaction, attribution, target scope and same-path recovery fixtures in proven isolation; later bounded observations need explicit target scope. No scan, SSH, scheduled monitor or network mutation was performed. Independent security and effectiveness evidence remains absent.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "function_owner": "NetworkTHAT",
+      "result_owner": "Independent owner readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "netops-skill-r03",
+      "parent_id": "netops-skill",
+      "title": "Redacted diagnostic bundles",
+      "role": "Preserve vantage, time, confidence and limitations in private JSON evidence",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "MonitorTHAT",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/netops-skill/review.md",
+      "why": "Upstream supplies a root NetOps router and five workflows: start, scan, build, fix and manage, plus a Python standard-library CLI. Its principal value is diagnosis of the failing connection segment while preserving the agent's own path. This overlaps NetworkTHAT/YouSirJuan and MonitorTHAT; reuse evidence and control-channel concepts through those owners rather than introducing a second network authority. README requires Python 3.10–3.14 for CLI; optional skill installer requires Node 22.20+. No installer is needed for source review. README recommends v0.6.0, but this intake pins the inspected source commit, not a verified release artifact. The gate returns allow/warn, not an unconditional deny; a risk acknowledgment is not our execution authorization. Local DNS, routes, firewall, TUN and proxy changes remain outside this research request. First test synthetic redaction, attribution, target scope and same-path recovery fixtures in proven isolation; later bounded observations need explicit target scope. No scan, SSH, scheduled monitor or network mutation was performed. Independent security and effectiveness evidence remains absent.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "function_owner": "MonitorTHAT",
+      "result_owner": "Independent owner readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "netops-skill-r04",
+      "parent_id": "netops-skill",
+      "title": "Exact-plan change review",
+      "role": "Compare upstream planned-change receipts with existing owner authorization and rollback",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "Automata",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/netops-skill/review.md",
+      "why": "Upstream supplies a root NetOps router and five workflows: start, scan, build, fix and manage, plus a Python standard-library CLI. Its principal value is diagnosis of the failing connection segment while preserving the agent's own path. This overlaps NetworkTHAT/YouSirJuan and MonitorTHAT; reuse evidence and control-channel concepts through those owners rather than introducing a second network authority. README requires Python 3.10–3.14 for CLI; optional skill installer requires Node 22.20+. No installer is needed for source review. README recommends v0.6.0, but this intake pins the inspected source commit, not a verified release artifact. The gate returns allow/warn, not an unconditional deny; a risk acknowledgment is not our execution authorization. Local DNS, routes, firewall, TUN and proxy changes remain outside this research request. First test synthetic redaction, attribution, target scope and same-path recovery fixtures in proven isolation; later bounded observations need explicit target scope. No scan, SSH, scheduled monitor or network mutation was performed. Independent security and effectiveness evidence remains absent.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "function_owner": "Automata",
+      "result_owner": "Independent owner readback",
       "adoption_receipt": null
     },
     {
@@ -4284,6 +4476,64 @@
       "next_test": "Run real owner commands",
       "function_owner": "Nephew One / TrackThat named source implementation",
       "result_owner": "Niece One / independent TrackThat and ACT receiver",
+      "adoption_receipt": null
+    },
+    {
+      "id": "unkernel-r01",
+      "parent_id": "unkernel",
+      "title": "Embedded Linux workspace",
+      "role": "Embed a disposable Linux environment in a called product workspace",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "Automata",
+        "ACT V5",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/unkernel/review.md",
+      "why": "Upstream compiles a Linux kernel to WebAssembly and emulates aarch64 user programs. Proposed value is a portable local Linux workspace or controlled fixture runner. This overlaps existing execution/sandbox owners; it does not replace their admission or prove a security boundary. The publisher's fast-boot and compatibility claims have not been independently reproduced here. Compare native/container execution for boot time, correctness, peak memory and retained-work behavior. Node/browser backend, worker/SMP, cross-origin isolation and storage quotas require separate proof. Host mounts, sockets, host callbacks and device bridges must be explicitly reviewed; start without private mounts, networking or devices. Guest memory can remain allocated until the kernel stops; stop() is not clean shutdown. Verify poweroff and persistence failure recovery. Component-specific licenses must be preserved. No ACT cassette or native integration has been built. Source identity inferred from operator spelling Unkernal; operator confirmed it is separate from NetOps.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "function_owner": "Automata",
+      "result_owner": "Independent owner readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "unkernel-r02",
+      "parent_id": "unkernel",
+      "title": "Reproducible fixture execution",
+      "role": "Run fixed Linux command fixtures with explicit timeout and exit status",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "BenchmarkTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/unkernel/review.md",
+      "why": "Upstream compiles a Linux kernel to WebAssembly and emulates aarch64 user programs. Proposed value is a portable local Linux workspace or controlled fixture runner. This overlaps existing execution/sandbox owners; it does not replace their admission or prove a security boundary. The publisher's fast-boot and compatibility claims have not been independently reproduced here. Compare native/container execution for boot time, correctness, peak memory and retained-work behavior. Node/browser backend, worker/SMP, cross-origin isolation and storage quotas require separate proof. Host mounts, sockets, host callbacks and device bridges must be explicitly reviewed; start without private mounts, networking or devices. Guest memory can remain allocated until the kernel stops; stop() is not clean shutdown. Verify poweroff and persistence failure recovery. Component-specific licenses must be preserved. No ACT cassette or native integration has been built. Source identity inferred from operator spelling Unkernal; operator confirmed it is separate from NetOps.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "function_owner": "BenchmarkTHAT",
+      "result_owner": "Independent owner readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "unkernel-r03",
+      "parent_id": "unkernel",
+      "title": "Retained guest work",
+      "role": "Evaluate disk persistence, snapshot recovery and clean shutdown",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "ACT V5",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/unkernel/review.md",
+      "why": "Upstream compiles a Linux kernel to WebAssembly and emulates aarch64 user programs. Proposed value is a portable local Linux workspace or controlled fixture runner. This overlaps existing execution/sandbox owners; it does not replace their admission or prove a security boundary. The publisher's fast-boot and compatibility claims have not been independently reproduced here. Compare native/container execution for boot time, correctness, peak memory and retained-work behavior. Node/browser backend, worker/SMP, cross-origin isolation and storage quotas require separate proof. Host mounts, sockets, host callbacks and device bridges must be explicitly reviewed; start without private mounts, networking or devices. Guest memory can remain allocated until the kernel stops; stop() is not clean shutdown. Verify poweroff and persistence failure recovery. Component-specific licenses must be preserved. No ACT cassette or native integration has been built. Source identity inferred from operator spelling Unkernal; operator confirmed it is separate from NetOps.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "function_owner": "ACT V5",
+      "result_owner": "Independent owner readback",
       "adoption_receipt": null
     },
     {

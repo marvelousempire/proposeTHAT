@@ -1,0 +1,267 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "unkernel",
+    "kind": "software",
+    "source": "https://github.com/pithings/unkernel",
+    "reviewed_at": "2026-12-04",
+    "upstream_revision": "b5d17268ce93aabc30aa846c31b27b343575cd12",
+    "license": "GPL-2.0 kernel; MIT SDK; component review required",
+    "prior_reviews": [
+      "experiments/unkernel/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Embed a disposable Linux environment in a called product workspace",
+    "expected_result": "Demonstrated benefit through existing owners with preserved work and bounded recovery",
+    "acceptance": [
+      "Compare against actual existing owners and observe one reproducible useful output"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "stackTHAT",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "Automata",
+      "ACT V5",
+      "ACT V5",
+      "Automata",
+      "BenchmarkTHAT",
+      "MakeTHAT",
+      "StackTHAT"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Verify all original product owners and accepted runtime evidence"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [],
+    "our_advantages": [],
+    "overlap": [],
+    "reusable_parts": [
+      "Embedded Linux workspace",
+      "Reproducible fixture execution",
+      "Retained guest work"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT must provide fresh owner observations",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured Apple Silicon runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured NVIDIA GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [],
+    "installed_runtime_evidence": [],
+    "format": null,
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current toolchain and host availability unverified"
+      },
+      {
+        "id": "dgx-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current configuration and service contention unverified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Workload partition and service coordination unverified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Network, staged transfer and owner outputs unmeasured"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No verified cross-vendor model sharding; irrelevant to non-model candidates unless later justified"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No model or program placement qualified from source metadata"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Unreviewed source and dependencies",
+      "Unknown current hardware capacity and permission scope"
+    ],
+    "data_boundary": "Authorized isolated execution using local fixed fixtures; no private-data egress, network changes or shared service replacement",
+    "authorization": "verified-effect",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/unkernel",
+    "setup_state": "prepared",
+    "test_state": "passed",
+    "test_plan": [
+      "Pin exact source, license and dependency closure",
+      "Compare current owners and hardware",
+      "Run isolated original-behavior check",
+      "Prove same-work result and rollback"
+    ],
+    "rollback": "No production effect; abandon isolated experiment only"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Offline Node worker guest with no host mounts, network or device bridges; no app bridge. Product receiving and end-to-end acceptance remain unverified.",
+    "next_action": "Receive through existing product owner and independently verify actual app behavior",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "verified",
+      "reference": "experiments/unkernel/component-proof.json",
+      "observed_at": "2026-12-04"
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

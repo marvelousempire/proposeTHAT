@@ -1,0 +1,69 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "unkernel",
+  "recorded_at": "2026-12-04",
+  "provenance": "https://github.com/pithings/unkernel/tree/b5d17268ce93aabc30aa846c31b27b343575cd12",
+  "recommendations": [
+    {
+      "id": "unkernel-r01",
+      "title": "Embedded Linux workspace",
+      "role": "Embed a disposable Linux environment in a called product workspace",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "Automata",
+        "ACT V5",
+        "MakeTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/unkernel/review.md",
+      "why": "Upstream compiles a Linux kernel to WebAssembly and emulates aarch64 user programs. Proposed value is a portable local Linux workspace or controlled fixture runner. This overlaps existing execution/sandbox owners; it does not replace their admission or prove a security boundary. The publisher's fast-boot and compatibility claims have not been independently reproduced here. Compare native/container execution for boot time, correctness, peak memory and retained-work behavior. Node/browser backend, worker/SMP, cross-origin isolation and storage quotas require separate proof. Host mounts, sockets, host callbacks and device bridges must be explicitly reviewed; start without private mounts, networking or devices. Guest memory can remain allocated until the kernel stops; stop() is not clean shutdown. Verify poweroff and persistence failure recovery. Component-specific licenses must be preserved. No ACT cassette or native integration has been built. Source identity inferred from operator spelling Unkernal; operator confirmed it is separate from NetOps.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "receiving": {
+        "function_owner": "Automata",
+        "result_owner": "Independent owner readback"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "unkernel-r02",
+      "title": "Reproducible fixture execution",
+      "role": "Run fixed Linux command fixtures with explicit timeout and exit status",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "BenchmarkTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/unkernel/review.md",
+      "why": "Upstream compiles a Linux kernel to WebAssembly and emulates aarch64 user programs. Proposed value is a portable local Linux workspace or controlled fixture runner. This overlaps existing execution/sandbox owners; it does not replace their admission or prove a security boundary. The publisher's fast-boot and compatibility claims have not been independently reproduced here. Compare native/container execution for boot time, correctness, peak memory and retained-work behavior. Node/browser backend, worker/SMP, cross-origin isolation and storage quotas require separate proof. Host mounts, sockets, host callbacks and device bridges must be explicitly reviewed; start without private mounts, networking or devices. Guest memory can remain allocated until the kernel stops; stop() is not clean shutdown. Verify poweroff and persistence failure recovery. Component-specific licenses must be preserved. No ACT cassette or native integration has been built. Source identity inferred from operator spelling Unkernal; operator confirmed it is separate from NetOps.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "receiving": {
+        "function_owner": "BenchmarkTHAT",
+        "result_owner": "Independent owner readback"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "unkernel-r03",
+      "title": "Retained guest work",
+      "role": "Evaluate disk persistence, snapshot recovery and clean shutdown",
+      "result": "Reproducible correct output and measured benefit with refusal, recovery and owner readback",
+      "owners": [
+        "ACT V5",
+        "StackTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/unkernel/review.md",
+      "why": "Upstream compiles a Linux kernel to WebAssembly and emulates aarch64 user programs. Proposed value is a portable local Linux workspace or controlled fixture runner. This overlaps existing execution/sandbox owners; it does not replace their admission or prove a security boundary. The publisher's fast-boot and compatibility claims have not been independently reproduced here. Compare native/container execution for boot time, correctness, peak memory and retained-work behavior. Node/browser backend, worker/SMP, cross-origin isolation and storage quotas require separate proof. Host mounts, sockets, host callbacks and device bridges must be explicitly reviewed; start without private mounts, networking or devices. Guest memory can remain allocated until the kernel stops; stop() is not clean shutdown. Verify poweroff and persistence failure recovery. Component-specific licenses must be preserved. No ACT cassette or native integration has been built. Source identity inferred from operator spelling Unkernal; operator confirmed it is separate from NetOps.",
+      "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
+      "receiving": {
+        "function_owner": "ACT V5",
+        "result_owner": "Independent owner readback"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
