@@ -1,0 +1,295 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "weblinux-v86",
+    "kind": "software",
+    "source": "https://github.com/alizafarbati/WebLinux",
+    "reviewed_at": "2026-12-04",
+    "upstream_revision": "9be9b5f435281dc7d78467131dbc1b77e10a8198",
+    "license": "Pinned repository LICENSE identifies the v86 emulator and WebLinux demo UI as BSD-2-Clause. Guest Linux, BusyBox, firmware and other bundled materials retain separate notices and source requirements.",
+    "prior_reviews": [
+      "experiments/weblinux-v86/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Boot a separately addressable Linux guest for each miniature workstation.",
+    "expected_result": "A real Linux kernel answers from an isolated guest, whose work can be retained by its owner.",
+    "acceptance": [
+      "Verify exact source bytes and get the kernel version from the guest.",
+      "Close and reopen saved local work without leaking it into a second guest.",
+      "Independently receive the instrument on the intended physical host before fleet adoption."
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "ClusterTHAT",
+      "Oh Negative",
+      "ACT V5",
+      "Particular Frequency",
+      "Preview That"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "ClusterTHAT owns workstation placement and the seed. Oh Negative owns composition and the instrument interface.",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "open_owners": [
+      "No named FiveMac or second fleet machine has accepted this boot test."
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "The supplied emulator runs x86 machine instructions and boots a real kernel with no OS installation on the host.",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/weblinux-v86/boot-transcript.txt",
+          "observed_at": "2026-12-04T17:59:43+00:00"
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "A protected seed and separate replica cards bind updates, identity and work to the receiver.",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Both can present a local browser experience."
+    ],
+    "reusable_parts": [
+      "Self-contained CPU emulator and firmware",
+      "Small Linux guest image",
+      "Local serial I/O and explicit snapshots"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max exact current runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark special GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "WebAssembly-capable browser or Node for the serial smoke test",
+      "Pinned emulator, fallback WASM, firmware and guest image"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "x86 Linux guest executed by WebAssembly",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current hardware and installed runtime proof"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No current custom NVIDIA runtime and service budget proof"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No measured workload split or effect ownership"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No real network throughput and task-partition test"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Cross-vendor single-model sharding unproved; irrelevant without model work"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "This test ran in a workspace sandbox. Fleet decisions require current owner-observed host health and admission."
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "The old 5.6.15 guest is suitable only for this local trial until the owner qualifies maintenance and replacement.",
+      "Virtual disks and snapshots can contain private work."
+    ],
+    "data_boundary": "Keep guest files, identity and snapshots with the local receiver.",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/weblinux-v86",
+    "setup_state": "prepared",
+    "test_state": "passed",
+    "test_plan": [
+      "Compare hashes of all seven drawn artifacts to the receipt.",
+      "Boot the guest, issue uname -sr on its serial console and read the response.",
+      "Receive the complete package on the named Mac, test isolation and rollback there."
+    ],
+    "rollback": "Stop this trial process and discard only its local temporary state. Keep the pinned earlier bundle."
+  },
+  "decision": {
+    "state": "test",
+    "reason": "Exact-source boot returned Linux 5.6.15. Fleet use, distribution review for the whole image and named-device commissioning remain open.",
+    "next_action": "Receive the package on the named owner machine.",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "https://github.com/alizafarbati/WebLinux/tree/9be9b5f435281dc7d78467131dbc1b77e10a8198",
+      "observed_at": "2026-12-04T17:59:43+00:00"
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "verified",
+      "reference": "experiments/weblinux-v86/boot-transcript.txt",
+      "observed_at": "2026-12-04T17:59:43+00:00"
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

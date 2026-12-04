@@ -104,7 +104,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**42 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**43 experiments** across 6 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -152,6 +152,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [stackthat productivity value opportunities](experiments/stackthat-productivity-value-opportunities/) · [record](records/stackthat-productivity-value-opportunities.v2.json) | [upstream](https://github.com/marvelousempire/ai-skills-library/blob/main/skills/research/proposethat-research-inventory/references/stackthat-productivity-opportunities.v1.json) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [trackthat live vision mixer](experiments/trackthat-live-vision-mixer/) · [record](records/trackthat-live-vision-mixer.v2.json) | [upstream](https://github.com/marvelousempire/camera-that) | HOLD | Unverified | Unverified |
 | Tools & applications | [unsloth studio mac mlx gap](experiments/unsloth-studio-mac-mlx-gap/) · [record](records/unsloth-studio-mac-mlx-gap.v2.json) | [upstream](https://unsloth.ai/docs/new/studio/install) | HOLD | Unverified | Unverified |
+| Tools & applications | [weblinux v86](experiments/weblinux-v86/) · [record](records/weblinux-v86.v2.json) | [upstream](https://github.com/alizafarbati/WebLinux) | TEST | Unverified | Verified |
 
 [Machine-readable inventory](inventory/experiments.json) · [Research method](docs/RESEARCH-AND-PROVING-ENGINE-V2.md)
 
@@ -161,7 +162,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**220 tracked recommendations** linked to **42 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
+**221 tracked recommendations** linked to **43 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -387,6 +388,7 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [Live Mixer CI repair](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r10` | TrackThat / GitHub Actions | PROPOSED / unverified | Reproduce and fix, record run |
 | [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [OneMac/ FiveMac GIT THAT handoff](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r11` | Nephew One / Gitea | PROPOSED / unverified | Run real owner commands |
 | [unsloth-studio-mac-mlx-gap](experiments/unsloth-studio-mac-mlx-gap/) | [Prove or disprove Studio MLX training on FiveMac before treating the UI as a training path](experiments/unsloth-studio-mac-mlx-gap/recommendations.json) · `unsloth-studio-mac-mlx-gap-r01` | ClusterThat | PROPOSED / unverified | On the boss's word only: install or update via `brew install --cask unsloth` or the official install script, launch `unsloth studio -p 8888`, try one tiny training job, and file a receipt. Do not expose Studio off-machine (`-H 0.0.0.0` or `--secure`) unless separately authorized. |
+| [weblinux-v86](experiments/weblinux-v86/) | [Local Linux guest for a miniature workstation](experiments/weblinux-v86/recommendations.json) · `weblinux-v86-r01` | ClusterTHAT, Oh Negative | TEST / verified | Reopen a saved guest and confirm isolation on qualified FiveMac hardware. |
 
 [Machine-readable recommendations](inventory/recommendations.json) · [Full discovery inventory](inventory/experiments.json)
 
