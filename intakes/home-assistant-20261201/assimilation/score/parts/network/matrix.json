@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.network",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Explicit loopback route + observed HA response or error",
+  "output": "Reachability evidence for exact selected route; no topology claim",
+  "settings": "Owner-approved route; no scan or change",
+  "owner": "NetworkTHAT",
+  "source_binding": "runtime/observation.mjs:readEntity,diagnose",
+  "source_state": "partial",
+  "route_refs": [
+    "sample"
+  ],
+  "refusal": "Unapproved origin or unreachable route",
+  "recovery": "NetworkTHAT checks registered path, then repeat read",
+  "required_witness": "Actual NetworkTHAT topology, identity and diagnostic receipt for authorized controller",
+  "delivery_state": "HOLD"
+}

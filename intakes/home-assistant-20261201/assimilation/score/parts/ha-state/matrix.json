@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.ha-state",
+  "original_node": "oh-negative/state-read/node.json",
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Registered entity + local credential",
+  "output": "Numeric or enum state, observation time and exact evidence",
+  "settings": "Entity/unit/value allowlist; 4s; 128KiB",
+  "owner": "Home Assistant",
+  "source_binding": "runtime/observation.mjs:readEntity",
+  "source_state": "fixture-tested",
+  "route_refs": [
+    "sample"
+  ],
+  "refusal": "Wrong entity, unsupported state, denied or stale time",
+  "recovery": "Fresh authorized read; no physical inference",
+  "required_witness": "Actual isolated HA REST read and independent value comparison",
+  "delivery_state": "HOLD"
+}

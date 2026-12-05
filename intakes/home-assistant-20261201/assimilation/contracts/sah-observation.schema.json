@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Systems Activity Health Studio observation v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "target",
+    "check",
+    "source",
+    "observed_at",
+    "ttl_seconds",
+    "state",
+    "proof_tier",
+    "privacy",
+    "method",
+    "evidence_digest",
+    "interpretation"
+  ],
+  "properties": {
+    "schema": {
+      "const": "systems-activity-health.observation/v1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:-]{5,127}$"
+    },
+    "target": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "owner"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "machine",
+            "service",
+            "endpoint",
+            "model",
+            "agent",
+            "repository",
+            "app",
+            "storage",
+            "network",
+            "job",
+            "workflow",
+            "test",
+            "other"
+          ]
+        },
+        "owner": {
+          "type": "string",
+          "minLength": 1
+        },
+        "machine": {
+          "type": "string"
+        },
+        "environment": {
+          "type": "string"
+        }
+      }
+    },
+    "check": {
+      "type": "object",
+      "required": [
+        "id",
+        "purpose",
+        "effect"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "effect": {
+          "enum": [
+            "passive",
+            "bounded-read",
+            "authorized-work"
+          ]
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "owner",
+        "reference"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "owner": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "branch": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string"
+        },
+        "collector_version": {
+          "type": "string"
+        }
+      }
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "ttl_seconds": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 604800
+    },
+    "elapsed_ms": {
+      "type": "number",
+      "minimum": 0
+    },
+    "state": {
+      "enum": [
+        "unknown",
+        "not-observed",
+        "present",
+        "passing",
+        "degraded",
+        "failing",
+        "blocked",
+        "not-applicable"
+      ]
+    },
+    "proof_tier": {
+      "enum": [
+        "idea",
+        "source-only",
+        "discovered",
+        "installed",
+        "process-seen",
+        "connected",
+        "task-passed",
+        "independent-witness"
+      ]
+    },
+    "privacy": {
+      "enum": [
+        "public",
+        "sanitized",
+        "private",
+        "secret-local-only"
+      ]
+    },
+    "method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "interpretation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "error_code": {
+      "type": "string"
+    },
+    "next_safe_step": {
+      "type": "string"
+    },
+    "measurement": {
+      "type": "object",
+      "required": [
+        "value",
+        "unit"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sample_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "uncertainty": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**46 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -56,6 +56,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [trackthat live vision mixer](../experiments/trackthat-live-vision-mixer/) · [record](../records/trackthat-live-vision-mixer.v2.json) | [upstream](https://github.com/marvelousempire/camera-that) | HOLD | Unverified | Unverified |
 | Tools & applications | [unkernel](../experiments/unkernel/) · [record](../records/unkernel.v2.json) | [upstream](https://github.com/pithings/unkernel) | HOLD | Unverified | Verified |
 | Tools & applications | [unsloth studio mac mlx gap](../experiments/unsloth-studio-mac-mlx-gap/) · [record](../records/unsloth-studio-mac-mlx-gap.v2.json) | [upstream](https://unsloth.ai/docs/new/studio/install) | HOLD | Unverified | Unverified |
+| Tools & applications | [weblinux v86](../experiments/weblinux-v86/) · [record](../records/weblinux-v86.v2.json) | [upstream](https://github.com/alizafarbati/WebLinux) | TEST | Unverified | Verified |
 
 [Machine-readable inventory](../inventory/experiments.json) · [Research method](../docs/RESEARCH-AND-PROVING-ENGINE-V2.md)
 

@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.monitor",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Bounded event and state receipt",
+  "output": "Candidate watch input and state/gap evidence",
+  "settings": "15-second candidate minimum; owner schedule, dedupe and alert policy",
+  "owner": "MonitorTHAT",
+  "source_binding": "runtime/watch.mjs:watch",
+  "source_state": "partial",
+  "route_refs": [
+    "watch"
+  ],
+  "refusal": "No ACK or event continuity; absent owner grant",
+  "recovery": "Fresh read; owner correlates, deduplicates and configures watch",
+  "required_witness": "Actual MonitorTHAT watch and delivered/acknowledged alert from authorized fixture",
+  "delivery_state": "HOLD"
+}

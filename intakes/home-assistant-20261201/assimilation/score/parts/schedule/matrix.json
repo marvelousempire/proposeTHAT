@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.schedule",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Approved watch or timed activity",
+  "output": "Existing owner schedule and receipt",
+  "settings": "Cadence, quiet hours, timezone, expiry",
+  "owner": "ScheduleTHAT",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "No owner permission or duplicate schedule",
+  "recovery": "Reuse existing schedule owner; no new daemon",
+  "required_witness": "Owner creates and reopens bounded test schedule, cancel and no-repeat proof",
+  "delivery_state": "HOLD"
+}

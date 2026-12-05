@@ -104,7 +104,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**46 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -156,6 +156,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [trackthat live vision mixer](experiments/trackthat-live-vision-mixer/) · [record](records/trackthat-live-vision-mixer.v2.json) | [upstream](https://github.com/marvelousempire/camera-that) | HOLD | Unverified | Unverified |
 | Tools & applications | [unkernel](experiments/unkernel/) · [record](records/unkernel.v2.json) | [upstream](https://github.com/pithings/unkernel) | HOLD | Unverified | Verified |
 | Tools & applications | [unsloth studio mac mlx gap](experiments/unsloth-studio-mac-mlx-gap/) · [record](records/unsloth-studio-mac-mlx-gap.v2.json) | [upstream](https://unsloth.ai/docs/new/studio/install) | HOLD | Unverified | Unverified |
+| Tools & applications | [weblinux v86](experiments/weblinux-v86/) · [record](records/weblinux-v86.v2.json) | [upstream](https://github.com/alizafarbati/WebLinux) | TEST | Unverified | Verified |
 
 [Machine-readable inventory](inventory/experiments.json) · [Research method](docs/RESEARCH-AND-PROVING-ENGINE-V2.md)
 
@@ -165,7 +166,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**236 tracked recommendations** linked to **46 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
+**237 tracked recommendations** linked to **47 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -407,6 +408,7 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [voxtral-tts-2603](experiments/voxtral-tts-2603/) | [Recover captured voice source](experiments/voxtral-tts-2603/recommendations.json) · `voxtral-tts-2603-r01` | Media Resolver, ProposeTHAT, ResearchTHAT | HOLD / unverified | Independent source/revision and preserved-dossier readback |
 | [voxtral-tts-2603](experiments/voxtral-tts-2603/) | [Qualify local Voxtral speech](experiments/voxtral-tts-2603/recommendations.json) · `voxtral-tts-2603-r02` | ClusterTHAT, ModelTHAT, BenchmarkTHAT, standard-communication-stack | TEST / verified | Partial component qualification only: exact pinned short synthetic English phrase passed local HTTP+STT, cancellation and cleanup. Real same-chat UI/operator voice approval and formal20sample/p95 remain open. |
 | [voxtral-tts-2603](experiments/voxtral-tts-2603/) | [Receive same-chat voice reply](experiments/voxtral-tts-2603/recommendations.json) · `voxtral-tts-2603-r03` | Oh Negative, Hermes, WhisperKit, Niece | HOLD / unverified | Actual installed UI turn and Avery timbre acceptance; retain STT and no fallback |
+| [weblinux-v86](experiments/weblinux-v86/) | [Local Linux guest for a miniature workstation](experiments/weblinux-v86/recommendations.json) · `weblinux-v86-r01` | ClusterTHAT, Oh Negative | TEST / verified | Reopen a saved guest and confirm isolation on qualified FiveMac hardware. |
 
 [Machine-readable recommendations](inventory/recommendations.json) · [Full discovery inventory](inventory/experiments.json)
 

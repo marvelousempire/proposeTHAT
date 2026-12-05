@@ -7,6 +7,8 @@ on:
       - 'schemas/**'
       - 'tests/**'
       - 'Makefile'
+      - 'intakes/home-assistant-20261201/assimilation/**'
+      - 'intakes/home-assistant-20261201/oh-negative/**'
       - '.github/workflows/research-v2.yml'
   pull_request:
 jobs:
@@ -20,3 +22,9 @@ jobs:
       - run: make check
       - run: make test
       - run: make audit-experiments
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Qualify Home Assistant expression and actual fixture operations
+        run: make home-assistant-test

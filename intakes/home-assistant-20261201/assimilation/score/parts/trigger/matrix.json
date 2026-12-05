@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.trigger",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Sanitized state_changed event and approved condition",
+  "output": "Typed event-to-work intent",
+  "settings": "Exact trigger match, dedupe, time window",
+  "owner": "TriggerTHAT",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "Stale, unknown or duplicate event",
+  "recovery": "Owner validates trigger rule and exact event",
+  "required_witness": "Actual TriggerTHAT activation of harmless test work with receipt",
+  "delivery_state": "HOLD"
+}

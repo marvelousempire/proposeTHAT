@@ -1,0 +1,6 @@
+mount: mounting host9p on /mnt failed: No such file or directory
+
+Enable networking using 'udhcpc'
+Files send via emulator appear in /mnt/
+~% uname -sr
+Linux 5.6.15

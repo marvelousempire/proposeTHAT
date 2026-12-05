@@ -1,0 +1,17 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "weblinux-v86",
+  "kind": "software",
+  "status": "test",
+  "review_date": "2026-12-04",
+  "upstream": {
+    "url": "https://github.com/alizafarbati/WebLinux",
+    "revision": "9be9b5f435281dc7d78467131dbc1b77e10a8198",
+    "license": "Pinned repository LICENSE identifies the v86 emulator and WebLinux demo UI as BSD-2-Clause. Guest Linux, BusyBox, firmware and other bundled materials retain separate notices and source requirements."
+  },
+  "target_machine": null,
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": true
+}

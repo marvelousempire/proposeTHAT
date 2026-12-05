@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 236,
-  "experiment_count": 46,
+  "count": 237,
+  "experiment_count": 47,
   "entries": [
     {
       "id": "act-v2-wordpress-watch-retarget-r01",
@@ -4614,6 +4614,25 @@
       "next_test": "Actual installed UI turn and Avery timbre acceptance; retain STT and no fallback",
       "function_owner": "Oh Negative",
       "result_owner": "Independent owner readback and Avery voice acceptance",
+      "adoption_receipt": null
+    },
+    {
+      "id": "weblinux-v86-r01",
+      "parent_id": "weblinux-v86",
+      "title": "Local Linux guest for a miniature workstation",
+      "role": "Provide a real guest operating system and local serial input.",
+      "result": "Receive the version emitted by a booted kernel; retain each guest independently.",
+      "owners": [
+        "ClusterTHAT",
+        "Oh Negative"
+      ],
+      "status": "test",
+      "evidence_state": "verified",
+      "source_ref": "experiments/weblinux-v86/review.md",
+      "why": "The pinned engine booted a real guest in this workspace.",
+      "next_test": "Reopen a saved guest and confirm isolation on qualified FiveMac hardware.",
+      "function_owner": "ClusterTHAT",
+      "result_owner": "Oh Negative and the named machine receiver",
       "adoption_receipt": null
     }
   ]

@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.detect",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Authorized camera frame or event",
+  "output": "Qualified object/event detection with confidence and latency",
+  "settings": "Existing model, thresholds, privacy and data scope",
+  "owner": "DetectTHAT",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "No stream or qualified detector",
+  "recovery": "Receive original detector and benchmark with approved fixture",
+  "required_witness": "Actual detection on consented test scene with independent ground truth",
+  "delivery_state": "HOLD"
+}

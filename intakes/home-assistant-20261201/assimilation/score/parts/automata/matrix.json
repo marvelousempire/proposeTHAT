@@ -1,0 +1,17 @@
+{
+  "id": "home-assistant.automata",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Exact approved operation and current owner context",
+  "output": "Governed workflow execution and result receipt",
+  "settings": "Existing Automata job identity; no hidden command",
+  "owner": "Automata",
+  "source_binding": "held",
+  "source_state": "held",
+  "route_refs": [],
+  "refusal": "Missing authorization or resource admission",
+  "recovery": "Reconcile exact request with current owners",
+  "required_witness": "Actual approved isolated sequence, stop/reopen and witness",
+  "delivery_state": "HOLD"
+}
