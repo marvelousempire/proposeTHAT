@@ -1,0 +1,213 @@
+{
+  "schema": "craft-anything.intake-proposal/v1",
+  "order": "Craft Anything",
+  "raw_order": "Build it out like five star delivery",
+  "upstream": {
+    "url": "https://github.com/storytold/craft-anything",
+    "revision": null,
+    "license": null
+  },
+  "status": "HOLD",
+  "primary_target": "Oh Negative",
+  "secondary_target": "ACT V5",
+  "requirements": [
+    {
+      "id": "CA01",
+      "name": "Source identity",
+      "owner": "ProposeTHAT",
+      "acceptance": "Pin upstream commit and license; inspect dependency and build instructions",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": []
+    },
+    {
+      "id": "CA02",
+      "name": "Permission boundary",
+      "owner": "Approval Engine",
+      "acceptance": "Approve owned fixture and deny external targets, secrets and network by default",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01"
+      ]
+    },
+    {
+      "id": "CA03",
+      "name": "Tool inventory",
+      "owner": "DetermineTHAT",
+      "acceptance": "Enumerate actual upstream tool IDs, inputs, outputs and side effects",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA04",
+      "name": "Local runtime",
+      "owner": "HermesTHAT",
+      "acceptance": "Prove local model and agent operation without cloud fallback",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA05",
+      "name": "Functional extraction",
+      "owner": "ExtractTHAT / DecantTHAT",
+      "acceptance": "Record observed behavior and split independently testable functions",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA06",
+      "name": "Structured inventory",
+      "owner": "TableTHAT / CCKTHAT",
+      "acceptance": "Export settings, inputs, outputs and evidence as CSV",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA07",
+      "name": "Node composition",
+      "owner": "Particular Frequency / MicroSlice / Pineal",
+      "acceptance": "Bind accepted node identities and ordered expressions; no invented IDs",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA08",
+      "name": "Construction",
+      "owner": "MakeWAY / Oh Negative",
+      "acceptance": "Build independent implementation from owned fixture requirements",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA09",
+      "name": "Comparison",
+      "owner": "Architecture of Truth",
+      "acceptance": "Test expected outputs, errors and counterexamples independently",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA10",
+      "name": "Placement",
+      "owner": "ClusterTHAT",
+      "acceptance": "Measure FiveMac and DGX capacity and admit workers through owner",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA11",
+      "name": "Preservation",
+      "owner": "Historia / NASA",
+      "acceptance": "Store redacted evidence and protect masters; work on replicas",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA12",
+      "name": "Delivery",
+      "owner": "Five Star Service Pack / GetTHAT",
+      "acceptance": "Register exact order with owner; package, gate, receive and reopen",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA13",
+      "name": "Studio surface",
+      "owner": "That App Studio / ACT V5 / Oh Negative",
+      "acceptance": "Qualify UI, CLI and agent callers independently",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA14",
+      "name": "Pilot Market Compass",
+      "owner": "Market Compass",
+      "acceptance": "Audit permitted public behavior; no trading or protected data",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA15",
+      "name": "Pilot editing",
+      "owner": "Oh Negative",
+      "acceptance": "Test forward/reverse playback and scrubbing on owned media",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    },
+    {
+      "id": "CA16",
+      "name": "Pilot native UI",
+      "owner": "That App Studio",
+      "acceptance": "Test navigation, accessibility and shortcuts on owned fixture",
+      "status": "HOLD",
+      "evidence": [],
+      "depends_on": [
+        "CA01",
+        "CA02"
+      ]
+    }
+  ],
+  "settings": {
+    "identity": "pending canonical owner",
+    "appearance": "Oh Negative owner",
+    "layout": "owner-approved",
+    "behavior": "default deny",
+    "function": "owned fixtures only",
+    "distribution": "local first"
+  },
+  "completion": "Existing Service Pack owner only; no cartridge registered or claimed",
+  "installation": false
+}
