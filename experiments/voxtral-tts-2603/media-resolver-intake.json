@@ -1,0 +1,87 @@
+{
+  "schema": "proposethat.video-study-intake/v1",
+  "adapted_from": "media-resolver.study-intake/v1",
+  "group": "Video study",
+  "id": "video-52206f07554d",
+  "title": "Local voice cloning for AI agents",
+  "source": {
+    "url": "https://instagram.com/reel/DWhjJtTkaoo/",
+    "platform": "instagram",
+    "normalized_sha256": "52206f07554dfcd5f3458e1d836c100bfdb59afdde10d5319647b691167cdcba"
+  },
+  "category": "ai",
+  "labels": [
+    "ai",
+    "coding",
+    "ai_infrastructure",
+    "engineering"
+  ],
+  "confidence": 0.95,
+  "matched_keywords": {
+    "ai": [
+      "agent",
+      "agents",
+      "ai",
+      "text to speech",
+      "tts",
+      "voice cloning"
+    ],
+    "ai_infrastructure": [
+      "embedding",
+      "embeddings",
+      "inference"
+    ],
+    "coding": [
+      "api",
+      "code",
+      "github",
+      "repository"
+    ],
+    "engineering": [
+      "benchmark",
+      "benchmarks",
+      "latency"
+    ],
+    "hardware": [
+      "hardware"
+    ]
+  },
+  "media_resolver": {
+    "store": "media-resolver-resources",
+    "items": [
+      {
+        "id": "0516ff9d701a",
+        "file": "items/0516ff9d701a.json",
+        "sha256": "9e369e13d5c3d3901f9fbc39c048dc8eff22a0342e4b1b98dc6e096a51bd35cf",
+        "shelf": "ai_skills",
+        "primary": "ai",
+        "created_at": "2026-07-30T12:55:49.596Z"
+      }
+    ],
+    "manifest_generated_at": "2026-12-01T22:53:28.974Z",
+    "categories_config_version": "1.0.0"
+  },
+  "category_label": "AI",
+  "current_state": "CAPTURED_AND_SORTED_NOT_STUDIED",
+  "decision": {
+    "state": "hold",
+    "reason": "Imported from Media Resolver; not yet studied by proposeTHAT"
+  },
+  "next_test": "Read the Media Resolver dossier transcript and evidence, then record findings in an experiment record",
+  "fingerprint_sha256": "263ac6190e785703c50100748c7aaf586cd67b0529bee914c0176062763804f9",
+  "first_imported_at": "2026-12-05T20:31:14.634836+00:00",
+  "updated_at": "2026-12-05T20:31:14.634836+00:00",
+  "study": {
+    "state": "source-identified-local-qualification-pending",
+    "parent": "experiments/voxtral-tts-2603",
+    "identity": "mistralai/Voxtral-4B-TTS-2603",
+    "upstream_revision": "b81be46c3777f88621676791b512bb01dc1cb970",
+    "source_correction": "review.md",
+    "runtime_acceptance": "pending"
+  },
+  "notes": [
+    "Original raw ASR/dossier remain unchanged in Media Resolver custody. Existing owner markResource attached additive provenance note only.",
+    "Identity is strongly corroborated; old SmartSub topic-match is not the voice engine.",
+    "Generated with existing import_video_categories.collect/build_record; one selected item promoted into its reviewer-owned experiment; unrelated private intakes were not imported."
+  ]
+}

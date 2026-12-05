@@ -1,12 +1,12 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 45,
+  "count": 46,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
-    "Models": 5,
+    "Models": 6,
     "Security": 3,
     "Skills": 1,
     "Tools & applications": 31
@@ -551,6 +551,18 @@
       "tested": false,
       "folder": "experiments/unsloth-studio-mac-mlx-gap/",
       "record": "records/unsloth-studio-mac-mlx-gap.v2.json"
+    },
+    {
+      "id": "voxtral-tts-2603",
+      "category": "Models",
+      "kind": "model",
+      "source": "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603",
+      "review_date": "2026-12-05",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/voxtral-tts-2603/",
+      "record": "records/voxtral-tts-2603.v2.json"
     }
   ]
 }

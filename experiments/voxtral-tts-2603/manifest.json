@@ -1,0 +1,21 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "voxtral-tts-2603",
+  "kind": "model",
+  "review_date": "2026-12-05",
+  "status": "hold",
+  "upstream": {
+    "url": "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603",
+    "revision": "b81be46c3777f88621676791b512bb01dc1cb970",
+    "license": "CC-BY-NC-4.0"
+  },
+  "target_machine": "FiveMac; placement and resource admission remain with ClusterTHAT",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false,
+  "original_media_resolver_item": "0516ff9d701a",
+  "default_service_changed": false,
+  "cloud_inference_allowed": false,
+  "private_data_egress_allowed": false
+}

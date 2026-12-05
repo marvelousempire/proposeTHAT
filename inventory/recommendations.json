@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 233,
-  "experiment_count": 45,
+  "count": 236,
+  "experiment_count": 46,
   "entries": [
     {
       "id": "act-v2-wordpress-watch-retarget-r01",
@@ -4552,6 +4552,68 @@
       "next_test": "On the boss's word only: install or update via `brew install --cask unsloth` or the official install script, launch `unsloth studio -p 8888`, try one tiny training job, and file a receipt. Do not expose Studio off-machine (`-H 0.0.0.0` or `--secure`) unless separately authorized.",
       "function_owner": "Nephew One / accepted source owner",
       "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "voxtral-tts-2603-r01",
+      "parent_id": "voxtral-tts-2603",
+      "title": "Recover captured voice source",
+      "role": "Bind original intake and corrected identity",
+      "result": "Original ASR preserved with exact publisher pin and scoped benchmark claims",
+      "owners": [
+        "Media Resolver",
+        "ProposeTHAT",
+        "ResearchTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/voxtral-tts-2603/review.md",
+      "why": "Continue the captured source and current explicit controlled-trial authorization without substituting presets or creating duplicate owners.",
+      "next_test": "Independent source/revision and preserved-dossier readback",
+      "function_owner": "Media Resolver",
+      "result_owner": "Independent owner readback and Avery voice acceptance",
+      "adoption_receipt": null
+    },
+    {
+      "id": "voxtral-tts-2603-r02",
+      "parent_id": "voxtral-tts-2603",
+      "title": "Qualify local Voxtral speech",
+      "role": "Run a bounded local speech candidate",
+      "result": "Measured owned fixture, pinned conversion and reference asset, cleanup and resource evidence",
+      "owners": [
+        "ClusterTHAT",
+        "ModelTHAT",
+        "BenchmarkTHAT",
+        "standard-communication-stack"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/voxtral-tts-2603/review.md",
+      "why": "Continue the captured source and current explicit controlled-trial authorization without substituting presets or creating duplicate owners.",
+      "next_test": "Runtime owner establishes resource admission and actual synthesis without changing defaults",
+      "function_owner": "ClusterTHAT",
+      "result_owner": "Independent owner readback and Avery voice acceptance",
+      "adoption_receipt": null
+    },
+    {
+      "id": "voxtral-tts-2603-r03",
+      "parent_id": "voxtral-tts-2603",
+      "title": "Receive same-chat voice reply",
+      "role": "Use original Oh Negative voice lifecycle",
+      "result": "One audible useful reply in the same saved conversation with cancellation and recovery",
+      "owners": [
+        "Oh Negative",
+        "Hermes",
+        "WhisperKit",
+        "Niece"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/voxtral-tts-2603/review.md",
+      "why": "Continue the captured source and current explicit controlled-trial authorization without substituting presets or creating duplicate owners.",
+      "next_test": "Actual installed UI turn and Avery timbre acceptance; retain STT and no fallback",
+      "function_owner": "Oh Negative",
+      "result_owner": "Independent owner readback and Avery voice acceptance",
       "adoption_receipt": null
     }
   ]

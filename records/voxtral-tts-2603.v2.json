@@ -1,0 +1,289 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "voxtral-tts-2603",
+    "kind": "model",
+    "source": "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603",
+    "reviewed_at": "2026-12-05",
+    "upstream_revision": "b81be46c3777f88621676791b512bb01dc1cb970",
+    "license": "CC-BY-NC-4.0",
+    "prior_reviews": [
+      "experiments/voxtral-tts-2603/review.md",
+      "experiments/voxtral-tts-2603/media-resolver-intake.json"
+    ]
+  },
+  "function_result": {
+    "role": "Evaluate the original captured Voxtral TTS source as local same-chat Oh Negative speech",
+    "expected_result": "A measured local expressive reply in the original Oh Negative conversation, preserving capture, STT, saved message and cancellation; operator timbre acceptance remains required.",
+    "acceptance": [
+      "Compare against actual existing owners and observe one reproducible useful output",
+      "Apply docs/OH-NEGATIVE-PREPARATION.md using freshly reviewed, pinned Oh Negative source; ACT V5 remains a supported surface",
+      "Define bounded MicroSlices with Particular Frequency settings, owner, inputs, outputs, dependencies, refusal, recovery and observable evidence",
+      "Review all current Oh Negative capabilities for supported reuse and record applicability, reasons and evidence; unverified receivers and behavior remain on HOLD"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "Oh Negative",
+      "ACT V5",
+      "Pineal",
+      "stackTHAT",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "Automata",
+      "Media Resolver",
+      "ProposeTHAT",
+      "Hermes",
+      "standard-communication-stack",
+      "WhisperKit",
+      "ResearchTHAT",
+      "TWO",
+      "House of Cue Cards"
+    ],
+    "existing_capabilities": [],
+    "open_owners": [
+      "Verify all original product owners and accepted runtime evidence",
+      "Refresh Oh Negative source and capability inventory with exact revisions and observation dates; verify ACT V5 receiver support separately",
+      "Preserve Pineal knowledge and matrix ownership and ClusterTHAT runtime placement; preparation creates no replacement owner",
+      "ResearchTHAT evidence, TWO observation and House of Cue Cards participation receipts are not joined; council/depth and independent receiver acceptance remain open.",
+      "Source pin is distinct from community MLX conversion identity, execution qualification and operator voice acceptance."
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [],
+    "our_advantages": [],
+    "overlap": [],
+    "reusable_parts": []
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT must provide fresh owner observations",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured Apple Silicon runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured NVIDIA GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Publisher BF16 documented route: vLLM Omni>=0.18.0/singleGPU>=16GB; not a FiveMac performance claim.",
+      "Trial owner separately qualifies mlx-audio and community conversion mlx-community/Voxtral-4B-TTS-2603-mlx-4bit at f98fc91b9cb5adc7dab56102c690458276c14c6a. No model execution by source-intake owner."
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Publisher BF16 and separately pinned community MLX4bit conversion",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current toolchain and host availability unverified"
+      },
+      {
+        "id": "dgx-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current configuration and service contention unverified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Workload partition and service coordination unverified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Network, staged transfer and owner outputs unmeasured"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No verified cross-vendor model sharding; irrelevant to non-model candidates unless later justified"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No model or program placement qualified from source metadata"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Unreviewed source and dependencies",
+      "Unknown current hardware capacity and permission scope",
+      "CC-BY-NC4.0 is not unrestricted commercial or OSI licensing.",
+      "Reference voice rights/identity, actual timbre approval and local end-to-end latency remain unproven.",
+      "Never replace rejected voice with spliced laughter or silently fall back to another engine."
+    ],
+    "data_boundary": "Private by default; no model execution or public service exposure",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/voxtral-tts-2603",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Pin exact source, license and dependency closure",
+      "Refresh current Oh Negative owner source and capability inventory; record reuse, adapt, blocked or not-applicable with a reason and source evidence for each capability",
+      "Prepare Oh Negative first and retain ACT V5 support under docs/OH-NEGATIVE-PREPARATION.md; keep source preparation separate from accepted receiver execution",
+      "Describe and review each MicroSlice's Particular Frequency settings, owner, inputs, outputs, dependencies, refusal, recovery and evidence before any execution",
+      "Compare current owners and hardware; retain Pineal knowledge and matrices and ClusterTHAT placement authority",
+      "Run isolated original-behavior check only through an authorized existing owner",
+      "Prove same-work result and recovery with exact output receipts before qualifying any surface or runtime",
+      "Read original item and additive provenance; verify original dossier/transcript digests retained.",
+      "Admit bounded actual runtime through existing resource owner, pin implementation+conversion+reference asset, observe no model eviction or default changes.",
+      "Root performs deliberate new same-chat Oh Negative turn, audible reply, Stop/barge-in, saved transcript and recovery proof; preserve failed turns without replay.",
+      "Measure cold/warm first useful text/audio and p95 over sufficient samples separately; do not promote H20070ms claim as local result."
+    ],
+    "rollback": "No production effect; abandon isolated experiment only"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Source identity recovered; controlled local trial authorized and being qualified by runtime/UI owners. No runtime result or voice acceptance claimed.",
+    "next_action": "Verify existing owners and run approved read-only preflight",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

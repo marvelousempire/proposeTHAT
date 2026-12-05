@@ -1,0 +1,19 @@
+{
+  "schema": "chat-stack.media-identity-note-received/v1",
+  "observed_at": "2026-12-05T20:28:53.460Z",
+  "item": "0516ff9d701a",
+  "owner": "media-resolver markResource",
+  "changed_fields": [
+    "mark_note",
+    "marked_at"
+  ],
+  "dossier_sha256_before": "d58ba2a1cb7158e5c67b410b6dcd5ccb502e77209c93029a5672d556b8b3c546",
+  "dossier_sha256_after": "d58ba2a1cb7158e5c67b410b6dcd5ccb502e77209c93029a5672d556b8b3c546",
+  "item_sha256": "9e369e13d5c3d3901f9fbc39c048dc8eff22a0342e4b1b98dc6e096a51bd35cf",
+  "tested": false,
+  "realized": false,
+  "limits": [
+    "Proves additive existing-owner research note readback and unchanged raw dossier digest only.",
+    "Does not prove model execution, installed speech adapter, same-chat audible reply, voice acceptance or research council completion."
+  ]
+}
