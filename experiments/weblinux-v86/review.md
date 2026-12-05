@@ -1,0 +1,9 @@
+# Browser Linux for a replica
+
+A locked master lends a copy. The receiver needs an operating system in which to keep their own work. A directory of application files cannot answer a guest kernel command. In this trial, our separately launched v86 CPU executed the supplied kernel, accepted `uname -sr` on the serial console and returned Linux 5.6.15.
+
+The [upstream revision](https://github.com/alizafarbati/WebLinux/tree/9be9b5f435281dc7d78467131dbc1b77e10a8198) contains the emulator, firmware and guest. The pinned LICENSE names the v86 emulator and demo interface under BSD-2-Clause. The component notices for the Linux kernel, BusyBox and firmware apply separately. Complete image provenance, corresponding source and distribution review remain outstanding. [Upstream license](https://github.com/alizafarbati/WebLinux/blob/9be9b5f435281dc7d78467131dbc1b77e10a8198/LICENSE).
+
+This local proof covers the engine and kernel response. The console reported that the optional host9p mount was unavailable. It printed a network setup suggestion. No network or host share was configured in the trial. ClusterTHAT keeps replica identity, signed cards, host admission and snapshot ownership. Oh Negative receives the existing instrument. ACT V5 keeps its own receiving requirements. Particular Frequency owns atomic semantics and the signal model. No additional host process, permission or fleet route follows from a successful kernel boot.
+
+The first comparison is with the previously available folder replica. That folder can retain files, but has no independent kernel. A remotely hosted desktop would require a separate host, identity and data path. This evaluation records a local guest as the candidate. Timing, memory headroom on FiveMac, simultaneous replica load and remote recovery each need comparable measurements on the intended devices. The older demo kernel also needs an owner-supported update and recovery plan.

@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.ha-event",
+  "original_node": "oh-negative/event-subscribe/node.json",
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Approved entity list and authenticated local event socket",
+  "output": "Bounded state_changed window; ACK, gaps, normalized events",
+  "settings": "Seconds 1–60; max 100 events",
+  "owner": "Home Assistant",
+  "source_binding": "runtime/watch.mjs:watch",
+  "source_state": "fixture-tested",
+  "route_refs": [
+    "watch"
+  ],
+  "refusal": "Bad auth, malformed frame or disconnect",
+  "recovery": "Stop and retain gap; new independent read",
+  "required_witness": "Actual HA event with matching independently read state",
+  "delivery_state": "HOLD"
+}

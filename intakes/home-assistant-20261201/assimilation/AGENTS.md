@@ -1,0 +1,2 @@
+# Agent entry
+Preserve the original user intention, the master expression, all original and expanded obligations, existing owner code, private credentials and prior receipts. Read README.md and score/master.be.md. Run make test and inspect actual results. No automatic external device access, protected action, new scheduler, arbitrary shell or owner grant. Use the accepted canonical repository and existing Five Star, MakeWAY, GetTHAT and SkillTHAT owners. A source or fixture test is not installed acceptance.

@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.diagnose",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "State failure, response code, SH and NetworkTHAT evidence",
+  "output": "Non-authoritative next safe check; root cause unknown",
+  "settings": "Owner diagnosis thresholds and independent evidence",
+  "owner": "DiagnoseTHAT",
+  "source_binding": "runtime/observation.mjs:diagnose",
+  "source_state": "partial",
+  "route_refs": [
+    "sample"
+  ],
+  "refusal": "No causal evidence; no automatic repair",
+  "recovery": "Run owner diagnostic; correlate dependencies; witness result",
+  "required_witness": "Real DiagnoseTHAT accepts/reopens case and separates hypotheses from proven cause",
+  "delivery_state": "HOLD"
+}

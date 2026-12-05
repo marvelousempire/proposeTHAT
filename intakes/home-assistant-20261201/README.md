@@ -20,3 +20,8 @@ Home Assistant is proposed as the replaceable physical-device integration engine
 `make preparation-check` checks the source packet's declared coverage. The [source validation receipt](06-source-validation.md) records the actual compiler and repository checks. These checks do not establish Home Assistant installation or live application receiving. Future revisions follow the [standing preparation policy](../../docs/OH-NEGATIVE-PREPARATION.md) and refresh the current owner source.
 
 This is a staged intake outside experiments/ to preserve the generated living inventory. Promote only by creating a proper experiment folder and validated 13-section record, applying existing templates, reviewing all child recommendations and running the canonical `make inventory`, `make check`, `make test` and `make acceptance` on a clean receiving branch. No hand-edited generated index. Do not claim physical receiving from a source check. Canonical method: ../../docs/RESEARCH-AND-PROVING-ENGINE-V2.md. Existing GitHub/Gitea reconciliation remains owner-governed.
+
+
+## Executable assimilation source and expression score candidate
+
+[Assimilation owner entrance](assimilation/README.md) preserves the earlier fixture-tested adapter, the full 37-row matrix, all 12 original node contracts and 8 additional derivative obligations. The deterministic score delegates the original adapter through a source-bound fixed operation. All owner registration, actual target behavior and official delivery remain HOLD.

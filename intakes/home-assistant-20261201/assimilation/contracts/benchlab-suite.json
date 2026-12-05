@@ -1,0 +1,15 @@
+{
+  "schema":"nephew.benchmark.suite/v1",
+  "id":"home-assistant.state-read.isolated",
+  "version":"0.1.0",
+  "modality":"network",
+  "description":"Candidate for Standard Benchmark Stack owner registration: bounded, allowlisted, authenticated state read against the exact locally admitted Home Assistant trial. No commands or physical effects. The owner must register the fixed source fixture and configure the exact private config path before dispatch.",
+  "repetitions":3,
+  "warmups":0,
+  "cache_policy":"warm",
+  "dependencies":["node"],
+  "supported_platforms":["darwin-arm64","darwin-x64","linux-arm64","linux-x64"],
+  "fixtures":[{"id":"home-assistant-state-read","adapter":"command","command":["node","fixtures/home-assistant-state.mjs"],"timeout_ms":8000}],
+  "metrics":["home_assistant_read_ms","exact_state_read","failure_rate"],
+  "thresholds":{"failure_rate_max":0}
+}

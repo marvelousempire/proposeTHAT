@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.device-registry",
+  "original_node": "oh-negative/device-register/node.json",
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Explicit selected controller/entity identity",
+  "output": "Local enrolled entity descriptors",
+  "settings": "Stable controller and entity ID; no automatic discovery",
+  "owner": "Home Assistant / TableTHAT",
+  "source_binding": "runtime/custody.mjs:validateConfig",
+  "source_state": "partial",
+  "route_refs": [
+    "sample"
+  ],
+  "refusal": "Unknown or duplicate identity",
+  "recovery": "Existing HA device registry and TableTHAT owner reconcile",
+  "required_witness": "Actual approved device/area/registry relationship readback",
+  "delivery_state": "HOLD"
+}

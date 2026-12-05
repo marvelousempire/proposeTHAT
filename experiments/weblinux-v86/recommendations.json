@@ -1,0 +1,27 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "weblinux-v86",
+  "recorded_at": "2026-12-04",
+  "recommendations": [
+    {
+      "id": "weblinux-v86-r01",
+      "title": "Local Linux guest for a miniature workstation",
+      "role": "Provide a real guest operating system and local serial input.",
+      "result": "Receive the version emitted by a booted kernel; retain each guest independently.",
+      "owners": [
+        "ClusterTHAT",
+        "Oh Negative"
+      ],
+      "status": "test",
+      "evidence_state": "verified",
+      "source_ref": "experiments/weblinux-v86/review.md",
+      "why": "The pinned engine booted a real guest in this workspace.",
+      "next_test": "Reopen a saved guest and confirm isolation on qualified FiveMac hardware.",
+      "receiving": {
+        "function_owner": "ClusterTHAT",
+        "result_owner": "Oh Negative and the named machine receiver"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}

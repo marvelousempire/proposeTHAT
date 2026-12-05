@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.aot",
+  "original_node": null,
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Source, observation, effect and independent witness",
+  "output": "Distinct verified, failed, unknown and held evidence",
+  "settings": "Evidence digest and exact owner method",
+  "owner": "Architecture of Truth",
+  "source_binding": "runtime/owners.mjs:observation",
+  "source_state": "partial",
+  "route_refs": [
+    "sample"
+  ],
+  "refusal": "Unknown cannot be false or true",
+  "recovery": "Independent proof through AoT owner",
+  "required_witness": "AoT actual proposition evaluation with refusal and receipt",
+  "delivery_state": "HOLD"
+}

@@ -1,0 +1,9 @@
+# Home Assistant — executable assimilation candidate
+
+Primary Form: Oh Negative. Supported Form: ACT V5. Function: the existing Home Assistant and Automata owners. Five Star Delivery HOLD.
+
+The earlier six runtime modules, all 37 obligation rows and all original fixture tests are received as ordinary files; original preparation nodes remain in ../oh-negative/. The new [master expression](score/master.be.md) and [obligations](score/obligations.json) preserve the 37 rows and add 8 explicit derivative obligations. Each obligation has an individual .be.md and candidate matrix. The fixed score entrance is runtime/score.mjs; it verifies the source closure and delegates the existing bridge. It is not a replacement Bootstrap grammar compiler, native app, installer or permission source.
+
+Run make test for the actual local fixture tests; no home devices are contacted. Run make score-inspect to read the verified score and outstanding requirements. On a qualified local machine, with an explicitly owner-approved private configuration and existing isolated Home Assistant controller, make score-sample CONFIG=/absolute/private/config.json invokes the original read-only bridge once. The preview is synthetic only. Watch, benchmark, handoff and virtual are separate fixed operations; virtual requires the existing isolated grant. Do not automatically actuate, enroll, schedule or pair devices. No installed result is inferred.
+
+Local teaching should receive these exact ordinary source files through Hermes and SkillTHAT; the score is a candidate source contract, not accepted teaching. Canonical Gitea access is blocked; GetTHAT and native Oh Negative registration, current owner interfaces, all live derivative connections, source compiler receiving and final package manufacture remain independently required.

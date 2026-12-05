@@ -1,7 +1,7 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 46,
+  "count": 47,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
@@ -9,7 +9,7 @@
     "Models": 6,
     "Security": 3,
     "Skills": 1,
-    "Tools & applications": 31
+    "Tools & applications": 32
   },
   "entries": [
     {
@@ -563,6 +563,18 @@
       "tested": false,
       "folder": "experiments/voxtral-tts-2603/",
       "record": "records/voxtral-tts-2603.v2.json"
+    },
+    {
+      "id": "weblinux-v86",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/alizafarbati/WebLinux",
+      "review_date": "2026-12-04",
+      "decision": "test",
+      "installed": false,
+      "tested": true,
+      "folder": "experiments/weblinux-v86/",
+      "record": "records/weblinux-v86.v2.json"
     }
   ]
 }

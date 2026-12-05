@@ -1,0 +1,19 @@
+{
+  "id": "home-assistant.virtual-control",
+  "original_node": "oh-negative/command-authorize/node.json",
+  "coordinates": null,
+  "allocation": "Existing Particular Frequency owner; candidate obligation matrix only",
+  "input": "Exact private isolated trial grant + desired virtual switch state",
+  "output": "One bounded POST with durable claim and controller hold",
+  "settings": "Only one virtual helper; short grant expiry; no physical commands",
+  "owner": "Home Assistant / Approval Engine / Automata",
+  "source_binding": "runtime/virtual.mjs:virtualTrial",
+  "source_state": "fixture-tested",
+  "route_refs": [
+    "virtual"
+  ],
+  "refusal": "Grant, components, state, lock or controller identity mismatch",
+  "recovery": "Retain uncertain claim; read state; owner reconciles without replay",
+  "required_witness": "Owner-issued real isolated trial grant and accepted Approval Engine binding",
+  "delivery_state": "HOLD"
+}
