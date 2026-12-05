@@ -25,3 +25,11 @@ The full current Oh Negative capability-inventory reconciliation, schema/setting
 ## Proof still required
 
 Measure first useful text and audio, cold/warm behavior, enough samples for p95, underruns, mic resume, Stop/barge-in and recovery. Use current standard-communication-stack gates; compare actual same-input alternatives only when owner-qualified. No inferred speed gain, baseline or quality score. Avery must accept the actual timbre. ResearchTHAT evidence/TWO observation/House of Cue Cards joins and depth/POW gates remain pending. These open gates prevent research-complete, runtime-tested, installed, adopted or accepted labels.
+
+## December5 actual bounded component qualification
+
+The [actual component receipt](component-qualification.json) now records source `726ba15f40f53ebd496df787974887d5aafcf162`, exact community conversion/reference/weight digests, two HTTP200 WAV outputs at2.966s cold and0.697s warm, and existing WhisperKit recognition matching all known words of the synthetic phrase. Root independently read actual headers/timings/transcript. These are full buffered-HTTP completion measurements; internal model first-audio numbers are not network streaming TTFA or same-chat time. The conversion does not publish its exact publisher base commit; fidelity to the separately pinned publisher revision is not inferred.
+
+Origin refusal returned403. Cancelling the client at0.08s returned no audio; its worker exited, loaded state cleared and active requests reached zero. All trial-owned processes and18112 closed normally. No occupied model was evicted and no existing service restarted. Peak process RSS was2.839GB; observed standalone MLX peak3.354GB. Process RSS limits and available-memory floor were locally observed; no global ClusterTHAT lease or total Mac allocator was claimed.
+
+Runtime child r02 is now a partially qualified **test**, limited to this exact short phrase and pinned cohort. Parent HOLD, false installation/test manifest flags and unknown whole-product receipts remain intact. The unjoined council/depth checks, physical same-chat audible reply, operator preferred-voice acceptance, broader content/languages/emotions and formal20sample/p95 gates remain open. This component result does not stall root's authorized actual UI trial, nor certify it in advance.

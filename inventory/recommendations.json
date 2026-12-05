@@ -4586,14 +4586,14 @@
         "BenchmarkTHAT",
         "standard-communication-stack"
       ],
-      "status": "hold",
-      "evidence_state": "unverified",
+      "status": "test",
+      "evidence_state": "verified",
       "source_ref": "experiments/voxtral-tts-2603/review.md",
       "why": "Continue the captured source and current explicit controlled-trial authorization without substituting presets or creating duplicate owners.",
-      "next_test": "Runtime owner establishes resource admission and actual synthesis without changing defaults",
+      "next_test": "Partial component qualification only: exact pinned short synthetic English phrase passed local HTTP+STT, cancellation and cleanup. Real same-chat UI/operator voice approval and formal20sample/p95 remain open.",
       "function_owner": "ClusterTHAT",
       "result_owner": "Independent owner readback and Avery voice acceptance",
-      "adoption_receipt": null
+      "adoption_receipt": "experiments/voxtral-tts-2603/component-qualification.json"
     },
     {
       "id": "voxtral-tts-2603-r03",

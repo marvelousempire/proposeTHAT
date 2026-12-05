@@ -1,0 +1,123 @@
+{
+  "schema": "proposethat.voxtral-component-qualification/v1",
+  "observed_at": "2026-12-05T21:13:35.635880+00:00",
+  "source_revision": "726ba15f40f53ebd496df787974887d5aafcf162",
+  "cohort": {
+    "schema": "oh-negative.native-cohort/v1",
+    "source_revision": "726ba15f40f53ebd496df787974887d5aafcf162",
+    "native_sha256": "0cb5da3512da957032358ebd47a39769bfa63aabd922d6cb84cd2789e0390e6d",
+    "sketch_sha256": "7ae77899fd469d8b6678fccbf98c0eb3c864955031d8931da7836eafa82eda79",
+    "voxtral_sha256": "406e9c520d2e00d3677eecf36e4689464c37bb4bd24c1e9309dbf806e31413dd",
+    "voxtral_worker_sha256": "29c62c320654bbb56dc8164a766b5a8489d806e41adbb9322302e3893d897a24"
+  },
+  "model": {
+    "id": "mlx-community/Voxtral-4B-TTS-2603-mlx-4bit",
+    "revision": "f98fc91b9cb5adc7dab56102c690458276c14c6a",
+    "weight_sha256": "a62a28f02ce54f9157877df44ce2da92bed97159ab19c2878445d3ec4d357786",
+    "weight_bytes": 2509879373,
+    "publisher_model": "mistralai/Voxtral-4B-TTS-2603",
+    "publisher_revision_observed": "b81be46c3777f88621676791b512bb01dc1cb970",
+    "converter_base_commit_published": false,
+    "voice": "casual_male",
+    "voice_provisional": true,
+    "voice_asset_sha256": "2056ade898f6f1b04c1af764f54d705038ac046f0b4967457a36989b69730fa8"
+  },
+  "http_runs": [
+    {
+      "timing": {
+        "status": 200,
+        "seconds": 2.965685,
+        "bytes": 172844
+      },
+      "headers": {
+        "cache-control": "no-store",
+        "content-type": "audio/wav",
+        "x-voice-asset-sha256": "2056ade898f6f1b04c1af764f54d705038ac046f0b4967457a36989b69730fa8",
+        "x-voice-engine": "voxtral-mlx",
+        "x-voice-first-audio-seconds": "0.17486045800615102",
+        "x-voice-id": "casual_male",
+        "x-voice-model": "mlx-community/Voxtral-4B-TTS-2603-mlx-4bit",
+        "x-voice-model-revision": "f98fc91b9cb5adc7dab56102c690458276c14c6a",
+        "x-voice-peak-memory-bytes": "3254432043",
+        "x-voice-provisional": "true",
+        "x-voice-total-seconds": "0.722482040990144",
+        "date": "Sat, 05 Dec 2026 21:11:37 GMT",
+        "transfer-encoding": "chunked"
+      },
+      "wav_sha256": "c7b850a2412f897772082835706006689b8bd0ee0a87cc6f29f9250fabe2c7c7",
+      "wav": {
+        "channels": 1,
+        "sample_rate": 24000,
+        "frames": 86400,
+        "duration_seconds": 3.6
+      }
+    },
+    {
+      "timing": {
+        "status": 200,
+        "seconds": 0.697026,
+        "bytes": 165164
+      },
+      "headers": {
+        "cache-control": "no-store",
+        "content-type": "audio/wav",
+        "x-voice-asset-sha256": "2056ade898f6f1b04c1af764f54d705038ac046f0b4967457a36989b69730fa8",
+        "x-voice-engine": "voxtral-mlx",
+        "x-voice-first-audio-seconds": "0.136545917019248",
+        "x-voice-id": "casual_male",
+        "x-voice-model": "mlx-community/Voxtral-4B-TTS-2603-mlx-4bit",
+        "x-voice-model-revision": "f98fc91b9cb5adc7dab56102c690458276c14c6a",
+        "x-voice-peak-memory-bytes": "3254432043",
+        "x-voice-provisional": "true",
+        "x-voice-total-seconds": "0.6886609170469455",
+        "date": "Sat, 05 Dec 2026 21:11:54 GMT",
+        "transfer-encoding": "chunked"
+      },
+      "wav_sha256": "9d28b083bded96989ff4b7839b4b78fa26a6dbd0ccb1fbb374ac7c04a8665039",
+      "wav": {
+        "channels": 1,
+        "sample_rate": 24000,
+        "frames": 82560,
+        "duration_seconds": 3.44
+      }
+    }
+  ],
+  "stt": {
+    "engine": "existing WhisperKit8768",
+    "text": "Hello,\nAvery.\nWe can talk together in this same chat.",
+    "known_words_equal": true,
+    "synthetic_sample_only": true
+  },
+  "origin_refusal": 403,
+  "cancellation": {
+    "client_timeout_seconds": 0.08,
+    "received_bytes": 0,
+    "worker_90881_gone": true,
+    "health_loaded_after": false,
+    "active_requests_after": 0
+  },
+  "cleanup": {
+    "remaining_owned_pids": [],
+    "port18112_listening": false,
+    "owner_exitcode": 0,
+    "evicted_occupied_models": false,
+    "existing_services_restarted": false
+  },
+  "guard": {
+    "exitcode": 0,
+    "abort_reason": null,
+    "rss_limit_bytes": 5368709120,
+    "available_floor_bytes": 17179869184,
+    "peak_rss_bytes": 2838593536,
+    "mlx_limit_is_guideline": true,
+    "global_lease_claimed": false
+  },
+  "limits": [
+    "No operator voice acceptance or audible same-chat UI proof yet.",
+    "Only this short English phrase qualified; no formal20sample/p95 SLO or multilingual/clone/emotion qualification.",
+    "Go HTTP buffers a complete WAV: internal model first-audio timing is not network streaming TTFA.",
+    "Trial owner600s; not a persistent resource reservation or final voice selection."
+  ],
+  "independent_readback": "Root independently inspected actual HTTP headers/timings and existing WhisperKit transcript; source intake agent independently read the exact qualification receipt.",
+  "scope": "Component qualification for one short synthetic English phrase; no full-product installation, operator acceptance or same-chat audible result inferred."
+}

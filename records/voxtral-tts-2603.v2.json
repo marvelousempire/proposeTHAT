@@ -239,13 +239,14 @@
       "Read original item and additive provenance; verify original dossier/transcript digests retained.",
       "Admit bounded actual runtime through existing resource owner, pin implementation+conversion+reference asset, observe no model eviction or default changes.",
       "Root performs deliberate new same-chat Oh Negative turn, audible reply, Stop/barge-in, saved transcript and recovery proof; preserve failed turns without replay.",
-      "Measure cold/warm first useful text/audio and p95 over sufficient samples separately; do not promote H20070ms claim as local result."
+      "Measure cold/warm first useful text/audio and p95 over sufficient samples separately; do not promote H20070ms claim as local result.",
+      "Partial exact short-phrase component result is recorded in experiments/voxtral-tts-2603/component-qualification.json; actual HTTP+STT/cancel/cleanup passed, trial processes stopped. Full product and operator acceptance remain pending."
     ],
     "rollback": "No production effect; abandon isolated experiment only"
   },
   "decision": {
     "state": "hold",
-    "reason": "Source identity recovered; controlled local trial authorized and being qualified by runtime/UI owners. No runtime result or voice acceptance claimed.",
+    "reason": "Exact short synthetic English Voxtral component qualified through local HTTP+WhisperKit, cancel and cleanup. Full same-chat audible result, operator timbre approval, council/depth and formal20sample SLO remain open; preserve HOLD.",
     "next_action": "Verify existing owners and run approved read-only preflight",
     "human_acceptance": "pending"
   },
