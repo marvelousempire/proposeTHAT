@@ -4,8 +4,8 @@
   "raw_order": "Build it out like five star delivery",
   "upstream": {
     "url": "https://github.com/storytold/craft-anything",
-    "revision": null,
-    "license": null
+    "revision": "bb3209f684b1c46c7bb03a7786a9bef06c02738a",
+    "license": "MIT OR Apache-2.0 (license files inspected; dependency audit pending)"
   },
   "status": "HOLD",
   "primary_target": "Oh Negative",
@@ -17,7 +17,9 @@
       "owner": "ProposeTHAT",
       "acceptance": "Pin upstream commit and license; inspect dependency and build instructions",
       "status": "HOLD",
-      "evidence": [],
+      "evidence": [
+        "source-receipt.json"
+      ],
       "depends_on": []
     },
     {
@@ -37,7 +39,10 @@
       "owner": "DetermineTHAT",
       "acceptance": "Enumerate actual upstream tool IDs, inputs, outputs and side effects",
       "status": "HOLD",
-      "evidence": [],
+      "evidence": [
+        "core-tool-inventory.json",
+        "core-tool-inventory.csv"
+      ],
       "depends_on": [
         "CA01",
         "CA02"
