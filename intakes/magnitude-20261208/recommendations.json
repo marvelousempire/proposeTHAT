@@ -1,0 +1,169 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "magnitude",
+  "recorded_at": "2026-12-08",
+  "provenance": "Original discovery and linked upstream sources; staged, not canonical indexed experiment",
+  "recommendations": [
+    {
+      "id": "magnitude-r01",
+      "title": "Hardware fit",
+      "role": "Read CPU/GPU/unified memory, SSD capacity, throughput and live pressure; no fleet mutation.",
+      "result": "Verify current host telemetry on FiveMac and Spark and refuse stale samples.",
+      "owners": [
+        "Pineal"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/magnitude-20261208/README.md",
+      "why": "Source-grounded candidate; runtime and owner proof pending",
+      "next_test": "Verify current host telemetry on FiveMac and Spark and refuse stale samples.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "magnitude-r02",
+      "title": "Isolated runtime",
+      "role": "Run a pinned, authenticated Magnitude build in an approved host-isolated environment.",
+      "result": "Verify sandbox, release digest, dependency and model licenses, local bind and network default-deny; run small supported model.",
+      "owners": [
+        "Language Pie",
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/magnitude-20261208/README.md",
+      "why": "Source-grounded candidate; runtime and owner proof pending",
+      "next_test": "Verify sandbox, release digest, dependency and model licenses, local bind and network default-deny; run small supported model.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "magnitude-r03",
+      "title": "SSD expert streaming",
+      "role": "Measure model generation when weights exceed physical memory without destabilizing host.",
+      "result": "Compare identical model/quant/context with disk and RAM counters; monitor responsiveness, temperature, and abort thresholds.",
+      "owners": [
+        "Pineal",
+        "Language Pie"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/magnitude-20261208/README.md",
+      "why": "Source-grounded candidate; runtime and owner proof pending",
+      "next_test": "Compare identical model/quant/context with disk and RAM counters; monitor responsiveness, temperature, and abort thresholds.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "magnitude-r04",
+      "title": "Engine comparison",
+      "role": "Measure useful speed and quality against existing MLX, vLLM and eligible SAHS routes.",
+      "result": "Use identical model/quant where possible, fixed prompts, cold/warm runs, TTFT, generation speed, memory, energy and quality; report non-comparable configurations.",
+      "owners": [
+        "ClusterTHAT",
+        "ResearchTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/magnitude-20261208/README.md",
+      "why": "Source-grounded candidate; runtime and owner proof pending",
+      "next_test": "Use identical model/quant where possible, fixed prompts, cold/warm runs, TTFT, generation speed, memory, energy and quality; report non-comparable configurations.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "magnitude-r05",
+      "title": "Agent interoperability",
+      "role": "Serve structured messages, tool calls, streaming and cancellation through a private adapter.",
+      "result": "Use synthetic fixture with actual local endpoint and Hermes; test failure, cancellation and zero unapproved egress; no global agent config.",
+      "owners": [
+        "HermesTHAT",
+        "Hello"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/magnitude-20261208/README.md",
+      "why": "Source-grounded candidate; runtime and owner proof pending",
+      "next_test": "Use synthetic fixture with actual local endpoint and Hermes; test failure, cancellation and zero unapproved egress; no global agent config.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "magnitude-r06",
+      "title": "Worker placement",
+      "role": "Admit only evidence-qualified worker/model pairs and route by resources and policy.",
+      "result": "Test busy worker, stale health, rejected placement, queue/cancel and explicit local-only fallback.",
+      "owners": [
+        "ClusterTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/magnitude-20261208/README.md",
+      "why": "Source-grounded candidate; runtime and owner proof pending",
+      "next_test": "Test busy worker, stale health, rejected placement, queue/cancel and explicit local-only fallback.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "magnitude-r07",
+      "title": "Oh Negative controls",
+      "role": "Expose model selection, settings, start/stop, health, resource limits, and proof through existing owner anatomy.",
+      "result": "Review current canonical owner revision, allocate existing PF and MicroSlice identities, prove actual mounted controls and independent result; no new scheduler.",
+      "owners": [
+        "Oh Negative",
+        "CCKTHAT",
+        "Pineal"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/magnitude-20261208/README.md",
+      "why": "Source-grounded candidate; runtime and owner proof pending",
+      "next_test": "Review current canonical owner revision, allocate existing PF and MicroSlice identities, prove actual mounted controls and independent result; no new scheduler.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "magnitude-r08",
+      "title": "Inventory and delivery",
+      "role": "One traceable record, receiving command, rollback and dated native evidence.",
+      "result": "Generate canonical 13-section record and living indexes on qualified checkout, run gates and independently accept on FiveMac and Spark.",
+      "owners": [
+        "ProposeTHAT",
+        "MakeWAY",
+        "stackTHAT",
+        "Historia"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/magnitude-20261208/README.md",
+      "why": "Source-grounded candidate; runtime and owner proof pending",
+      "next_test": "Generate canonical 13-section record and living indexes on qualified checkout, run gates and independently accept on FiveMac and Spark.",
+      "receiving": {
+        "function_owner": "Nephew One / accepted source owner",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
