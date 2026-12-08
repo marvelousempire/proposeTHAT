@@ -102,5 +102,22 @@
       "evidence_state": "unverified"
     }
   ],
-  "existing_magnitude_children": "https://github.com/marvelousempire/proposeTHAT/pull/37"
+  "existing_magnitude_children": "https://github.com/marvelousempire/proposeTHAT/pull/37",
+  "owner_issue_receipts": {
+    "skillTHAT": "https://github.com/marvelousempire/skillTHAT/issues/63",
+    "language-pie": "https://github.com/marvelousempire/language-pie/issues/9",
+    "pineal-kernel": "https://github.com/marvelousempire/pineal-kernel/issues/14",
+    "clusterthat": "https://github.com/marvelousempire/clusterthat/issues/52",
+    "philosophy-chromatophore": "https://github.com/marvelousempire/philosophy-chromatophore/issues/13",
+    "makethat": "https://github.com/marvelousempire/makethat/issues/15",
+    "oh-negative-node": "https://github.com/marvelousempire/oh-negative-node/issues/40",
+    "hermesthat": "https://github.com/marvelousempire/hermesthat/issues/18",
+    "media-resolver": "https://github.com/marvelousempire/media-resolver/issues/62",
+    "architecture-of-truth": "https://github.com/marvelousempire/architecture-of-truth/issues/14",
+    "historia": "https://github.com/marvelousempire/historia/issues/39",
+    "handbookTHAT": "https://github.com/marvelousempire/handbookTHAT/issues/32",
+    "researchTHAT": "https://github.com/marvelousempire/researchTHAT/issues/27",
+    "makeWAY": "https://github.com/marvelousempire/makeWAY/issues/27",
+    "imaginethat": "https://github.com/marvelousempire/imaginethat/issues/15"
+  }
 }
