@@ -1,0 +1,31 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "apple-containerization-20261208",
+  "recorded_at": "2026-12-08",
+  "provenance": "Founder request and pinned upstream source; 72-hour receiving review",
+  "recommendations": [
+    {
+      "id": "apple-containerization-20261208-r01",
+      "title": "Qualify apple-containerization bounded receiving",
+      "role": "OCI image, ext4, VM lifecycle, guest process, networking",
+      "result": "Run pinned harmless OCI image, capture exact output, restart, stop, deny unauthorized mount and network; measure cold/warm startup and RSS.",
+      "owners": [
+        "Pineal",
+        "ClusterTHAT",
+        "SAH",
+        "MakeWAY",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/apple-containerization-20261208/review.md",
+      "why": "Direct Swift library via bounded adapter; compare CLI baseline. Linux cloud-hypervisor backend is separate research; KVM eligibility unknown.",
+      "next_test": "Run pinned harmless OCI image, capture exact output, restart, stop, deny unauthorized mount and network; measure cold/warm startup and RSS.",
+      "receiving": {
+        "function_owner": "existing source/effect owner",
+        "result_owner": "existing result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
