@@ -1,0 +1,106 @@
+{
+  "schema": "staged-conversation-recommendations/v1",
+  "status": "HOLD",
+  "source": "2026-12-08 visible conversation",
+  "recommendations": [
+    {
+      "id": "MB01",
+      "title": "MoonBit portable components",
+      "owner": "Language Pie",
+      "next_test": "Compare a single PF function compiled to WASM with Rust; size, speed, interoperability, compiler license.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "MB02",
+      "title": "MoonBit mathematical proof and sandboxed scripts",
+      "owner": "Architecture of Truth / Language Pie",
+      "next_test": "Check experimental proof tooling against passing and failing contracts; prove isolation and deterministic baseline.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "SC01",
+      "title": "Sculta headless geometry",
+      "owner": "MakeTHAT / Niece / Adapter Engine",
+      "next_test": "Pin identity/license, qualify separate engine, construct a dimensioned enclosure and verify exports.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "JO01",
+      "title": "Jolteon programmable appearance",
+      "owner": "Chromatophore / Morph Law",
+      "next_test": "Render identical geometry as metallic, glass and active states, measure CPU/Metal/WASM fidelity and time.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "BO01",
+      "title": "BoneDry motion and constraints",
+      "owner": "Grand Canvas / Oh Negative",
+      "next_test": "Prove actual two-node messaging, gear ratio and limits; no simulated movement claimed as runtime.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "HU01",
+      "title": "Hullyeah geometry conditioning",
+      "owner": "MakeTHAT / Adapter Engine",
+      "next_test": "Simplify fixture, verify topology, collision and USDZ export with tolerances.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "HU02",
+      "title": "Hullyeah microscopic models",
+      "owner": "Pineal / SAHS",
+      "next_test": "Inspect five model artifacts and total bytes; compare specialist accuracy against deterministic baseline; no ANE inference.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "CL01",
+      "title": "Clipen flat geometry",
+      "owner": "Niece / CCKTHAT",
+      "next_test": "Recover official source and license; test hexagonal outline and extrusion, compare ordinary CSS/SVG.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "RO01",
+      "title": "RootCause environment generation",
+      "owner": "Grand Canvas",
+      "next_test": "Recover primary repo, license and evidence; hold implementation.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "PL01",
+      "title": "Companion goal planner",
+      "owner": "Automata / ClusterTHAT",
+      "next_test": "Recover actual source; compare shared intermediates against current orchestration; no second scheduler.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "IN01",
+      "title": "Universal Mini-Controller joint pilot",
+      "owner": "Oh Negative / Grand Canvas",
+      "next_test": "A1→B1→C1 messaging, separately replaceable form/function, motion and independent result.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "ME01",
+      "title": "Social media research intake",
+      "owner": "Media Resolver / Social Media Resolver",
+      "next_test": "Authorized reel link to transcript/source identity; fail explicitly on inaccessible media; no fabricated transcript.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "BR01",
+      "title": "Bell Ring Investigation",
+      "owner": "SkillTHAT / AI Skills Library / ProposeTHAT",
+      "next_test": "Prove no-ring, strong ring, counterevidence, duplicate prevention and local receiving.",
+      "evidence_state": "unverified"
+    },
+    {
+      "id": "MG01",
+      "title": "Magnitude existing eight children",
+      "owner": "ProposeTHAT PR #37",
+      "next_test": "Reference magnitude-r01–r08 unchanged; use small supported model and same model/settings comparisons; no duplicate children.",
+      "evidence_state": "unverified"
+    }
+  ],
+  "existing_magnitude_children": "https://github.com/marvelousempire/proposeTHAT/pull/37"
+}
