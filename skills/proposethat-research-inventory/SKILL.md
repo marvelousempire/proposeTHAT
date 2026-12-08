@@ -91,3 +91,7 @@ For every intake, use ResearchTHAT as evidence owner, TWO as the existing Watche
 
 ## Single investigation and independent review
 The canonical source proposal https://github.com/marvelousempire/ai-skills-library/pull/220 includes one owner map, work planning and unified research review. Use actual accepted current receipts before reusing results; no blind retries, stale dependency reuse, self-review or duplicate research parents. No new registry, runtime, or authority. Local skill receiving remains separate.
+
+## Bell Ring Investigation (2026-12-08)
+
+Apply the canonical [Bell Ring Investigation](https://github.com/marvelousempire/ai-skills-library/tree/main/skills/research/bell-ring-investigation/SKILL.md) as a recognition pass after identity/existing work and before recommendations, including when explicitly requested by name. Explain the observed feature, actual owner or unresolved need, causal bridge, possible outcome, contrary evidence and next test. Follow evidence-linked companion technologies and mechanisms; stop when additional value is exhausted; record no-ring instead of forcing a match. Preserve one investigation and existing numbered recommendations, Council, privacy, permissions and independent proof. Local skill receiving and exact revision readback remain required.
