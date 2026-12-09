@@ -34,3 +34,14 @@ Machine: FiveMac, verify current live inventory before allocating any resources.
 
 ## Distinctions
 APPROVED means operator authorized the controlled trial. This document does not mean the software was downloaded, installed, isolated, integrated, or accepted. Do not mark complete without independent FiveMac readback.
+
+
+## December 9 — resume this original approved order
+
+This is the same November 23 operator-approved controlled intake, not a new research parent. [December 5 continuation #36](https://github.com/marvelousempire/proposeTHAT/pull/36) supplied 16 CA requirement IDs and a dated 311-core-tool / 17-toolset inventory. The ten exact source blobs are retained in [continuations/20261205](continuations/20261205/README.md). That snapshot's original HOLD statements and old terminology remain historical; the source receipt pins upstream bb3209f684b1c46c7bb03a7786a9bef06c02738a. It proves documentation identity, not dependency safety, containment, execution, or tool qualification. Do not create a third intake or silently overwrite original evidence.
+
+Apply the current [Bell Ring recognition](../../AGENT.md), Engine Welding, CABPODS and [Workflow Manifesto TTAR return](https://github.com/marvelousempire/philosophy-workflow-manifesto/blob/4d6b741f8bf49af5096bd76cff54f6a2838fffb1/handbook/TTAR-FORM-MACHINE-RECONCILIATION-20261208.md). Resolve the actual current OS containment owner, permissions, approved benign fixture, pinned upstream source and dependency closure before any execution. Clean-room is not OS isolation; no arbitrary target, protected data, host secret, or unapproved network access.
+
+Retain all CA01–CA16 in the existing order and receive mandatory R-DEMO (repeatable demonstration of the exact delivered result, independently observed, no extra charge) through the actual CDRM owner. Reuse the existing 13-section research generator, not a hand-edited index. Independent sandbox functionality can be accepted separately from installation on FiveMac or production; do not reduce the original wider order. The [current Five Star v2 closure](https://github.com/marvelousempire/philosophy-five-star-hospitality-service-pack/blob/d58404c2c86aa37244b2aa673738147ff099086d/handbook/sandbox-delivery-inspection.md) requires repair, clean reconstruction, full retest, independent demo and zero known open in-scope defects for hardened completion. Continue feasible independent authorized work when one prerequisite is held. No actual runtime, canonical reconciliation, installed agent or new cartridge is claimed.
+
+Existing work first: recover current parent, accepted scope, owner source, unique open/closed PR content and exact receipts; update the original undertaking with an append-only return point. Do not count copied source, a plan, or a branch as an executed operation.

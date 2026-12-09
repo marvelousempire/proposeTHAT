@@ -1,0 +1,2 @@
+# Agent entry
+Read repository AGENTS.md, AGENT.md, TOOLS.md and current canonical ProposeTHAT and Five Star skills. Preserve CDRM.proposal.json and table.csv. Use existing owners. Start with source and license verification, then owned fixture tests. Never treat this intake as authority to run external software, inspect third-party private systems or issue a delivery certificate. Report the exact missing evidence and recovery path.
