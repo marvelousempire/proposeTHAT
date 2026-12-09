@@ -1,0 +1,14 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": "https://github.com/apple/containerization",
+    "revision": "7f1c3b9d060ea9f578103758f8b9dbf2fbccd5f7",
+    "license": null
+  },
+  "target_machine": "FiveMac",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false
+}

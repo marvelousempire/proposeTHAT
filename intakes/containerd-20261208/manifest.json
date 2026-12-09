@@ -1,0 +1,14 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "status": "hold",
+  "upstream": {
+    "url": "https://github.com/containerd/containerd",
+    "revision": "d0b3e1ff7acbe01a8205ff486abb02fadb536f31",
+    "license": null
+  },
+  "target_machine": "DGX Spark",
+  "door": null,
+  "port": null,
+  "installed": false,
+  "tested": false
+}
