@@ -1,0 +1,271 @@
+{
+  "schema": "proposethat.bell-ring-capability-disposition/v1",
+  "date": "2026-12-08",
+  "status": "reviewed-work-priority-only",
+  "source_revision": "995d3cf88bea9ea0b5fe482b855d99e241c5f4cd",
+  "source_blobs": {
+    "routing": "a41d24460eaf1132136b9de22aa2cc45a19fca4a",
+    "magnitude": "0da5e974fd067dd92d5d2ec41782f3083dfb72f4"
+  },
+  "rules": {
+    "scope": "Prioritize existing obligations; no new authority, cancellation, closed credits, model selection or effect. Leave means no current investment, not deletion. All 21 results remain open.",
+    "priority_order": [
+      "qualify",
+      "extract",
+      "reuse",
+      "defer",
+      "leave"
+    ],
+    "no_new_scheduler": true,
+    "preserve_current_engines": true,
+    "execution_authorized": false
+  },
+  "upstream": {
+    "magnitude": {
+      "revision": "85dcc5a8670583b4e03d831deba66f7184b13335",
+      "source": "https://github.com/magnitudedev/magnitude/tree/85dcc5a8670583b4e03d831deba66f7184b13335",
+      "license": "Apache-2.0",
+      "qualification": "published release metadata; not installed"
+    },
+    "moonbit": {
+      "revision": "d4ada10d212b5376f7f8bf49cd2fbaa275a395df",
+      "source": "https://github.com/moonbitlang/moonbit-compiler/blob/d4ada10d212b5376f7f8bf49cd2fbaa275a395df/LICENSE.TXT",
+      "license": "MoonBit Public Source License, compiler exceptions; legal scope to review",
+      "qualification": "1.0 RC announced 2026-11-26; local compiler absent"
+    },
+    "sculta": {
+      "revision": "61123a380429fd3f858256a93f33986a41a15ce7",
+      "source": "https://github.com/wrong-nebula/sculta/tree/61123a380429fd3f858256a93f33986a41a15ce7",
+      "license": "GPL-3.0"
+    },
+    "hullyeah": {
+      "revision": "5813da586f278c5c6ec984f35bb8f091e6c7d9cb",
+      "source": "https://github.com/wrong-nebula/hullyeah/blob/5813da586f278c5c6ec984f35bb8f091e6c7d9cb/LICENSE",
+      "license": "MIT OR Apache-2.0; model/data provenance separate"
+    },
+    "jolteon": {
+      "revision": "138fa41c225fd549b43886a9e65a6e68919f19fd",
+      "source": "https://github.com/wrong-nebula/jolteon/tree/138fa41c225fd549b43886a9e65a6e68919f19fd",
+      "license": "MIT"
+    },
+    "bonedry": {
+      "revision": "a2cc2080ae9579c3edbedaa7efab5283cbfd6b0f",
+      "source": "https://github.com/wrong-nebula/bonedry/tree/a2cc2080ae9579c3edbedaa7efab5283cbfd6b0f",
+      "license": "MIT"
+    },
+    "planner": {
+      "revision": "61123a380429fd3f858256a93f33986a41a15ce7",
+      "source": "https://github.com/wrong-nebula/sculta/blob/61123a380429fd3f858256a93f33986a41a15ce7/examples/goal-planner/README.md",
+      "qualification": "documentation inspected; not independently executed"
+    },
+    "clipen": {
+      "qualification": "primary source unresolved"
+    },
+    "rootcause": {
+      "qualification": "standalone primary source unresolved"
+    }
+  },
+  "existing_owner_evidence": {
+    "pineal": "https://github.com/marvelousempire/pineal-kernel/tree/24123485da240105d46c8fd2f967b68b3f49d8e5",
+    "language_pie": "https://github.com/marvelousempire/language-pie/tree/b517b4eedca7dadfadf098d45b71b64e63d80f5b",
+    "clusterthat": "https://github.com/marvelousempire/clusterthat/tree/92513e3d147dc3f3f8677c17e48f11d44fff0b46",
+    "benchlab": "https://github.com/marvelousempire/standard-benchmark-stack/tree/4013b58fd4021a69226ffe24553a97787ee00789",
+    "determine": "https://github.com/marvelousempire/determine-that-rust/tree/5409b4dad1c68975bbdd2a5d5ff8a9243e2d239b",
+    "make": "https://github.com/marvelousempire/makethat/tree/613ed22818d5bf403f78578cd41444dd9f0ec952",
+    "chromatophore": "https://github.com/marvelousempire/philosophy-chromatophore/tree/ca9db034f0c61edc4ed5649ce4198620a0e2d89c",
+    "oh_negative": "https://github.com/marvelousempire/oh-negative-node/tree/fa9693078510341d1b161ad59ecd713f6730d8a4",
+    "media": "https://github.com/marvelousempire/media-resolver/tree/8c50f203d1a249d22d7f02885fb686b7d7fcb59f",
+    "two": "https://github.com/marvelousempire/recapTHAT/tree/925ba3b56f9b5ca203c3ee00964e84928c5c94cc"
+  },
+  "entries": [
+    {
+      "id": "MB01",
+      "disposition": "qualify",
+      "owner": "Language Pie",
+      "capability": "MoonBit portable typed components",
+      "reason": "Existing Rust/WASM allocator and graph baseline already exist; compare an unmodified approved compiler on the identical graph and one typed component boundary. Separate JS-host overhead from Wasm/native.",
+      "reopen_or_prove": "Compiler license/identity review, build, correctness/refusal and real host cost before admission.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "MB02",
+      "disposition": "defer",
+      "owner": "Architecture of Truth / Language Pie",
+      "capability": "MoonBit proof tools and agent scripts",
+      "reason": "No specific missing proof obligation has been established; AoT and existing source gates retain authority.",
+      "reopen_or_prove": "Reopen only for a named proposition current gates cannot prove; measure proof benefit and sandbox isolation.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "SC01",
+      "disposition": "defer",
+      "owner": "MakeTHAT / Niece / Adapter Engine",
+      "capability": "Headless dimensioned geometry and semantic selectors",
+      "reason": "MakeTHAT already has real saved GLB/SceneKit receiving; CAD booleans and STEP are a different possible need. GPL-3.0 merits separate review; no importing code into our runtime.",
+      "reopen_or_prove": "Reopen for a real dimensioned enclosure/CAD job with independent dimensional and export proof; review license.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "JO01",
+      "disposition": "defer",
+      "owner": "Chromatophore / Morph Law",
+      "capability": "Headless renderer and programmable materials",
+      "reason": "Chromatophore governs adaptive form, not a renderer. Existing Morph Law and UI own behavior and appearance; do not replace them for still images.",
+      "reopen_or_prove": "Reopen for measured missing 3D rendering capability; same geometry, output quality, startup, memory, CPU/GPU backend.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "BO01",
+      "disposition": "defer",
+      "owner": "Grand Canvas / Oh Negative",
+      "capability": "Mechanical constraints and kinematics",
+      "reason": "Actual node state and messaging must precede visual motion. Do not make a physics engine responsible for ordinary interface state changes.",
+      "reopen_or_prove": "Reopen for real constraint or kinematic work; compare exact gear/hinge behavior with existing deterministic functions.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "HU01",
+      "disposition": "defer",
+      "owner": "MakeTHAT / Adapter Engine",
+      "capability": "Mesh conditioning and collision assets",
+      "reason": "Existing saved GLB receiving does not prove watertight repair/UV/collision requirements; no current concrete asset defect requires the entire engine.",
+      "reopen_or_prove": "Reopen for a real failed mesh; compare topology, size, USDZ/GLB quality and cost.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "HU02",
+      "disposition": "extract",
+      "owner": "Pineal / SAHS",
+      "capability": "Bounded tiny specialist decisions",
+      "reason": "Publisher reports five compiled int8 micro-models for mesh-specific work, not transferable language reasoning or ANE proof. Retain architecture principle, not geometry weights.",
+      "reopen_or_prove": "Choose one real Pineal classification gap; compare existing deterministic lookup, a narrow model only if needed, and broad inference by correctness, bytes, latency and energy.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "CL01",
+      "disposition": "leave",
+      "owner": "Niece / CCKTHAT",
+      "capability": "Flat geometry / extrusion",
+      "reason": "Ordinary control surfaces use existing semantic HTML, CSS and SVG. Primary Clipen evidence is still unresolved; no blanket 2D engine adoption.",
+      "reopen_or_prove": "Reopen only for a named geometry operation current tools cannot perform and verified source/license.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "RO01",
+      "disposition": "leave",
+      "owner": "Grand Canvas",
+      "capability": "Procedural worlds",
+      "reason": "No established standalone primary source or current missing environment workload. Home/work/play identity is not world simulation.",
+      "reopen_or_prove": "Reopen only with actual environment requirement, verified source/license and matching owner.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "PL01",
+      "disposition": "extract",
+      "owner": "Automata / ClusterTHAT",
+      "capability": "Backward planning and shared prerequisite reuse",
+      "reason": "Pinned Sculta goal planner explicitly runs shared prerequisites once and skips unrelated work. Existing Automata/SequenceTHAT/ClusterTHAT already own planning, routing and effects. Do not install a competing MCP scheduler.",
+      "reopen_or_prove": "Measure shared-input reuse, invalidation, failure and owner receipts within existing graph; no new runtime authority.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "IN01",
+      "disposition": "reuse",
+      "owner": "Oh Negative / Grand Canvas",
+      "capability": "Actual node-to-node composition",
+      "reason": "Preserve existing Particular Frequency node and cartridge compiler; don't make the five graphics engines a prerequisite for A1→B1→C1.",
+      "reopen_or_prove": "Prove existing node messages and result receipts first; add form only to express real state.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "ME01",
+      "disposition": "reuse",
+      "owner": "Media Resolver / Social Media Resolver",
+      "capability": "Authorized media intake",
+      "reason": "Existing Media Resolver owns local media and evidence, not a new downloader. The founding reel was inaccessible.",
+      "reopen_or_prove": "Use current authorized intake and original transcript; explicitly retain unavailable material.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "BR01",
+      "disposition": "reuse",
+      "owner": "SkillTHAT / AI Skills Library / ProposeTHAT",
+      "capability": "Bell Ring Investigation",
+      "reason": "Existing skill, source reader, routing and receipt checks are already committed; avoid another recognition system.",
+      "reopen_or_prove": "Complete actual SkillTHAT receiving and independent evidence, not duplicate source.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "magnitude-r01",
+      "disposition": "qualify",
+      "owner": "Pineal",
+      "capability": "Live hardware fit",
+      "reason": "Existing machine-pulse checks live resources and readiness. Magnitude adds a possible execution engine; no guessed capacity or preset worker.",
+      "reopen_or_prove": "Exact physical host observations, SSD and unified-memory pressure; reject busy/stale/unknown.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "magnitude-r02",
+      "disposition": "qualify",
+      "owner": "Language Pie / ClusterTHAT",
+      "capability": "Isolated pinned inference",
+      "reason": "0.3.20 release and exact /inference/v1 route pinned; archive receiver and local smoke code exist. Native install remains open.",
+      "reopen_or_prove": "Verify real archive, executable/model rights, process isolation and no egress; small supported model first.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "magnitude-r03",
+      "disposition": "qualify",
+      "owner": "Pineal / Language Pie",
+      "capability": "Storage-assisted expert execution",
+      "reason": "Predictive weight loading is the main differentiator; SSD is not RAM. Do not import model weights or replace existing owners just for parameter count.",
+      "reopen_or_prove": "Matched configuration and load, memory pressure, SSD bytes, useful latency, quality, recovery; no large load until small run qualifies.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "magnitude-r04",
+      "disposition": "qualify",
+      "owner": "ClusterTHAT / ResearchTHAT",
+      "capability": "Matched engine comparison",
+      "reason": "Existing family workload suite, Benchmark Stack and SAH receipt readback exist; synthetic interface evidence is not inference.",
+      "reopen_or_prove": "Actual equal model/quant/context where possible; disclose noncomparable runs; measure correctness and time before ranking.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "magnitude-r05",
+      "disposition": "defer",
+      "owner": "HermesTHAT / Hello",
+      "capability": "Agent interoperability",
+      "reason": "Keep existing native agent routes; vendor auto-connect modifies config and can broaden dependencies. No automatic vendor agent integration.",
+      "reopen_or_prove": "After engine qualification, test owned adapter streaming/tool/cancel with no global configuration changes.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "magnitude-r06",
+      "disposition": "qualify",
+      "owner": "ClusterTHAT",
+      "capability": "Evidence-based worker selection",
+      "reason": "Existing readiness handles stale, busy and pressure evidence; no default route or new scheduler. Candidate must prove physical fit.",
+      "reopen_or_prove": "Use fresh owner-bound host evidence and matched performance; no placement authority from this review.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "magnitude-r07",
+      "disposition": "defer",
+      "owner": "Oh Negative / CCKTHAT / Pineal",
+      "capability": "Native controls",
+      "reason": "Existing Grand Canvas/Oh Negative instruments and retained Return remain. Do not build an ornamental Magnitude dashboard before real engine proof.",
+      "reopen_or_prove": "Mount only working controls after exact owner acceptance; demonstrate action and independent result.",
+      "result_credit": "OPEN"
+    },
+    {
+      "id": "magnitude-r08",
+      "disposition": "reuse",
+      "owner": "ProposeTHAT / MakeWAY / stackTHAT / Historia",
+      "capability": "Evidence and receiving",
+      "reason": "Existing archive receiver, ledger and SAH entrance already cover source/obligation readback. No additional installer framework.",
+      "reopen_or_prove": "Complete owner-approved native receiving, rollback and independent acceptance; no false credit.",
+      "result_credit": "OPEN"
+    }
+  ]
+}

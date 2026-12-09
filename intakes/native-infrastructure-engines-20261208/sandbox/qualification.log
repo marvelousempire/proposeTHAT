@@ -1,0 +1,170 @@
+mkdir -p build
+CGO_ENABLED=0 GO111MODULE=off go build -trimpath -o build/resolver-native candidate.go
+GOOS=wasip1 GOARCH=wasm CGO_ENABLED=0 GO111MODULE=off go build -trimpath -o build/resolver.wasm candidate.go
+node --test owner/tools/resolver-matrix/construction.test.mjs
+TAP version 13
+# Subtest: stated ten stays ten; no invented ancestry
+ok 1 - stated ten stays ten; no invented ancestry
+  ---
+  duration_ms: 2.358344
+  type: 'test'
+  ...
+# Subtest: three preserves two distinct contributors
+ok 2 - three preserves two distinct contributors
+  ---
+  duration_ms: 0.285923
+  type: 'test'
+  ...
+# Subtest: nested composition survives calculation
+ok 3 - nested composition survives calculation
+  ---
+  duration_ms: 0.182137
+  type: 'test'
+  ...
+# Subtest: transfers preserve quantity and history
+ok 4 - transfers preserve quantity and history
+  ---
+  duration_ms: 0.273075
+  type: 'test'
+  ...
+# Subtest: same source through two routes is not counted twice
+ok 5 - same source through two routes is not counted twice
+  ---
+  duration_ms: 0.19681
+  type: 'test'
+  ...
+# Subtest: different units refuse
+ok 6 - different units refuse
+  ---
+  duration_ms: 0.245701
+  type: 'test'
+  ...
+# Subtest: unknown and malformed inputs refuse
+ok 7 - unknown and malformed inputs refuse
+  ---
+  duration_ms: 0.320044
+  type: 'test'
+  ...
+# Subtest: never grants authority
+ok 8 - never grants authority
+  ---
+  duration_ms: 0.127481
+  type: 'test'
+  ...
+# Subtest: missing entries in a sum hold the whole construction
+ok 9 - missing entries in a sum hold the whole construction
+  ---
+  duration_ms: 0.402247
+  type: 'test'
+  ...
+# Subtest: each declared literal field must be present under its own name
+ok 10 - each declared literal field must be present under its own name
+  ---
+  duration_ms: 0.857555
+  type: 'test'
+  ...
+# Subtest: the node limit includes the root and bounds a sum before reading its children
+ok 11 - the node limit includes the root and bounds a sum before reading its children
+  ---
+  duration_ms: 0.677467
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 97.164791
+go vet candidate.go
+node qualify.mjs
+{
+  "case_count": 265,
+  "calculated": 206,
+  "held": 59,
+  "parity": {
+    "native": {
+      "matched": 265,
+      "process_ms": 21.443272000000007
+    },
+    "wasm": {
+      "matched": 265,
+      "process_ms": 240.501351
+    }
+  },
+  "boundary": {
+    "native": {
+      "oversized": "refused",
+      "invalid_json": "refused",
+      "not_array": "refused",
+      "invalid_utf8": "refused",
+      "too_many": "refused",
+      "lone_surrogate": "refused",
+      "duplicate_key": "refused"
+    },
+    "wasm": {
+      "oversized": "refused",
+      "invalid_json": "refused",
+      "not_array": "refused",
+      "invalid_utf8": "refused",
+      "too_many": "refused",
+      "lone_surrogate": "refused",
+      "duplicate_key": "refused"
+    }
+  },
+  "contributors": {
+    "js": {
+      "batch_mean_us": [
+        3.5162812500000307,
+        8.281187500000176,
+        3.6621249999999606,
+        3.126078125000209,
+        3.1217031249997085
+      ]
+    },
+    "native": {
+      "batch_mean_us": [
+        8.9975625,
+        6.592734375,
+        4.1827578125,
+        4.3409453125,
+        3.9283125
+      ],
+      "process_ms": 15.976567999999986
+    },
+    "wasm": {
+      "batch_mean_us": [
+        51.1915703125,
+        43.0689921875,
+        35.57390625,
+        45.592703125,
+        80.9648203125
+      ],
+      "process_ms": 248.34677399999993
+    }
+  },
+  "files": {
+    "candidate.go": {
+      "sha256": "253a4fbea23ccf7f744d75b5e07d7bfb814ecd82ee419fe88cff0b9b80cea0b9",
+      "bytes": 6313
+    },
+    "wasi-run.mjs": {
+      "sha256": "9ac53531144f8a6cbdb688000ef7f41a7a9203cd8685b6946900842497fc6b6a",
+      "bytes": 414
+    },
+    "qualify.mjs": {
+      "sha256": "bb623ba8b094dc8a06108a3ac8021cbfbfcd2ec29d538ebc21700ed4546d1f3e",
+      "bytes": 5305
+    },
+    "build/resolver-native": {
+      "sha256": "153d3f3f7f0288eed862393ae71d669856e1a70ff88b6f8950a22b6b39b5a943",
+      "bytes": 2738229
+    },
+    "build/resolver.wasm": {
+      "sha256": "97940cd8d0ddc57eedc3ab283d3eca5d5caec000eb82a1c159428ad036706b70",
+      "bytes": 3151299
+    }
+  }
+}
