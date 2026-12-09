@@ -1,0 +1,290 @@
+{
+  "schema": "proposethat.sandbox-observation/v1",
+  "scope": "exact owner JS versus independent Go native and Go WASI on Node; synthetic JSON cases; not Wasmtime, not security certification, not owner acceptance",
+  "source_sha256": "c1975f2b539860008a635e69f904d31f136cb66462955256dc08afef34d981f3",
+  "owner_blob": "d45d7df7ef71c84f88af4e6b2efd535aeeb500ce",
+  "host": {
+    "os": "linux",
+    "arch": "x64",
+    "node": "v22.16.0",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C"
+  },
+  "case_count": 265,
+  "held": 59,
+  "calculated": 206,
+  "parity": {
+    "native": {
+      "matched": 265,
+      "process_ms": 21.443272000000007
+    },
+    "wasm": {
+      "matched": 265,
+      "process_ms": 240.501351
+    }
+  },
+  "boundary": {
+    "native": {
+      "oversized": "refused",
+      "invalid_json": "refused",
+      "not_array": "refused",
+      "invalid_utf8": "refused",
+      "too_many": "refused",
+      "lone_surrogate": "refused",
+      "duplicate_key": "refused"
+    },
+    "wasm": {
+      "oversized": "refused",
+      "invalid_json": "refused",
+      "not_array": "refused",
+      "invalid_utf8": "refused",
+      "too_many": "refused",
+      "lone_surrogate": "refused",
+      "duplicate_key": "refused"
+    }
+  },
+  "benchmark": {
+    "literal": {
+      "js": {
+        "batch_mean_us": [
+          1.8800937500000892,
+          1.2960703124997863,
+          1.4079140625002928,
+          1.443304687500202,
+          2.500148437500016
+        ]
+      },
+      "native": {
+        "batch_mean_us": [
+          1.6288125,
+          1.690234375,
+          2.0594765625,
+          1.5698046875,
+          1.51734375
+        ],
+        "process_ms": 7.98836399999999
+      },
+      "wasm": {
+        "batch_mean_us": [
+          22.7954140625,
+          24.4831328125,
+          30.4409375,
+          12.287078125,
+          13.0196171875
+        ],
+        "process_ms": 158.498555
+      }
+    },
+    "contributors": {
+      "js": {
+        "batch_mean_us": [
+          3.5162812500000307,
+          8.281187500000176,
+          3.6621249999999606,
+          3.126078125000209,
+          3.1217031249997085
+        ]
+      },
+      "native": {
+        "batch_mean_us": [
+          8.9975625,
+          6.592734375,
+          4.1827578125,
+          4.3409453125,
+          3.9283125
+        ],
+        "process_ms": 15.976567999999986
+      },
+      "wasm": {
+        "batch_mean_us": [
+          51.1915703125,
+          43.0689921875,
+          35.57390625,
+          45.592703125,
+          80.9648203125
+        ],
+        "process_ms": 248.34677399999993
+      }
+    },
+    "nested": {
+      "js": {
+        "batch_mean_us": [
+          10.986742187499843,
+          14.532390624999891,
+          16.64982031249984,
+          11.715499999999324,
+          13.958375000000522
+        ]
+      },
+      "native": {
+        "batch_mean_us": [
+          10.9092421875,
+          10.9835390625,
+          7.8646484375,
+          12.1843515625,
+          6.7942734375
+        ],
+        "process_ms": 22.86215399999992
+      },
+      "wasm": {
+        "batch_mean_us": [
+          139.9013203125,
+          67.054453125,
+          58.9442265625,
+          49.947671875,
+          40.3823984375
+        ],
+        "process_ms": 229.602391
+      }
+    },
+    "boundary": {
+      "js": {
+        "batch_mean_us": [
+          184.6736562500002,
+          115.78188281250057,
+          89.20285156250074,
+          147.25305468749994,
+          61.93477343749976
+        ]
+      },
+      "native": {
+        "batch_mean_us": [
+          699.83353125,
+          385.9383515625,
+          380.43584375,
+          398.75784375,
+          412.777078125
+        ],
+        "process_ms": 824.4620610000002
+      },
+      "wasm": {
+        "batch_mean_us": [
+          2913.926328125,
+          1638.7272578125,
+          1582.64384375,
+          1604.6995234375,
+          1679.6493671875
+        ],
+        "process_ms": 3878.824374
+      }
+    },
+    "duplicate": {
+      "js": {
+        "batch_mean_us": [
+          9.610703124998565,
+          9.602968750002105,
+          10.116507812504949,
+          9.497031249999566,
+          12.007109375005598
+        ]
+      },
+      "native": {
+        "batch_mean_us": [
+          2.7956328125,
+          3.2073359375,
+          3.6870859375,
+          3.0866796875,
+          2.871171875
+        ],
+        "process_ms": 6.052002999999786
+      },
+      "wasm": {
+        "batch_mean_us": [
+          38.5471015625,
+          39.3881015625,
+          37.9726015625,
+          28.556953125,
+          14.19990625
+        ],
+        "process_ms": 127.50789500000064
+      }
+    },
+    "mixed": {
+      "js": {
+        "batch_mean_us": [
+          16.60142968749767,
+          6.79939843750077,
+          8.75622656249675,
+          6.800828125001601,
+          12.374093750004533
+        ]
+      },
+      "native": {
+        "batch_mean_us": [
+          3.0225859375,
+          5.0906171875,
+          3.397171875,
+          3.45403125,
+          3.6740859375
+        ],
+        "process_ms": 8.906820000000153
+      },
+      "wasm": {
+        "batch_mean_us": [
+          30.0155625,
+          25.4908046875,
+          28.4875234375,
+          25.6057265625,
+          24.802125
+        ],
+        "process_ms": 116.6378709999999
+      }
+    },
+    "overflow": {
+      "js": {
+        "batch_mean_us": [
+          8.918218749997209,
+          6.602093750004201,
+          6.794078124997327,
+          7.277648437501227,
+          7.12750000000284
+        ]
+      },
+      "native": {
+        "batch_mean_us": [
+          3.968390625,
+          3.2618203125,
+          3.688171875,
+          3.6901328125,
+          4.1543125
+        ],
+        "process_ms": 5.545604999999341
+      },
+      "wasm": {
+        "batch_mean_us": [
+          55.483390625,
+          50.36465625,
+          39.103125,
+          31.0332890625,
+          33.773578125
+        ],
+        "process_ms": 109.11439799999971
+      }
+    }
+  },
+  "benchmark_scope": "5 batches of 128 in-process function calls per workload per lane; 16 warmups; startup separate for Go CLI and WASI process; JS native direct not same runtime; no memory or language winner claim",
+  "files": {
+    "candidate.go": {
+      "sha256": "253a4fbea23ccf7f744d75b5e07d7bfb814ecd82ee419fe88cff0b9b80cea0b9",
+      "bytes": 6313
+    },
+    "wasi-run.mjs": {
+      "sha256": "9ac53531144f8a6cbdb688000ef7f41a7a9203cd8685b6946900842497fc6b6a",
+      "bytes": 414
+    },
+    "qualify.mjs": {
+      "sha256": "bb623ba8b094dc8a06108a3ac8021cbfbfcd2ec29d538ebc21700ed4546d1f3e",
+      "bytes": 5305
+    },
+    "build/resolver-native": {
+      "sha256": "153d3f3f7f0288eed862393ae71d669856e1a70ff88b6f8950a22b6b39b5a943",
+      "bytes": 2738229
+    },
+    "build/resolver.wasm": {
+      "sha256": "97940cd8d0ddc57eedc3ab283d3eca5d5caec000eb82a1c159428ad036706b70",
+      "bytes": 3151299
+    }
+  },
+  "promotable": false,
+  "execution_authorized": false,
+  "native_receiving": "HOLD"
+}

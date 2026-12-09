@@ -22,3 +22,7 @@ Use existing Benchlab and Language Pie identical workloads; raw receipts, P50/P9
 
 ## Limits
 Search returned 100 updated PRs and 62 recently pushed repositories; not exhaustive history or all diffs. No canonical Gitea reconciliation, installed engine, security clearance, benchmark result for donor, or published index claim.
+
+## Dec 8 continuation: executed first computational candidate
+
+See [exact sandbox source, raw receipt and rerun instructions](../../intakes/native-infrastructure-engines-20261208/sandbox/README.md). Bootstrap Language / Manifesto / Language Pie receiving and fresh merge status are recorded there. Go native and Go WASI on Node matched the original calculation in 265 cases; Wasmtime itself, containerd and Apple Containerization have not been run. Functional local proof only; donor manifests remain HOLD. No runtime or security promotion.
