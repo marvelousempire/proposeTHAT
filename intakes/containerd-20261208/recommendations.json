@@ -18,7 +18,7 @@
       ],
       "status": "proposed",
       "evidence_state": "unverified",
-      "source_ref": "experiments/containerd-20261208/review.md",
+      "source_ref": "intakes/containerd-20261208/review.md",
       "why": "Independent private service via Go client; no unrestricted socket or root authority.",
       "next_test": "Run pinned harmless arm64 OCI image in isolated namespace; verify task output, cleanup, restart, deny foreign namespace and unexpected privilege.",
       "receiving": {

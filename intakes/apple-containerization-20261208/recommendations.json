@@ -18,7 +18,7 @@
       ],
       "status": "proposed",
       "evidence_state": "unverified",
-      "source_ref": "experiments/apple-containerization-20261208/review.md",
+      "source_ref": "intakes/apple-containerization-20261208/review.md",
       "why": "Direct Swift library via bounded adapter; compare CLI baseline. Linux cloud-hypervisor backend is separate research; KVM eligibility unknown.",
       "next_test": "Run pinned harmless OCI image, capture exact output, restart, stop, deny unauthorized mount and network; measure cold/warm startup and RSS.",
       "receiving": {

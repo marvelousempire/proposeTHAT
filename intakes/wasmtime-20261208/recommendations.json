@@ -18,7 +18,7 @@
       ],
       "status": "proposed",
       "evidence_state": "unverified",
-      "source_ref": "experiments/wasmtime-20261208/review.md",
+      "source_ref": "intakes/wasmtime-20261208/review.md",
       "why": "Direct Rust library or dedicated worker; compare native direct, WASM, existing local FaaS routes.",
       "next_test": "Compile same pure deterministic function to native and WASM; exact output parity, denied host access, bounded timeout/memory, cold/warm cost; then actual owner receiving.",
       "receiving": {
