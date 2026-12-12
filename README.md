@@ -104,7 +104,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**48 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -116,6 +116,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Design & media | [kokonutui](experiments/kokonutui/) · [record](records/kokonutui.v2.json) | [upstream](https://github.com/kokonut-labs/kokonutui) | RESEARCH | Unverified | Unverified |
 | Games | [awesome gamedev agent skills](experiments/awesome-gamedev-agent-skills/) · [record](records/awesome-gamedev-agent-skills.v2.json) | [upstream](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | HOLD | Unverified | Unverified |
 | Models | [hermes local model lineup](experiments/hermes-local-model-lineup/) · [record](records/hermes-local-model-lineup.v2.json) | [upstream](https://github.com/unslothai/unsloth) | RESEARCH | Unverified | Unverified |
+| Models | [ideogram 4 6 dev](experiments/ideogram-4-6-dev/) · [record](records/ideogram-4-6-dev.v2.json) | [upstream](https://github.com/ideogram-oss/ideogram4.6) | HOLD | Unverified | Unverified |
 | Models | [inkling 2 mini](experiments/inkling-2-mini/) · [record](records/inkling-2-mini.v2.json) | [upstream](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | TEST | Verified | Verified |
 | Models | [penclaw glm 5 3 offensive cyber](experiments/penclaw-glm-5-3-offensive-cyber/) · [record](records/penclaw-glm-5-3-offensive-cyber.v2.json) | [upstream](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber) | HOLD | Unverified | Unverified |
 | Models | [qwen3 8 27b ultimate heretic agi neo](experiments/qwen3-8-27b-ultimate-heretic-agi-neo/) · [record](records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json) | [upstream](https://huggingface.co/DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) | HOLD | Unverified | Unverified |
@@ -166,7 +167,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**237 tracked recommendations** linked to **47 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
+**249 tracked recommendations** linked to **48 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -270,6 +271,18 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [hermes-local-model-lineup](experiments/hermes-local-model-lineup/) | [Unsloth LoRA QLoRA training lane](experiments/hermes-local-model-lineup/recommendations.json) · `hermes-local-model-lineup-r02` | ModelTHAT, SkillTHAT, DGX Spark | PROPOSED / unverified | Verify one supported small model training pass |
 | [hermes-local-model-lineup](experiments/hermes-local-model-lineup/) | [Mac MLX and GGUF options](experiments/hermes-local-model-lineup/recommendations.json) · `hermes-local-model-lineup-r03` | FiveMac, stackTHAT, NetworkTHAT | PROPOSED / unverified | Measure tokens per second, quality and memory |
 | [hermes-local-model-lineup](experiments/hermes-local-model-lineup/) | [Local privacy model routing](experiments/hermes-local-model-lineup/recommendations.json) · `hermes-local-model-lineup-r04` | Hello Avery Goodman, Automata, Hermes | PROPOSED / unverified | Verify deny-by-default egress |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [Targeted image edit](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r01` | ComfyUI, Oh Negative | PROPOSED / unverified | Color a synthetic coat; compare protected pixels and visual target, reject changed protected areas. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [Character and expression continuity](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r02` | ComfyUI, DREAM MACHINE | PROPOSED / unverified | Five chained edits on a synthetic character; independent identity and feature review against original. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [Multi-reference composition](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r03` | ComfyUI, Grand Canvas | PROPOSED / unverified | Test distinct references and swapped order; reject wrong subject or unsupported reference size. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [Private product photoshoot variants](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r04` | ComfyUI, That App Studio | PROPOSED / unverified | Use same synthetic product across five backgrounds and verify label, shape and contact sheet. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [Lettering corrections](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r05` | ComfyUI, Concept That | PROPOSED / unverified | Exact string comparison on synthetic poster; review remaining layout and symbols. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [Reusable visual settings](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r06` | TableTHAT, Niece | PROPOSED / unverified | Save/reopen and reapply exact intent; prove settings match and no unapproved prompt rewrite. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [Frequency-driven appearance](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r07` | Pineal, Freak PET / Part Freak | PROPOSED / unverified | One owner-assigned key drives one hair or color change on synthetic asset; verify legend, protected identity and refusal. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [4K asset export](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r08` | ComfyUI, Grand Canvas | PROPOSED / unverified | Measure 4096×4096 and invalid dimensions; verify image size, memory cap and no overwrite. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [Snapback and immutable edit history](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r09` | I-LIT, Oh Negative | PROPOSED / unverified | Run snapback on/off same-size edit and subtle global restyle; test hashes, exact protected pixel policy and undo. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [Private detachable worker](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r10` | ClusterTHAT, Automata | PROPOSED / unverified | Compare qualified MPS/CUDA candidates on 1024 fixtures, deny outbound network, test cancellation/restart. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [Licensed style training](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r11` | ComfyUI, DREAM MACHINE | PROPOSED / unverified | Audit license and dataset rights, train small fixture only after consent, test holdout and no data leakage. |
+| [ideogram-4-6-dev](experiments/ideogram-4-6-dev/) | [License and independent acceptance](experiments/ideogram-4-6-dev/recommendations.json) · `ideogram-4-6-dev-r12` | ResearchTHAT, Architecture of Truth | PROPOSED / unverified | Verify eligibility, independent evidence and matching baseline; require actual ResearchTHAT/TWO/HOCC and Niece receipts before adoption. |
 | [inkling-2-mini](experiments/inkling-2-mini/) | [Local Inkling coding trial](experiments/inkling-2-mini/recommendations.json) · `inkling-2-mini-r01` | Hermes, ModelTHAT, ClusterTHAT, BenchmarkTHAT | TEST / verified | Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity. |
 | [inkling-2-mini](experiments/inkling-2-mini/) | [Qwen comparison](experiments/inkling-2-mini/recommendations.json) · `inkling-2-mini-r02` | Hermes, ModelTHAT, ClusterTHAT, BenchmarkTHAT | TEST / verified | Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity. |
 | [inkling-2-mini](experiments/inkling-2-mini/) | [Offline inference boundary](experiments/inkling-2-mini/recommendations.json) · `inkling-2-mini-r03` | Hermes, ModelTHAT, ClusterTHAT, BenchmarkTHAT | TEST / verified | Broader real coding/agent workloads before default promotion; preserve restored Qwen capacity. |

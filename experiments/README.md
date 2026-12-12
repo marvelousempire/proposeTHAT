@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**48 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -16,6 +16,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Design & media | [kokonutui](../experiments/kokonutui/) · [record](../records/kokonutui.v2.json) | [upstream](https://github.com/kokonut-labs/kokonutui) | RESEARCH | Unverified | Unverified |
 | Games | [awesome gamedev agent skills](../experiments/awesome-gamedev-agent-skills/) · [record](../records/awesome-gamedev-agent-skills.v2.json) | [upstream](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | HOLD | Unverified | Unverified |
 | Models | [hermes local model lineup](../experiments/hermes-local-model-lineup/) · [record](../records/hermes-local-model-lineup.v2.json) | [upstream](https://github.com/unslothai/unsloth) | RESEARCH | Unverified | Unverified |
+| Models | [ideogram 4 6 dev](../experiments/ideogram-4-6-dev/) · [record](../records/ideogram-4-6-dev.v2.json) | [upstream](https://github.com/ideogram-oss/ideogram4.6) | HOLD | Unverified | Unverified |
 | Models | [inkling 2 mini](../experiments/inkling-2-mini/) · [record](../records/inkling-2-mini.v2.json) | [upstream](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | TEST | Verified | Verified |
 | Models | [penclaw glm 5 3 offensive cyber](../experiments/penclaw-glm-5-3-offensive-cyber/) · [record](../records/penclaw-glm-5-3-offensive-cyber.v2.json) | [upstream](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber) | HOLD | Unverified | Unverified |
 | Models | [qwen3 8 27b ultimate heretic agi neo](../experiments/qwen3-8-27b-ultimate-heretic-agi-neo/) · [record](../records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json) | [upstream](https://huggingface.co/DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) | HOLD | Unverified | Unverified |

@@ -1,0 +1,307 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "ideogram-4-6-dev",
+    "kind": "model",
+    "source": "https://github.com/ideogram-oss/ideogram4.6",
+    "reviewed_at": "2026-12-12",
+    "upstream_revision": "8d4685de27e2ba222dee8c757842c923f4cbb67d",
+    "license": "Apache-2.0 code; Ideogram 4.6 Non-Commercial Model Agreement for weights; conditional commercial use, separate hosting/API rights",
+    "prior_reviews": [
+      "experiments/comfyui-photoshoot/review.md",
+      "experiments/artcraft-adobe-suite/review.md",
+      "experiments/avery-eye-setting-to-actor/review.md",
+      "experiments/ideogram-4-6-dev/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Qualify a replaceable local image generation and controlled editing engine for existing Oh Negative and ComfyUI owners.",
+    "expected_result": "A licensed, locally isolated edit of a working copy that preserves its master and protected regions, with measured quality and a reversible owner handoff.",
+    "acceptance": [
+      "Pin weight hashes, dependencies, license and actual ComfyUI workflow; no download or installation without bounded trial approval.",
+      "Refresh Oh Negative, MicroSlice/Particular Frequency and owner evidence from canonical source; ACT V5 receiving separate.",
+      "Measure selected candidate hosts, resources, latency, drift, output fidelity and egress against current qualified local baseline.",
+      "Prove master unchanged, exact protected pixels where required, rollback, refusal, independent readback and responsive Five Star receiving."
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "ProposeTHAT",
+      "ResearchTHAT",
+      "TWO / HOCC",
+      "MissionTHAT",
+      "Oh Negative",
+      "Grand Canvas",
+      "ComfyUI",
+      "DREAM MACHINE",
+      "Pineal",
+      "ClusterTHAT",
+      "Automata",
+      "Particular Frequency",
+      "Matrix Keys",
+      "I-LIT",
+      "MakeWAY",
+      "That App Studio",
+      "ACT V5",
+      "Architecture of Truth",
+      "Niece",
+      "DetermineTHAT",
+      "ExtractTHAT",
+      "CherryPickTHAT",
+      "SAH",
+      "Super Rick",
+      "handbookTHAT",
+      "skillTHAT"
+    ],
+    "existing_capabilities": [
+      "GitHub main reviewed: Oh Negative 4a5aff54f36c4c69ecb851b30863c502b5bac8fc; current README, settings compiler and cinematic MicroSlice receiving source. Six settings partitions; original Rust compiler and protected last-good output; source contracts only.",
+      "Full ProposeTHAT experiment index: 47 parents and 237 recommendation children before this candidate; no Ideogram 4.6 Dev parent. ComfyUI Photoshoot, ArtCraft, Avery Eye, Grand Canvas physics and local-model work are related; not evidence of an installed Ideogram receiver."
+    ],
+    "open_owners": [
+      "Canonical Gitea read unavailable (HTTP 429); complete current Oh Negative capability inventory/newer proposals and owner receipts still required.",
+      "ResearchTHAT, TWO and HOCC independent council receipts; exact Pineal/Matrix Keys allocation, ComfyUI owner workflow and ACT V5 adapter acceptance outstanding."
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      "Instruction-led generation/editing with several references, up to 4K pixel area, 12-step sampler; local prompt rewriting optional.",
+      "Snapback restores selected unchanged pixels for same-size edits; may undo subtle global restyles; source states residual drift is possible.",
+      "Natural-language and structured JSON prompts; training examples for custom styles."
+    ],
+    "our_advantages": [
+      "Proposed reuse of I-LIT frozen masters, user-controlled working copies, existing setting and node machinery, protected data, qualified placement, and independent proof."
+    ],
+    "overlap": [
+      "ComfyUI Photoshoot session and batch workflows; ArtCraft raster methods; Avery Eye actor settings; Grand Canvas composition. Existing runtime readiness unverified."
+    ],
+    "reusable_parts": [
+      "Image generation; edit intent; multi-reference assembly; optional snapback; lettering revision; batch variations; version custody; 4K export; local worker binding; custom style training; privacy and license gate."
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT, Pineal and ClusterTHAT fresh hardware, health, memory and workload admission required; SAH WHERE first",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max / Metal MPS candidate; current memory and runtime must be read by owner; BF16 and FP8 candidates, NF4 not upstream supported on Apple GPU",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "DGX Spark GB10 CUDA/ARM64 candidate; exact PyTorch and quantization kernels, memory and capacity need owner proof",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Pinned Ideogram source 8d4685de27e2ba222dee8c757842c923f4cbb67d",
+      "Approved Hugging Face model revision and checksums, gated license",
+      "Existing local ComfyUI or isolated upstream PyTorch runtime",
+      "Disable optional external endpoints and cloud fallback; verify offline execution with network denial"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "BF16, FP8, NF4; Python upstream isolated behind existing approved owner adapter, no replacement creative platform",
+    "model_training": "candidate only: licensed style/subject LoRA; no competing-model training or private dataset use without permission"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "MPS runtime and memory profile unknown; test BF16 at 1024 then FP8 only if supported"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "ARM64/GB10 CUDA package and NF4/FP8 kernels unproven; measure single-worker trial"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Parallel variants only after both workers independently qualify"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Measure private reference/result transfer and owner custody before pipeline"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Cross-vendor single-model sharding unproved; irrelevant without model work"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No current host measurement, owner admission or local execution; independent jobs may be distributed only after single-worker proof; never sum memory across hosts."
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Hosted Precise Edit benchmark does not establish Dev quality; no independent local benchmark.",
+      "Unmentioned pixels can drift; snapback can revert subtle global edits; image likeness, text and exact color require validation.",
+      "Model agreement limits commercial use by total annual revenue including affiliates and clients, third-party/API/hosting needs separate rights, use restrictions apply; do not accept terms automatically.",
+      "Weight supply chain, malicious nodes, optional prompt expansion, telemetry and egress; memory contention; no private data in initial trial."
+    ],
+    "data_boundary": "Local-only candidate; no image, prompt, secrets or private source sent to hosted provider; gated weight acquisition only with approval; deny network after staging; non-private synthetic fixtures and local receipts only.",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/ideogram-4-6-dev",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Resolve canonical owner and compare current catalog; independent ResearchTHAT/TWO/HOCC evidence and license acceptance before staging.",
+      "Pin source and weights; inspect dependencies/ComfyUI graph; qualify bounded offline container or local isolated process.",
+      "Test 1024 synthetic image generation and edit, 5-edit sequence, snapback on/off protected region exactness, wrong target/refusal, text spelling, multiple reference order, 4K area and memory; compare current local model on same seeds and fixtures.",
+      "Measure warm/cold latency, peak memory, output quality, offline no-egress, cancellation, restart and rollback on each qualified host; no private assets.",
+      "Prepare source-linked MicroSlices and 6 Oh Negative settings partitions through existing compiler/MakeWAY, owner allocations and independent Niece readback; separate ACT V5 receiving and full-screen/resize regression."
+    ],
+    "rollback": "Keep source asset hash immutable; use new working-copy files; stop only experiment-owned jobs; remove isolated test package only with approval, leave accepted shared services intact."
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Promising for bounded investigation, not adopted. Canonical Gitea reconciliation, actual Council receipts, legal/owner permission, weight pinning, no-egress and runtime evidence absent.",
+    "next_action": "Resolve actual canonical owner and complete evidence; request bounded local synthetic-image trial, then compare current hardware and existing model baseline.",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "https://github.com/ideogram-oss/ideogram4.6/tree/8d4685de27e2ba222dee8c757842c923f4cbb67d",
+      "observed_at": "2026-12-12"
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}
