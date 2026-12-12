@@ -17,3 +17,6 @@ runtime and receiving evidence as separate facts.
 Use existing product and engine owners. Keep historical receipts intact. Run
 `make check`, `make test` and `make acceptance` for changes to this preparation
 workflow. A passing source package is not a running application.
+
+## Card-first presentation — December 12 founder correction
+Before any demonstration or new/revised receiving surface, inherit the existing CCKTHAT/ACT V5 card chooser, Look spacing and padding and Oh Negative House of Cards; no dropdowns, drop boxes or drop forms. Follow the [preparation policy](docs/OH-NEGATIVE-PREPARATION.md#founder-correction--card-first-presentation-and-cckthat-spacing--december-12-2026) and [canonical teaching candidate](https://github.com/marvelousempire/ai-skills-library/pull/220). Prove source and actual target separately; do not claim acceptance after founder rejection.
