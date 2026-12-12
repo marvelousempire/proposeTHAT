@@ -1,0 +1,97 @@
+{
+  "schema": "creation-v3.portable-microslices/v1",
+  "native_compiler_run": false,
+  "children": [
+    {
+      "id": "01-identity",
+      "source": "avery-model.js",
+      "partition": "Identity",
+      "role": "Original Avery parts and joint inventory",
+      "sha256": "dec194430c10f917573b3cdfd305202a0d7ebf8f831b1ea6d8ab82dc35d5b0f2"
+    },
+    {
+      "id": "02-articulation",
+      "source": "avery-spatial-core.js",
+      "partition": "Function",
+      "role": "Original rigid joint geometry and measurement",
+      "sha256": "e0b6a0acfa54e659e80570aa16ed4364a3f37016a31de2f7cf8ec953d4216dd0"
+    },
+    {
+      "id": "03-hinge",
+      "source": "avery-joint.js",
+      "partition": "Function",
+      "role": "Original programmable hinge and attachment geometry",
+      "sha256": "14b074bf5ca5635fa6135d1711a060ce6d17f87aad530699d2a595a82f10d41f"
+    },
+    {
+      "id": "04-surface",
+      "source": "avery-skin.js",
+      "partition": "Appearance",
+      "role": "Original region and finish validation",
+      "sha256": "b4eeea90271598b612302882a10212e2767c36f772db35cc0abbdea64aa8c326"
+    },
+    {
+      "id": "05-precision-figure",
+      "source": "avery-cinematic-geometry.js",
+      "partition": "Appearance",
+      "role": "Exact original 330-component cinematic construction and materials",
+      "sha256": "f0ecc7bd3cbe7ccbc41b2203ed43506cd23400f1740369adfde75dd32b84e5be"
+    },
+    {
+      "id": "06-resolver",
+      "source": "matrix-owners.js",
+      "partition": "Function",
+      "role": "Original atomic registry, matrix keys, source freeze and calculator",
+      "sha256": "45a5f9d92f01977ce3cd46b5e64565b91b6b9f1be37596eca82ec833396e9a7a"
+    },
+    {
+      "id": "07-receive-geometry",
+      "source": "cinematic-receiver.js",
+      "partition": "Function",
+      "role": "Adapt exact indexed geometry and declared materials to local presentation",
+      "sha256": "a09793f212b6c3cb492b2938ddc4ac97110318ad932ec5b47acaf834d406f37a"
+    },
+    {
+      "id": "08-state",
+      "source": "state.js",
+      "partition": "Behavior",
+      "role": "One working state, original master, branch freeze and actual calculator",
+      "sha256": "b6ec03705ee9593ab769cfae7b0a70fb734e66722bc5bb6d28be603e413ccddf"
+    },
+    {
+      "id": "09-render",
+      "source": "render.js",
+      "partition": "Appearance",
+      "role": "Depth-buffered software 3D and purposeful transitions",
+      "sha256": "9295f03ebda9fd17f08b8faac46232783c62688639e74d71e924a774275bc048"
+    },
+    {
+      "id": "10-canvas",
+      "source": "shell.html",
+      "partition": "Layout",
+      "role": "Before / living canvas / After / Pathway semantic shell",
+      "sha256": "78327939604873ec07073c95cdc994db64cc2eefaae8f86644c2669b7aac922d"
+    },
+    {
+      "id": "11-look",
+      "source": "style.css",
+      "partition": "Layout",
+      "role": "Card-based responsive presentation, spacing and padding",
+      "sha256": "35e564356f9b7cd2e569e75bef1abccd9c88003da03c94ae6fee69fc9a39c205"
+    },
+    {
+      "id": "12-instruments",
+      "source": "app.js",
+      "partition": "Behavior",
+      "role": "Working instrument cards, ledger, pathway and source entrances",
+      "sha256": "519f2e4b672d1062e2abfb151e5a09499daf250d62301bb07af1c2459e27378c"
+    },
+    {
+      "id": "13-distribution",
+      "source": "matrix-owner-pins.json",
+      "partition": "Distribution",
+      "role": "Exact owner bindings retained as provenance",
+      "sha256": "c0b5e0930832653f0650d601cb13eb17f9672aa6945c7e9dd1dca29f40d1278f"
+    }
+  ]
+}

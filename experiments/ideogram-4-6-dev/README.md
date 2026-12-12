@@ -14,3 +14,7 @@ The operator reports the previous receiving package did not work. Do not relabel
 ## MicroSliced V2 portable replacement — December 12
 
 [Open the actual portable-candidate receipt](visual-adjustment-v2/README.md) and [exact ZIP](visual-adjustment-v2/Visual-Adjustment-Ideogram-MicroSliced-v2.zip). 14 source-bound MicroSlices, 322 browser assertions, zero native choice controls. Local color editing and manual Ideogram handoff work in the scoped browser tests. Model inference, target Mac launch, owner receiving and independent Five Star acceptance remain HOLD. Historical failed installer preserved.
+
+## Living Creation · One Already Done
+
+[Open the source and actual evidence](visual-adjustment-v3/README.md) · [exact portable ZIP](visual-adjustment-v3/DREAM-MACHINE-Living-Creation-One-Already-Done.zip). Original cinematic geometry, local renderer, owner calculation/source freeze, reversible pathway; seven-size browser test passed. Native fusion and visual acceptance remain HOLD.

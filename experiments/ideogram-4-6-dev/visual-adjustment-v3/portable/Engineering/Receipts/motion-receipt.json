@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "test": "actual animated camera transition",
+      "rendered_frames": 9,
+      "final_yaw": 90
+    },
+    {
+      "test": "actual branch playback and final frame",
+      "result": "pass"
+    }
+  ],
+  "errors": []
+}

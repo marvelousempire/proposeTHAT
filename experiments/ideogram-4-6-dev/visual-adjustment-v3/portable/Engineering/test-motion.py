@@ -1,0 +1,7 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json
+root=Path(__file__).resolve().parents[1];html=(root/'Start Here.html').read_text();p=root/'Engineering/Receipts/motion-receipt.json';checks=[]
+with sync_playwright() as s:
+ b=s.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox']);page=b.new_page(viewport={'width':1280,'height':800},reduced_motion='no-preference');errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.set_content(html,wait_until='load');page.wait_for_timeout(300);before=page.evaluate('CreationWitness.frames()');page.get_by_role('button',name='Camera',exact=True).click();page.get_by_role('button',name='Profile',exact=True).click();page.wait_for_timeout(1000);after=page.evaluate('CreationWitness.frames()');assert after-before>=2 and page.evaluate('CreationWitness.rendered().yaw')==90 and not errors;checks.append({'test':'actual animated camera transition','rendered_frames':after-before,'final_yaw':90});page.get_by_role('button',name='Freeze moment',exact=True).click();page.get_by_role('button',name='Play pathway',exact=True).click();page.wait_for_timeout(5000);assert page.evaluate('CreationWitness.moment()')==4 and page.locator('#play').get_attribute('aria-pressed')=='false' and not errors;checks.append({'test':'actual branch playback and final frame','result':'pass'});b.close()
+p.write_text(json.dumps({'status':'PASS','checks':checks,'errors':errors},indent=2)+'\n');print(checks)
