@@ -1,0 +1,4 @@
+v22.16.0
+23 PASS: isolated file, graph, lock and refusal tests; synthetic fixtures only, no model inference or installed target evidence.
+5 PASS: actual CLI, loopback fixture, missing nodes, license refusal, no model changes, and missing-stage refusal.
+PASS: Bash syntax
