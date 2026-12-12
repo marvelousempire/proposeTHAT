@@ -10,3 +10,7 @@ Use `make check` and `make status` for research-stub checks; `make go` intention
 
 ## Founder rejection and design correction — December 12
 The operator reports the previous receiving package did not work. Do not relabel its historical helper tests as user acceptance. Read the [corrected Universal Visual Adjustment Node contract](review.md#december-12-founder-correction--universal-visual-adjustment-node). The accepted product-facing presentation must inherit CCKTHAT card choices, spacing/padding, palette and the existing shared owner. The older ZIP remains historical failed receiving evidence; it has not been repaired, rebuilt or accepted by this documentation update. HOLD.
+
+## MicroSliced V2 portable replacement — December 12
+
+[Open the actual portable-candidate receipt](visual-adjustment-v2/README.md) and [exact ZIP](visual-adjustment-v2/Visual-Adjustment-Ideogram-MicroSliced-v2.zip). 14 source-bound MicroSlices, 322 browser assertions, zero native choice controls. Local color editing and manual Ideogram handoff work in the scoped browser tests. Model inference, target Mac launch, owner receiving and independent Five Star acceptance remain HOLD. Historical failed installer preserved.
