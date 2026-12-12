@@ -1,0 +1,1429 @@
+{
+  "schema": "proposethat.hyperrealism-reconciliation-study/v1",
+  "date": "2026-12-12",
+  "scope": "Read-only derived inspection, not a replacement atlas or runtime inventory",
+  "source_edition": "The_Hyperrealism_Dependency_Universe_ONE_Studio.html",
+  "source_catalog": {
+    "repo": "marvelousempire/standard-tech-stack",
+    "revision": "a1388da7e6844394b897a39a256b9caa1c9d3d33",
+    "blob": "a912046df4979e242a26231e94091c47e101cd02"
+  },
+  "counts": {
+    "source-reviewed candidate": 60,
+    "research lead": 76,
+    "indexed": 24
+  },
+  "checks": {
+    "rows160": true,
+    "idsUnique": true,
+    "families24": true,
+    "familyCounts": true,
+    "indexed24": true,
+    "indexedKeysPresent": true,
+    "catalog161": true
+  },
+  "families": [
+    {
+      "id": "01",
+      "name": "Scene constitution",
+      "count": 7
+    },
+    {
+      "id": "02",
+      "name": "Geometric science",
+      "count": 8
+    },
+    {
+      "id": "03",
+      "name": "Human anatomy",
+      "count": 8
+    },
+    {
+      "id": "04",
+      "name": "Animal and plant morphology",
+      "count": 6
+    },
+    {
+      "id": "05",
+      "name": "Skin and biological optics",
+      "count": 6
+    },
+    {
+      "id": "06",
+      "name": "Hair, fur and fibers",
+      "count": 6
+    },
+    {
+      "id": "07",
+      "name": "Eyes, face and expression",
+      "count": 6
+    },
+    {
+      "id": "08",
+      "name": "Wardrobe and fabric",
+      "count": 5
+    },
+    {
+      "id": "09",
+      "name": "Surface materials and chemistry",
+      "count": 7
+    },
+    {
+      "id": "10",
+      "name": "Light transport and rendering",
+      "count": 9
+    },
+    {
+      "id": "11",
+      "name": "Optics, camera and sensing",
+      "count": 6
+    },
+    {
+      "id": "12",
+      "name": "Motion and mechanical physics",
+      "count": 7
+    },
+    {
+      "id": "13",
+      "name": "Fluid, weather and atmosphere",
+      "count": 6
+    },
+    {
+      "id": "14",
+      "name": "Capture and reconstruction",
+      "count": 8
+    },
+    {
+      "id": "15",
+      "name": "Generative and detail completion",
+      "count": 9
+    },
+    {
+      "id": "16",
+      "name": "Physical asset supply",
+      "count": 6
+    },
+    {
+      "id": "17",
+      "name": "World, geography and environment",
+      "count": 6
+    },
+    {
+      "id": "18",
+      "name": "Color, image and postproduction",
+      "count": 8
+    },
+    {
+      "id": "19",
+      "name": "Spatial sound and presence",
+      "count": 6
+    },
+    {
+      "id": "20",
+      "name": "Interactive performance and qualification",
+      "count": 9
+    },
+    {
+      "id": "21",
+      "name": "Thermodynamics and phase change",
+      "count": 5
+    },
+    {
+      "id": "22",
+      "name": "Microscopic material science",
+      "count": 6
+    },
+    {
+      "id": "23",
+      "name": "Metrology and calibrated references",
+      "count": 5
+    },
+    {
+      "id": "24",
+      "name": "Sky, solar geometry and time",
+      "count": 5
+    }
+  ],
+  "rows": [
+    {
+      "id": "HYP-01-01",
+      "name": "OpenUSD",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://openusd.org/dev/glossary.html"
+    },
+    {
+      "id": "HYP-01-02",
+      "name": "Hydra",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://openusd.org/dev/glossary.html"
+    },
+    {
+      "id": "HYP-01-03",
+      "name": "glTF / GLB",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-01-04",
+      "name": "Alembic",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-01-05",
+      "name": "OpenAssetIO",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-01-06",
+      "name": "OpenTimelineIO",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-01-07",
+      "name": "OpenSubdiv",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-02-01",
+      "name": "libigl",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://libigl.github.io/libigl/tutorial/"
+    },
+    {
+      "id": "HYP-02-02",
+      "name": "Open3D",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.open3d.org/"
+    },
+    {
+      "id": "HYP-02-03",
+      "name": "CGAL",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-02-04",
+      "name": "Gmsh",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-02-05",
+      "name": "TetGen",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-02-06",
+      "name": "meshoptimizer",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-02-07",
+      "name": "Draco",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-02-08",
+      "name": "Blender",
+      "prior_state": "indexed",
+      "canonical_id": "blender",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-03-01",
+      "name": "SMPL-X",
+      "prior_state": "indexed",
+      "canonical_id": "smpl-x",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-03-02",
+      "name": "SMPLer-X / 4D-Humans",
+      "prior_state": "indexed",
+      "canonical_id": "smpler-x-4d-humans",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-03-03",
+      "name": "OpenSim",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://opensim.stanford.edu/"
+    },
+    {
+      "id": "HYP-03-04",
+      "name": "OpenCap",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.opencap.ai/about"
+    },
+    {
+      "id": "HYP-03-05",
+      "name": "MetaHuman",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://dev.epicgames.com/documentation/metahuman/mh-groom-tools?lang=en-US"
+    },
+    {
+      "id": "HYP-03-06",
+      "name": "MakeHuman",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-03-07",
+      "name": "Houdini Otis",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.sidefx.com/docs/houdini/muscles/overview.html"
+    },
+    {
+      "id": "HYP-03-08",
+      "name": "SOFA",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://github.com/sofa-framework/sofa"
+    },
+    {
+      "id": "HYP-04-01",
+      "name": "SMAL",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://github.com/Meshcapade/wiki/blob/main/wiki/SMPL.md"
+    },
+    {
+      "id": "HYP-04-02",
+      "name": "Blender Geometry Nodes",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://docs.blender.org/manual/en/5.3/modeling/geometry_nodes/simulation/hair_dynamics.html"
+    },
+    {
+      "id": "HYP-04-03",
+      "name": "Houdini procedural modeling",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.sidefx.com/products/houdini/vfx/vellum/"
+    },
+    {
+      "id": "HYP-04-04",
+      "name": "PlantFactory",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-04-05",
+      "name": "SpeedTree",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-04-06",
+      "name": "Tree / L-system algorithms",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-05-01",
+      "name": "OpenPBR",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://docs.omniverse.nvidia.com/materials-and-rendering/latest/templates/OpenPBR.html"
+    },
+    {
+      "id": "HYP-05-02",
+      "name": "MaterialX",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-05-03",
+      "name": "Open Shading Language",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-05-04",
+      "name": "Mitsuba 3",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://github.com/mitsuba-renderer/mitsuba3"
+    },
+    {
+      "id": "HYP-05-05",
+      "name": "Texturing.xyz",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-05-06",
+      "name": "Measured BRDF / BSSRDF datasets",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-06-01",
+      "name": "MetaHuman Groom tools",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://dev.epicgames.com/documentation/metahuman/mh-groom-tools?lang=en-US"
+    },
+    {
+      "id": "HYP-06-02",
+      "name": "Houdini Vellum",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.sidefx.com/products/houdini/vfx/vellum/"
+    },
+    {
+      "id": "HYP-06-03",
+      "name": "Blender Hair Dynamics",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://docs.blender.org/manual/en/5.3/modeling/geometry_nodes/simulation/hair_dynamics.html"
+    },
+    {
+      "id": "HYP-06-04",
+      "name": "XGen",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-06-05",
+      "name": "Yeti",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-06-06",
+      "name": "Ornatrix",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-07-01",
+      "name": "MediaPipe",
+      "prior_state": "indexed",
+      "canonical_id": "mediapipe",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-07-02",
+      "name": "Apple Vision",
+      "prior_state": "indexed",
+      "canonical_id": "apple-vision",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-07-03",
+      "name": "MetaHuman facial rig",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-07-04",
+      "name": "FACS reference system",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-07-05",
+      "name": "FLAME",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-07-06",
+      "name": "ARKit blend shapes",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-08-01",
+      "name": "Vellum cloth (Houdini)",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.sidefx.com/products/houdini/vfx/vellum/"
+    },
+    {
+      "id": "HYP-08-02",
+      "name": "Blender cloth",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-08-03",
+      "name": "Marvelous Designer",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-08-04",
+      "name": "Chaos Cloth",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-08-05",
+      "name": "CLO fabric library",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-09-01",
+      "name": "NVIDIA MDL",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-09-02",
+      "name": "OpenPBR Surface material model",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://docs.omniverse.nvidia.com/materials-and-rendering/latest/templates/OpenPBR.html"
+    },
+    {
+      "id": "HYP-09-03",
+      "name": "Adobe Substance 3D",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-09-04",
+      "name": "Material Maker",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-09-05",
+      "name": "Quixel Megascans",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-09-06",
+      "name": "MERL measured BRDF database",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-09-07",
+      "name": "EPFL RGL material database",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-10-01",
+      "name": "Cycles (Blender capability)",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-10-02",
+      "name": "Unreal Engine",
+      "prior_state": "indexed",
+      "canonical_id": "unreal",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-10-03",
+      "name": "Mitsuba spectral transport",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://github.com/mitsuba-renderer/mitsuba3"
+    },
+    {
+      "id": "HYP-10-04",
+      "name": "PBRT",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://pbrt.org/resources"
+    },
+    {
+      "id": "HYP-10-05",
+      "name": "MoonRay",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-10-06",
+      "name": "RenderMan",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-10-07",
+      "name": "NVIDIA OptiX",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://developer.nvidia.com/rtx/ray-tracing/optix"
+    },
+    {
+      "id": "HYP-10-08",
+      "name": "Intel Embree",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.intel.com/content/www/us/en/developer/tools/rendering-libraries.html"
+    },
+    {
+      "id": "HYP-10-09",
+      "name": "Open Image Denoise",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.openimagedenoise.org/"
+    },
+    {
+      "id": "HYP-11-01",
+      "name": "Lensfun",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://lensfun.github.io/manual/latest/"
+    },
+    {
+      "id": "HYP-11-02",
+      "name": "Colour Science",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.colour-science.org/"
+    },
+    {
+      "id": "HYP-11-03",
+      "name": "OpenCV",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-11-04",
+      "name": "Kalibr",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-11-05",
+      "name": "LibRaw",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-11-06",
+      "name": "RAW to ACES",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-12-01",
+      "name": "NVIDIA Newton",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://developer.nvidia.com/newton-physics"
+    },
+    {
+      "id": "HYP-12-02",
+      "name": "NVIDIA Warp",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://nvidia.github.io/warp/v1.20/user_guide/faq.html"
+    },
+    {
+      "id": "HYP-12-03",
+      "name": "Jolt Physics",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://github.com/jrouwe/JoltPhysics"
+    },
+    {
+      "id": "HYP-12-04",
+      "name": "MuJoCo",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-12-05",
+      "name": "PhysX",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-12-06",
+      "name": "Rapier",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-12-07",
+      "name": "IPC Toolkit",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-13-01",
+      "name": "OpenFOAM",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://openfoam.org/"
+    },
+    {
+      "id": "HYP-13-02",
+      "name": "OpenVDB",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-13-03",
+      "name": "NanoVDB",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-13-04",
+      "name": "Mantaflow",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-13-05",
+      "name": "Houdini Pyro / FLIP",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-13-06",
+      "name": "NVIDIA Flow",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-14-01",
+      "name": "COLMAP",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://colmap.readthedocs.io/en/stable/"
+    },
+    {
+      "id": "HYP-14-02",
+      "name": "OpenMVS",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-14-03",
+      "name": "AliceVision Meshroom",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-14-04",
+      "name": "Nerfstudio",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://github.com/nerfstudio-project/nerfstudio/"
+    },
+    {
+      "id": "HYP-14-05",
+      "name": "gsplat",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://github.com/nerfstudio-project/gsplat"
+    },
+    {
+      "id": "HYP-14-06",
+      "name": "3D Gaussian Splatting",
+      "prior_state": "indexed",
+      "canonical_id": "3d-gaussian-splatting",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-14-07",
+      "name": "Apple Object Capture",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-14-08",
+      "name": "ExAvatar",
+      "prior_state": "indexed",
+      "canonical_id": "exavatar",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-15-01",
+      "name": "ComfyUI",
+      "prior_state": "indexed",
+      "canonical_id": "comfyui",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-15-02",
+      "name": "FLUX Schnell",
+      "prior_state": "indexed",
+      "canonical_id": "flux-schnell-fp8",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-15-03",
+      "name": "FLUX.2 Klein",
+      "prior_state": "indexed",
+      "canonical_id": "flux-2-klein-4b",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-15-04",
+      "name": "Wan 2.2",
+      "prior_state": "indexed",
+      "canonical_id": "wan-2-2",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-15-05",
+      "name": "LTX",
+      "prior_state": "indexed",
+      "canonical_id": "ltx-2-3",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-15-06",
+      "name": "Real-ESRGAN / Topaz",
+      "prior_state": "indexed",
+      "canonical_id": "real-esrgan-topaz",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-15-07",
+      "name": "ControlNet",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-15-08",
+      "name": "InstantID",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-15-09",
+      "name": "SUPIR",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-16-01",
+      "name": "Poly Haven",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://polyhaven.com/license"
+    },
+    {
+      "id": "HYP-16-02",
+      "name": "ambientCG",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://ambientcg.com/"
+    },
+    {
+      "id": "HYP-16-03",
+      "name": "ASWF Digital Production Example Library",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-16-04",
+      "name": "Objaverse",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-16-05",
+      "name": "Sketchfab asset library",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-16-06",
+      "name": "Anatomical scan libraries (licensed)",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-17-01",
+      "name": "3D Tiles",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://cesium.com/why-cesium/3d-tiles/"
+    },
+    {
+      "id": "HYP-17-02",
+      "name": "CesiumJS",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-17-03",
+      "name": "GDAL",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-17-04",
+      "name": "PROJ",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-17-05",
+      "name": "OpenStreetMap data",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-17-06",
+      "name": "OpenTopography",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-18-01",
+      "name": "OpenColorIO",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-18-02",
+      "name": "ACES",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-18-03",
+      "name": "OpenEXR",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-18-04",
+      "name": "OpenImageIO",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-18-05",
+      "name": "OpenFX",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-18-06",
+      "name": "FFmpeg",
+      "prior_state": "indexed",
+      "canonical_id": "ffmpeg",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-18-07",
+      "name": "DaVinci Resolve",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-18-08",
+      "name": "Fusion",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-19-01",
+      "name": "AudioCraft",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://github.com/facebookresearch/audiocraft/blob/main/README.md"
+    },
+    {
+      "id": "HYP-19-02",
+      "name": "Steam Audio",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://valvesoftware.github.io/steam-audio/"
+    },
+    {
+      "id": "HYP-19-03",
+      "name": "OpenAL Soft",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-19-04",
+      "name": "SOFA spatial audio format (not the physics engine)",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-19-05",
+      "name": "libobs",
+      "prior_state": "indexed",
+      "canonical_id": "libobs",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-19-06",
+      "name": "Higgs Audio",
+      "prior_state": "indexed",
+      "canonical_id": "higgs-audio",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-20-01",
+      "name": "Three.js",
+      "prior_state": "indexed",
+      "canonical_id": "three-js",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-20-02",
+      "name": "Babylon.js",
+      "prior_state": "indexed",
+      "canonical_id": "babylon-js",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-20-03",
+      "name": "WebGPU",
+      "prior_state": "indexed",
+      "canonical_id": "webgpu",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-20-04",
+      "name": "Metal",
+      "prior_state": "indexed",
+      "canonical_id": "metal",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-20-05",
+      "name": "wgpu",
+      "prior_state": "indexed",
+      "canonical_id": "wgpu",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-20-06",
+      "name": "Bevy",
+      "prior_state": "indexed",
+      "canonical_id": "bevy",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-20-07",
+      "name": "OpenCue",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-20-08",
+      "name": "OpenRV",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://tac.aswf.io/process/review_cycle"
+    },
+    {
+      "id": "HYP-20-09",
+      "name": "FrameThat",
+      "prior_state": "indexed",
+      "canonical_id": "framethat",
+      "canonical_id_present": true,
+      "source": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json"
+    },
+    {
+      "id": "HYP-21-01",
+      "name": "CoolProp",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://coolprop.org/contents"
+    },
+    {
+      "id": "HYP-21-02",
+      "name": "Cantera",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.cantera.org/"
+    },
+    {
+      "id": "HYP-21-03",
+      "name": "IAPWS water property formulations",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-21-04",
+      "name": "Heat transfer FEM (Elmer)",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-21-05",
+      "name": "Thermal camera calibration",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-22-01",
+      "name": "Materials Project",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://docs.materialsproject.org/"
+    },
+    {
+      "id": "HYP-22-02",
+      "name": "OpenMM",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://openmm.org/"
+    },
+    {
+      "id": "HYP-22-03",
+      "name": "LAMMPS",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-22-04",
+      "name": "GROMACS",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-22-05",
+      "name": "Materials property datasets (NIST)",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-22-06",
+      "name": "Molecular force-field datasets",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-23-01",
+      "name": "NIST spectral reflectance and transmittance",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.nist.gov/programs-projects/spectral-reflectance-and-transmittance"
+    },
+    {
+      "id": "HYP-23-02",
+      "name": "CIE standard observer / illuminant data",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://www.colour-science.org/"
+    },
+    {
+      "id": "HYP-23-03",
+      "name": "Spectral reference targets",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-23-04",
+      "name": "IES photometric files",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-23-05",
+      "name": "ColorChecker calibration reference",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-24-01",
+      "name": "Bruneton atmospheric scattering",
+      "prior_state": "source-reviewed candidate",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": "https://github.com/ebruneton/precomputed_atmospheric_scattering"
+    },
+    {
+      "id": "HYP-24-02",
+      "name": "NOAA solar position calculations",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-24-03",
+      "name": "Sky radiance datasets",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-24-04",
+      "name": "Astronomy ephemerides (Skyfield)",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    },
+    {
+      "id": "HYP-24-05",
+      "name": "Weather data connectors",
+      "prior_state": "research lead",
+      "canonical_id": null,
+      "canonical_id_present": null,
+      "source": null
+    }
+  ]
+}
