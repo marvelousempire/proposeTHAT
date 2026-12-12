@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "assertions": 52,
+  "checks": [
+    "existing working figure",
+    "initial actual owner source",
+    "actual geometry payload",
+    "two original route computations",
+    "no physical measurement fabricated",
+    "all owner physical permissions false",
+    "original route is two hops",
+    "actual route detour",
+    "actual destination refusal",
+    "right ledger reports held",
+    "circuit frozen on same timeline",
+    "actual browser observation export",
+    "restored route and same figure",
+    "chronological move keeps checkpoint and station",
+    "workflow checkpoint independent",
+    "MakeWAY station independent",
+    "separate lane selected",
+    "alternative attached to previous original",
+    "alternative lane separate",
+    "filter hides only alternative",
+    "filter restores alternate moment",
+    "reopen restores same frozen alternative",
+    "replayed source seals and preserved master",
+    "tampered receipt refused without mutation",
+    "source catalog includes original keys",
+    "exact original sample calculator",
+    "complete catalog visible",
+    "1920x1080 Construction fitted, no native menus, 44px targets",
+    "1920x1080 Circuit fitted, no native menus, 44px targets",
+    "1920x1080 Calculate fitted, no native menus, 44px targets",
+    "1440x900 Construction fitted, no native menus, 44px targets",
+    "1440x900 Circuit fitted, no native menus, 44px targets",
+    "1440x900 Calculate fitted, no native menus, 44px targets",
+    "1280x720 Construction fitted, no native menus, 44px targets",
+    "1280x720 Circuit fitted, no native menus, 44px targets",
+    "1280x720 Calculate fitted, no native menus, 44px targets",
+    "1024x768 Construction fitted, no native menus, 44px targets",
+    "1024x768 Circuit fitted, no native menus, 44px targets",
+    "1024x768 Calculate fitted, no native menus, 44px targets",
+    "768x1024 Construction fitted, no native menus, 44px targets",
+    "768x1024 Circuit fitted, no native menus, 44px targets",
+    "768x1024 Calculate fitted, no native menus, 44px targets",
+    "390x844 Construction fitted, no native menus, 44px targets",
+    "390x844 Circuit fitted, no native menus, 44px targets",
+    "390x844 Calculate fitted, no native menus, 44px targets",
+    "320x568 Construction fitted, no native menus, 44px targets",
+    "320x568 Circuit fitted, no native menus, 44px targets",
+    "320x568 Calculate fitted, no native menus, 44px targets",
+    "no page errors",
+    "no external requests",
+    "original SAH readback circuit-detour.json",
+    "original SAH readback circuit-blocked.json"
+  ],
+  "entry_sha256": "4fc2b53a97bde4e6c03419e43499a8d8561e582dcf25df06836f8029a72dfc50",
+  "catalog": {
+    "all": 116,
+    "local": 36
+  },
+  "seven_sizes": [
+    [
+      1920,
+      1080
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "external_requests": [],
+  "errors": [],
+  "actual_native_mac": false,
+  "native_services": false,
+  "real_inference": false
+}

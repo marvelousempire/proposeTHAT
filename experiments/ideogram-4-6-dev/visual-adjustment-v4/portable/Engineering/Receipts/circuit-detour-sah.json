@@ -1,0 +1,112 @@
+{
+  "schema": "sah.honeycomb-readback/v1",
+  "instrument": "honeycomb-02",
+  "state": "verified-digital-observation",
+  "source_sha256": "21b6878ef39dc33957c4362a560b4a13c927760179e6e15ec857f23b8e941dc4",
+  "observation_sha256": "552f0232fd3983db20c7bb1b8bde1603ef2c3aaf56bd54e1a23116fededdb480",
+  "source_revision": "e8e5e269ccec57e3595996fcd6967f34dc2d6482",
+  "installed": 6,
+  "shared_borders": 12,
+  "owner_dimensions": 54,
+  "routes": {
+    "A": {
+      "path": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "hops": 3,
+      "state": "reachable"
+    },
+    "B": {
+      "path": [
+        "S2",
+        "S1",
+        "S6",
+        "S5"
+      ],
+      "hops": 3,
+      "state": "reachable"
+    }
+  },
+  "stations": [
+    {
+      "id": "S0",
+      "installed": false,
+      "brightness": 60,
+      "key": "resolver.life",
+      "key_status": "HOLD-UNSET",
+      "form": "ALIVE",
+      "slot": 1
+    },
+    {
+      "id": "S1",
+      "installed": true,
+      "brightness": 60,
+      "key": "resolver.data",
+      "key_status": "CANDIDATE-REVIEW",
+      "form": "DATA",
+      "slot": 1
+    },
+    {
+      "id": "S2",
+      "installed": true,
+      "brightness": 60,
+      "key": "resolver.life",
+      "key_status": "HOLD-UNSET",
+      "form": "ALIVE",
+      "slot": 1
+    },
+    {
+      "id": "S3",
+      "installed": true,
+      "brightness": 60,
+      "key": "resolver.life",
+      "key_status": "HOLD-UNSET",
+      "form": "ALIVE",
+      "slot": 1
+    },
+    {
+      "id": "S4",
+      "installed": true,
+      "brightness": 60,
+      "key": "resolver.life",
+      "key_status": "HOLD-UNSET",
+      "form": "ALIVE",
+      "slot": 1
+    },
+    {
+      "id": "S5",
+      "installed": true,
+      "brightness": 60,
+      "key": "resolver.life",
+      "key_status": "HOLD-UNSET",
+      "form": "ALIVE",
+      "slot": 1
+    },
+    {
+      "id": "S6",
+      "installed": true,
+      "brightness": 60,
+      "key": "resolver.life",
+      "key_status": "HOLD-UNSET",
+      "form": "ALIVE",
+      "slot": 1
+    }
+  ],
+  "physical": {
+    "voltage": null,
+    "current": null,
+    "resistance": null,
+    "temperature": null,
+    "energy": null,
+    "latency": null
+  },
+  "independent_shortest_path": true,
+  "owner_replay": true,
+  "hardware_attested": false,
+  "owner_acceptance": false,
+  "dispatch_authorized": false,
+  "promotable": false
+}

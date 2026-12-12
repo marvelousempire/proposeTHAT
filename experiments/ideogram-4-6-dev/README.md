@@ -18,3 +18,7 @@ The operator reports the previous receiving package did not work. Do not relabel
 ## Living Creation · One Already Done
 
 [Open the source and actual evidence](visual-adjustment-v3/README.md) · [exact portable ZIP](visual-adjustment-v3/DREAM-MACHINE-Living-Creation-One-Already-Done.zip). Original cinematic geometry, local renderer, owner calculation/source freeze, reversible pathway; seven-size browser test passed. Native fusion and visual acceptance remain HOLD.
+
+## Living Creation V4 · Geography of Creation
+
+[Repository reconciliation and exact portable delivery](visual-adjustment-v4/README.md) · [ZIP](visual-adjustment-v4/DREAM-MACHINE-Living-Creation-V4.zip). Original owner circuit and independent SAH readback now join the current creation state. V3 preserved; native fusion, actual recipient witness and hyperrealism remain HOLD.
