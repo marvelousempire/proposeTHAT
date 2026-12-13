@@ -1,0 +1,276 @@
+{
+  "status": "PASS",
+  "assertions": 39,
+  "checks": [
+    "actual two-hand inverse kinematics",
+    "both original signal lanes",
+    "planning is read-only",
+    "all steps verified with max six degrees",
+    "original calculateTHAT totals actual travel",
+    "no claimed hardware authority",
+    "deterministic solver replay",
+    "evidence inspectable",
+    "exported exact motion plan",
+    "real preview changes rendered pixels",
+    "cancel restores original pixels and state",
+    "switching tab cancels preview",
+    "import replays exact evidence",
+    "tampered evidence refuses without change",
+    "both arms actually change",
+    "applied state matches plan",
+    "leg angles retained",
+    "owner registry freezes movement",
+    "second distinct pose solved",
+    "stale plan rejected after route change",
+    "both lanes reroute around detached center",
+    "rerouted coordinated pose saved",
+    "blocked second lane holds entire coordinated command",
+    "no partial change when blocked",
+    "third pose solved after restoration",
+    "third pose preserved",
+    "unreachable target refuses safely",
+    "current hand target is zero travel",
+    "no-change result explicit",
+    "session reopening restores exact pose and master",
+    "1920x1080 controls fit",
+    "1440x900 controls fit",
+    "1280x720 controls fit",
+    "1024x768 controls fit",
+    "768x1024 controls fit",
+    "390x844 controls fit",
+    "320x568 controls fit",
+    "zero uncaught browser errors",
+    "no external requests"
+  ],
+  "forward": {
+    "schema": "creation.coordinated-motion/v1",
+    "subject": "AG-001",
+    "scope": "digital kinematics, not dynamics or collision",
+    "beforeHash": "95cfcaf624aaba3d179c4bc5a00e836b1c6dac535225e39f3b95e0ff02702657",
+    "afterHash": "b2426cf6c2c2c9028e1eb16facff139aea9167839f0eaa16ba7c6e71bbbe55ec",
+    "targets": {
+      "left": [
+        -0.41,
+        1.898,
+        0.731
+      ],
+      "right": [
+        0.393,
+        1.955,
+        0.628
+      ]
+    },
+    "actual": {
+      "left": [
+        -0.4096375148296546,
+        1.8983070426557822,
+        0.7295035680098161
+      ],
+      "right": [
+        0.39130175204153683,
+        1.9554958502656807,
+        0.6291511622041007
+      ]
+    },
+    "errors": {
+      "left": 0.0015700252840116643,
+      "right": 0.0021107079462943192
+    },
+    "solves": {
+      "left": {
+        "joints": {
+          "left_shoulder": {
+            "bend": -30,
+            "sweep": 8
+          },
+          "left_elbow": {
+            "bend": -62,
+            "sweep": -73
+          }
+        },
+        "error": 0.0015700252840116643,
+        "evaluations": 1081
+      },
+      "right": {
+        "joints": {
+          "right_shoulder": {
+            "bend": -38,
+            "sweep": -30
+          },
+          "right_elbow": {
+            "bend": -80,
+            "sweep": -54
+          }
+        },
+        "error": 0.0021107079462943192,
+        "evaluations": 1067
+      }
+    },
+    "routes": {
+      "A": [
+        "S1",
+        "S0",
+        "S4"
+      ],
+      "B": [
+        "S2",
+        "S0",
+        "S5"
+      ]
+    },
+    "matrixKey": "resolver.data",
+    "steps": 17,
+    "maxStep": 6,
+    "maxBoneError": 3.3306690738754696e-16,
+    "angularTravel": 410,
+    "calculation": {
+      "status": "CALCULATED",
+      "amount": 410,
+      "unit": "degrees",
+      "expression": "(30 + 8 + 97 + 73 + 38 + 30 + 80 + 54 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0)",
+      "history": {
+        "kind": "sum",
+        "parts": [
+          {
+            "kind": "literal",
+            "id": "left_shoulder-bend",
+            "amount": 30,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "left_shoulder-sweep",
+            "amount": 8,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "left_elbow-bend",
+            "amount": 97,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "left_elbow-sweep",
+            "amount": 73,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "right_shoulder-bend",
+            "amount": 38,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "right_shoulder-sweep",
+            "amount": 30,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "right_elbow-bend",
+            "amount": 80,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "right_elbow-sweep",
+            "amount": 54,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "left_hip-bend",
+            "amount": 0,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "left_hip-sweep",
+            "amount": 0,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "left_knee-bend",
+            "amount": 0,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "left_knee-sweep",
+            "amount": 0,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "right_hip-bend",
+            "amount": 0,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "right_hip-sweep",
+            "amount": 0,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "right_knee-bend",
+            "amount": 0,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          },
+          {
+            "kind": "literal",
+            "id": "right_knee-sweep",
+            "amount": 0,
+            "unit": "degrees",
+            "origin": "AG-001 coordinated motion"
+          }
+        ]
+      },
+      "formula": "410 = (30 + 8 + 97 + 73 + 38 + 30 + 80 + 54 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0)",
+      "sourceVerified": false,
+      "executionAuthorized": false
+    },
+    "frameHashes": [
+      "3418acea0fc745b58c6d0966b1a582100c35e6c62961fed070aea4635f62c318",
+      "a161e6b53981c2303e2b88ba2ff675cd743ec9945929c000b7137bcb5c14f74e",
+      "622e7c0c939bd6903885ad30ba7f7442042323f9cab1b20b496862f72c3a9cb5",
+      "1cc7391dd992629026c965e6cd7e05d678211503e24edba78d657ffdb68217f9",
+      "533719bec94f2c198f4d3b5e59ef3293335b98558eeaaa4561aa07fc8a49ec42",
+      "4387723a09052a070f583f0636faf2d4fd98636c94cc4d37bc37da4a3bc5e7aa",
+      "cd8e7ad2395f30bc07e30adca589bad8c87ec091f10d0854d77beb2ae584e2b9",
+      "f483f0bc6a84ad108390cfd09a66f42803248cacec255cd9724a7c7c71bd096b",
+      "3fc115693e0117e6a9d61ec0d594d7365cf7a7ea8cd0df2ba52d6a34a61673c6",
+      "99263b73595cd2aa8e0f8280a350f0580b68197447358e1f4e7fdb6af4f8fcf8",
+      "0ba6e90fbb6ff4c58e821b90c6065a9297d80d90f06b97b6e448bbd70ebda714",
+      "74c3524016eccd59deab01e470b430c16c3529acea7be3ed8db9395177f59c12",
+      "b0b6a16470997e07e823313ddb41bf628b66fba05ea6d69c3dd5758a8111fe92",
+      "d7a9b1080e8964276b73df580f38875e8c9bc2e15bc2c2a7e410aeb3f260ec97",
+      "f84dced409f1cf8560d1ae7e393f674ffc8a2df08e8194da5ee8246fa63d5ea0",
+      "03d757d14cca937d1bd26502ea14090f5b5e60633871b73a5a15e5c10a914a48",
+      "b2426cf6c2c2c9028e1eb16facff139aea9167839f0eaa16ba7c6e71bbbe55ec"
+    ],
+    "hardwareAttested": false,
+    "executionAuthorized": false
+  },
+  "entry_sha256": "0af83bccf04514c647127261aead3e417d9c45b301bb3c500201b0313d0346da",
+  "scope": "digital kinematics; no collision, dynamics or native ACT"
+}
