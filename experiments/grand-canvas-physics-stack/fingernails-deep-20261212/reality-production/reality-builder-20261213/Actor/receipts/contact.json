@@ -1,0 +1,9 @@
+{
+  "first_sample_minimum_s": 0.4666666666666667,
+  "analytic_time_s": 0.45713284538330484,
+  "interval_s": 0.03333333333333333,
+  "settled_center_m": 0.5550000071525574,
+  "expected_center_m": 0.555,
+  "difference_m": 7.152557324197062e-09,
+  "scope": "Nearest sampled minimum after release, not exact contact time"
+}

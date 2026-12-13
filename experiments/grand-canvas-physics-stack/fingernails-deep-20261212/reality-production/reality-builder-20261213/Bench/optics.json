@@ -1,0 +1,98 @@
+{
+  "reference": "synthetic",
+  "roughness": 0.35,
+  "training_scores": [
+    [
+      0.17,
+      0.9680475784664483
+    ],
+    [
+      0.23,
+      0.5933858921478323
+    ],
+    [
+      0.29,
+      0.2590267338515285
+    ],
+    [
+      0.35,
+      0.009699239055245088
+    ],
+    [
+      0.41,
+      0.18444977585992156
+    ],
+    [
+      0.47,
+      0.312963776171653
+    ],
+    [
+      0.53,
+      0.4018183089775175
+    ],
+    [
+      0.59,
+      0.4635010657015034
+    ]
+  ],
+  "check_scores": [
+    [
+      0.17,
+      0.8522979666706495
+    ],
+    [
+      0.23,
+      0.5413524297499672
+    ],
+    [
+      0.29,
+      0.24463052978266303
+    ],
+    [
+      0.35,
+      0.014177536890510545
+    ],
+    [
+      0.41,
+      0.1853007773373409
+    ],
+    [
+      0.47,
+      0.31936766629349883
+    ],
+    [
+      0.53,
+      0.414831765640305
+    ],
+    [
+      0.59,
+      0.4822792209425296
+    ]
+  ],
+  "training_error": 0.009699239055245088,
+  "check_error": 0.014177536890510545,
+  "margin": 0.17475053680467648,
+  "method": "relative RGB L2 on a centered disk of radius 100 px",
+  "files": {
+    "key-reference.png": "a41beec8baae98f02fb9885fe0d60cf33cc44c706026988d19c22afef2639ae9",
+    "key-17.png": "9ccdc0a96bd94df2f59422fa1a16de4bc648d5767384e512e598cdcfa760dc5f",
+    "key-23.png": "b7fbce67b99c81345461a816453af2edb11eda628d123abc8970ad7469b0ebc5",
+    "key-29.png": "9eceb88b1551e3a2e9bf0a1cad9d1de36b88ed6ab06523a032d3a2b38ed69a41",
+    "key-35.png": "8f18a9dcd8174ec6fece5c1172a8b007adadfa55a398999070f7028d26b3ea8d",
+    "key-41.png": "a5e531a83e143c8da07809bd927f94407f51bf690dd1412c5d761ac1b4581122",
+    "key-47.png": "34799562cfcc8a6936a4e25ef0ca649cfec1f9093adb4d33b36d61db1b80bb56",
+    "key-53.png": "e1fb5a30e857911ca20ac0ef2a105227079cc97561cfa525fb34ba369cbc0540",
+    "key-59.png": "e9c02e9721914989e1a370e951ca29039b317c0e4c26f290946cc2a3618c33a6",
+    "check-reference.png": "bd67eb6f507b895724a3d6e172a8944c3d622e480e1cc25fca89cf6794b84b5b",
+    "check-17.png": "a39929b6a8849cdeb6596357d462964a1d3031252489c9b8d89da588318d452b",
+    "check-23.png": "7d762475b07cf760595311c8dc6db046b8ab7e9f8ea30f2ca078527e50fb49f8",
+    "check-29.png": "a23b64077dc8909874f46fa033e0622c82b7c8cfa7f3e6b3ad636119f356a65e",
+    "check-35.png": "946c97ddb23d15691e41da8103b76612e031262b16ef67de9b7f9d3b4b9f0eca",
+    "check-41.png": "fa474af0497c3e3e967a4958785b38efeefd0a09353be4be733a06d5be3f2e75",
+    "check-47.png": "22629515ae15eb9cba504ffbe223e22f220355870190af5d2df6138cfe2b9572",
+    "check-53.png": "6ead4d80c81a43b4012e2aa17e0062cabe5b3d612ece212800fa93d8cfb04735",
+    "check-59.png": "554ea00f7a02d9e55fbfa5b5e6c701b2b9ac3338c1e0cd21ea814a9d0e0a549e"
+  },
+  "within_example_limits": true,
+  "certified": false
+}

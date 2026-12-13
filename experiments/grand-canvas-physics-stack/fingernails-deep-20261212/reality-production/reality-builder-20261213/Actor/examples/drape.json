@@ -1,0 +1,251 @@
+{
+  "id": "drape",
+  "units": "m",
+  "frames": 43,
+  "shot": 43,
+  "camera": [
+    1.95,
+    -4.65,
+    2.08
+  ],
+  "target": [
+    0,
+    0,
+    0.91
+  ],
+  "lens": 56,
+  "lights": [
+    {
+      "at": [
+        -2,
+        -1.4,
+        3.8
+      ],
+      "watts": 450,
+      "size": 2.5,
+      "color": [
+        1,
+        0.8,
+        0.61
+      ]
+    },
+    {
+      "at": [
+        0.65,
+        1.2,
+        2.9
+      ],
+      "watts": 380,
+      "size": 1.5,
+      "color": [
+        1,
+        0.67,
+        0.42
+      ]
+    },
+    {
+      "at": [
+        2.4,
+        -1,
+        1.7
+      ],
+      "watts": 120,
+      "size": 2,
+      "color": [
+        0.63,
+        0.8,
+        1
+      ]
+    }
+  ],
+  "materials": {
+    "smoke": {
+      "rgb": [
+        0.035,
+        0.038,
+        0.043
+      ],
+      "roughness": 0.42,
+      "metallic": 0,
+      "grain": 0.32,
+      "sheen": 0
+    },
+    "wood": {
+      "rgb": [
+        0.27,
+        0.099,
+        0.033
+      ],
+      "roughness": 0.33,
+      "metallic": 0,
+      "grain": 0.75,
+      "sheen": 0
+    },
+    "brass": {
+      "rgb": [
+        0.84,
+        0.47,
+        0.15
+      ],
+      "roughness": 0.21,
+      "metallic": 0.96,
+      "grain": 0.05,
+      "sheen": 0
+    },
+    "velvet": {
+      "rgb": [
+        0.009,
+        0.095,
+        0.092
+      ],
+      "roughness": 0.55,
+      "metallic": 0,
+      "grain": 0.15,
+      "sheen": 0.18
+    },
+    "ivory": {
+      "rgb": [
+        0.65,
+        0.5,
+        0.35
+      ],
+      "roughness": 0.37,
+      "metallic": 0,
+      "grain": 0.18,
+      "sheen": 0
+    },
+    "wine": {
+      "rgb": [
+        0.22,
+        0.025,
+        0.012
+      ],
+      "roughness": 0.19,
+      "metallic": 0.05,
+      "grain": 0.08,
+      "sheen": 0
+    }
+  },
+  "objects": [
+    {
+      "name": "stone",
+      "shape": "box",
+      "at": [
+        0,
+        0,
+        -0.1
+      ],
+      "size": [
+        12,
+        12,
+        0.2
+      ],
+      "material": "smoke",
+      "role": "support"
+    },
+    {
+      "name": "wall",
+      "shape": "box",
+      "at": [
+        0,
+        2,
+        3
+      ],
+      "size": [
+        14,
+        0.14,
+        7
+      ],
+      "material": "smoke"
+    },
+    {
+      "name": "plinth",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.36
+      ],
+      "size": [
+        0.94,
+        0.94,
+        0.72
+      ],
+      "material": "smoke",
+      "role": "support",
+      "rim": 0.026
+    },
+    {
+      "name": "lip",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.73
+      ],
+      "size": [
+        0.95,
+        0.95,
+        0.024
+      ],
+      "material": "brass"
+    },
+    {
+      "name": "form",
+      "shape": "sphere",
+      "at": [
+        0,
+        0,
+        1.114
+      ],
+      "size": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "material": "ivory",
+      "role": "support"
+    },
+    {
+      "name": "halo",
+      "shape": "ring",
+      "at": [
+        0,
+        1.16,
+        0.99
+      ],
+      "size": [
+        1.97,
+        1.97,
+        0.05
+      ],
+      "material": "brass",
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "silk",
+      "shape": "cloth",
+      "at": [
+        0.06,
+        0,
+        1.63
+      ],
+      "size": [
+        1.73,
+        1.87,
+        0.002
+      ],
+      "material": "velvet",
+      "gsm": 190,
+      "rotation": [
+        0,
+        0,
+        19
+      ]
+    }
+  ]
+}

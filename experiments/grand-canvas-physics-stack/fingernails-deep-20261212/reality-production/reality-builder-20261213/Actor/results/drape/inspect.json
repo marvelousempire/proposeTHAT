@@ -1,0 +1,46 @@
+{
+  "blender": "4.3.2",
+  "engine": "CYCLES",
+  "meshes": [
+    "form",
+    "halo",
+    "lip",
+    "plinth",
+    "silk",
+    "stone",
+    "wall"
+  ],
+  "modifiers": {
+    "stone": [
+      "BEVEL",
+      "WEIGHTED_NORMAL",
+      "COLLISION"
+    ],
+    "wall": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "plinth": [
+      "BEVEL",
+      "WEIGHTED_NORMAL",
+      "COLLISION"
+    ],
+    "lip": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "form": [
+      "COLLISION"
+    ],
+    "silk": [
+      "CLOTH",
+      "SUBSURF",
+      "SOLIDIFY"
+    ]
+  },
+  "resolution": [
+    1152,
+    864
+  ],
+  "samples": 48
+}

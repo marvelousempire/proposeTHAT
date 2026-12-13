@@ -1,0 +1,18 @@
+{
+  "id": "drape",
+  "mode": "full",
+  "wall_seconds": 54.36,
+  "files": {
+    "model.glb": "acafd4759faed8a38ebcbbeadff1427cd8f18a77b5f14843b9ff022d0c2d466d",
+    "scene.json": "9089878892f170e0d98e229f7327d16195aac0920d5f23f45eb681b7f1671512",
+    "trajectory.json": "15e058a055f6d845845cff98bc3c1830e5a6294119fd82d7b504801ef0704d29",
+    "project.blend": "137fdbe0155cfb0fbfc1ef5b8ca9fbbd8a09fd7da5dbd541261b22b678cb4984",
+    "inspect.log": "df55f1392b21faba81d4b6feb91722eb8cf7acd25327739645c8c38ecf727c9e",
+    "frame.png": "1a115d1913d817214cca162b85e31ba49114bb3f54110db3f4ac51ea78eef164",
+    "inspect.json": "30a256ecc6a9374645f664182d6a66e4b51fdb6b30f5d3def00c7aea845564dd",
+    "render.log": "2a94b29c979c22b90cb4f01aed1d73960631d7ed3987fcfbbd71164104da3590"
+  },
+  "compiler": "a9cc553f33f099542e539d1c97bcfb8dc245081e3e86d1dd40a8ca34124bf17d",
+  "native": "3bc3d59e02d7dd9fa004505557a508942e512d67c8bd402174a3abc7d6c69bee",
+  "field_certification": false
+}
