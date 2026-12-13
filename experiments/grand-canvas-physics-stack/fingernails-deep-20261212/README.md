@@ -15,3 +15,11 @@ The accompanying depth.json records seven focused source studies, 31 selected de
 
 ## Placement and hold
 One Laboratory is the existing ONE Studio receiving and qualification surface; CalculateTHAT owns deterministic reference calculations, 3DTHAT asset manufacturing, SVGTHAT/ComputeTHAT genuine geometry, ACT/Oh Negative renderer and physical runtime, SAH observations, TWO research, StackTHAT admitted composition. ClusterTHAT/Pineal preserve reversible connections. Preserve PFNM 6/18/54, independent scientific keys, and the original 27 lab entrances. First comparison should use ACT scalar baseline, then pinned Rapier rigid contact, IPC reference deformable contact, Newton isolated GPU feasibility, OpenPBR material translation and Cycles reference. No canonical Gitea or actual native installation proven. No Five Star until whole-experience visual, physical and interaction proof.
+
+## Reality production execution plan — December 12 continuation
+
+The founder expanded this investigation into a reusable reality production system beneath the DREAM MACHINE. The preserved room is the first proving ground; the shared window experiment is the first major acceptance test.
+
+[Read the precise execution plan](reality-production/EXECUTION-PLAN.md) · [Original MakeWAY 18-step order](reality-production/makeway-order/BOOM-9E30C8DD9E11/order.json) · [Owner, acceptance and recovery details](reality-production/planning-details.json) · [Actual plan-generation receipt](reality-production/generation-receipt.json).
+
+The plan includes makeTHAT, ModelThat, 3DTHAT, the original installers and manufacturing owners; reconciles whole-stack setup; preserves the existing room, abyss and maps; defines measurable properties without replacing PFNM anatomy; and records the founder's eight qualification levels. The original MakeWAY BOOM engine generated 18 ordered cards and five supporting files. Generated plan and sidecar were independently read back and structurally verified. These are planning outputs, not engine installation, native commissioning, a new render, or completed reality delivery. Existing historical research remains unchanged. Canonical Gitea, original ONE Studio bindings and physical target receiving remain separate work.

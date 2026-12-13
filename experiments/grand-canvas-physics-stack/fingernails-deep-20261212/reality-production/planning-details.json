@@ -1,0 +1,942 @@
+{
+  "document_kind": "planning-details-sidecar",
+  "revision": 1,
+  "user_facing_date": "2026-12-12",
+  "timezone": "America/New_York",
+  "subject": "DREAM MACHINE reusable reality production system",
+  "first_proving_ground": "preserved existing room",
+  "first_acceptance": "shared window experiment",
+  "existing_factory_order": "dream-canvas-factory-001",
+  "existing_investigation": "grand-canvas-physics-stack",
+  "research_pr": "https://github.com/marvelousempire/proposeTHAT/pull/47",
+  "makeway_order": "BOOM-9E30C8DD9E11",
+  "generated_order_path": "makeway-order/BOOM-9E30C8DD9E11/order.json",
+  "scope": "Plan and original MakeWAY-generated work cards. No runtime work claimed.",
+  "source_authority": "Canonical Gitea requires independent receiving. Current observations are GitHub review sources.",
+  "execution_requested_by_this_artifact": false,
+  "capability_registry": false,
+  "current_open_obligations": [
+    "exact approved room content identity",
+    "original ONE Studio artifact and callable lab binding",
+    "canonical Gitea parity",
+    "fresh physical Mac/DGX/phone evidence",
+    "selected dependency release closure",
+    "full related-stack updates and receiving",
+    "founder visual and experience acceptance"
+  ],
+  "invariants": [
+    "Preserve room layout, abyss and on-demand maps",
+    "Preserve world and Avery identities, settings, saved work and recovery",
+    "Workflow Manifesto governs all workflows",
+    "makeTHAT and MakeWAY retain different owner roles",
+    "PFNM existing 18 characteristics/54 dimensions remain intact",
+    "Original installers and Automata retain authority",
+    "All machinery connections reversible with explicit state compatibility",
+    "No measured or accepted status inferred from research/code/plan"
+  ],
+  "levels": [
+    {
+      "level": 0,
+      "name": "Discovered",
+      "proof": "Identified technology and source. Research and catalogue work remain here for the uncommissioned capability."
+    },
+    {
+      "level": 1,
+      "name": "Received",
+      "proof": "Exact engine, dependencies and required assets are present in a named controlled target environment; hashes/license and installation record are known."
+    },
+    {
+      "level": 2,
+      "name": "Operational",
+      "proof": "The original engine successfully operates on a declared input; the actual output is independently read back."
+    },
+    {
+      "level": 3,
+      "name": "Measured",
+      "proof": "SAH records task, target, runtime settings, performance and resource use. Measurement alone is not physical validation."
+    },
+    {
+      "level": 4,
+      "name": "Integrated",
+      "proof": "The capability runs through its existing owner contracts and exchanges real data with the intended world."
+    },
+    {
+      "level": 5,
+      "name": "Experienced",
+      "proof": "The founder has personally operated the actual result on the named target; dated interaction evidence and feedback are recorded."
+    },
+    {
+      "level": 6,
+      "name": "Qualified",
+      "proof": "Its declared physical/optical/acoustic behavior agrees with appropriate real-world references within predeclared tolerances and uncertainty; appearance and interaction are separately accepted."
+    },
+    {
+      "level": 7,
+      "name": "Living",
+      "proof": "Qualified systems persist, respond, evolve over a declared interval and interact coherently, including saved-state recovery and tested replacement."
+    }
+  ],
+  "property_families": [
+    {
+      "family": "Mass and inertia",
+      "data": "kg; inertia tensor kg·m²; center of mass m",
+      "proof": "Measured or authored geometry/density and material source; response to a known force or torque"
+    },
+    {
+      "family": "Gravity",
+      "data": "Shared vector m/s²",
+      "proof": "World scenario and reference frame; free-fall comparison"
+    },
+    {
+      "family": "Friction",
+      "data": "Material-pair law, dimensionless coefficients where applicable",
+      "proof": "Static/kinetic response, load/speed/temperature range; sliding and breakaway tests"
+    },
+    {
+      "family": "Elasticity and deformation",
+      "data": "Pa, strain, damping/time parameters",
+      "proof": "Measured stress/strain or force/displacement response; cloth/rod/cushion convergence"
+    },
+    {
+      "family": "Contact",
+      "data": "Collision geometry m; thickness/gap m; contact forces N",
+      "proof": "No unexplained penetration, correct settling and force balance within declared tolerances"
+    },
+    {
+      "family": "Light and optical material",
+      "data": "Radiance/irradiance with units; wavelength/color space; transmission and index",
+      "proof": "Actual material maps, physical scale, camera/exposure, reflectance/reference evidence"
+    },
+    {
+      "family": "Temperature and heat",
+      "data": "K internally; heat flow W; conductivity W/(m·K); heat capacity J/(kg·K)",
+      "proof": "Energy balance and relevant measured response; Celsius only as a documented display conversion"
+    },
+    {
+      "family": "Atmosphere and moisture",
+      "data": "Velocity m/s; pressure Pa; density kg/m³; humidity ratio kg/kg; particle distribution",
+      "proof": "A shared spatial field and conservation/transport assumptions; derive relative humidity from state"
+    },
+    {
+      "family": "Acoustics",
+      "data": "Waveform and sample rate; source/listener pose; frequency-dependent absorption/transmission",
+      "proof": "Distance, occlusion and decay references; acoustic pressure is not simply the airflow pressure field"
+    },
+    {
+      "family": "Time and evolution",
+      "data": "Simulation s; separate calendar/solar time and time scale",
+      "proof": "Common event clock, persistent state, declared weathering model and measured validity interval"
+    }
+  ],
+  "departments": [
+    {
+      "department": "World manufacturing",
+      "candidates": "Blender and OpenUSD; Houdini as a separately licensed candidate",
+      "proof": "Reopen editable scene, preserve world/object IDs, meters, hierarchy, variants and source assets",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Professional assets",
+      "candidates": "Poly Haven, ambientCG and qualified photogrammetry/reconstruction",
+      "proof": "Receive actual licensed geometry/maps/HDRI; verify scale, topology, material response and provenance",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Material science",
+      "candidates": "OpenPBR / MaterialX and measured material data",
+      "proof": "Validate a declared material in the native reference and quantify properties lost in live export",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Cinematic rendering",
+      "candidates": "Existing Blender/Cycles receiver first; Unreal Engine 5 if a measured need warrants it",
+      "proof": "Same real subject and camera; substantial visible improvement and target-quality evidence",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Scientific optical references",
+      "candidates": "Mitsuba / PBRT as need-driven independent references",
+      "proof": "Resolve a specific optical question; do not require both as permanent production services",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Rigid physics",
+      "candidates": "Rapier, Jolt or PhysX in comparable bounded trials",
+      "proof": "Pick one qualified default for the specimen; compare motion, contact, constraints and target cost",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Advanced contact",
+      "candidates": "Original IPC / C-IPC / libuipc candidates",
+      "proof": "Prove actual geometry, deformable contact, convergence and platform build; a scalar barrier is not IPC",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Soft bodies and tissue",
+      "candidates": "SOFA / Newton using Warp; OpenSim when a biological requirement needs it",
+      "proof": "Actual applicable material/force response; preserve mechanical Avery identity and biological uncertainty",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Hair and textiles",
+      "candidates": "Original Blender hair/cloth and/or Houdini Vellum",
+      "proof": "Actual scalp/roots, strands or fabric, air forces, contact, sag, motion and settling",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Airflow, heat and moisture",
+      "candidates": "Qualified spatial-flow reference such as OpenFOAM; EnergyPlus for appropriate slower room balances",
+      "proof": "Select actual reference problems and live representation; validate range, probes, conservation and coupling",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Spatial audio",
+      "candidates": "Steam Audio and/or platform-native spatial audio",
+      "proof": "Shared geometry and source/listener state; direct/reflected sound, opening/closing response and target support",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Apple-native presentation",
+      "candidates": "Metal and RealityKit through original target owners",
+      "proof": "Real supported device, same world, retained state and verified quality/performance",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    },
+    {
+      "department": "Browser presentation",
+      "candidates": "Existing Three.js/ACT path; WebGPU only through qualified adapters",
+      "proof": "Actual Safari/browser path, supported material effects, live mode, file/offline behavior and recovery",
+      "state": "planned-qualification-not-commissioned-by-this-plan"
+    }
+  ],
+  "owner_updates": [
+    {
+      "owner": "Workflow Manifesto",
+      "update_target": "Existing machinery-first plan, requirement links and station mapping",
+      "result": "Governing sequence retained; work cards do not renumber the 26 stations or Clock",
+      "status": "planned"
+    },
+    {
+      "owner": "ProposeTHAT + TWO / ResearchTHAT",
+      "update_target": "Existing PR #47 investigation, stable recommendation children and evidence",
+      "result": "One investigation; actual independent owner participation and stale-review detection",
+      "status": "planned"
+    },
+    {
+      "owner": "Standard Tech Stack",
+      "update_target": "data/master-catalog.json, source feeds and current generated/readme views",
+      "result": "Known 160 atlas records reconciled against canonical IDs; candidate/selected/installable states remain evidence-backed",
+      "status": "planned"
+    },
+    {
+      "owner": "StackTHAT",
+      "update_target": "data/named-stacks.v1.json and one reality-production composition",
+      "result": "Exact owner/dependency/target links; installer responsibility stays with Briefcase or original product installer",
+      "status": "planned"
+    },
+    {
+      "owner": "Briefcase / product installers",
+      "update_target": "Actual versioned receiving recipes and rollback profiles",
+      "result": "Fresh install/reuse, verification, start/stop and recovery on each target",
+      "status": "planned"
+    },
+    {
+      "owner": "makeTHAT",
+      "update_target": "Existing catalog/workspaces, runtime contract, real specialist adapters and DO-NOW.md",
+      "result": "Brief → job → artifact → comparison → human review → delivery; existing Web/Tauri/Swift clients stay consistent",
+      "status": "planned"
+    },
+    {
+      "owner": "ModelThat / That App Studio",
+      "update_target": "Existing recipe, parameter bindings and owner bridge configuration",
+      "result": "Only real bound parameters execute; changed asset and regional result read back",
+      "status": "planned"
+    },
+    {
+      "owner": "3DTHAT",
+      "update_target": "Specialist seats, approved mill stations, material/asset passports and generated STATE.md",
+      "result": "Correct subject, source lineage, region comparisons and actual native output; rejected methods stay recorded",
+      "status": "planned"
+    },
+    {
+      "owner": "ONE Studio",
+      "update_target": "Recovered original atlas and its actual 27 lab bindings",
+      "result": "Resolve source and callable owner operation per lab; no substitute legacy Studio or invented runtime",
+      "status": "planned"
+    },
+    {
+      "owner": "SAH / Benchlab / CalculateTHAT",
+      "update_target": "Existing workload records, references and actual target readers",
+      "result": "Scientific errors, convergence, frame-time/resource cost and end-to-end timing kept distinct",
+      "status": "planned"
+    },
+    {
+      "owner": "Language Pie",
+      "update_target": "Existing workload comparison and implementation decision records",
+      "result": "Choose measured adapters/new functions when needed; preserve qualified original engines in their native languages",
+      "status": "planned"
+    },
+    {
+      "owner": "Pineal + ClusterTHAT",
+      "update_target": "Current capability resolution, hardware evidence, provider contracts and reversible placement",
+      "result": "One qualified provider per declared role; inspected bindings and tested state-preserving swap",
+      "status": "planned"
+    },
+    {
+      "owner": "PFNM + CCKTHAT / TableTHAT",
+      "update_target": "Scientific field audit, exact existing profile/editor and meaning mappings",
+      "result": "Preserve 18/54 baseline and original 77-field source; add only justified typed fields through the schema owner",
+      "status": "planned"
+    },
+    {
+      "owner": "Automata + SequenceTHAT + StubTHAT / RuleTHAT",
+      "update_target": "Existing admitted jobs, execution order, checkpoints, refusal and result records",
+      "result": "No extra scheduler, job store or broad authority created by a plan",
+      "status": "planned"
+    },
+    {
+      "owner": "Oh Negative / ACT V5 + Apple/browser owners",
+      "update_target": "Original receiver, scene/state ownership, shared settings and target profiles",
+      "result": "Same room and work retained; genuine effects visible through existing controls",
+      "status": "planned"
+    },
+    {
+      "owner": "MakeWAY",
+      "update_target": "dream-canvas-factory-001 runtime-cohort.json, runtime_factory.py and receiving/reconstruction manuals",
+      "result": "Complete accepted source cohort and original build/exercise/delivery gates; actual counts generated",
+      "status": "planned"
+    },
+    {
+      "owner": "HandbookTHAT + AI Skills Library / SkillTHAT",
+      "update_target": "Current book, source-linked instructions, accepted skill and installed loader receipts",
+      "result": "A new operator can reproduce it; a source teaching change is not an installed skill",
+      "status": "planned"
+    },
+    {
+      "owner": "Five Star Delivery",
+      "update_target": "Existing evidence, independent receiving, complete package and acceptance",
+      "result": "Working whole experience, recoverable modular parts, real Door and separate founder acceptance",
+      "status": "planned"
+    }
+  ],
+  "window_cases": [
+    {
+      "name": "Closed baseline",
+      "behavior": "Same sunlight and fixed sound source; declared leakage; settled objects",
+      "evidence": "Record scene, camera, environmental fields, exposure and acoustic response before motion",
+      "observed": false
+    },
+    {
+      "name": "Open / half-open / close",
+      "behavior": "All effects receive the actual sash/aperture state",
+      "evidence": "Cross-owner timestamps, aperture trajectory, geometry revisions and matching world clock",
+      "observed": false
+    },
+    {
+      "name": "No external wind, equal temperatures, HVAC/fans off and no imposed pressure difference or other sustained momentum source",
+      "behavior": "No fabricated sustained draft solely because the control changed",
+      "evidence": "Airflow at named probes, initial/transient motion and residuals",
+      "observed": false
+    },
+    {
+      "name": "Reversed / sideways wind",
+      "behavior": "Field changes direction/strength; objects respond according to geometry and mass",
+      "evidence": "Same field identity, revision and simulation time, sampled at each object's own position",
+      "observed": false
+    },
+    {
+      "name": "Thermal contrast, little wind",
+      "behavior": "Buoyancy-driven exchange where the selected model supports it",
+      "evidence": "Heat/moisture/flow reference comparison; simultaneous inflow/outflow handled if applicable",
+      "observed": false
+    },
+    {
+      "name": "Curtain obstructs opening",
+      "behavior": "Flow reacts to large obstruction or its approximation is explicitly bounded",
+      "evidence": "Feedback/obstruction treatment and error against reference",
+      "observed": false
+    },
+    {
+      "name": "Fixed sun, glass open/closed",
+      "behavior": "Sun stays put; glazing alters transmission/reflection/shadow",
+      "evidence": "Matched native and live images, fixed exposure and real material state",
+      "observed": false
+    },
+    {
+      "name": "Dust in a light beam",
+      "behavior": "Particles persist before/after the beam and settle/advect",
+      "evidence": "Particle identity/transport trace and visible output; no sparkle emitter used as evidence",
+      "observed": false
+    },
+    {
+      "name": "Outdoor sound and listener fixed",
+      "behavior": "Enclosure changes attenuation/reflections; existing reverb decays",
+      "evidence": "Frequency-band direct level, impulse/decay comparison and glitch-free actual audio",
+      "observed": false
+    },
+    {
+      "name": "Window closes",
+      "behavior": "Air/object momentum and thermal/moisture states relax at different rates",
+      "evidence": "Continuous traces beyond closure; no simultaneous reset",
+      "observed": false
+    },
+    {
+      "name": "Provider missing or exchanged",
+      "behavior": "Affected effect pauses/refuses or changes via an explicitly qualified path",
+      "evidence": "No stale force, duplicate job or silent decorative fallback; restore original state",
+      "observed": false
+    },
+    {
+      "name": "Save / close / reopen / evolve",
+      "behavior": "Identity/settings persist; time advances only through a declared qualified model",
+      "evidence": "Saved and read-back world states, evolution interval, original return path and recovery",
+      "observed": false
+    }
+  ],
+  "steps": [
+    {
+      "id": "step-01",
+      "phase": "Preserve",
+      "title": "Recover and protect the real room",
+      "owners": [
+        "MakeWAY",
+        "3DTHAT",
+        "Oh Negative / ACT V5",
+        "existing world owner"
+      ],
+      "action": "Recover the exact approved Personal Reality room and Avery sources, then freeze the room layout, abyss, map controls, identities and recovery copy",
+      "result": "A source manifest, hashes, matched screenshots, current controls and reversible baseline exist without substituting Avery Canvas 07 for the approved room",
+      "tool": "Original Personal Reality HTML/ZIP/room.glb and their manifests; original dream-canvas-factory-001",
+      "inputs": "User-provided artifacts and source owner records. The approved room number 7 remains an exact-identity recovery obligation.",
+      "acceptance": [
+        "Identify the actual room by content and visible view, not its filename.",
+        "Record stable world/object IDs, saved transforms, camera views, settings and asset hashes.",
+        "Open the unchanged baseline and prove save, close, reopen and recovery. Keep the approved layout and callable maps."
+      ],
+      "recovery": "Work on a separate candidate; retain original bytes and saved world state.",
+      "depends_on": [],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-02",
+      "phase": "Inventory",
+      "title": "Reconcile the whole production chain",
+      "owners": [
+        "Workflow Manifesto",
+        "ProposeTHAT",
+        "StackTHAT",
+        "MakeWAY",
+        "makeTHAT"
+      ],
+      "action": "Reconcile existing owner sources, production routes, the full known capability atlas and the original DREAM MACHINE assembly record",
+      "result": "Every in-scope capability has its existing owner, current evidence, dependencies, target, missing connection and next action",
+      "tool": "Existing catalog, named-stack registry, MakeWAY runtime-cohort.json, makeTHAT contracts, ModelThat and 3DTHAT owner records",
+      "inputs": "Pinned source observations in this plan, original 160-record/24-family atlas and current owner inventories.",
+      "acceptance": [
+        "Read canonical Gitea and compare GitHub review snapshots before activation; preserve dirty or divergent work.",
+        "Correct the 25/eight narrative against the actual 26-owner/12-build-role cohort, then generate counts from the actual selected cohort.",
+        "Account for makeTHAT, ModelThat, 3DTHAT, Standard Tech Stack, ProposeTHAT and installer roles without creating new background services.",
+        "Recover the exact ONE Studio atlas and map its 27 lab entrances to callable owner operations. Unresolved entrances remain uncommissioned."
+      ],
+      "recovery": "Preserve old inventories and dated evidence; update current pointers only from accepted source.",
+      "depends_on": [
+        "step-01"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-03",
+      "phase": "Inventory",
+      "title": "Read actual machines and freeze the experiment",
+      "owners": [
+        "SAH",
+        "NetworkTHAT / YouSirJuan",
+        "Pineal",
+        "ClusterTHAT",
+        "TableTHAT / CCKTHAT"
+      ],
+      "action": "Read the actual Mac, DGX and intended presentation targets and define the room window experiment with measurable acceptance",
+      "result": "Dated host receipts and a frozen scene contract specify units, time, source assets, test cases, resource budgets and reference tolerances",
+      "tool": "SAH scripts/sah_hardware_receive.py on the real Mac, existing trusted DGX route, owner target readers",
+      "inputs": "Recovered world, current host access and existing trusted routes.",
+      "acceptance": [
+        "Record hardware, architecture, OS, driver, GPU backend, installed versions, resource use and exact served source.",
+        "HTTP health alone does not count as an app test; unknown hardware stays unknown.",
+        "Select camera and reference conditions before comparing outputs, and fix the test boundaries and proposed numerical budgets."
+      ],
+      "recovery": "Read-only probes; no changes to protected model services or default routes.",
+      "depends_on": [
+        "step-02"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-04",
+      "phase": "Receive",
+      "title": "Define reusable physical properties and meaning",
+      "owners": [
+        "Particular Frequency",
+        "CCKTHAT / TableTHAT",
+        "CalculateTHAT",
+        "Pineal",
+        "existing scientific owners"
+      ],
+      "action": "Map scientific properties and the eight qualification levels onto the existing node profiles while keeping personal meaning separately editable",
+      "result": "Typed property passports and per-capability per-target qualification records preserve the existing 18 characteristics and 54 dimensions",
+      "tool": "PFNM Physical-Cinematic-Character-Dimension-Audit and existing Hybrid CCK profile/editor/receiver",
+      "inputs": "Scene contract and existing property/field inventory.",
+      "acceptance": [
+        "Every applicable property has units, scope, origin, uncertainty, valid range, setter, consumer and evidence; missing values are unknown.",
+        "Keep material-pair friction, optical roughness, mass, temperature and subjective meanings distinct.",
+        "Levels 0–7 are a reporting view over original owner receipts, not new PFNM anatomy or factory station numbers."
+      ],
+      "recovery": "Version profile changes and retain original fields and saved settings.",
+      "depends_on": [
+        "step-03"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-05",
+      "phase": "Receive",
+      "title": "Select and pin a coherent production stack",
+      "owners": [
+        "TWO / ResearchTHAT",
+        "ProposeTHAT",
+        "Standard Tech Stack",
+        "StackTHAT",
+        "Briefcase",
+        "Language Pie"
+      ],
+      "action": "Select the smallest complete production composition for the room and lock exact engines, models, assets and dependencies for each target",
+      "result": "A reviewed named stack and installation recipes declare versions, hashes, licenses, formats, hardware fit, alternatives and rollback",
+      "tool": "Existing Standard Tech Stack catalog and StackTHAT named-stacks system; Briefcase or existing product installer",
+      "inputs": "Current source review, fresh host receipts, scene contract and property passports.",
+      "acceptance": [
+        "Resolve full dependency closure for selected routes, including optional packages actually required; do not copy floating minimum versions from research.",
+        "Choose Blender/Cycles as the first existing native receiver to qualify, with actual scene quality still open.",
+        "Make Houdini, Unreal, Jolt/Rapier/PhysX, IPC/libuipc, Newton/Warp, audio and reference tools separate accountable trials where needed.",
+        "Resolve material/animation export loss, asset rights and Mac/DGX/browser compatibility before admission."
+      ],
+      "recovery": "Keep previous qualified versions and installer rollback records; candidate status does not change production defaults.",
+      "depends_on": [
+        "step-04"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-06",
+      "phase": "Commission",
+      "title": "Receive and operate each original engine",
+      "owners": [
+        "Briefcase / product installers",
+        "ONE Studio",
+        "Automata",
+        "makeTHAT",
+        "specialist owners"
+      ],
+      "action": "Use the established installers and original lab operations to receive each selected engine and run a benign exact-source specimen",
+      "result": "Each selected route produces a real reopened artifact or numerical trace on its named target with startup, stop, failure and recovery evidence",
+      "tool": "Original owner installer and laboratory entry; makeTHAT doctor/catalog/jobs; Avery production-01 launcher for native render commissioning",
+      "inputs": "Pinned stack, accepted installation recipes and resolved owner bindings.",
+      "acceptance": [
+        "Level 1 requires actual received bits and dependencies; Level 2 requires successful operation and independent artifact readback.",
+        "A requested GPU must be reported honestly; no CPU fallback presented as GPU proof.",
+        "Where makeTHAT and ModelThat are not already connected, implement the missing adapter in the existing owner contract and test it.",
+        "Keep generator demonstrations and generic upstream examples separate from room integration."
+      ],
+      "recovery": "Stop and clean up only the candidate job/environment; preserve installed protected services and original result sets.",
+      "depends_on": [
+        "step-05"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-07",
+      "phase": "Measure",
+      "title": "Qualify scientific specimens before the room",
+      "owners": [
+        "SAH",
+        "Benchlab",
+        "CalculateTHAT",
+        "ONE Studio",
+        "TWO / independent result owner"
+      ],
+      "action": "Measure optics, contact, friction, deformation, flow, heat, moisture and acoustics on bounded reference specimens",
+      "result": "Versioned reference comparisons, accuracy limits, convergence and target cost are attached to every selected physical capability",
+      "tool": "Original numerical/production solvers and existing SAH/Benchlab evidence machinery",
+      "inputs": "Operated engines, declared units, reference geometry, material data and predeclared tolerances.",
+      "acceptance": [
+        "Separate analytic correctness, comparison to physical measurements and runtime speed.",
+        "Run free fall, friction, contact, cloth/rod/cushion, light/material, acoustic and environmental tests only where the scene uses those mechanisms.",
+        "Use timestep and spatial-resolution refinement and preserve raw residuals; final position projection must not hide solver error.",
+        "Record when a fast live model agrees with a higher-quality reference only within a bounded range."
+      ],
+      "recovery": "Reject the candidate or narrow its declared valid range; keep a failing feature unavailable to the room.",
+      "depends_on": [
+        "step-06"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-08",
+      "phase": "Manufacture",
+      "title": "Manufacture actual room assets through makeTHAT",
+      "owners": [
+        "makeTHAT",
+        "ModelThat / That App Studio",
+        "3DTHAT",
+        "IngredientTHAT / RecipeTHAT"
+      ],
+      "action": "Create the room asset brief in makeTHAT and manufacture qualified geometry, materials and editable source through the existing specialist routes",
+      "result": "The preserved room receives real window, curtain, paper, cushion and material assets with scale, provenance and collision geometry",
+      "tool": "makeTHAT existing job/result/review contract; ModelThat recipe authority; 3DTHAT scripts/mill/modelthat_job.py and applicable specialist seats",
+      "inputs": "Approved room identities, property passports, qualified engine recipes and asset licenses.",
+      "acceptance": [
+        "Preserve layout and source identity while improving shape, construction detail, cloth thickness and material response.",
+        "Compare fixed views and close-ups; a generic human, generated still or attractive unrelated room is not the delivered subject.",
+        "Read real changed artifacts back from disk/API; a zero exit or a model existing alone is insufficient.",
+        "Use licensed professional assets and measured data where useful; keep captured, authored and inferred regions distinct."
+      ],
+      "recovery": "Retain prior assets and ID mappings; revise only the failing asset or recipe slice.",
+      "depends_on": [
+        "step-07"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-09",
+      "phase": "Integrate",
+      "title": "Connect one shared room state",
+      "owners": [
+        "Pineal",
+        "ClusterTHAT",
+        "SequenceTHAT / Automata",
+        "Particular Frequency",
+        "ONE Studio",
+        "ACT V5 / Oh Negative"
+      ],
+      "action": "Bind window geometry, world time, gravity and environmental fields through existing owner interfaces",
+      "result": "All consumers read the same world, coordinates, window aperture, environmental revision and simulation time with explicit coupling contracts",
+      "tool": "Existing Breadboard placement, owner adapters and sequencing contracts; no second global scheduler or world store",
+      "inputs": "Qualified assets, physical fields, source bindings and scene contract.",
+      "acceptance": [
+        "Define one writer per state field, exact units, update rates, interpolation and failure behavior.",
+        "Declare one-way or two-way coupling, feedback and conservation limits instead of claiming universal multiphysics.",
+        "Prove that a consumer cannot independently invent wind, weather or time.",
+        "Keep live computation, recorded simulation and artistic expression distinguishable in evidence and inspection."
+      ],
+      "recovery": "Checkpoint world state and pause dependent effects on provider failure; never silently substitute unrelated animation.",
+      "depends_on": [
+        "step-08"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-10",
+      "phase": "Integrate",
+      "title": "Make the window drive air and matter",
+      "owners": [
+        "ONE Studio",
+        "original flow and contact solvers",
+        "SAH",
+        "3DTHAT"
+      ],
+      "action": "Connect window boundary conditions to shared airflow and then to curtain, paper, dust and slow temperature and moisture changes",
+      "result": "The visible objects respond to the same spatial airflow with measured contact and deformation and declared thermal and particle assumptions",
+      "tool": "Qualified reference/live airflow route, cloth/contact/particle engines and existing scientific adapters",
+      "inputs": "Window area and motion, outside/inside pressure and temperature, ventilation state, material parameters and common clock.",
+      "acceptance": [
+        "Test zero wind, reversed pressure, cross-flow and partial opening; opening alone does not guarantee inflow.",
+        "Curtain and paper use their actual mass and geometry; dust is transported existing matter, not generated by light.",
+        "Closing removes or reduces aperture exchange while momentum and heat/moisture relax physically.",
+        "Document approximation and compare at probes and visible object responses to reference results."
+      ],
+      "recovery": "Restore the checkpoint and detach the changed provider, preserving independent room state.",
+      "depends_on": [
+        "step-09"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-11",
+      "phase": "Integrate",
+      "title": "Qualify light and sound in the same geometry",
+      "owners": [
+        "3DTHAT",
+        "native render and audio owners",
+        "Oh Negative / ACT V5",
+        "SAH"
+      ],
+      "action": "Render and sonify the same open and closed window geometry with qualified optical materials and acoustic boundaries",
+      "result": "Light transmission, reflections, visible dust, outdoor sound and room response change consistently with the actual aperture and material state",
+      "tool": "Cycles native reference, existing live renderer, qualified Steam Audio or platform-native audio path",
+      "inputs": "Same window state and scene geometry, sun/time, glass transmission, sound source, material response and receiver position.",
+      "acceptance": [
+        "Closed glass can transmit sunlight; opening does not change the sun position or time.",
+        "Freeze exposure for comparisons so lighting changes cannot be hidden by automatic camera adjustments.",
+        "Measure acoustic direct sound and decay/reflections in the declared frequency bands; dynamic scene updates must be synchronized with simulation.",
+        "A native audio demonstration does not prove a browser or iPhone implementation."
+      ],
+      "recovery": "Restore prior renderer/audio provider and keep world geometry and settings.",
+      "depends_on": [
+        "step-10"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-12",
+      "phase": "Introduce Avery",
+      "title": "Put the real Avery in the shared room",
+      "owners": [
+        "makeTHAT",
+        "ModelThat",
+        "3DTHAT",
+        "Avery Eye / Skeleton / Skin owners",
+        "ONE Studio",
+        "Oh Negative / ACT V5"
+      ],
+      "action": "Improve and receive the same Avery identity into the room and bind hair, garment and contact behavior to its shared conditions",
+      "result": "Avery belongs visually and physically to the room with consistent scale, lighting, airflow, contacts and preserved controls",
+      "tool": "Existing Avery production-01 and full Living Creation donor; ModelThat defect route where applicable, not an identity replacement",
+      "inputs": "Same approved Avery identity, qualified head/eye/groom assets, skeleton and room fields.",
+      "acceptance": [
+        "Fix high-attention geometry before cosmetic hair work; retain source anchors and meaningful identity mappings.",
+        "Use actual groom roots/scalp and qualified contact and deformation; the old 640-guide experiment is a baseline, not acceptance.",
+        "Hair, curtain and paper respond to the same sampled field and clock with different physical responses.",
+        "Use OpenSim/SOFA only for a declared biological function; mechanical Avery does not acquire human physiology from a product name."
+      ],
+      "recovery": "Detach the new asset/solver and restore original Avery, pose, controls and settings without changing the room.",
+      "depends_on": [
+        "step-11"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-13",
+      "phase": "Integrate",
+      "title": "Prove the Breadboard can exchange machinery",
+      "owners": [
+        "ClusterTHAT",
+        "Pineal",
+        "StackTHAT",
+        "Automata",
+        "ACT V5 / Oh Negative"
+      ],
+      "action": "Expose the actual active providers in the existing callable Breadboard and exchange one qualified provider while preserving the world",
+      "result": "Inspect, change settings, pause, disconnect, replace and restore work on the real bound machinery with clear effect limits",
+      "tool": "Existing Breadboard and settings/receiver machinery",
+      "inputs": "Accepted provider contracts and compatible state/checkpoint formats.",
+      "acceptance": [
+        "Show source/version, target, affected objects, level and actual evidence for each provider.",
+        "Prove disconnect and reconnect without duplicate stepping, stale forces or loss of saved room identity.",
+        "Use a declared migration or reset for incompatible internal solver state; preserve authored world state and report transient changes.",
+        "If no replacement passes the same contract, report replacement unqualified instead of pretending the swap is finished."
+      ],
+      "recovery": "Restore the prior provider and checkpoint through the original owner route.",
+      "depends_on": [
+        "step-12"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-14",
+      "phase": "Personal reality",
+      "title": "Add voluntary meaning without corrupting measurements",
+      "owners": [
+        "Particular Frequency",
+        "CCKTHAT / TableTHAT",
+        "existing user-data owner",
+        "Pineal"
+      ],
+      "action": "Bind user-chosen personal meanings to qualified expression controls with editable, reversible local associations",
+      "result": "The same room can express goals, memories or other chosen meanings while physical values retain honest provenance",
+      "tool": "Existing PF/CCK settings and versioned owner storage",
+      "inputs": "User-declared mappings and allowable physical/artistic parameter ranges.",
+      "acceptance": [
+        "Start with manually supplied or existing authorized data; do not infer private financial or health status.",
+        "Each mapping names its source, transform, range, opt-in, pause and undo; changes have a preview and reversible application.",
+        "Changing a physical law creates a named alternate scenario with declared limits; do not label fictional laws as Earth-validated.",
+        "Object entrances can lead to existing or newly manufactured experiences through original world identities and retained return state."
+      ],
+      "recovery": "Disable or remove a mapping and restore prior values without deleting its source data or the room.",
+      "depends_on": [
+        "step-13"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-15",
+      "phase": "Verify",
+      "title": "Run the complete window experiment",
+      "owners": [
+        "SAH",
+        "TWO / independent result owner",
+        "Five Star Delivery",
+        "all affected owners"
+      ],
+      "action": "Run the shared window experiment across open, partial, closed, failure and recovery cases with synchronized evidence",
+      "result": "One uncut operating demonstration and its measured traces prove the room responses share causes and preserve prior achievements",
+      "tool": "Existing target capture, SAH records, original owner receipts and independent readback",
+      "inputs": "Same exact scene, engine composition, settings, deterministic inputs or declared stochastic seeds.",
+      "acceptance": [
+        "Exercise the case matrix in the plan, including closing transients, zero wind, fixed sun and provider loss.",
+        "Capture geometry/environment revisions and sample timestamps for every effect.",
+        "Reject any critical physical, visual or interaction regression even if a whole-scene average improves.",
+        "Passing source tests or producing a film cannot independently certify the complete experiment."
+      ],
+      "recovery": "Keep the previous candidate, isolate the failed interface and repeat only affected tests plus integration checks.",
+      "depends_on": [
+        "step-14"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-16",
+      "phase": "Verify",
+      "title": "Prove the intended devices and delivery modes",
+      "owners": [
+        "Oh Negative / ACT V5",
+        "Apple-native owner",
+        "makeTHAT clients",
+        "SAH",
+        "Five Star Delivery"
+      ],
+      "action": "Operate the same qualified world on actual Mac and intended phone targets and verify the declared portable and workstation modes",
+      "result": "Each target has real interaction, quality, frame-time, memory, save/reopen and recovery evidence with no hidden mode changes",
+      "tool": "Existing receiver kit and product installers, Safari file-opening path, native target runners",
+      "inputs": "Exact accepted source/build cohort and target profiles.",
+      "acceptance": [
+        "Use the actual device and exact entry point; software-rendered headless tests do not establish native GPU behavior.",
+        "Test real Files-to-Safari opening and offline behavior if advertised, and ensure all assets are available.",
+        "Keep live simulation, cached replay and offline reference rendering explicit; a phone replay does not inherit a workstation live-simulation level.",
+        "Retain layout, abyss, on-demand map, rails, original controls, accessibility and shared settings."
+      ],
+      "recovery": "Retain prior installed artifact and world data; restore through the product installer on failed receiving.",
+      "depends_on": [
+        "step-15"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-17",
+      "phase": "Verify",
+      "title": "Earn Qualified and Living with independent and founder proof",
+      "owners": [
+        "Five Star Delivery",
+        "TWO / independent result owner",
+        "SAH",
+        "founder",
+        "original persistence owners"
+      ],
+      "action": "Compare the experienced room with its physical and visual references and prove persistence, evolution and interaction of qualified systems",
+      "result": "Capability levels 6 and 7 are assigned only to exact demonstrated scopes and target builds with founder acceptance separately recorded",
+      "tool": "Existing owner acceptance, evidence and saved-state readback",
+      "inputs": "Complete window experiment, target receipts, reference comparisons and held gap list.",
+      "acceptance": [
+        "Founder judges appearance and experience; no machine fills that review field.",
+        "Level 6 needs appropriate real-world references and uncertainties, not just an engine-to-engine match.",
+        "Level 7 needs save/close/reopen, a defined evolution interval, coupled qualified behavior and interruption recovery.",
+        "Document whether time advances while closed; if no qualified catch-up exists, preserve paused time rather than inventing history."
+      ],
+      "recovery": "Retain lower honest levels for any failed scope and preserve the accepted world and open defects.",
+      "depends_on": [
+        "step-16"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    },
+    {
+      "id": "step-18",
+      "phase": "Deliver and expand",
+      "title": "Assemble, teach and reproduce the complete system",
+      "owners": [
+        "MakeWAY",
+        "makeTHAT",
+        "HandbookTHAT",
+        "AI Skills Library / SkillTHAT",
+        "StackTHAT",
+        "Briefcase",
+        "Five Star Delivery"
+      ],
+      "action": "Assemble the accepted world through the original DREAM MACHINE factory, refresh all affected setup and teaching records, and independently reproduce delivery",
+      "result": "A working Door and complete source/package, owner MicroSlices, setup profiles, evidence and rollback reproduce the accepted world without losing its identity",
+      "tool": "Original runtime-intake/doctor/build/verify/exercise/serve/delivery-gate; existing owner generators and qualified installers",
+      "inputs": "Accepted source cohort, assets, profiles, records and founder review.",
+      "acceptance": [
+        "Update current README/DO-NOW/setup guides, catalog status, named composition, owner links, handbook and loaded agent teaching from real receipts.",
+        "Verify canonical Gitea, review mirror and each installed target separately.",
+        "Prove an independent clean receiving run; preserve recoverable private data and licensed assets under their owners.",
+        "Expand additional environments through the same property/passport/coupling contracts; first qualified room is reusable production capability, not completion of the universe."
+      ],
+      "recovery": "Protected accepted release, separate working candidate, complete manifest and tested restore.",
+      "depends_on": [
+        "step-17"
+      ],
+      "status": "planned",
+      "observed_result": null,
+      "qualified_level": null
+    }
+  ],
+  "sources": {
+    "pr": "https://github.com/marvelousempire/proposeTHAT/pull/47",
+    "avery": "https://github.com/marvelousempire/action-figure-avery-goodman/blob/main/receiving/cinematic-realism/wave-09/current-delivery.json",
+    "production": "https://github.com/marvelousempire/action-figure-avery-goodman/blob/main/receiving/cinematic-production/production-01/README.md",
+    "wfm": "https://github.com/marvelousempire/philosophy-workflow-manifesto/blob/54f49ce8a7a959558b933b3dba70d9f4fc55d84f/handbook/universal-capability/09-MACHINERY-FIRST.md",
+    "makeway": "https://github.com/marvelousempire/makeWAY/tree/718cbd10d174a875162a8da51df71d624c466884/orders/dream-canvas-factory-001",
+    "cohort": "https://github.com/marvelousempire/makeWAY/blob/718cbd10d174a875162a8da51df71d624c466884/orders/dream-canvas-factory-001/runtime-cohort.json",
+    "runtime": "https://github.com/marvelousempire/makeWAY/blob/718cbd10d174a875162a8da51df71d624c466884/orders/dream-canvas-factory-001/owner-receiving/RUNTIME-MANUFACTURE.md",
+    "makeTHAT": "https://github.com/marvelousempire/makethat/blob/613ed22818d5bf403f78578cd41444dd9f0ec952/contracts/makethat-runtime.v1.json",
+    "maketools": "https://github.com/marvelousempire/makethat/blob/613ed22818d5bf403f78578cd41444dd9f0ec952/data/tool-workspaces.v1.json",
+    "model": "https://github.com/marvelousempire/3dthat/blob/b1b415098da4d2470c627ea5411f6633aa752629/AI-START-HERE-MODELTHAT.md",
+    "state": "https://github.com/marvelousempire/3dthat/blob/b1b415098da4d2470c627ea5411f6633aa752629/STATE.md",
+    "catalog": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json",
+    "stacklaw": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/docs/STACKTHAT-MASTER-CATALOG-LAW.md",
+    "named": "https://github.com/marvelousempire/stack-that/blob/a52fbb0f4e52259de5b2efc82981b7d30f7c2084/data/named-stacks.v1.json",
+    "pfnm": "https://github.com/marvelousempire/philosophy-particular-frequency-node-model/blob/449dbdb11270477ee7102deac96be0c837d857c6/docs/Physical-Cinematic-Character-Dimension-Audit.md",
+    "hybrid": "https://github.com/marvelousempire/cck-that/blob/2ea6b4ba5d38975115130d9e0f92ca816e66f983/hybrid/README.md",
+    "act": "https://github.com/marvelousempire/act-v5/blob/c967aad6e1b7b0e00dc2839d949e6c5a1c5f03c9/docs/GRAND-CANVAS-LIVING-MATERIALS.md",
+    "receiver": "https://github.com/marvelousempire/act-v5/blob/c967aad6e1b7b0e00dc2839d949e6c5a1c5f03c9/docs/DELIVERY.md",
+    "oh": "https://github.com/marvelousempire/oh-negative-node/blob/4a5aff54f36c4c69ecb851b30863c502b5bac8fc/capabilities/cinematic/tools.json",
+    "sah": "https://github.com/marvelousempire/systems-activity-health-studio/blob/2da16ddd49f7be482882499c562404ce5d17904a/scripts/sah_hardware_receive.py",
+    "two": "https://github.com/marvelousempire/philosophy-the-watch-office/blob/6d6d2a22913a53f9962b717725c4a35ee13e0897/handbook/07-commissioning-and-proof.md",
+    "warp": "https://github.com/NVIDIA/warp/blob/main/docs/user_guide/faq.rst",
+    "newton": "https://newton-physics.github.io/newton/stable/guide/installation.html",
+    "steam": "https://valvesoftware.github.io/steam-audio/doc/capi/scene.html",
+    "steamsim": "https://valvesoftware.github.io/steam-audio/doc/capi/simulation.html",
+    "energy": "https://energyplus.readthedocs.io/en/stable/guides/engineering-reference/13.1-airflownetwork-model.html",
+    "openfoam": "https://api.openfoam.com/2312/buoyantBoussinesqPimpleFoam_8C.html"
+  }
+}

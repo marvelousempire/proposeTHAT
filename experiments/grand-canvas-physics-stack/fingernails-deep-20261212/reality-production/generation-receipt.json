@@ -1,0 +1,139 @@
+{
+  "type": "plan-generation-and-readback",
+  "date": "2026-12-12",
+  "display_timezone": "America/New_York",
+  "generator_repository": "marvelousempire/makeWAY",
+  "generator_revision": "718cbd10d174a875162a8da51df71d624c466884",
+  "generator_blobs": {
+    "tools/boom-engine.mjs": "c3269c2522fd35e5fb88e107906ee125b6ecda48",
+    "tools/boom-intake.mjs": "55381ff670252ad0d0ee521f64d419bb302f2d4c"
+  },
+  "order": "BOOM-9E30C8DD9E11",
+  "steps": 18,
+  "generated_files": 23,
+  "source_byte_identity_verified": true,
+  "owner_verifier_passed": true,
+  "two_generation_outputs_identical": true,
+  "sidecar_matches_generated_actions_results_and_dependencies": true,
+  "qualification_labels_match_user": true,
+  "runtime_executed": false,
+  "new_engines_installed": false,
+  "cck_registered": false,
+  "full_stack_inventory_complete": false,
+  "files": {
+    "EXECUTION-PLAN.md": {
+      "bytes": 59385,
+      "sha256": "d058f7d06a35a48f881b43b3e7cc9d031f9501fcc935a020e17015a3e99cf18d"
+    },
+    "foot-to-foot.txt": {
+      "bytes": 4773,
+      "sha256": "9e30c8dd9e1105781c78d48b2eb88b056cf5760e90f0f35ee75397ddfc900232"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/cck-profile.json": {
+      "bytes": 27991,
+      "sha256": "6087873ac6afc644611f1fb15d6b8fa90852abdc0a40ce62c19639e74c06b1b8"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/form.json": {
+      "bytes": 713,
+      "sha256": "78f82510c0575ee0f77d9d03198c74784ff2a79bcb234e2e6bcad90c2d7fc7c7"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/intent.be.md": {
+      "bytes": 161,
+      "sha256": "6d3fe6dd98c4971e47c7d21c539828118889cf608b0423225a820de44fd8049e"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/order.json": {
+      "bytes": 20952,
+      "sha256": "33b4afab2f59b0a3a23e29f8b296c760a3d37923053caa9aa2b1106d861fa358"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/original.txt": {
+      "bytes": 4773,
+      "sha256": "9e30c8dd9e1105781c78d48b2eb88b056cf5760e90f0f35ee75397ddfc900232"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-01.be.md": {
+      "bytes": 686,
+      "sha256": "8f75e9c32aaf4c677b2b72a324d329e01fdd2f43309864fb79def7678c20975c"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-02.be.md": {
+      "bytes": 645,
+      "sha256": "cec167fc0a6252110802682ab3943650d754a6c19a99ad2c00ff8228e70e1d4c"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-03.be.md": {
+      "bytes": 650,
+      "sha256": "c2c5306bffc6dd54bdb2ec6556daf46f3e46ebd3f27be1ece50e2493e0ff8d27"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-04.be.md": {
+      "bytes": 668,
+      "sha256": "4618d2a118993881827cfdb0b55278aa62dfd585107372d5e3ce9a515bd503fd"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-05.be.md": {
+      "bytes": 658,
+      "sha256": "33279557ae95ee610919971b501c3fa95ad2adace2dbb0f762b9c17c72592b88"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-06.be.md": {
+      "bytes": 661,
+      "sha256": "930cf05c3afc669e7193356313777b04266564087087d9244c03e1239c752187"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-07.be.md": {
+      "bytes": 631,
+      "sha256": "3de9da4b5398f5ffcbcd624e16d1dc4c30731fd41d11fafb4da0538e8a72b3ae"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-08.be.md": {
+      "bytes": 664,
+      "sha256": "7b2c9bf8c9ac757457e2eeef6e8337fec1633bdbeef48202fa8dcae0d5f30da4"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-09.be.md": {
+      "bytes": 630,
+      "sha256": "08b00bb91fbf6afb1462724e6c6b8c94d0b9e086863b5004ae9e7b72e871ec8c"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-10.be.md": {
+      "bytes": 656,
+      "sha256": "fcd98578565f7c9116d58d82a3695c30dad16fc71e41bcfcb102579d9f86e31c"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-11.be.md": {
+      "bytes": 647,
+      "sha256": "01a7d984e826c921df92767ad1506b2da16c8069024738d7d35e2e086f69f6b0"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-12.be.md": {
+      "bytes": 639,
+      "sha256": "3c5f90f0ea49f2846d218c74de4e6c4ac8a9fd8a6b2099d054cc3b5114065ee6"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-13.be.md": {
+      "bytes": 645,
+      "sha256": "31b929f40cd4978d46b3677aa37251abffcfa2f3a74404e6db44b5d87a5d1ccb"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-14.be.md": {
+      "bytes": 615,
+      "sha256": "8e899d1d74408829dcbce56477730b5a1f7bd65c59d0eb4854de2860706178fa"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-15.be.md": {
+      "bytes": 633,
+      "sha256": "d5cecae4129c84935d116be7695486efbd601a58a1359d0ef9a30f1e8c1f9d09"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-16.be.md": {
+      "bytes": 642,
+      "sha256": "d1338fcae0f69c31617fbe242f1c52ef5106786191cb8128627e911d82c92d9f"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-17.be.md": {
+      "bytes": 662,
+      "sha256": "0b4fa91dbb4869e97cae64eeba89c72aca1cefec2b0f631bc9b0aa05cf184ffa"
+    },
+    "makeway-order/BOOM-9E30C8DD9E11/step-18.be.md": {
+      "bytes": 704,
+      "sha256": "f93e625d609d9cf7a489d101eafb860758a65f4d2bd19718ab9d6a375659574f"
+    },
+    "planning-details.json": {
+      "bytes": 50539,
+      "sha256": "c3baac8403974ff7832bab7745924c1a639ffa64582d47b658f0ce83e6cf182c"
+    }
+  },
+  "plan_review": {
+    "reviewed": "owner boundaries, qualification levels and shared-window physical causality",
+    "corrections_applied": [
+      "actual founder interaction required for Level 5",
+      "SequenceTHAT executable ordering retained",
+      "zero-draft test includes HVAC and pressure controls",
+      "spatial samples share field identity and time, not identical vectors"
+    ],
+    "scope": "assistant independent source-plan review; not TWO commissioning or physical acceptance"
+  }
+}
