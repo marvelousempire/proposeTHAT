@@ -23,3 +23,11 @@ The two lighting arrangements use eight roughness choices each and two separate 
 [Check the simulated room data](Evidence/response.json) · [Compare the three stereo strikes](Evidence/Sound-comparison.wav) · [Inspect the 43-frame cloth study](Actor/results/drape/motion.mp4) · [Inspect the ball study](Actor/results/resonator/motion.mp4)
 
 [Original delivery and recovery](https://github.com/marvelousempire/act-v5/blob/2b974cd2fbf6986c2c36295b9a5c36a403416321/runtime/stage/creation-shared/extensions/reality-builder/README.md) · [ACT V5 evidence](https://github.com/marvelousempire/act-v5/blob/2b974cd2fbf6986c2c36295b9a5c36a403416321/runtime/stage/creation-shared/extensions/reality-builder/Source/Evidence/Builder.md) · [Unedited ClipTHAT reply](https://github.com/marvelousempire/act-v5/blob/2b974cd2fbf6986c2c36295b9a5c36a403416321/clipthat/journal/2026-12-13-dream-machine-reality-builder/00-source/assistant-message.md)
+
+## Trace the studies through the book
+
+Use **Tools → Reality Builder → Make** to compare the drape, drop and lamp. **Measure** shows how the surface responds under the second light. [SAH](https://github.com/marvelousempire/systems-activity-health-studio/pull/59) recomputes the stored observations. Copy this directory before running a new experiment so the original evidence remains available.
+
+[Open the combined book](https://chatgpt.com/library?file_id=libfile_fde3_f-e617773c87c881918dbaa887987fa3cb_9b7d4a7cd65c8191883de028376daa4f&account_id=personal) · [Book source and review](https://github.com/marvelousempire/handbookTHAT/pull/77) · [Verbatim ClipTHAT entry](https://github.com/marvelousempire/act-v5/blob/2b974cd2fbf6986c2c36295b9a5c36a403416321/clipthat/journal/2026-12-13-dream-machine-reality-builder/00-source/assistant-message.md)
+
+The [MakeWAY source check](https://github.com/marvelousempire/makeWAY/pull/49) compares all seven local folders without writing to them. The check covers the delivered files and their relationships. Physical testing and activation remain separate.
