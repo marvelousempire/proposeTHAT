@@ -1,0 +1,25 @@
+{
+  "schema": "systems-activity-health.benchmark-run/v1",
+  "id": "native-engine-95b103cd188eb7ae",
+  "target_id": "observed-linux-x86_64-cpu",
+  "plan_id": "BOOM-9E30C8DD9E11",
+  "method": "Actual completed process elapsed time from perf_counter; recorded exact command and artifact hashes. Single observation, not a comparative benchmark.",
+  "workload_digest": "sha256:8444d223623e5ac964b785b8de50ce9f8d763c87e40a32841eb5c515f976b7f4",
+  "environment_digest": "sha256:669cc354aacf28b3f6ddb3eb2ecbb3d3f71069b256f6ee6eeba55e1eed6e6a73",
+  "hardware": "AMD EPYC 9V74 80-Core Processor (CPU)",
+  "software": "Blender 4.3.2; original native engine",
+  "mode": "bounded-approved",
+  "warm_state": "not-applicable",
+  "started_at": "2026-12-13T10:49:20.700304+00:00",
+  "ended_at": "2026-12-13T10:49:22.815458+00:00",
+  "samples": [
+    2.115156625000054
+  ],
+  "metric": "process_wall_time",
+  "unit": "s",
+  "source": "gravity-reference-execution.json sha256:95b103cd188eb7aeead4eddca153fd44a25d99a96e47e011ab1ca2835def8d2b",
+  "privacy": "private",
+  "comparable_to": null,
+  "comparison_notes": "Received as a producer record only. SAH runtime uncommissioned here; no Mac/DGX, visual or physics acceptance, engine ranking, statistical distribution, or performance winner follows.",
+  "result_digest": "sha256:29f89cb8f896fc785b9eff85b811032691826be4193cf22ced7c7fdf95908dcb"
+}

@@ -1,0 +1,63 @@
+{
+  "source_zip_sha256": "9aa0a7708de5a0245f35819fe1dbddf09d41cc02b2ace9deb6d4f19d144a7d64",
+  "originals": [
+    {
+      "path": "DREAM-MACHINE-Personal-Reality.html",
+      "sha256": "2df01b3690e7e9d845a68b0401866d7f82aaa8683ba5f18eade5fbf21c7e4159",
+      "unchanged": true
+    },
+    {
+      "path": "slices/shell.html",
+      "sha256": "3810e87e7a9f87b6a32c6d57fe66b579a007c19dd006e5a4077c72256a7e7cde",
+      "unchanged": true
+    },
+    {
+      "path": "slices/style.css",
+      "sha256": "9855635d0be9309b1bce65ec0bcb0b2457ecdffa31c6d375ea627ae3e7aa4c66",
+      "unchanged": true
+    },
+    {
+      "path": "slices/canvas.js",
+      "sha256": "e5f58412321af6d139ac25a2e97842dd2597d61d53653385aacfd16e75a68b75",
+      "unchanged": true
+    },
+    {
+      "path": "slices/interface.js",
+      "sha256": "79df297d306e43a30f48911b03e61e5391c3cdd49302b2f247941a8a05c3ed91",
+      "unchanged": true
+    },
+    {
+      "path": "slices/model.js",
+      "sha256": "08f7d682006f19bf94eac61d013371b51992907c923524238e2e3a5dd518e5ff",
+      "unchanged": true
+    },
+    {
+      "path": "slices/journal.js",
+      "sha256": "56a2aa18df7260c72dcd9ff9892afcb3cb2b294c107d645cb41d041570a8f997",
+      "unchanged": true
+    },
+    {
+      "path": "slices/nodes.js",
+      "sha256": "ba77ee8db0e22f0e73af9b49a98e667340ac9317eb988778f6e64de2557cc5ae",
+      "unchanged": true
+    },
+    {
+      "path": "slices/room.js",
+      "sha256": "826ed60e6053ca566f8ddd3ba3d7c2e9241eabeb60f696bacd427a8cdd150867",
+      "unchanged": true
+    },
+    {
+      "path": "slices/start.js",
+      "sha256": "c68c594b105970cf36b89b49167bc75190b2f6f57b465298c4624152e378518d",
+      "unchanged": true
+    },
+    {
+      "path": "owner/room-studio/Personal-Reality-Room.blend",
+      "sha256": "8f3b4b9fe3f9e81993903a347b83c123ce560aa26dd2b66c7b056dab88962576",
+      "unchanged": true
+    }
+  ],
+  "browser": "Recovered Chromium153;Linux;fileURL;offline;software/Canvas fallback",
+  "checks": "Original browser journey passed after narrowing two ambiguous selectors in test harness; production HTML and all controls unchanged",
+  "scope": "Room recovery and behavior baseline; not native cloth or actual Safari acceptance"
+}

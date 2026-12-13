@@ -1,0 +1,133 @@
+{
+  "schema": "dream-machine.original-oidn-frame/v1",
+  "frame": 7,
+  "tool": {
+    "name": "Intel Open Image Denoise",
+    "version": "2.5.2",
+    "buildStatus": "Original upstream CI candidate, not release 2.5.1",
+    "repository": "RenderKit/oidn",
+    "revision": "068e16958ed41a39f82ecd266a6353aa251352c4",
+    "workflowRun": 47389147414,
+    "artifactId": 15868878464,
+    "executableSha256": "5046918ab57c824afd09a08d76f54bbef938fd851ff9fec57462de2ea8880955",
+    "loadedRuntimeFiles": [
+      {
+        "path": "/workspace/scratch/25bd5b25d756/engine-work/oidn/official-ci-068e16958ed4/bin/oidnDenoise",
+        "bytes": 102776,
+        "sha256": "5046918ab57c824afd09a08d76f54bbef938fd851ff9fec57462de2ea8880955"
+      },
+      {
+        "path": "/workspace/scratch/25bd5b25d756/engine-work/oidn/official-ci-068e16958ed4/lib/libOpenImageDenoise.so.2",
+        "bytes": 153616,
+        "sha256": "30d1dfb42451aad1bee9a7dd78efe976f7090a7e56802c7f32bee5ac09534b98"
+      },
+      {
+        "path": "/workspace/scratch/25bd5b25d756/engine-work/oidn/official-ci-068e16958ed4/lib/libOpenImageDenoise_core.so.2.5.2",
+        "bytes": 50694192,
+        "sha256": "79dd4e6f821c2240cfeb51afe2486ce58b70b838a66464e3a4f9e96a7a8f590d"
+      },
+      {
+        "path": "/workspace/scratch/25bd5b25d756/engine-work/oidn/official-ci-068e16958ed4/lib/libOpenImageDenoise_device_cpu.so.2.5.2",
+        "bytes": 725456,
+        "sha256": "fabf8e4e260e359acbd379d31d0c1137e4f76883b898a11fc20ed5e53f42e1c9"
+      },
+      {
+        "path": "/workspace/scratch/25bd5b25d756/engine-work/oidn/official-ci-068e16958ed4/lib/libtbb.so.2",
+        "bytes": 272688,
+        "sha256": "b87fa093b87cea647c2872fd436182aca1ca686ee7938396023b375d30b681e9"
+      }
+    ]
+  },
+  "nativeSource": {
+    "receiptPath": "/workspace/scratch/25bd5b25d756/native-room-work/native-window-motion-final/receipt.json",
+    "receiptSha256": "5a52ab908db3e4d6594ab6bbfc35941d466ce3b9ba351d7dc8bae291fcc15057",
+    "physicsProgramSha256": "ed3d75a5f341fe59a0b6d7230abc4b274691f2f126185845e6570db5f30c06ca",
+    "nativeSamples": 16,
+    "nativeDenoising": false
+  },
+  "input": {
+    "path": "/workspace/scratch/25bd5b25d756/native-room-work/native-window-motion-final/window-007.png",
+    "preservedPath": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-motion/raw/window-007.png",
+    "sha256": "de7d336af1620e82ef8d34ba822207bc63e5d3bd1d050335347eb077002bd274",
+    "bytes": 811646,
+    "decodedRgbaSha256": "9820f763d709fe1345ff9e05d14f30d22cb487f7bfa91582a7d673ff77740338",
+    "width": 640,
+    "height": 400,
+    "mode": "RGBA8"
+  },
+  "conversion": {
+    "stage": "display-referred LDR sRGB after native AgX display transform",
+    "inputPfm": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-motion/input/window-007.pfm",
+    "inputPfmSha256": "62d5c23e8b9b94ba865f4abd7aa87b9d28a78ec413962c18856a0c6fbfdd5125",
+    "inputFormat": "Little-endian RGB float32 PFM; original RGB byte values divided by 255",
+    "inputPixelRoundtripExact": true,
+    "alphaPreservedExactly": true,
+    "auxiliaryGuides": [],
+    "colourOnly": true,
+    "outputPngEncoding": "Original OIDN float output rounded to RGBA8 for display; raw native float PFM retained",
+    "floatOutputChannelsOutsideLdrRange": 0
+  },
+  "operation": {
+    "command": [
+      "/workspace/scratch/25bd5b25d756/engine-work/oidn/official-ci-068e16958ed4/bin/oidnDenoise",
+      "--device",
+      "cpu",
+      "--filter",
+      "RT",
+      "--ldr",
+      "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-motion/input/window-007.pfm",
+      "--srgb",
+      "--quality",
+      "high",
+      "--threads",
+      "4",
+      "--maxmem",
+      "1024",
+      "--output",
+      "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-motion/float/window-007-oidn.pfm",
+      "--verbose",
+      "2"
+    ],
+    "filter": "RT",
+    "device": "CPU",
+    "quality": "high",
+    "ldr": true,
+    "srgb": true,
+    "threads": 4,
+    "maxMemoryRequestMiB": 1024,
+    "startedAt": "2026-12-13T11:22:11.251667+00:00",
+    "finishedAt": "2026-12-13T11:22:11.666956+00:00",
+    "returnCode": 0,
+    "wallSeconds": 0.259918018999997,
+    "childUserSeconds": 0.754231,
+    "childSystemSeconds": 0.095709,
+    "childMaxResidentKiB": 158652,
+    "logPath": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-motion/logs/window-007.log",
+    "logSha256": "071c070d4ca74245095e595fcd7e11fffba751b0603b7cbad6a466f361867f0e"
+  },
+  "output": {
+    "pngPath": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-motion/window-007-oidn.png",
+    "pngSha256": "56a3c69aab93063c99dbbbd3a32b3d4d8587b7620342bbf19cd71a4d0e0f7148",
+    "pngBytes": 271822,
+    "floatPfmPath": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-motion/float/window-007-oidn.pfm",
+    "floatPfmSha256": "1a8804fe306ca88274b7b4cb87c958cb138fa563567cadf2c0bbb9586eb260ce",
+    "decodedRgbaSha256": "fad27beb96927514b3831142f2d9afbcf99e845428ca0a8f9ccc2d23ddfbaa19",
+    "width": 640,
+    "height": 400
+  },
+  "comparisonToRaw": {
+    "kind": "Pixel differences, not error against a clean reference",
+    "changedRgbPixels": 255003,
+    "meanAbsoluteRgbByteDifference": 33.385170572916664,
+    "rootMeanSquareRgbByteDifference": 42.1265780645317
+  },
+  "wrapperSha256": "df341940b2064bc3b78b9ce08a738b1df25be23df61455856b5792b6fba7e3c0",
+  "limits": [
+    "Colour-only denoising can remove detail or introduce bias; no albedo or normal guides were recorded or invented.",
+    "Display-referred LDR route does not replace scene-linear HDR denoising with genuine guide passes.",
+    "This CPU CI candidate is operated locally; no stable-release, Mac/DGX or physical-fidelity qualification is inferred.",
+    "Raw Cycles frames and the frozen physics remain authoritative source evidence."
+  ],
+  "physicsChanged": false,
+  "visualAcceptance": false
+}

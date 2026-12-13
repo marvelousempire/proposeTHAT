@@ -1,0 +1,110 @@
+[
+  {
+    "repo": "makethat",
+    "path": "AGENTS.md",
+    "git_blob": "3113fe77bc7dc1db4ff7626b1c4ea53dfa501458",
+    "url": "https://github.com/marvelousempire/makethat/blob/613ed22818d5bf403f78578cd41444dd9f0ec952/AGENTS.md",
+    "bytes": 2168,
+    "sha256": "0427b9f459dbbd7b961c7019b7a54d145cef51516ff8dd4f7f00ee00bde6aa79",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "makethat",
+    "path": "contracts/makethat-runtime.v1.json",
+    "git_blob": "afd95188ffe6df4c7befc07c247bde13fa281785",
+    "url": "https://github.com/marvelousempire/makethat/blob/613ed22818d5bf403f78578cd41444dd9f0ec952/contracts/makethat-runtime.v1.json",
+    "bytes": 1752,
+    "sha256": "6f07565fe3ff423aafc8d30cdaa1cb1b11379a5b981502e59b7dc9261434497a",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "makethat",
+    "path": "data/tool-workspaces.v1.json",
+    "git_blob": "e96d2c7f07334639289a96a13046895291196af0",
+    "url": "https://github.com/marvelousempire/makethat/blob/613ed22818d5bf403f78578cd41444dd9f0ec952/data/tool-workspaces.v1.json",
+    "bytes": 6955,
+    "sha256": "891933b15360c04075e7e16764b63c7cac919cf4a1211eb33f4867b83bcc39a4",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "that-app-studio",
+    "path": "modelthat/AI-START-HERE.md",
+    "git_blob": "cb8f2411619d226d91bc9f10144c140932761f25",
+    "url": "https://github.com/marvelousempire/that-app-studio/blob/b150163e24e63f20f2ed6f1a6a0a6733e3864cc6/modelthat/AI-START-HERE.md",
+    "bytes": 6162,
+    "sha256": "6c5fe0079cf86136f05d6d73ffad340e9040bf404487865a807b012289e5d768",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "that-app-studio",
+    "path": "modelthat/bootstrap.manifest.json",
+    "git_blob": "9c9fec9189500e8be561ad07e3efe4f74172c347",
+    "url": "https://github.com/marvelousempire/that-app-studio/blob/b150163e24e63f20f2ed6f1a6a0a6733e3864cc6/modelthat/bootstrap.manifest.json",
+    "bytes": 6438,
+    "sha256": "101f795ae3ff74affa8cb348c024c51c9bcfc4cabdd86406e806a16e3af12860",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "3dthat",
+    "path": "AI-START-HERE-MODELTHAT.md",
+    "git_blob": "fae35c6bacfa79541942500eceb0be482c3c7b5d",
+    "url": "https://github.com/marvelousempire/3dthat/blob/b1b415098da4d2470c627ea5411f6633aa752629/AI-START-HERE-MODELTHAT.md",
+    "bytes": 10049,
+    "sha256": "b949e30c4fc36dcb4dd7a14b5b8e8fded23afe350c9a2755b26a3ade887bef83",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "3dthat",
+    "path": "scripts/mill/modelthat_job.py",
+    "git_blob": "327bb3eb7a4f9dd3ebad1b6d2411622240ade2b7",
+    "url": "https://github.com/marvelousempire/3dthat/blob/b1b415098da4d2470c627ea5411f6633aa752629/scripts/mill/modelthat_job.py",
+    "bytes": 13140,
+    "sha256": "38f889a27015ec84d3bb92ec0e3b28ca3e49adcdf4198be1100d934614ad21eb",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "3dthat",
+    "path": "data/modelthat-owner-policy.json",
+    "git_blob": "4455d54b58bbd5faa79922a35af4cd6ee67bb115",
+    "url": "https://github.com/marvelousempire/3dthat/blob/b1b415098da4d2470c627ea5411f6633aa752629/data/modelthat-owner-policy.json",
+    "bytes": 1464,
+    "sha256": "39038bbd157d3d6a69d48a5c765300a7f5c921b211f4814b0f4ae0598d2af64e",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "standard-tech-stack",
+    "path": "docs/STACKTHAT-MASTER-CATALOG-LAW.md",
+    "git_blob": "9f4f91d5e1f963221802a3877c9486605f7b0466",
+    "url": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/docs/STACKTHAT-MASTER-CATALOG-LAW.md",
+    "bytes": 8116,
+    "sha256": "c8c0ae28608a7c4b4e299b1db046134a8bf6daa49a297f0885f7dd4052b7519d",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "standard-tech-stack",
+    "path": "data/master-catalog.json",
+    "git_blob": "a912046df4979e242a26231e94091c47e101cd02",
+    "url": "https://github.com/marvelousempire/standard-tech-stack/blob/a1388da7e6844394b897a39a256b9caa1c9d3d33/data/master-catalog.json",
+    "bytes": 252575,
+    "sha256": "3b54223c73cb412ebdad2bee6f33fce34e23aab9a00b42ce69f139cecc2aea48",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "proposeTHAT",
+    "path": "docs/OH-NEGATIVE-PREPARATION.md",
+    "git_blob": "8db537443c108d9cefe2799a0fc1cc922e22ff8f",
+    "url": "https://github.com/marvelousempire/proposeTHAT/blob/b92c3ba31e5eeeefe0c5b8594b23a608ad071df8/docs/OH-NEGATIVE-PREPARATION.md",
+    "bytes": 8697,
+    "sha256": "71939674e168e6e1c8e10e22469f83770721671205474d9cde43062b9685418b",
+    "git_blob_verified": true
+  },
+  {
+    "repo": "proposeTHAT",
+    "path": "docs/RESEARCH-AND-PROVING-ENGINE-V2.md",
+    "git_blob": "3128e77cb57753e68464a9f10bddc35787a76d1e",
+    "url": "https://github.com/marvelousempire/proposeTHAT/blob/b92c3ba31e5eeeefe0c5b8594b23a608ad071df8/docs/RESEARCH-AND-PROVING-ENGINE-V2.md",
+    "bytes": 8320,
+    "sha256": "da4f31a00c0e86d0734fad0b8d6edb7a4fa4c27fa702b3e4c6d3ab0b3ade4733",
+    "git_blob_verified": true
+  }
+]

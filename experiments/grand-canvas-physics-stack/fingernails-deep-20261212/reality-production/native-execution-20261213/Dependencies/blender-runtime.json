@@ -1,0 +1,16 @@
+{
+  "blender": "4.3.2",
+  "build_hash": "Unknown",
+  "host": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cycles_available": true,
+  "devices": [
+    {
+      "name": "AMD EPYC 9V74 80-Core Processor",
+      "type": "CPU",
+      "id": "CPU"
+    }
+  ],
+  "glTF_import_available": true,
+  "source": "native Blender runtime probe",
+  "scope": "tool availability only; not render or target fidelity"
+}

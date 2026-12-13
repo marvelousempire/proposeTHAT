@@ -1,0 +1,50 @@
+{
+  "schema": "dream-machine.native-gravity-reference/v1",
+  "engine": "Blender 4.3.2 original rigid body (Bullet)",
+  "source_sha256": "8f3b4b9fe3f9e81993903a347b83c123ce560aa26dd2b66c7b056dab88962576",
+  "script_sha256": "2a5c55b5c5943b2c44ca1e0c6a7ad06e18a148ea3d5af159918e6cb33b6cbf19",
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "reference": {
+    "drop_height_m": 1.0,
+    "gravity_m_s2": 9.80665,
+    "expected_contact_s": 0.45160075575178754,
+    "expected_inbound_speed_m_s": 4.428690551393267,
+    "contact_time_relative_error_max": 0.01,
+    "inbound_speed_relative_error_max": 0.01,
+    "maximum_penetration_m": 0.002,
+    "settled_centre_error_m": 0.002,
+    "purpose": "Vacuum rigid-body and planar-contact reference only",
+    "excluded": [
+      "cloth",
+      "real air",
+      "acoustics",
+      "real material restitution",
+      "whole-room qualification"
+    ]
+  },
+  "fps": 240,
+  "substeps_per_frame": 5,
+  "measured": {
+    "contact_time_s": 0.45416666666666666,
+    "contact_time_uncertainty_s": 0.004166666666666667,
+    "precontact_speed_m_s": 4.396648406982422,
+    "precontact_midpoint_s": 0.4479166666666667,
+    "gravity_extrapolated_inbound_speed_m_s": 4.432776979209022,
+    "contact_time_relative_error": 0.005681812712221009,
+    "inbound_speed_relative_error": 0.00092271694496011,
+    "maximum_penetration_m": 0,
+    "settled_centre_error_m": 4.0531158429502057e-08,
+    "simulation_seconds": 0.31095281700004307
+  },
+  "checks": {
+    "contact_time": true,
+    "inbound_speed": true,
+    "penetration": true,
+    "settled_centre": true
+  },
+  "pass": true,
+  "claim": "This specimen only; no real-material, visual, device, or whole-room qualification"
+}

@@ -1,5 +1,7 @@
 # DREAM MACHINE — Reality Production Plan
 
+> **December 13 execution observation:** This is the preserved plan. Its closing “next action is step01” described the earlier planning pass. Recovery and bounded native commissioning have since occurred. Use [the current execution record](native-execution-20261213/README.md) and [per-card status](native-execution-20261213/execution-progress.json) for what is actually done and what remains. The original generated order is unchanged; this notice does not claim its acceptance gates or Automata dispatch completed.
+
 **December 12, 2026 · America/New_York**  
 **Existing order:** dream-canvas-factory-001  
 **Research home:** ProposeTHAT / grand-canvas-physics-stack / PR #47  

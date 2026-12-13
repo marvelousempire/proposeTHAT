@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+from pathlib import Path
+import hashlib, json, os
+from playwright.sync_api import sync_playwright
+
+HERE = Path(__file__).resolve().parent
+OUT = HERE.parent if HERE.name == 'Source' else HERE.parent / 'delivery'
+checks = []
+sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+def check(name, passed):
+    assert passed, name
+    checks.append(name)
+
+with sync_playwright() as pw:
+    executable = os.environ.get('CHROMIUM_PATH', str(HERE.parent / 'test-runtime/chromium'))
+    browser = pw.chromium.launch(executable_path=executable, headless=True,
+                                args=['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu'])
+    page = browser.new_page(viewport={'width': 1440, 'height': 1080}, accept_downloads=True)
+    errors, external = [], []
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    page.on('request', lambda request: external.append(request.url) if request.url.startswith(('http:', 'https:')) else None)
+    page.goto((OUT / 'ONE_Studio_Hyperrealism_Lab.html').as_uri(), wait_until='load', timeout=120000)
+    page.get_by_role('button', name='Engine results', exact=True).click()
+    check('opens the original Evidence page', page.locator('#evidence').is_visible())
+    page.get_by_role('button', name='Open included Cycles result', exact=True).click()
+    page.locator('#native-status[data-state="received"]').wait_for(state="attached", timeout=120000)
+    record = page.evaluate('NativeEngineReceiver.inspect()')
+    check('all ten actual source and output files received', len(record['sources']['files']) == 10)
+    check('the actual native PNG is decoded at full size', page.locator('#native-image').evaluate('(x)=>x.naturalWidth===1280&&x.naturalHeight===720'))
+    check('process measurements come from the received run', record['result']['wall_seconds'] == 89.81978307199984 and record['result']['peak_resident_kib'] == 408176)
+    check('target, physical, visual and independent SAH remain held', all(record['qualification'][k] is False for k in ['engine_invoked_by_this_browser','independent_sah_measurement','target_device_experienced','physical_accuracy_qualified','visual_acceptance']))
+    page.get_by_role('button', name='Record in the evidence ledger', exact=True).click()
+    check('native evidence enters the existing journal', page.evaluate("journal.length===1&&journal[0].experiment==='native-engine'"))
+    check('recording the exact run twice is prevented', page.locator('#native-record').is_disabled())
+    with page.expect_download() as download:
+        page.locator('#export-evidence').click()
+    saved = Path(download.value.path())
+    exported = json.loads(saved.read_text())
+    check('original Export JSON contains the complete native record', exported['records'][0]['run_id'] == record['run_id'] and exported['dispatch_authorized'] is False)
+    page.evaluate("selectLab('strand');tab('lab')")
+    page.locator('#save-evidence').click()
+    page.get_by_role('button', name='Engine results', exact=True).click()
+    check('original reference calculation still records beside native evidence', page.evaluate("journal.length===2&&journal[1].experiment==='strand'") and page.locator('#journal h3').count()==2)
+    page.get_by_role('button', name='Measure this image', exact=True).click()
+    page.locator('#lab:not([hidden]) #image-controls:not([hidden])').wait_for(state="visible")
+    check('existing pixel instrument receives the exact image bytes', page.evaluate('imageA.meta.sha256') == record['result']['image_sha256'])
+    check('existing pixel instrument measures native image dimensions', page.evaluate('imageA.w===1280&&imageA.h===720'))
+    page.get_by_role('button', name='Engine results', exact=True).click()
+    with page.expect_download() as download:
+        page.get_by_role('button', name='Save the native Blender project', exact=True).click()
+    check('native Blender project download is byte identical', sha(download.value.path()) == record['result']['project_sha256'])
+    before = page.evaluate('journal.length')
+    page.evaluate("""async()=>{const b=JSON.parse(document.getElementById('native-included-bundle').textContent);b.runId='0'.repeat(64);return await NativeEngineReceiver.receive(b)}""")
+    check('bad evidence is held without changing the journal', page.locator('#native-status').get_attribute('data-state')=='held' and page.evaluate('journal.length')==before)
+    check('held import cannot display an old image as a fresh result', page.locator('#native-result').is_hidden() and page.evaluate('NativeEngineReceiver.inspect()') is None)
+    page.locator('#native-file').set_input_files(str(OUT / 'native-evidence.json'))
+    page.locator('#native-status[data-state="received"]').wait_for(state="attached", timeout=120000)
+    check('actual exported-format evidence file can be received again', page.evaluate('NativeEngineReceiver.inspect().run_id') == record['run_id'])
+    page.evaluate('window.scrollTo(0,0)')
+    page.screenshot(path=str(OUT / 'receiver-avery-1440.png'), full_page=True)
+    page.get_by_role('button',name='Open room gravity experiment',exact=True).click()
+    page.locator('#native-trajectory-figure:not([hidden])').wait_for(state='visible',timeout=120000)
+    physics=page.evaluate('NativeEngineReceiver.inspect()')
+    check('same receiver opens the nine original gravity evidence files',len(physics['sources']['files'])==9 and physics['evidence_kind']=='received-native-physics-evidence')
+    check('all481 actual trajectory samples are received',physics['result']['sample_count']==481)
+    check('native gravity comparisons are replayed from samples',physics['result']['reference_passed'] and abs(physics['result']['receiver_recomputed']['contact_time_relative_error']-.005681812712221009)<1e-12)
+    check('gravity shows its actual trajectory instead of reusing the render',page.locator('#native-trajectory').is_visible() and page.locator('#native-image').is_hidden() and page.locator('#native-measure').is_hidden())
+    check('inbound speed keeps its gravity-extrapolated method', 'Gravity-extrapolated' in physics['result']['speed_method'])
+    page.locator('#native-record').click()
+    check('the same original ledger holds render, reference and native physics evidence',page.evaluate("journal.length===3&&journal[2].evidence_kind==='received-native-physics-evidence'") and page.locator('#journal h3').count()==3)
+    with page.expect_download() as download:
+        page.get_by_role('button',name='Save the native Blender project',exact=True).click()
+    check('gravity native project download is byte identical',sha(download.value.path())==physics['result']['project_sha256'])
+    for width, height in [(1440,1080),(768,1024),(390,844)]:
+        page.set_viewport_size({'width':width,'height':height})
+        page.get_by_role('button', name='Engine results', exact=True).click()
+        check(f'receiver fits {width}×{height} without horizontal overflow',page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'))
+        check(f'receiver heading clears the existing sticky header at {width}px',page.locator('#native-engine-title').bounding_box()['y']>=page.locator('header').first.bounding_box()['height'])
+        page.evaluate('window.scrollTo(0,0)')
+        page.screenshot(path=str(OUT / f'receiver-gravity-{width}.png'), full_page=True)
+    page.get_by_role('button',name='Open included Cycles result',exact=True).click()
+    page.locator('#native-image').wait_for(state='visible',timeout=120000)
+    check('switching back restores the real image and its original pixel instrument action',page.locator('#native-measure').is_visible() and page.locator('#native-trajectory-figure').is_hidden() and page.evaluate('NativeEngineReceiver.inspect().run_id')==record['run_id'])
+    page.get_by_role('button',name='Open native window experiment',exact=True).click()
+    page.locator('#native-frame-choices:not([hidden]) button').first.wait_for(state='visible',timeout=120000)
+    page.locator('#native-status[data-state="received"]').wait_for(state='attached',timeout=120000)
+    window=page.evaluate('NativeEngineReceiver.inspect()')
+    check('same receiver accepts the original native window experiment',window['evidence_kind']=='received-native-window-evidence' and window['result']['frames']==240)
+    check('all three actual native frames are offered',page.locator('#native-frame-choices button').count()==3)
+    check('open frame is the real recorded frame120',window['result']['selected_frame']==120 and page.locator('#native-image').is_visible())
+    check('curtain and paper differences are recomputed against the actual zero-force geometry',abs(window['result']['matched_displacement']['Native curtain']['peak_max_difference_m']-.20518031767935235)<1e-8 and abs(window['result']['matched_displacement']['Native loose paper']['peak_max_difference_m']-.00801144312842572)<1e-8)
+    check('window receipt keeps one-way and native-target limits',all(window['qualification'][k] is False for k in ['cfd','measured_wind_speed','two_way_fluid_coupling','engine_invoked_by_this_browser','target_device_experienced','independent_sah_measurement','physical_accuracy_qualified']))
+    check('received OIDN comparison is clearly labeled and keeps the raw native run unchanged',window['result']['selected_variant']=='oidn-ldr-srgb' and window['postprocess']['physical_source_changed'] is False and 'OIDN' in page.locator('#native-caption').inner_text())
+    check('OIDN runtime reexecution and visual acceptance are not inferred',window['postprocess']['runtime_binary_bytes_included'] is False and window['postprocess']['runtime_reexecuted_by_browser'] is False and window['postprocess']['visual_acceptance'] is False)
+    page.locator('#native-record').click()
+    check('original journal now holds all three native result kinds and its original reference calculation',page.evaluate('journal.length')==4 and page.locator('#journal h3').count()==4)
+    for frame in [1,240,120]:
+        page.locator(f'#native-frame-choices button[data-frame="{frame}"]').click()
+        page.locator(f'#native-frame-choices button[data-frame="{frame}"][aria-pressed="true"]').wait_for(state='visible')
+        check(f'actual native window frame{frame} is selected',page.evaluate('NativeEngineReceiver.inspect().result.selected_frame')==frame)
+    page.locator('#native-raw').click()
+    page.locator('#native-raw[aria-pressed="true"]').wait_for(state='visible')
+    check('raw Cycles bytes remain separately available',page.evaluate('NativeEngineReceiver.inspect().result.selected_variant')=='raw-cycles')
+    page.locator('#native-measure').click()
+    page.locator('#lab:not([hidden]) #image-controls:not([hidden])').wait_for(state='visible')
+    frame120=next(f for f in window['result']['renders'] if f['frame']==120)
+    check('existing pixel instrument measures the actual selected native room frame',page.evaluate('imageA.meta.sha256')==frame120['sha256'])
+    page.get_by_role('button',name='Engine results',exact=True).click()
+    page.locator('#native-oidn').click()
+    page.locator('#native-oidn[aria-pressed="true"]').wait_for(state='visible')
+    page.locator('#native-measure').click()
+    page.locator('#lab:not([hidden]) #image-controls:not([hidden])').wait_for(state='visible')
+    check('original pixel reader measures the actual OIDN output bytes',page.evaluate('imageA.meta.sha256')=='542eebfd18f9cd8ba0bc8997e13513b22f622112ede1ff3bc11039a84480d986')
+    page.get_by_role('button',name='Engine results',exact=True).click()
+    page.locator('#native-compare-pixels').click()
+    page.locator('#lab:not([hidden]) #image-controls:not([hidden])').wait_for(state='visible')
+    check('original two-image workbench compares exact raw and processed PNGs',page.evaluate('imageA.meta.sha256')==frame120['sha256'] and page.evaluate('imageB.meta.sha256')=='542eebfd18f9cd8ba0bc8997e13513b22f622112ede1ff3bc11039a84480d986')
+    page.get_by_role('button',name='Engine results',exact=True).click()
+    with page.expect_download() as download:
+        page.locator('#native-project').click()
+    check('native window project download is byte identical',sha(download.value.path())==window['result']['project_sha256'])
+    for width,height in [(1440,1080),(390,844)]:
+        page.set_viewport_size({'width':width,'height':height})
+        page.get_by_role('button',name='Engine results',exact=True).click()
+        check(f'window frame controls fit {width}px',page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'))
+        page.evaluate('window.scrollTo(0,0)')
+        page.screenshot(path=str(OUT/f'receiver-window-{width}.png'),full_page=True)
+    check('no uncaught browser errors',not errors)
+    check('no external network requests',not external)
+    version=browser.version
+    browser.close()
+
+receipt={'schema':'one-studio.native-receiver-browser-tests/v1','status':'PASS','assertions':len(checks),'checks':checks,'browser':version,
+         'entry_sha256':sha(OUT/'ONE_Studio_Hyperrealism_Lab.html'),'scope':'Actual local headless Chromium reception, image measurement, evidence export and failure handling. No target Mac/DGX or native engine dispatch from browser.'}
+(OUT/'browser-test-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+print(json.dumps(receipt,indent=2))

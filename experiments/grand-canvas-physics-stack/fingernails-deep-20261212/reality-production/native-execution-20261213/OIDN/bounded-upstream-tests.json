@@ -1,0 +1,17 @@
+{
+  "schema": "stackthat.original-dependency-test/v1",
+  "command": [
+    "/workspace/scratch/25bd5b25d756/engine-work/oidn/official-ci-068e16958ed4/bin/oidnTest",
+    "physical device,device creation,buffer read/write,single filter",
+    "--device",
+    "cpu",
+    "--abort",
+    "--durations",
+    "yes"
+  ],
+  "toolSha256": "39ade535adafa41452e55683926e8415e257abe36e2cf65fa5d5d1d3ec7eca02",
+  "returnCode": 0,
+  "wallSeconds": 0.16661460400018768,
+  "cpuThreadsLimit": 4,
+  "scope": "Four selected original upstream self-test cases on CPU; not the entire test matrix or image-quality qualification."
+}

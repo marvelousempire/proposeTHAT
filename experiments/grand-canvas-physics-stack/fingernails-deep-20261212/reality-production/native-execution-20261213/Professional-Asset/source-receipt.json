@@ -1,0 +1,54 @@
+{
+  "repository": "KhronosGroup/glTF-Sample-Assets",
+  "revision": "e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea",
+  "path": "Models/SheenChair",
+  "files": [
+    {
+      "name": "README.md",
+      "sha": "65214853928f23b9f3aae80473b67a3b4af15e3f",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/SheenChair/README.md"
+    },
+    {
+      "name": "LICENSE.md",
+      "sha": "e283f137d8385a9d4ef6ffc38a016e8e036d5015",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/SheenChair/LICENSE.md"
+    },
+    {
+      "name": "metadata.json",
+      "sha": "9bddbfb48f6e0cb242fe90736d5d1f8a7a9802bc",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/SheenChair/metadata.json"
+    }
+  ],
+  "asset": {
+    "name": "SheenChair.glb",
+    "bytes": 4125648,
+    "gitBlobSha": "6652347f769f090f76688b727134aef92a9213b9",
+    "sha256": "f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399"
+  },
+  "license": {
+    "model": "CC0-1.0",
+    "metadocumentation": "CC-BY-4.0",
+    "creator": "Eric Chadwick",
+    "copyrightHolder": "Wayfair, LLC",
+    "year": 2020,
+    "restriction": "Logos and associated trademarks excluded"
+  },
+  "qualification": {
+    "received": true,
+    "flags": [
+      "Peacock Velvet uses metallicFactor 1.0 as an expressly nonphysical authoring workaround",
+      "Model does not represent a real product",
+      "Professional authored reference specimen; not accepted room replacement",
+      "No density/friction/compliance or solver physics qualified"
+    ],
+    "physicalAccuracyQualified": false
+  },
+  "referenceImage": {
+    "localName": "mango-reference-original.jpg",
+    "repositoryPath": "Models/SheenChair/screenshot/mango_reference.jpg",
+    "gitBlobSha": "15f54e1765e4f698f7f712933c89a70fbee0d410",
+    "sha256": "edb5a409c9ab53edcc848de3428bb818e02cad22efd91a7ae08a5e6bc791e303",
+    "bytes": 915716,
+    "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/SheenChair/screenshot/mango_reference.jpg"
+  }
+}

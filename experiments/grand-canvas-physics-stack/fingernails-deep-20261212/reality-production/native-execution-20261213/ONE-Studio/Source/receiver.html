@@ -1,0 +1,32 @@
+<section id="native-engine-receiver" class="panel" aria-labelledby="native-engine-title">
+  <small>ONE STUDIO · ACTUAL ENGINE OUTPUT</small>
+  <h3 id="native-engine-title">Receive a completed production run</h3>
+  <p>Open the actual output together with the original inputs, native project and recorded run. The files travel together, so the result can be checked and reopened.</p>
+  <div class="native-actions">
+    <button id="native-included" type="button">Open included Cycles result</button>
+    <button id="native-gravity" type="button" hidden>Open room gravity experiment</button>
+    <button id="native-window" type="button" hidden>Open native window experiment</button>
+    <label class="native-file">Receive another evidence bundle<input id="native-file" type="file" accept="application/json,.json"></label>
+  </div>
+  <p id="native-status" role="status" aria-live="polite">No engine result received in this session.</p>
+  <div id="native-result" hidden>
+    <figure class="native-frame"><img id="native-image" alt="Actual image produced by the received Blender Cycles run"><figcaption id="native-caption"></figcaption></figure>
+    <div id="native-frame-choices" class="native-actions" aria-label="Recorded window frames" hidden></div>
+    <div id="native-postprocess-choices" class="native-actions" aria-label="Actual raw and postprocessed images" hidden>
+      <button id="native-raw" type="button">Raw Cycles</button>
+      <button id="native-oidn" type="button">OIDN noise reduction</button>
+      <button id="native-compare-pixels" type="button">Compare raw and reduced pixels</button>
+    </div>
+    <p id="native-postprocess-note" hidden></p>
+    <figure id="native-trajectory-figure" class="native-frame" hidden><canvas id="native-trajectory" width="960" height="320" aria-label="Received height samples from the native gravity experiment and the ideal free-fall reference"></canvas><figcaption>Recorded centre height above the resting position. The dashed reference shows ideal free fall up to the predicted contact time.</figcaption></figure>
+    <div id="native-facts" class="native-facts"></div>
+    <p id="native-boundary"></p>
+    <div class="native-actions">
+      <button id="native-record" type="button">Record in the evidence ledger</button>
+      <button id="native-measure" type="button">Measure this image</button>
+      <button id="native-project" type="button">Save the native Blender project</button>
+      <button id="native-export" type="button">Export received bundle</button>
+    </div>
+    <details><summary>Inputs, files and recorded measurements</summary><pre id="native-detail"></pre></details>
+  </div>
+</section>

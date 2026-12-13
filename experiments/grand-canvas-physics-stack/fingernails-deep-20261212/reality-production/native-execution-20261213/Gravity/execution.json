@@ -1,0 +1,25 @@
+{
+  "schema": "dream-machine.native-execution/v1",
+  "command": [
+    "/usr/bin/blender",
+    "-b",
+    "/workspace/scratch/25bd5b25d756/native-room-work/app/owner/room-studio/Personal-Reality-Room.blend",
+    "--threads",
+    "4",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/workspace/scratch/25bd5b25d756/native-room-work/app/owner/room-studio/qualify-gravity.py",
+    "--",
+    "--out",
+    "/workspace/scratch/25bd5b25d756/native-room-work/gravity-reference-received",
+    "--fps",
+    "240"
+  ],
+  "startedAt": "2026-12-13T10:49:20.700304+00:00",
+  "finishedAt": "2026-12-13T10:49:22.815458+00:00",
+  "returnCode": 0,
+  "wallSeconds": 2.115156625000054,
+  "childMaxResidentKiB": 278288,
+  "scope": "Actual Linux CPU Blender gravity/contact reference; not targetMac/DGX or fullroom"
+}

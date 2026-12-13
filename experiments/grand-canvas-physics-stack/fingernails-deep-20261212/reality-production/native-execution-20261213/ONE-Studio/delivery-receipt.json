@@ -1,0 +1,55 @@
+{
+  "schema": "one-studio.native-receiving-delivery/v1",
+  "entry_sha256": "e4692d6ac5ce50971e789adbcb1e4df50eff6f05dc0df55a085346d31c9a28ad",
+  "entry_bytes": 97814326,
+  "original_sha256": "e74b89622a9fcad24794b23753d859a39ed42f5f059596fcf96ec6892d70e917",
+  "original_embedded_script_count": 17,
+  "rebuild_exact": true,
+  "tests": {
+    "core": 42,
+    "browser": 49,
+    "browser_version": "153.0.8010.0"
+  },
+  "received_native_kinds": [
+    "Avery Cycles CPU still",
+    "room gravity and contact",
+    "native window cloth and Cycles with exact zero control"
+  ],
+  "window_frame_ids": [
+    1,
+    120,
+    240
+  ],
+  "window_native_run_id": "86242416c42da866fa5f4a001a334575facf7e2f2aa3a57dc54f6ccde5eda408",
+  "window_prescribed_one_way_field": true,
+  "physical_accuracy_qualified": false,
+  "target_device_experienced": false,
+  "independent_sah_measurement": false,
+  "visual_acceptance": false,
+  "browser_engine_dispatch": false,
+  "postprocess_received": true,
+  "postprocess": {
+    "tool": "Original Intel Open Image Denoise",
+    "version": "2.5.2 CPU CI candidate",
+    "frames": [
+      1,
+      120,
+      240
+    ],
+    "stage": "Separate colour-only LDR sRGB postprocess of original native Cycles files",
+    "runtime_binary_bytes_included": false,
+    "runtime_reexecuted_by_browser": false,
+    "physical_source_changed": false,
+    "raw_native_evidence_preserved": true
+  },
+  "chair_received": false,
+  "raw_baseline": {
+    "entry_sha256": "50f835b1b93079cfb633256a82bbccc6483e0570da47efd9df5557d6c751c7a9",
+    "archive_sha256": "87f4762a57e87b116990ce6a3cb20a9b88d593b8508c464996daa9f59d519cb5",
+    "tests": {
+      "core": 34,
+      "browser": 44,
+      "browser_version": "153.0.8010.0"
+    }
+  }
+}

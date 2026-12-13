@@ -1,0 +1,1266 @@
+{
+  "schema": "dream-machine.native-sampled-video/v1",
+  "sourceReceiptSha256": "974b29e21afe8e8bb905e99de37ff1a16888a99c5a38dd826230758b9fccd50d",
+  "sourceFrameCount": 41,
+  "source": "Actual native Cycles16sample images followed by actual OIDN CPU LDR/sRGB processing",
+  "output": {
+    "file": "Window-Actual-Native-Run-Denoised.mp4",
+    "sha256": "7c556563b372ce767df4fc9f87f505b2a3c4d47ff327ed1d2c706dafa28ea9bd",
+    "bytes": 183258
+  },
+  "command": [
+    "ffmpeg",
+    "-hide_banner",
+    "-loglevel",
+    "warning",
+    "-framerate",
+    "24",
+    "-start_number",
+    "1",
+    "-i",
+    "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-motion/encoding-frames/%03d.png",
+    "-frames:v",
+    "240",
+    "-an",
+    "-c:v",
+    "libx264",
+    "-crf",
+    "18",
+    "-preset",
+    "medium",
+    "-pix_fmt",
+    "yuv420p",
+    "-movflags",
+    "+faststart",
+    "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-motion/Window-Actual-Native-Run-Denoised.mp4"
+  ],
+  "returnCode": 0,
+  "encodeWallSeconds": 0.7652040999996643,
+  "ffmpegVersion": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 640,
+        "height": 400,
+        "r_frame_rate": "24/1",
+        "duration": "10.000000",
+        "nb_read_frames": "240"
+      }
+    ],
+    "format": {
+      "duration": "10.000000"
+    }
+  },
+  "presentationFrames": 240,
+  "presentationFps": 24,
+  "durationSeconds": 10,
+  "timing": "Hold the most recent actual source sample until the next sample. No interpolated or generated in-between image.",
+  "timeline": [
+    {
+      "presentationFrame": 1,
+      "sourceFrame": 1,
+      "sourcePngSha256": "be5309a0d3887413e9877663591f83c9a5b720a91c8feada1dbbcf7efac0a210"
+    },
+    {
+      "presentationFrame": 2,
+      "sourceFrame": 1,
+      "sourcePngSha256": "be5309a0d3887413e9877663591f83c9a5b720a91c8feada1dbbcf7efac0a210"
+    },
+    {
+      "presentationFrame": 3,
+      "sourceFrame": 1,
+      "sourcePngSha256": "be5309a0d3887413e9877663591f83c9a5b720a91c8feada1dbbcf7efac0a210"
+    },
+    {
+      "presentationFrame": 4,
+      "sourceFrame": 1,
+      "sourcePngSha256": "be5309a0d3887413e9877663591f83c9a5b720a91c8feada1dbbcf7efac0a210"
+    },
+    {
+      "presentationFrame": 5,
+      "sourceFrame": 1,
+      "sourcePngSha256": "be5309a0d3887413e9877663591f83c9a5b720a91c8feada1dbbcf7efac0a210"
+    },
+    {
+      "presentationFrame": 6,
+      "sourceFrame": 1,
+      "sourcePngSha256": "be5309a0d3887413e9877663591f83c9a5b720a91c8feada1dbbcf7efac0a210"
+    },
+    {
+      "presentationFrame": 7,
+      "sourceFrame": 7,
+      "sourcePngSha256": "56a3c69aab93063c99dbbbd3a32b3d4d8587b7620342bbf19cd71a4d0e0f7148"
+    },
+    {
+      "presentationFrame": 8,
+      "sourceFrame": 7,
+      "sourcePngSha256": "56a3c69aab93063c99dbbbd3a32b3d4d8587b7620342bbf19cd71a4d0e0f7148"
+    },
+    {
+      "presentationFrame": 9,
+      "sourceFrame": 7,
+      "sourcePngSha256": "56a3c69aab93063c99dbbbd3a32b3d4d8587b7620342bbf19cd71a4d0e0f7148"
+    },
+    {
+      "presentationFrame": 10,
+      "sourceFrame": 7,
+      "sourcePngSha256": "56a3c69aab93063c99dbbbd3a32b3d4d8587b7620342bbf19cd71a4d0e0f7148"
+    },
+    {
+      "presentationFrame": 11,
+      "sourceFrame": 7,
+      "sourcePngSha256": "56a3c69aab93063c99dbbbd3a32b3d4d8587b7620342bbf19cd71a4d0e0f7148"
+    },
+    {
+      "presentationFrame": 12,
+      "sourceFrame": 7,
+      "sourcePngSha256": "56a3c69aab93063c99dbbbd3a32b3d4d8587b7620342bbf19cd71a4d0e0f7148"
+    },
+    {
+      "presentationFrame": 13,
+      "sourceFrame": 13,
+      "sourcePngSha256": "98a5335ab78d43b0051bcf43edf4457b5fa3df9a7e0dbe7515491e0f92e6d232"
+    },
+    {
+      "presentationFrame": 14,
+      "sourceFrame": 13,
+      "sourcePngSha256": "98a5335ab78d43b0051bcf43edf4457b5fa3df9a7e0dbe7515491e0f92e6d232"
+    },
+    {
+      "presentationFrame": 15,
+      "sourceFrame": 13,
+      "sourcePngSha256": "98a5335ab78d43b0051bcf43edf4457b5fa3df9a7e0dbe7515491e0f92e6d232"
+    },
+    {
+      "presentationFrame": 16,
+      "sourceFrame": 13,
+      "sourcePngSha256": "98a5335ab78d43b0051bcf43edf4457b5fa3df9a7e0dbe7515491e0f92e6d232"
+    },
+    {
+      "presentationFrame": 17,
+      "sourceFrame": 13,
+      "sourcePngSha256": "98a5335ab78d43b0051bcf43edf4457b5fa3df9a7e0dbe7515491e0f92e6d232"
+    },
+    {
+      "presentationFrame": 18,
+      "sourceFrame": 13,
+      "sourcePngSha256": "98a5335ab78d43b0051bcf43edf4457b5fa3df9a7e0dbe7515491e0f92e6d232"
+    },
+    {
+      "presentationFrame": 19,
+      "sourceFrame": 19,
+      "sourcePngSha256": "885e0c5e9575ed88c5d6fe15ed8f190cc6ab809536988b9d325ea0bdb598054e"
+    },
+    {
+      "presentationFrame": 20,
+      "sourceFrame": 19,
+      "sourcePngSha256": "885e0c5e9575ed88c5d6fe15ed8f190cc6ab809536988b9d325ea0bdb598054e"
+    },
+    {
+      "presentationFrame": 21,
+      "sourceFrame": 19,
+      "sourcePngSha256": "885e0c5e9575ed88c5d6fe15ed8f190cc6ab809536988b9d325ea0bdb598054e"
+    },
+    {
+      "presentationFrame": 22,
+      "sourceFrame": 19,
+      "sourcePngSha256": "885e0c5e9575ed88c5d6fe15ed8f190cc6ab809536988b9d325ea0bdb598054e"
+    },
+    {
+      "presentationFrame": 23,
+      "sourceFrame": 19,
+      "sourcePngSha256": "885e0c5e9575ed88c5d6fe15ed8f190cc6ab809536988b9d325ea0bdb598054e"
+    },
+    {
+      "presentationFrame": 24,
+      "sourceFrame": 19,
+      "sourcePngSha256": "885e0c5e9575ed88c5d6fe15ed8f190cc6ab809536988b9d325ea0bdb598054e"
+    },
+    {
+      "presentationFrame": 25,
+      "sourceFrame": 25,
+      "sourcePngSha256": "5f1fe5c8edbda9a2cc90045a2cecf851dbbb7f3bc89b24ad30601668363e10ce"
+    },
+    {
+      "presentationFrame": 26,
+      "sourceFrame": 25,
+      "sourcePngSha256": "5f1fe5c8edbda9a2cc90045a2cecf851dbbb7f3bc89b24ad30601668363e10ce"
+    },
+    {
+      "presentationFrame": 27,
+      "sourceFrame": 25,
+      "sourcePngSha256": "5f1fe5c8edbda9a2cc90045a2cecf851dbbb7f3bc89b24ad30601668363e10ce"
+    },
+    {
+      "presentationFrame": 28,
+      "sourceFrame": 25,
+      "sourcePngSha256": "5f1fe5c8edbda9a2cc90045a2cecf851dbbb7f3bc89b24ad30601668363e10ce"
+    },
+    {
+      "presentationFrame": 29,
+      "sourceFrame": 25,
+      "sourcePngSha256": "5f1fe5c8edbda9a2cc90045a2cecf851dbbb7f3bc89b24ad30601668363e10ce"
+    },
+    {
+      "presentationFrame": 30,
+      "sourceFrame": 25,
+      "sourcePngSha256": "5f1fe5c8edbda9a2cc90045a2cecf851dbbb7f3bc89b24ad30601668363e10ce"
+    },
+    {
+      "presentationFrame": 31,
+      "sourceFrame": 31,
+      "sourcePngSha256": "972df5890f64e56f624c1b063cd7b4d8cf147757b89d4f7e6d2d731682c0496f"
+    },
+    {
+      "presentationFrame": 32,
+      "sourceFrame": 31,
+      "sourcePngSha256": "972df5890f64e56f624c1b063cd7b4d8cf147757b89d4f7e6d2d731682c0496f"
+    },
+    {
+      "presentationFrame": 33,
+      "sourceFrame": 31,
+      "sourcePngSha256": "972df5890f64e56f624c1b063cd7b4d8cf147757b89d4f7e6d2d731682c0496f"
+    },
+    {
+      "presentationFrame": 34,
+      "sourceFrame": 31,
+      "sourcePngSha256": "972df5890f64e56f624c1b063cd7b4d8cf147757b89d4f7e6d2d731682c0496f"
+    },
+    {
+      "presentationFrame": 35,
+      "sourceFrame": 31,
+      "sourcePngSha256": "972df5890f64e56f624c1b063cd7b4d8cf147757b89d4f7e6d2d731682c0496f"
+    },
+    {
+      "presentationFrame": 36,
+      "sourceFrame": 31,
+      "sourcePngSha256": "972df5890f64e56f624c1b063cd7b4d8cf147757b89d4f7e6d2d731682c0496f"
+    },
+    {
+      "presentationFrame": 37,
+      "sourceFrame": 37,
+      "sourcePngSha256": "396d519b8d1812de234e86ccee832116634f5c792c12110e4f30f6cc32e41e47"
+    },
+    {
+      "presentationFrame": 38,
+      "sourceFrame": 37,
+      "sourcePngSha256": "396d519b8d1812de234e86ccee832116634f5c792c12110e4f30f6cc32e41e47"
+    },
+    {
+      "presentationFrame": 39,
+      "sourceFrame": 37,
+      "sourcePngSha256": "396d519b8d1812de234e86ccee832116634f5c792c12110e4f30f6cc32e41e47"
+    },
+    {
+      "presentationFrame": 40,
+      "sourceFrame": 37,
+      "sourcePngSha256": "396d519b8d1812de234e86ccee832116634f5c792c12110e4f30f6cc32e41e47"
+    },
+    {
+      "presentationFrame": 41,
+      "sourceFrame": 37,
+      "sourcePngSha256": "396d519b8d1812de234e86ccee832116634f5c792c12110e4f30f6cc32e41e47"
+    },
+    {
+      "presentationFrame": 42,
+      "sourceFrame": 37,
+      "sourcePngSha256": "396d519b8d1812de234e86ccee832116634f5c792c12110e4f30f6cc32e41e47"
+    },
+    {
+      "presentationFrame": 43,
+      "sourceFrame": 43,
+      "sourcePngSha256": "ad2f8d8432ee17979a9e0c3671a9b719abbf0ac340353422e2326a87539aaf26"
+    },
+    {
+      "presentationFrame": 44,
+      "sourceFrame": 43,
+      "sourcePngSha256": "ad2f8d8432ee17979a9e0c3671a9b719abbf0ac340353422e2326a87539aaf26"
+    },
+    {
+      "presentationFrame": 45,
+      "sourceFrame": 43,
+      "sourcePngSha256": "ad2f8d8432ee17979a9e0c3671a9b719abbf0ac340353422e2326a87539aaf26"
+    },
+    {
+      "presentationFrame": 46,
+      "sourceFrame": 43,
+      "sourcePngSha256": "ad2f8d8432ee17979a9e0c3671a9b719abbf0ac340353422e2326a87539aaf26"
+    },
+    {
+      "presentationFrame": 47,
+      "sourceFrame": 43,
+      "sourcePngSha256": "ad2f8d8432ee17979a9e0c3671a9b719abbf0ac340353422e2326a87539aaf26"
+    },
+    {
+      "presentationFrame": 48,
+      "sourceFrame": 43,
+      "sourcePngSha256": "ad2f8d8432ee17979a9e0c3671a9b719abbf0ac340353422e2326a87539aaf26"
+    },
+    {
+      "presentationFrame": 49,
+      "sourceFrame": 49,
+      "sourcePngSha256": "32a540fedcf32145a4befc47a7dbe8256f9eea2a26b64bd1a356b487070900e4"
+    },
+    {
+      "presentationFrame": 50,
+      "sourceFrame": 49,
+      "sourcePngSha256": "32a540fedcf32145a4befc47a7dbe8256f9eea2a26b64bd1a356b487070900e4"
+    },
+    {
+      "presentationFrame": 51,
+      "sourceFrame": 49,
+      "sourcePngSha256": "32a540fedcf32145a4befc47a7dbe8256f9eea2a26b64bd1a356b487070900e4"
+    },
+    {
+      "presentationFrame": 52,
+      "sourceFrame": 49,
+      "sourcePngSha256": "32a540fedcf32145a4befc47a7dbe8256f9eea2a26b64bd1a356b487070900e4"
+    },
+    {
+      "presentationFrame": 53,
+      "sourceFrame": 49,
+      "sourcePngSha256": "32a540fedcf32145a4befc47a7dbe8256f9eea2a26b64bd1a356b487070900e4"
+    },
+    {
+      "presentationFrame": 54,
+      "sourceFrame": 49,
+      "sourcePngSha256": "32a540fedcf32145a4befc47a7dbe8256f9eea2a26b64bd1a356b487070900e4"
+    },
+    {
+      "presentationFrame": 55,
+      "sourceFrame": 55,
+      "sourcePngSha256": "cc3d89f1729f02b142f2f514e38457facaff91803d2ac9af06c15f4d3cee48d6"
+    },
+    {
+      "presentationFrame": 56,
+      "sourceFrame": 55,
+      "sourcePngSha256": "cc3d89f1729f02b142f2f514e38457facaff91803d2ac9af06c15f4d3cee48d6"
+    },
+    {
+      "presentationFrame": 57,
+      "sourceFrame": 55,
+      "sourcePngSha256": "cc3d89f1729f02b142f2f514e38457facaff91803d2ac9af06c15f4d3cee48d6"
+    },
+    {
+      "presentationFrame": 58,
+      "sourceFrame": 55,
+      "sourcePngSha256": "cc3d89f1729f02b142f2f514e38457facaff91803d2ac9af06c15f4d3cee48d6"
+    },
+    {
+      "presentationFrame": 59,
+      "sourceFrame": 55,
+      "sourcePngSha256": "cc3d89f1729f02b142f2f514e38457facaff91803d2ac9af06c15f4d3cee48d6"
+    },
+    {
+      "presentationFrame": 60,
+      "sourceFrame": 55,
+      "sourcePngSha256": "cc3d89f1729f02b142f2f514e38457facaff91803d2ac9af06c15f4d3cee48d6"
+    },
+    {
+      "presentationFrame": 61,
+      "sourceFrame": 61,
+      "sourcePngSha256": "54d0c21ee0ca2efe51d2ca360ae052899e2d31e5daece876c6443e70d2b27c2f"
+    },
+    {
+      "presentationFrame": 62,
+      "sourceFrame": 61,
+      "sourcePngSha256": "54d0c21ee0ca2efe51d2ca360ae052899e2d31e5daece876c6443e70d2b27c2f"
+    },
+    {
+      "presentationFrame": 63,
+      "sourceFrame": 61,
+      "sourcePngSha256": "54d0c21ee0ca2efe51d2ca360ae052899e2d31e5daece876c6443e70d2b27c2f"
+    },
+    {
+      "presentationFrame": 64,
+      "sourceFrame": 61,
+      "sourcePngSha256": "54d0c21ee0ca2efe51d2ca360ae052899e2d31e5daece876c6443e70d2b27c2f"
+    },
+    {
+      "presentationFrame": 65,
+      "sourceFrame": 61,
+      "sourcePngSha256": "54d0c21ee0ca2efe51d2ca360ae052899e2d31e5daece876c6443e70d2b27c2f"
+    },
+    {
+      "presentationFrame": 66,
+      "sourceFrame": 61,
+      "sourcePngSha256": "54d0c21ee0ca2efe51d2ca360ae052899e2d31e5daece876c6443e70d2b27c2f"
+    },
+    {
+      "presentationFrame": 67,
+      "sourceFrame": 67,
+      "sourcePngSha256": "dab55954ccee7926e55a35b9dbf290fd26a8acdc1dd7ae067474956ddd565125"
+    },
+    {
+      "presentationFrame": 68,
+      "sourceFrame": 67,
+      "sourcePngSha256": "dab55954ccee7926e55a35b9dbf290fd26a8acdc1dd7ae067474956ddd565125"
+    },
+    {
+      "presentationFrame": 69,
+      "sourceFrame": 67,
+      "sourcePngSha256": "dab55954ccee7926e55a35b9dbf290fd26a8acdc1dd7ae067474956ddd565125"
+    },
+    {
+      "presentationFrame": 70,
+      "sourceFrame": 67,
+      "sourcePngSha256": "dab55954ccee7926e55a35b9dbf290fd26a8acdc1dd7ae067474956ddd565125"
+    },
+    {
+      "presentationFrame": 71,
+      "sourceFrame": 67,
+      "sourcePngSha256": "dab55954ccee7926e55a35b9dbf290fd26a8acdc1dd7ae067474956ddd565125"
+    },
+    {
+      "presentationFrame": 72,
+      "sourceFrame": 67,
+      "sourcePngSha256": "dab55954ccee7926e55a35b9dbf290fd26a8acdc1dd7ae067474956ddd565125"
+    },
+    {
+      "presentationFrame": 73,
+      "sourceFrame": 73,
+      "sourcePngSha256": "f2b845b6b40638296a9d58c4b1cc9744008d9e08c6ab721f001ac311b1b675cd"
+    },
+    {
+      "presentationFrame": 74,
+      "sourceFrame": 73,
+      "sourcePngSha256": "f2b845b6b40638296a9d58c4b1cc9744008d9e08c6ab721f001ac311b1b675cd"
+    },
+    {
+      "presentationFrame": 75,
+      "sourceFrame": 73,
+      "sourcePngSha256": "f2b845b6b40638296a9d58c4b1cc9744008d9e08c6ab721f001ac311b1b675cd"
+    },
+    {
+      "presentationFrame": 76,
+      "sourceFrame": 73,
+      "sourcePngSha256": "f2b845b6b40638296a9d58c4b1cc9744008d9e08c6ab721f001ac311b1b675cd"
+    },
+    {
+      "presentationFrame": 77,
+      "sourceFrame": 73,
+      "sourcePngSha256": "f2b845b6b40638296a9d58c4b1cc9744008d9e08c6ab721f001ac311b1b675cd"
+    },
+    {
+      "presentationFrame": 78,
+      "sourceFrame": 73,
+      "sourcePngSha256": "f2b845b6b40638296a9d58c4b1cc9744008d9e08c6ab721f001ac311b1b675cd"
+    },
+    {
+      "presentationFrame": 79,
+      "sourceFrame": 79,
+      "sourcePngSha256": "d88b5ab3a2f477c2bfaa19d41950e9ef4b81ac91cf7f04773abcfa2bfa1b3c67"
+    },
+    {
+      "presentationFrame": 80,
+      "sourceFrame": 79,
+      "sourcePngSha256": "d88b5ab3a2f477c2bfaa19d41950e9ef4b81ac91cf7f04773abcfa2bfa1b3c67"
+    },
+    {
+      "presentationFrame": 81,
+      "sourceFrame": 79,
+      "sourcePngSha256": "d88b5ab3a2f477c2bfaa19d41950e9ef4b81ac91cf7f04773abcfa2bfa1b3c67"
+    },
+    {
+      "presentationFrame": 82,
+      "sourceFrame": 79,
+      "sourcePngSha256": "d88b5ab3a2f477c2bfaa19d41950e9ef4b81ac91cf7f04773abcfa2bfa1b3c67"
+    },
+    {
+      "presentationFrame": 83,
+      "sourceFrame": 79,
+      "sourcePngSha256": "d88b5ab3a2f477c2bfaa19d41950e9ef4b81ac91cf7f04773abcfa2bfa1b3c67"
+    },
+    {
+      "presentationFrame": 84,
+      "sourceFrame": 79,
+      "sourcePngSha256": "d88b5ab3a2f477c2bfaa19d41950e9ef4b81ac91cf7f04773abcfa2bfa1b3c67"
+    },
+    {
+      "presentationFrame": 85,
+      "sourceFrame": 85,
+      "sourcePngSha256": "3ef45580037b7cb60cc5097a1526b58e6182ac113434c9e5e7c5bad23fc09ca4"
+    },
+    {
+      "presentationFrame": 86,
+      "sourceFrame": 85,
+      "sourcePngSha256": "3ef45580037b7cb60cc5097a1526b58e6182ac113434c9e5e7c5bad23fc09ca4"
+    },
+    {
+      "presentationFrame": 87,
+      "sourceFrame": 85,
+      "sourcePngSha256": "3ef45580037b7cb60cc5097a1526b58e6182ac113434c9e5e7c5bad23fc09ca4"
+    },
+    {
+      "presentationFrame": 88,
+      "sourceFrame": 85,
+      "sourcePngSha256": "3ef45580037b7cb60cc5097a1526b58e6182ac113434c9e5e7c5bad23fc09ca4"
+    },
+    {
+      "presentationFrame": 89,
+      "sourceFrame": 85,
+      "sourcePngSha256": "3ef45580037b7cb60cc5097a1526b58e6182ac113434c9e5e7c5bad23fc09ca4"
+    },
+    {
+      "presentationFrame": 90,
+      "sourceFrame": 85,
+      "sourcePngSha256": "3ef45580037b7cb60cc5097a1526b58e6182ac113434c9e5e7c5bad23fc09ca4"
+    },
+    {
+      "presentationFrame": 91,
+      "sourceFrame": 91,
+      "sourcePngSha256": "b12ba97bff439227e897b3116efbdc1a52858f6d126c12820ad00130c8cefac1"
+    },
+    {
+      "presentationFrame": 92,
+      "sourceFrame": 91,
+      "sourcePngSha256": "b12ba97bff439227e897b3116efbdc1a52858f6d126c12820ad00130c8cefac1"
+    },
+    {
+      "presentationFrame": 93,
+      "sourceFrame": 91,
+      "sourcePngSha256": "b12ba97bff439227e897b3116efbdc1a52858f6d126c12820ad00130c8cefac1"
+    },
+    {
+      "presentationFrame": 94,
+      "sourceFrame": 91,
+      "sourcePngSha256": "b12ba97bff439227e897b3116efbdc1a52858f6d126c12820ad00130c8cefac1"
+    },
+    {
+      "presentationFrame": 95,
+      "sourceFrame": 91,
+      "sourcePngSha256": "b12ba97bff439227e897b3116efbdc1a52858f6d126c12820ad00130c8cefac1"
+    },
+    {
+      "presentationFrame": 96,
+      "sourceFrame": 91,
+      "sourcePngSha256": "b12ba97bff439227e897b3116efbdc1a52858f6d126c12820ad00130c8cefac1"
+    },
+    {
+      "presentationFrame": 97,
+      "sourceFrame": 97,
+      "sourcePngSha256": "48d9ff72307b71ee4e637168969de0251771548e51d8f8e0133aff1d41b8a1b7"
+    },
+    {
+      "presentationFrame": 98,
+      "sourceFrame": 97,
+      "sourcePngSha256": "48d9ff72307b71ee4e637168969de0251771548e51d8f8e0133aff1d41b8a1b7"
+    },
+    {
+      "presentationFrame": 99,
+      "sourceFrame": 97,
+      "sourcePngSha256": "48d9ff72307b71ee4e637168969de0251771548e51d8f8e0133aff1d41b8a1b7"
+    },
+    {
+      "presentationFrame": 100,
+      "sourceFrame": 97,
+      "sourcePngSha256": "48d9ff72307b71ee4e637168969de0251771548e51d8f8e0133aff1d41b8a1b7"
+    },
+    {
+      "presentationFrame": 101,
+      "sourceFrame": 97,
+      "sourcePngSha256": "48d9ff72307b71ee4e637168969de0251771548e51d8f8e0133aff1d41b8a1b7"
+    },
+    {
+      "presentationFrame": 102,
+      "sourceFrame": 97,
+      "sourcePngSha256": "48d9ff72307b71ee4e637168969de0251771548e51d8f8e0133aff1d41b8a1b7"
+    },
+    {
+      "presentationFrame": 103,
+      "sourceFrame": 103,
+      "sourcePngSha256": "46766cfe4b8af21f3a1ca7041fb916def10ea71edcc447dc7f62341a0fb4d874"
+    },
+    {
+      "presentationFrame": 104,
+      "sourceFrame": 103,
+      "sourcePngSha256": "46766cfe4b8af21f3a1ca7041fb916def10ea71edcc447dc7f62341a0fb4d874"
+    },
+    {
+      "presentationFrame": 105,
+      "sourceFrame": 103,
+      "sourcePngSha256": "46766cfe4b8af21f3a1ca7041fb916def10ea71edcc447dc7f62341a0fb4d874"
+    },
+    {
+      "presentationFrame": 106,
+      "sourceFrame": 103,
+      "sourcePngSha256": "46766cfe4b8af21f3a1ca7041fb916def10ea71edcc447dc7f62341a0fb4d874"
+    },
+    {
+      "presentationFrame": 107,
+      "sourceFrame": 103,
+      "sourcePngSha256": "46766cfe4b8af21f3a1ca7041fb916def10ea71edcc447dc7f62341a0fb4d874"
+    },
+    {
+      "presentationFrame": 108,
+      "sourceFrame": 103,
+      "sourcePngSha256": "46766cfe4b8af21f3a1ca7041fb916def10ea71edcc447dc7f62341a0fb4d874"
+    },
+    {
+      "presentationFrame": 109,
+      "sourceFrame": 109,
+      "sourcePngSha256": "947ae842091a935576868aa32d53a04745f693425f4807b3f4eab90cfdbe6e21"
+    },
+    {
+      "presentationFrame": 110,
+      "sourceFrame": 109,
+      "sourcePngSha256": "947ae842091a935576868aa32d53a04745f693425f4807b3f4eab90cfdbe6e21"
+    },
+    {
+      "presentationFrame": 111,
+      "sourceFrame": 109,
+      "sourcePngSha256": "947ae842091a935576868aa32d53a04745f693425f4807b3f4eab90cfdbe6e21"
+    },
+    {
+      "presentationFrame": 112,
+      "sourceFrame": 109,
+      "sourcePngSha256": "947ae842091a935576868aa32d53a04745f693425f4807b3f4eab90cfdbe6e21"
+    },
+    {
+      "presentationFrame": 113,
+      "sourceFrame": 109,
+      "sourcePngSha256": "947ae842091a935576868aa32d53a04745f693425f4807b3f4eab90cfdbe6e21"
+    },
+    {
+      "presentationFrame": 114,
+      "sourceFrame": 109,
+      "sourcePngSha256": "947ae842091a935576868aa32d53a04745f693425f4807b3f4eab90cfdbe6e21"
+    },
+    {
+      "presentationFrame": 115,
+      "sourceFrame": 115,
+      "sourcePngSha256": "fc5fdb88e772793b4bb30f78d73f54bede04f38186d3f7c1ce7ca12504ce06ef"
+    },
+    {
+      "presentationFrame": 116,
+      "sourceFrame": 115,
+      "sourcePngSha256": "fc5fdb88e772793b4bb30f78d73f54bede04f38186d3f7c1ce7ca12504ce06ef"
+    },
+    {
+      "presentationFrame": 117,
+      "sourceFrame": 115,
+      "sourcePngSha256": "fc5fdb88e772793b4bb30f78d73f54bede04f38186d3f7c1ce7ca12504ce06ef"
+    },
+    {
+      "presentationFrame": 118,
+      "sourceFrame": 115,
+      "sourcePngSha256": "fc5fdb88e772793b4bb30f78d73f54bede04f38186d3f7c1ce7ca12504ce06ef"
+    },
+    {
+      "presentationFrame": 119,
+      "sourceFrame": 115,
+      "sourcePngSha256": "fc5fdb88e772793b4bb30f78d73f54bede04f38186d3f7c1ce7ca12504ce06ef"
+    },
+    {
+      "presentationFrame": 120,
+      "sourceFrame": 115,
+      "sourcePngSha256": "fc5fdb88e772793b4bb30f78d73f54bede04f38186d3f7c1ce7ca12504ce06ef"
+    },
+    {
+      "presentationFrame": 121,
+      "sourceFrame": 121,
+      "sourcePngSha256": "21580fb0e3e191e1503f0b4021e219f8a358ed7a04b623e1e75a8c5dd570a365"
+    },
+    {
+      "presentationFrame": 122,
+      "sourceFrame": 121,
+      "sourcePngSha256": "21580fb0e3e191e1503f0b4021e219f8a358ed7a04b623e1e75a8c5dd570a365"
+    },
+    {
+      "presentationFrame": 123,
+      "sourceFrame": 121,
+      "sourcePngSha256": "21580fb0e3e191e1503f0b4021e219f8a358ed7a04b623e1e75a8c5dd570a365"
+    },
+    {
+      "presentationFrame": 124,
+      "sourceFrame": 121,
+      "sourcePngSha256": "21580fb0e3e191e1503f0b4021e219f8a358ed7a04b623e1e75a8c5dd570a365"
+    },
+    {
+      "presentationFrame": 125,
+      "sourceFrame": 121,
+      "sourcePngSha256": "21580fb0e3e191e1503f0b4021e219f8a358ed7a04b623e1e75a8c5dd570a365"
+    },
+    {
+      "presentationFrame": 126,
+      "sourceFrame": 121,
+      "sourcePngSha256": "21580fb0e3e191e1503f0b4021e219f8a358ed7a04b623e1e75a8c5dd570a365"
+    },
+    {
+      "presentationFrame": 127,
+      "sourceFrame": 127,
+      "sourcePngSha256": "49b4fff350db7c45d3bbb14e3faaa7a8f882930e9d9e28a42ff704380236f430"
+    },
+    {
+      "presentationFrame": 128,
+      "sourceFrame": 127,
+      "sourcePngSha256": "49b4fff350db7c45d3bbb14e3faaa7a8f882930e9d9e28a42ff704380236f430"
+    },
+    {
+      "presentationFrame": 129,
+      "sourceFrame": 127,
+      "sourcePngSha256": "49b4fff350db7c45d3bbb14e3faaa7a8f882930e9d9e28a42ff704380236f430"
+    },
+    {
+      "presentationFrame": 130,
+      "sourceFrame": 127,
+      "sourcePngSha256": "49b4fff350db7c45d3bbb14e3faaa7a8f882930e9d9e28a42ff704380236f430"
+    },
+    {
+      "presentationFrame": 131,
+      "sourceFrame": 127,
+      "sourcePngSha256": "49b4fff350db7c45d3bbb14e3faaa7a8f882930e9d9e28a42ff704380236f430"
+    },
+    {
+      "presentationFrame": 132,
+      "sourceFrame": 127,
+      "sourcePngSha256": "49b4fff350db7c45d3bbb14e3faaa7a8f882930e9d9e28a42ff704380236f430"
+    },
+    {
+      "presentationFrame": 133,
+      "sourceFrame": 133,
+      "sourcePngSha256": "3950fda4fd95bc99e1ba40e45d82b474db5ed7aa20a2a2bcc9e2018e94ede5a8"
+    },
+    {
+      "presentationFrame": 134,
+      "sourceFrame": 133,
+      "sourcePngSha256": "3950fda4fd95bc99e1ba40e45d82b474db5ed7aa20a2a2bcc9e2018e94ede5a8"
+    },
+    {
+      "presentationFrame": 135,
+      "sourceFrame": 133,
+      "sourcePngSha256": "3950fda4fd95bc99e1ba40e45d82b474db5ed7aa20a2a2bcc9e2018e94ede5a8"
+    },
+    {
+      "presentationFrame": 136,
+      "sourceFrame": 133,
+      "sourcePngSha256": "3950fda4fd95bc99e1ba40e45d82b474db5ed7aa20a2a2bcc9e2018e94ede5a8"
+    },
+    {
+      "presentationFrame": 137,
+      "sourceFrame": 133,
+      "sourcePngSha256": "3950fda4fd95bc99e1ba40e45d82b474db5ed7aa20a2a2bcc9e2018e94ede5a8"
+    },
+    {
+      "presentationFrame": 138,
+      "sourceFrame": 133,
+      "sourcePngSha256": "3950fda4fd95bc99e1ba40e45d82b474db5ed7aa20a2a2bcc9e2018e94ede5a8"
+    },
+    {
+      "presentationFrame": 139,
+      "sourceFrame": 139,
+      "sourcePngSha256": "7fbbe8184b0b8eb9e242ecafe9488fb32789843417092b93a1ece614700844bd"
+    },
+    {
+      "presentationFrame": 140,
+      "sourceFrame": 139,
+      "sourcePngSha256": "7fbbe8184b0b8eb9e242ecafe9488fb32789843417092b93a1ece614700844bd"
+    },
+    {
+      "presentationFrame": 141,
+      "sourceFrame": 139,
+      "sourcePngSha256": "7fbbe8184b0b8eb9e242ecafe9488fb32789843417092b93a1ece614700844bd"
+    },
+    {
+      "presentationFrame": 142,
+      "sourceFrame": 139,
+      "sourcePngSha256": "7fbbe8184b0b8eb9e242ecafe9488fb32789843417092b93a1ece614700844bd"
+    },
+    {
+      "presentationFrame": 143,
+      "sourceFrame": 139,
+      "sourcePngSha256": "7fbbe8184b0b8eb9e242ecafe9488fb32789843417092b93a1ece614700844bd"
+    },
+    {
+      "presentationFrame": 144,
+      "sourceFrame": 139,
+      "sourcePngSha256": "7fbbe8184b0b8eb9e242ecafe9488fb32789843417092b93a1ece614700844bd"
+    },
+    {
+      "presentationFrame": 145,
+      "sourceFrame": 145,
+      "sourcePngSha256": "43049c0c6e01869eea617204806b116a0db62f7fb80b7aef899551310bbaf45c"
+    },
+    {
+      "presentationFrame": 146,
+      "sourceFrame": 145,
+      "sourcePngSha256": "43049c0c6e01869eea617204806b116a0db62f7fb80b7aef899551310bbaf45c"
+    },
+    {
+      "presentationFrame": 147,
+      "sourceFrame": 145,
+      "sourcePngSha256": "43049c0c6e01869eea617204806b116a0db62f7fb80b7aef899551310bbaf45c"
+    },
+    {
+      "presentationFrame": 148,
+      "sourceFrame": 145,
+      "sourcePngSha256": "43049c0c6e01869eea617204806b116a0db62f7fb80b7aef899551310bbaf45c"
+    },
+    {
+      "presentationFrame": 149,
+      "sourceFrame": 145,
+      "sourcePngSha256": "43049c0c6e01869eea617204806b116a0db62f7fb80b7aef899551310bbaf45c"
+    },
+    {
+      "presentationFrame": 150,
+      "sourceFrame": 145,
+      "sourcePngSha256": "43049c0c6e01869eea617204806b116a0db62f7fb80b7aef899551310bbaf45c"
+    },
+    {
+      "presentationFrame": 151,
+      "sourceFrame": 151,
+      "sourcePngSha256": "e72d0c03df3c8c5d86e4e793f8ccf294f90ba004616df9ff519ef5170da7a9ac"
+    },
+    {
+      "presentationFrame": 152,
+      "sourceFrame": 151,
+      "sourcePngSha256": "e72d0c03df3c8c5d86e4e793f8ccf294f90ba004616df9ff519ef5170da7a9ac"
+    },
+    {
+      "presentationFrame": 153,
+      "sourceFrame": 151,
+      "sourcePngSha256": "e72d0c03df3c8c5d86e4e793f8ccf294f90ba004616df9ff519ef5170da7a9ac"
+    },
+    {
+      "presentationFrame": 154,
+      "sourceFrame": 151,
+      "sourcePngSha256": "e72d0c03df3c8c5d86e4e793f8ccf294f90ba004616df9ff519ef5170da7a9ac"
+    },
+    {
+      "presentationFrame": 155,
+      "sourceFrame": 151,
+      "sourcePngSha256": "e72d0c03df3c8c5d86e4e793f8ccf294f90ba004616df9ff519ef5170da7a9ac"
+    },
+    {
+      "presentationFrame": 156,
+      "sourceFrame": 151,
+      "sourcePngSha256": "e72d0c03df3c8c5d86e4e793f8ccf294f90ba004616df9ff519ef5170da7a9ac"
+    },
+    {
+      "presentationFrame": 157,
+      "sourceFrame": 157,
+      "sourcePngSha256": "ca8e6ec5db72406d952eb0062ed9d0dc26edd6c856c6f494f0b70f46759be7b3"
+    },
+    {
+      "presentationFrame": 158,
+      "sourceFrame": 157,
+      "sourcePngSha256": "ca8e6ec5db72406d952eb0062ed9d0dc26edd6c856c6f494f0b70f46759be7b3"
+    },
+    {
+      "presentationFrame": 159,
+      "sourceFrame": 157,
+      "sourcePngSha256": "ca8e6ec5db72406d952eb0062ed9d0dc26edd6c856c6f494f0b70f46759be7b3"
+    },
+    {
+      "presentationFrame": 160,
+      "sourceFrame": 157,
+      "sourcePngSha256": "ca8e6ec5db72406d952eb0062ed9d0dc26edd6c856c6f494f0b70f46759be7b3"
+    },
+    {
+      "presentationFrame": 161,
+      "sourceFrame": 157,
+      "sourcePngSha256": "ca8e6ec5db72406d952eb0062ed9d0dc26edd6c856c6f494f0b70f46759be7b3"
+    },
+    {
+      "presentationFrame": 162,
+      "sourceFrame": 157,
+      "sourcePngSha256": "ca8e6ec5db72406d952eb0062ed9d0dc26edd6c856c6f494f0b70f46759be7b3"
+    },
+    {
+      "presentationFrame": 163,
+      "sourceFrame": 163,
+      "sourcePngSha256": "f9a2b98caa148211cbab8f1f2ce526d64c6df966ce66f3a88541473653fb9488"
+    },
+    {
+      "presentationFrame": 164,
+      "sourceFrame": 163,
+      "sourcePngSha256": "f9a2b98caa148211cbab8f1f2ce526d64c6df966ce66f3a88541473653fb9488"
+    },
+    {
+      "presentationFrame": 165,
+      "sourceFrame": 163,
+      "sourcePngSha256": "f9a2b98caa148211cbab8f1f2ce526d64c6df966ce66f3a88541473653fb9488"
+    },
+    {
+      "presentationFrame": 166,
+      "sourceFrame": 163,
+      "sourcePngSha256": "f9a2b98caa148211cbab8f1f2ce526d64c6df966ce66f3a88541473653fb9488"
+    },
+    {
+      "presentationFrame": 167,
+      "sourceFrame": 163,
+      "sourcePngSha256": "f9a2b98caa148211cbab8f1f2ce526d64c6df966ce66f3a88541473653fb9488"
+    },
+    {
+      "presentationFrame": 168,
+      "sourceFrame": 163,
+      "sourcePngSha256": "f9a2b98caa148211cbab8f1f2ce526d64c6df966ce66f3a88541473653fb9488"
+    },
+    {
+      "presentationFrame": 169,
+      "sourceFrame": 169,
+      "sourcePngSha256": "eb2015d0279068e42f50804bad3d5cdd33b9110cdcc82c7158078a339b0d3097"
+    },
+    {
+      "presentationFrame": 170,
+      "sourceFrame": 169,
+      "sourcePngSha256": "eb2015d0279068e42f50804bad3d5cdd33b9110cdcc82c7158078a339b0d3097"
+    },
+    {
+      "presentationFrame": 171,
+      "sourceFrame": 169,
+      "sourcePngSha256": "eb2015d0279068e42f50804bad3d5cdd33b9110cdcc82c7158078a339b0d3097"
+    },
+    {
+      "presentationFrame": 172,
+      "sourceFrame": 169,
+      "sourcePngSha256": "eb2015d0279068e42f50804bad3d5cdd33b9110cdcc82c7158078a339b0d3097"
+    },
+    {
+      "presentationFrame": 173,
+      "sourceFrame": 169,
+      "sourcePngSha256": "eb2015d0279068e42f50804bad3d5cdd33b9110cdcc82c7158078a339b0d3097"
+    },
+    {
+      "presentationFrame": 174,
+      "sourceFrame": 169,
+      "sourcePngSha256": "eb2015d0279068e42f50804bad3d5cdd33b9110cdcc82c7158078a339b0d3097"
+    },
+    {
+      "presentationFrame": 175,
+      "sourceFrame": 175,
+      "sourcePngSha256": "8c1c19cd19d219d1498277306173956c55f8a2117f79bb15373b837fb7c29313"
+    },
+    {
+      "presentationFrame": 176,
+      "sourceFrame": 175,
+      "sourcePngSha256": "8c1c19cd19d219d1498277306173956c55f8a2117f79bb15373b837fb7c29313"
+    },
+    {
+      "presentationFrame": 177,
+      "sourceFrame": 175,
+      "sourcePngSha256": "8c1c19cd19d219d1498277306173956c55f8a2117f79bb15373b837fb7c29313"
+    },
+    {
+      "presentationFrame": 178,
+      "sourceFrame": 175,
+      "sourcePngSha256": "8c1c19cd19d219d1498277306173956c55f8a2117f79bb15373b837fb7c29313"
+    },
+    {
+      "presentationFrame": 179,
+      "sourceFrame": 175,
+      "sourcePngSha256": "8c1c19cd19d219d1498277306173956c55f8a2117f79bb15373b837fb7c29313"
+    },
+    {
+      "presentationFrame": 180,
+      "sourceFrame": 175,
+      "sourcePngSha256": "8c1c19cd19d219d1498277306173956c55f8a2117f79bb15373b837fb7c29313"
+    },
+    {
+      "presentationFrame": 181,
+      "sourceFrame": 181,
+      "sourcePngSha256": "56c2b4e53b6ff18cc996e08d74e2a0806397fe67869a7bc22aa9b9cb493d410c"
+    },
+    {
+      "presentationFrame": 182,
+      "sourceFrame": 181,
+      "sourcePngSha256": "56c2b4e53b6ff18cc996e08d74e2a0806397fe67869a7bc22aa9b9cb493d410c"
+    },
+    {
+      "presentationFrame": 183,
+      "sourceFrame": 181,
+      "sourcePngSha256": "56c2b4e53b6ff18cc996e08d74e2a0806397fe67869a7bc22aa9b9cb493d410c"
+    },
+    {
+      "presentationFrame": 184,
+      "sourceFrame": 181,
+      "sourcePngSha256": "56c2b4e53b6ff18cc996e08d74e2a0806397fe67869a7bc22aa9b9cb493d410c"
+    },
+    {
+      "presentationFrame": 185,
+      "sourceFrame": 181,
+      "sourcePngSha256": "56c2b4e53b6ff18cc996e08d74e2a0806397fe67869a7bc22aa9b9cb493d410c"
+    },
+    {
+      "presentationFrame": 186,
+      "sourceFrame": 181,
+      "sourcePngSha256": "56c2b4e53b6ff18cc996e08d74e2a0806397fe67869a7bc22aa9b9cb493d410c"
+    },
+    {
+      "presentationFrame": 187,
+      "sourceFrame": 187,
+      "sourcePngSha256": "8d989eda86db4380527010f5ae5206b476765b95e52ce2ca272c486bd4b3617a"
+    },
+    {
+      "presentationFrame": 188,
+      "sourceFrame": 187,
+      "sourcePngSha256": "8d989eda86db4380527010f5ae5206b476765b95e52ce2ca272c486bd4b3617a"
+    },
+    {
+      "presentationFrame": 189,
+      "sourceFrame": 187,
+      "sourcePngSha256": "8d989eda86db4380527010f5ae5206b476765b95e52ce2ca272c486bd4b3617a"
+    },
+    {
+      "presentationFrame": 190,
+      "sourceFrame": 187,
+      "sourcePngSha256": "8d989eda86db4380527010f5ae5206b476765b95e52ce2ca272c486bd4b3617a"
+    },
+    {
+      "presentationFrame": 191,
+      "sourceFrame": 187,
+      "sourcePngSha256": "8d989eda86db4380527010f5ae5206b476765b95e52ce2ca272c486bd4b3617a"
+    },
+    {
+      "presentationFrame": 192,
+      "sourceFrame": 187,
+      "sourcePngSha256": "8d989eda86db4380527010f5ae5206b476765b95e52ce2ca272c486bd4b3617a"
+    },
+    {
+      "presentationFrame": 193,
+      "sourceFrame": 193,
+      "sourcePngSha256": "5aecb3d36fa0ea80dd9f70e80bc62881c8ec0aa461337b4bcd3789a0193e291d"
+    },
+    {
+      "presentationFrame": 194,
+      "sourceFrame": 193,
+      "sourcePngSha256": "5aecb3d36fa0ea80dd9f70e80bc62881c8ec0aa461337b4bcd3789a0193e291d"
+    },
+    {
+      "presentationFrame": 195,
+      "sourceFrame": 193,
+      "sourcePngSha256": "5aecb3d36fa0ea80dd9f70e80bc62881c8ec0aa461337b4bcd3789a0193e291d"
+    },
+    {
+      "presentationFrame": 196,
+      "sourceFrame": 193,
+      "sourcePngSha256": "5aecb3d36fa0ea80dd9f70e80bc62881c8ec0aa461337b4bcd3789a0193e291d"
+    },
+    {
+      "presentationFrame": 197,
+      "sourceFrame": 193,
+      "sourcePngSha256": "5aecb3d36fa0ea80dd9f70e80bc62881c8ec0aa461337b4bcd3789a0193e291d"
+    },
+    {
+      "presentationFrame": 198,
+      "sourceFrame": 193,
+      "sourcePngSha256": "5aecb3d36fa0ea80dd9f70e80bc62881c8ec0aa461337b4bcd3789a0193e291d"
+    },
+    {
+      "presentationFrame": 199,
+      "sourceFrame": 199,
+      "sourcePngSha256": "f1bbc1dd9f9f86c2e3fc7bbec05b616813a61db83137071e43af293d9bae3db3"
+    },
+    {
+      "presentationFrame": 200,
+      "sourceFrame": 199,
+      "sourcePngSha256": "f1bbc1dd9f9f86c2e3fc7bbec05b616813a61db83137071e43af293d9bae3db3"
+    },
+    {
+      "presentationFrame": 201,
+      "sourceFrame": 199,
+      "sourcePngSha256": "f1bbc1dd9f9f86c2e3fc7bbec05b616813a61db83137071e43af293d9bae3db3"
+    },
+    {
+      "presentationFrame": 202,
+      "sourceFrame": 199,
+      "sourcePngSha256": "f1bbc1dd9f9f86c2e3fc7bbec05b616813a61db83137071e43af293d9bae3db3"
+    },
+    {
+      "presentationFrame": 203,
+      "sourceFrame": 199,
+      "sourcePngSha256": "f1bbc1dd9f9f86c2e3fc7bbec05b616813a61db83137071e43af293d9bae3db3"
+    },
+    {
+      "presentationFrame": 204,
+      "sourceFrame": 199,
+      "sourcePngSha256": "f1bbc1dd9f9f86c2e3fc7bbec05b616813a61db83137071e43af293d9bae3db3"
+    },
+    {
+      "presentationFrame": 205,
+      "sourceFrame": 205,
+      "sourcePngSha256": "854b1168f4baea8bdc94d7dce5fcf4d6d1e7f340af1bc5c875dd4594ec79781e"
+    },
+    {
+      "presentationFrame": 206,
+      "sourceFrame": 205,
+      "sourcePngSha256": "854b1168f4baea8bdc94d7dce5fcf4d6d1e7f340af1bc5c875dd4594ec79781e"
+    },
+    {
+      "presentationFrame": 207,
+      "sourceFrame": 205,
+      "sourcePngSha256": "854b1168f4baea8bdc94d7dce5fcf4d6d1e7f340af1bc5c875dd4594ec79781e"
+    },
+    {
+      "presentationFrame": 208,
+      "sourceFrame": 205,
+      "sourcePngSha256": "854b1168f4baea8bdc94d7dce5fcf4d6d1e7f340af1bc5c875dd4594ec79781e"
+    },
+    {
+      "presentationFrame": 209,
+      "sourceFrame": 205,
+      "sourcePngSha256": "854b1168f4baea8bdc94d7dce5fcf4d6d1e7f340af1bc5c875dd4594ec79781e"
+    },
+    {
+      "presentationFrame": 210,
+      "sourceFrame": 205,
+      "sourcePngSha256": "854b1168f4baea8bdc94d7dce5fcf4d6d1e7f340af1bc5c875dd4594ec79781e"
+    },
+    {
+      "presentationFrame": 211,
+      "sourceFrame": 211,
+      "sourcePngSha256": "49d5d498445732ee503932606efa19be65b7b987cec5595c7a9d4f8265ec7c5a"
+    },
+    {
+      "presentationFrame": 212,
+      "sourceFrame": 211,
+      "sourcePngSha256": "49d5d498445732ee503932606efa19be65b7b987cec5595c7a9d4f8265ec7c5a"
+    },
+    {
+      "presentationFrame": 213,
+      "sourceFrame": 211,
+      "sourcePngSha256": "49d5d498445732ee503932606efa19be65b7b987cec5595c7a9d4f8265ec7c5a"
+    },
+    {
+      "presentationFrame": 214,
+      "sourceFrame": 211,
+      "sourcePngSha256": "49d5d498445732ee503932606efa19be65b7b987cec5595c7a9d4f8265ec7c5a"
+    },
+    {
+      "presentationFrame": 215,
+      "sourceFrame": 211,
+      "sourcePngSha256": "49d5d498445732ee503932606efa19be65b7b987cec5595c7a9d4f8265ec7c5a"
+    },
+    {
+      "presentationFrame": 216,
+      "sourceFrame": 211,
+      "sourcePngSha256": "49d5d498445732ee503932606efa19be65b7b987cec5595c7a9d4f8265ec7c5a"
+    },
+    {
+      "presentationFrame": 217,
+      "sourceFrame": 217,
+      "sourcePngSha256": "fb0dfc0fc2e5e5d0736c1f45b011e5b975ea2253ebcdaf358b2ec14d71d50ac6"
+    },
+    {
+      "presentationFrame": 218,
+      "sourceFrame": 217,
+      "sourcePngSha256": "fb0dfc0fc2e5e5d0736c1f45b011e5b975ea2253ebcdaf358b2ec14d71d50ac6"
+    },
+    {
+      "presentationFrame": 219,
+      "sourceFrame": 217,
+      "sourcePngSha256": "fb0dfc0fc2e5e5d0736c1f45b011e5b975ea2253ebcdaf358b2ec14d71d50ac6"
+    },
+    {
+      "presentationFrame": 220,
+      "sourceFrame": 217,
+      "sourcePngSha256": "fb0dfc0fc2e5e5d0736c1f45b011e5b975ea2253ebcdaf358b2ec14d71d50ac6"
+    },
+    {
+      "presentationFrame": 221,
+      "sourceFrame": 217,
+      "sourcePngSha256": "fb0dfc0fc2e5e5d0736c1f45b011e5b975ea2253ebcdaf358b2ec14d71d50ac6"
+    },
+    {
+      "presentationFrame": 222,
+      "sourceFrame": 217,
+      "sourcePngSha256": "fb0dfc0fc2e5e5d0736c1f45b011e5b975ea2253ebcdaf358b2ec14d71d50ac6"
+    },
+    {
+      "presentationFrame": 223,
+      "sourceFrame": 223,
+      "sourcePngSha256": "1ff3f5ff007ce3ec52a0de43a5e4a1841d10396e06275f64d9e10300b4778ec7"
+    },
+    {
+      "presentationFrame": 224,
+      "sourceFrame": 223,
+      "sourcePngSha256": "1ff3f5ff007ce3ec52a0de43a5e4a1841d10396e06275f64d9e10300b4778ec7"
+    },
+    {
+      "presentationFrame": 225,
+      "sourceFrame": 223,
+      "sourcePngSha256": "1ff3f5ff007ce3ec52a0de43a5e4a1841d10396e06275f64d9e10300b4778ec7"
+    },
+    {
+      "presentationFrame": 226,
+      "sourceFrame": 223,
+      "sourcePngSha256": "1ff3f5ff007ce3ec52a0de43a5e4a1841d10396e06275f64d9e10300b4778ec7"
+    },
+    {
+      "presentationFrame": 227,
+      "sourceFrame": 223,
+      "sourcePngSha256": "1ff3f5ff007ce3ec52a0de43a5e4a1841d10396e06275f64d9e10300b4778ec7"
+    },
+    {
+      "presentationFrame": 228,
+      "sourceFrame": 223,
+      "sourcePngSha256": "1ff3f5ff007ce3ec52a0de43a5e4a1841d10396e06275f64d9e10300b4778ec7"
+    },
+    {
+      "presentationFrame": 229,
+      "sourceFrame": 229,
+      "sourcePngSha256": "5a960e6747b738e1b4716099c25659000f124927e96e20de405ea596d366c3ee"
+    },
+    {
+      "presentationFrame": 230,
+      "sourceFrame": 229,
+      "sourcePngSha256": "5a960e6747b738e1b4716099c25659000f124927e96e20de405ea596d366c3ee"
+    },
+    {
+      "presentationFrame": 231,
+      "sourceFrame": 229,
+      "sourcePngSha256": "5a960e6747b738e1b4716099c25659000f124927e96e20de405ea596d366c3ee"
+    },
+    {
+      "presentationFrame": 232,
+      "sourceFrame": 229,
+      "sourcePngSha256": "5a960e6747b738e1b4716099c25659000f124927e96e20de405ea596d366c3ee"
+    },
+    {
+      "presentationFrame": 233,
+      "sourceFrame": 229,
+      "sourcePngSha256": "5a960e6747b738e1b4716099c25659000f124927e96e20de405ea596d366c3ee"
+    },
+    {
+      "presentationFrame": 234,
+      "sourceFrame": 229,
+      "sourcePngSha256": "5a960e6747b738e1b4716099c25659000f124927e96e20de405ea596d366c3ee"
+    },
+    {
+      "presentationFrame": 235,
+      "sourceFrame": 235,
+      "sourcePngSha256": "529b9f7dcde91f047144b1c71bca8f2f4da73c4afa2c42bf33116342b4981a1a"
+    },
+    {
+      "presentationFrame": 236,
+      "sourceFrame": 235,
+      "sourcePngSha256": "529b9f7dcde91f047144b1c71bca8f2f4da73c4afa2c42bf33116342b4981a1a"
+    },
+    {
+      "presentationFrame": 237,
+      "sourceFrame": 235,
+      "sourcePngSha256": "529b9f7dcde91f047144b1c71bca8f2f4da73c4afa2c42bf33116342b4981a1a"
+    },
+    {
+      "presentationFrame": 238,
+      "sourceFrame": 235,
+      "sourcePngSha256": "529b9f7dcde91f047144b1c71bca8f2f4da73c4afa2c42bf33116342b4981a1a"
+    },
+    {
+      "presentationFrame": 239,
+      "sourceFrame": 235,
+      "sourcePngSha256": "529b9f7dcde91f047144b1c71bca8f2f4da73c4afa2c42bf33116342b4981a1a"
+    },
+    {
+      "presentationFrame": 240,
+      "sourceFrame": 240,
+      "sourcePngSha256": "b23ed53b5b13fb2335ec4c9ef41953b5c46cf3741c917f735af26ab2e35f405e"
+    }
+  ],
+  "realTimeSimulation": false,
+  "temporalDenoisingQualified": false,
+  "audioIncluded": false,
+  "physicalAccuracyQualified": false
+}

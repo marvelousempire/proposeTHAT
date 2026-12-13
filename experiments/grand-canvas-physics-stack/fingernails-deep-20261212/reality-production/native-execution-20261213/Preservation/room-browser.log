@@ -1,0 +1,5 @@
+PASS All-light entry, blank world, seven-step route, fixed clock
+PASS All four lenses preserve the node, independent level 5 and step 12, named step and target delta
+PASS Journal compares readings across goal versions, recalls notes, and preserves clock revisions and reloads
+PASS Offline file, mobile-size restore and move, invalid backup rejection, no network and no script errors
+{"renderer":"Canvas fallback","checks":["All-light entry, blank world, seven-step route, fixed clock","All four lenses preserve the node, independent level 5 and step 12, named step and target delta","Journal compares readings across goal versions, recalls notes, and preserves clock revisions and reloads","Offline file, mobile-size restore and move, invalid backup rejection, no network and no script errors"],"errors":[],"outboundRequests":[]}

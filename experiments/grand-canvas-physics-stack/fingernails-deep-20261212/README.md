@@ -1,5 +1,13 @@
 # Fingernails Deep — first dependency reconciliation and room science pass
 
+## Current execution — December 13, 2026
+
+Actual Cycles, native cloth and rigid-body machinery have now operated on recovered original sources. The original ONE Studio receives the actual Avery, gravity and window results. makeTHAT is included in the original factory source cohort. [Open the actual work, evidence and limits](reality-production/native-execution-20261213/README.md) · [18-card execution progress](reality-production/native-execution-20261213/execution-progress.json).
+
+This dated continuation supersedes the planning-only status below. Full reality quality, independent SAH, target devices, canonical receiving and founder acceptance remain open.
+
+## Historical research and planning record
+
 2026-12-12. Continue the existing Grand Canvas physics investigation; do not create a rival catalog. Recovered private Library edition The_Hyperrealism_Dependency_Universe_ONE_Studio.html: 160 supply records, 24 families, 27 lab entrances, 11,004 SAH catalog identities (not installed instruments). Parsed all 160 displayed record identities, 24 families and counts and verified all 24 indexed canonical IDs against pinned Standard Tech Stack 161-entry source. Seven structural assertions passed; see reconciliation.json. The other 136 records retain their original evidence status. No claim of exhaustive installed inventory.
 
 Existing evidence: StackTHAT 41-row physics provenance at main; exact upstream ACT revision 4b37a565466f6663e2d9954d3faaa825f3fd7c18 tree request failed 422, so no individual source feature recovery claimed. Avery Physical Studio 04 original Go/WASM 17,793 matching numerical values is prior owner evidence, not a rerun. Study 001 visual rejection remains. Existing ProposeTHAT November 20 recommendations retained.

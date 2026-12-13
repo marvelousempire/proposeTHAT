@@ -1,0 +1,73 @@
+{
+  "schema": "dream-machine.native-replay-check/v1",
+  "state": "PASS",
+  "source_blend": "/workspace/scratch/25bd5b25d756/native-room-work/cloth-final-20/Window-Commissioning.blend",
+  "source_blend_sha256": "a34aa32f336c1ae871fc7c693da2984fead2d6e0ba9a0550d7575b3b639fb3e2",
+  "blender_version": "4.3.2",
+  "method": "New Blender process; original constructor not invoked; saved caches explicitly invalidated to zero frames and identical quality restored; consecutive frames 1..240 recomputed and compared with retained six-decimal exported vertices",
+  "frames_evaluated": 240,
+  "exported_frames_compared": 81,
+  "cache": [
+    {
+      "object": "Native curtain",
+      "is_baked": false,
+      "use_disk_cache": false,
+      "before_clear": "240 frames in memory (6.4 MiB).",
+      "after_clear": "0 frames in memory (0 B).",
+      "quality_restored": 12
+    },
+    {
+      "object": "Native loose paper",
+      "is_baked": false,
+      "use_disk_cache": false,
+      "before_clear": "240 frames in memory (2.1 MiB).",
+      "after_clear": "0 frames in memory (0 B).",
+      "quality_restored": 12
+    }
+  ],
+  "max_vertex_difference_m": 8.5188403163473e-07,
+  "max_shared_field_driver_error": 0,
+  "tolerance_m": 1e-05,
+  "elapsed_seconds": 25.677324797999972,
+  "samples": [
+    {
+      "frame": 1,
+      "opening_fraction": 0.0,
+      "field_strength": 0.0,
+      "max_difference_so_far_m": 5.122613895835479e-07
+    },
+    {
+      "frame": 24,
+      "opening_fraction": 0.0,
+      "field_strength": 0.0,
+      "max_difference_so_far_m": 8.458602111976719e-07
+    },
+    {
+      "frame": 120,
+      "opening_fraction": 1.0,
+      "field_strength": 20.0,
+      "max_difference_so_far_m": 8.491529871880012e-07
+    },
+    {
+      "frame": 144,
+      "opening_fraction": 1.0,
+      "field_strength": 20.0,
+      "max_difference_so_far_m": 8.491529871880012e-07
+    },
+    {
+      "frame": 168,
+      "opening_fraction": 0.0,
+      "field_strength": 0.0,
+      "max_difference_so_far_m": 8.491529871880012e-07
+    },
+    {
+      "frame": 240,
+      "opening_fraction": 0.0,
+      "field_strength": 0.0,
+      "max_difference_so_far_m": 8.5188403163473e-07
+    }
+  ],
+  "arbitrary_frame_scrubbing_verified": false,
+  "rigid_body_wind_weight": 0.0,
+  "physical_accuracy_qualified": false
+}

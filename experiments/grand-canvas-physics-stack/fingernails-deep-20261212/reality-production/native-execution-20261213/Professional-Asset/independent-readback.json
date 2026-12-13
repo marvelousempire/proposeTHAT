@@ -1,0 +1,24 @@
+{
+  "schema": "3dthat.professional-asset.independent-readback/v1",
+  "status": "PASS",
+  "blender": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "nativeSceneSha256": "9c3c8a71f40b88827c1b8813787059aa5f8a3779305822ce298f0b283b289c1b",
+  "imageSha256": "dd2f12fdc5e4fa708ae8335f44d7bc53455851a539de6575830457b09edcc77f",
+  "imageDimensions": [
+    1280,
+    960
+  ],
+  "sourceMeshCount": 4,
+  "sourceTriangleCount": 39936,
+  "originalTextureByteHashesPreserved": true,
+  "materialCountReceived": 6,
+  "variantsReceived": [
+    "Mango Velvet",
+    "Peacock Velvet"
+  ],
+  "variantUiEnabledForReadback": true,
+  "completeChairInsideCamera": true,
+  "scope": "Native saved scene and produced image independently reopened. Not numerical BRDF equivalence, physical qualification or intended-device acceptance."
+}

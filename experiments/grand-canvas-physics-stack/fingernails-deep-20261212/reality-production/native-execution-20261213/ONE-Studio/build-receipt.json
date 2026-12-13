@@ -1,0 +1,13 @@
+{
+  "schema": "one-studio.native-receiving-build/v1",
+  "original_sha256": "e74b89622a9fcad24794b23753d859a39ed42f5f059596fcf96ec6892d70e917",
+  "entry_sha256": "e4692d6ac5ce50971e789adbcb1e4df50eff6f05dc0df55a085346d31c9a28ad",
+  "bundle_sha256": "e26215de820a42b7ae08e93990eaa4a59388068da319a6efd71ac36ebe333ad5",
+  "included_run_id": "795066e1c9ff1e1769259bb15826e4b4755940da64a66aff1a5e165f88478798",
+  "gravity_run_id": "5cb7cf423fee8a17026d3e2e243bd7d4c1cb44d7678860e5f0672a85bbd0f334",
+  "window_run_id": "86242416c42da866fa5f4a001a334575facf7e2f2aa3a57dc54f6ccde5eda408",
+  "oidn_postprocess_included": true,
+  "original_embedded_scripts_preserved": 17,
+  "original_source_untouched": true,
+  "scope": "Additive result reception in the original Evidence ledger. No browser engine dispatch, target device or visual acceptance."
+}
