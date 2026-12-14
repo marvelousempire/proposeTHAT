@@ -70,3 +70,6 @@ Oh Negative primary target; ACT V5 supported. One actual Full Canvas, not dashbo
 
 ## 13. Receipts and limits
 Audit: 7 repo recent commit lookups, selected pinned files/line ranges and original owner PRs, Gitea attempt failed, exact source drift and risk findings above. No actual local file access, full repository clone, new native build, benchmark, exploit test, browser, host scan or external install. No actual code or production state changed. Source audit is materially useful but not exhaustive certification. All historical counts preserve provenance and scopes. ProposeTHAT formal gate and council require actual owner intake/validation; no generated index edited. Decisions N01–N09 are recommended engineering sequence and not newly approved founder semantics. On next return recover source first and report exact missing records with HOLD. Do not overwrite the working edition.
+
+## Current corrective follow-up
+See the [forensic findings and actual correction](FORENSIC-COMPARISON.md#9-corrective-follow-up--refreshed-findings-and-actual-native-repair) and [estate reconciliation](ESTATE-RECONCILIATION.md). Navigator #2 is an existing bounded Go receiving candidate, #3 is its tested source-only parity-evidence correction. Keep original 547/G1, local source and full runtime/acceptance holds; original nine priorities unchanged.
