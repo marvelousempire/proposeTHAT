@@ -74,3 +74,6 @@ N02 parity and N04 native Navigator routes are new *qualification tasks* under o
 
 ## Receipt
 Exact audit JSON parsed: 475 unique repository IDs, 32 unique LR IDs. Mapping is a proposed editorial crosswalk; it does not change original LR state. PRs 50–60 metadata and three current Foundry READMEs examined. No new runtime tests, full branch diffs, clone, original attachment read, live system access, canonical Gitea sync, formal Research Council or independent acceptance. This file adds references to #51 and leaves the linked estate audit and all original product branches unchanged.
+
+## Corrective receiving update
+The original estate source and LR IDs remain authoritative. [Current forensic follow-up](FORENSIC-COMPARISON.md#9-corrective-follow-up--refreshed-findings-and-actual-native-repair) adds Navigator native receiving #2 (head 34f2fde) and its stacked parity-evidence repair #3 (head 32b5519). N02/N03 now have bounded native candidate stock; original 547, active preview and storage safety, full joined Studio/owner and Five Star remain held. The estate discovery census is not modified or reinterpreted as installed applications.
