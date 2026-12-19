@@ -1,10 +1,10 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 47,
+  "count": 48,
   "categories": {
     "Communications": 1,
-    "Design & media": 3,
+    "Design & media": 4,
     "Games": 1,
     "Models": 6,
     "Security": 3,
@@ -239,6 +239,18 @@
       "tested": false,
       "folder": "experiments/hermes-local-model-lineup/",
       "record": "records/hermes-local-model-lineup.v2.json"
+    },
+    {
+      "id": "humanoit",
+      "category": "Design & media",
+      "kind": "design",
+      "source": "https://github.com/azakhary/humanoit",
+      "review_date": "2026-12-19",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/humanoit/",
+      "record": "records/humanoit.v2.json"
     },
     {
       "id": "inkling-2-mini",

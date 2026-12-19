@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**48 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -13,6 +13,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Communications | [meshtastic raven](../experiments/meshtastic-raven/) · [record](../records/meshtastic-raven.v2.json) | [upstream](https://github.com/meshtastic/firmware) | RESEARCH | Unverified | Unverified |
 | Design & media | [artcraft adobe suite](../experiments/artcraft-adobe-suite/) · [record](../records/artcraft-adobe-suite.v2.json) | [upstream](https://github.com/storytold/photocraft) | RESEARCH | Unverified | Unverified |
 | Design & media | [comfyui photoshoot](../experiments/comfyui-photoshoot/) · [record](../records/comfyui-photoshoot.v2.json) | [upstream](https://github.com/ralksta/ComfyUI-Photoshoot) | HOLD | Unverified | Unverified |
+| Design & media | [humanoit](../experiments/humanoit/) · [record](../records/humanoit.v2.json) | [upstream](https://github.com/azakhary/humanoit) | HOLD | Unverified | Unverified |
 | Design & media | [kokonutui](../experiments/kokonutui/) · [record](../records/kokonutui.v2.json) | [upstream](https://github.com/kokonut-labs/kokonutui) | RESEARCH | Unverified | Unverified |
 | Games | [awesome gamedev agent skills](../experiments/awesome-gamedev-agent-skills/) · [record](../records/awesome-gamedev-agent-skills.v2.json) | [upstream](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | HOLD | Unverified | Unverified |
 | Models | [hermes local model lineup](../experiments/hermes-local-model-lineup/) · [record](../records/hermes-local-model-lineup.v2.json) | [upstream](https://github.com/unslothai/unsloth) | RESEARCH | Unverified | Unverified |

@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 237,
-  "experiment_count": 47,
+  "count": 267,
+  "experiment_count": 48,
   "entries": [
     {
       "id": "act-v2-wordpress-watch-retarget-r01",
@@ -1916,6 +1916,599 @@
       "next_test": "Verify deny-by-default egress",
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r01",
+      "parent_id": "humanoit",
+      "title": "Parametric body measurements",
+      "role": "Adjust body lengths, widths, depths and pinned measurement targets",
+      "result": "Target, fitted and post-sculpt values are independently readable in explicit units",
+      "owners": [
+        "AVERY good Action Figure",
+        "Avery Skeleton",
+        "Particular Frequency / TableTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/app/measurement-report.js",
+      "next_test": "Fit owned synthetic body to three targets; compare tape and CSV against reference and restore.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r02",
+      "parent_id": "humanoit",
+      "title": "Multi-view reference fit",
+      "role": "Align owned front/profile/back drawings or photos to one editable body",
+      "result": "Report per-view silhouette intersection-over-union and projected errors; never infer hidden anatomy",
+      "owners": [
+        "AVERY good Action Figure",
+        "CameraTHAT",
+        "Avery Skeleton"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/reference-fit.md",
+      "next_test": "Use synthetic known mesh rendered at calibrated cameras; compare per-view IoU and withheld angles; reject any degraded view.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r03",
+      "parent_id": "humanoit",
+      "title": "Local contours and pose-aware sculpt",
+      "role": "Edit cross sections and joint placements without replacing identity",
+      "result": "Preserve source mesh and canonical joint IDs while measuring changes",
+      "owners": [
+        "AVERY good Action Figure",
+        "Avery Skeleton"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/reference-fit.md",
+      "next_test": "Test one shoulder profile and pinned height; inspect joint positions and neutral/deep-bend topology; undo.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r04",
+      "parent_id": "humanoit",
+      "title": "Face landmarks and expressions",
+      "role": "Local landmark displacement, mirroring, pinned points and facial morphs",
+      "result": "Corrected surface remains linked to editable eyes/lips/jaw expression",
+      "owners": [
+        "AVERY good Action Figure",
+        "Avery Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/app/face-gizmo.js",
+      "next_test": "Synthetic cheek and nose edit with mirror off/on; verify unaffected landmarks, expression, restore.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r05",
+      "parent_id": "humanoit",
+      "title": "Protected facial smoothing",
+      "role": "Brush neutral surface while protecting openings and attachment",
+      "result": "Change roughness locally without pulling eyelids, lips or neck seam",
+      "owners": [
+        "AVERY good Action Figure",
+        "Avery Skin",
+        "Avery Eye"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/app/face-smoothing.js",
+      "next_test": "Compare mesh curvature and protected vertex displacement on synthetic face; undo exact.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r06",
+      "parent_id": "humanoit",
+      "title": "Hands and separate digit controls",
+      "role": "Fit independent finger joints, shaft widths, depth and gestures",
+      "result": "Millimetre measurements and preserved wrist/arm pose",
+      "owners": [
+        "AVERY good Action Figure",
+        "Avery Skeleton"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/app/digit-measure.js",
+      "next_test": "Owned hand fixture, one digit at a time, compare chain lengths and joint clearance.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r07",
+      "parent_id": "humanoit",
+      "title": "Nails, feet and asymmetric fit",
+      "role": "Adjust nail curvature and foot identity with contact inspection",
+      "result": "Report intersection and foot support separately from visual appearance",
+      "owners": [
+        "AVERY good Action Figure",
+        "Avery Skeleton",
+        "Avery Skin"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/packages.md",
+      "next_test": "Inspect toe bending, nail interpenetration and support on owned mesh; measure intersections.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r08",
+      "parent_id": "humanoit",
+      "title": "Eye and skin material studies",
+      "role": "Compare realistic, clay and diagnostic views; inspect eye gaze and material parameters",
+      "result": "Same geometry in matched views; distinguish rendered appearance from measured optics",
+      "owners": [
+        "Avery Eye",
+        "Avery Skin",
+        "AVERY good Action Figure"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/README.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/reference-fit.md",
+      "next_test": "Fixed camera/light compare skin and iris; validate material units, no copied proprietary character maps.",
+      "function_owner": "Nephew One / Avery Eye source owner (nomination only)",
+      "result_owner": "Niece One / independent Avery Eye receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r09",
+      "parent_id": "humanoit",
+      "title": "Editable hair guide authoring",
+      "role": "Create, fit and move named rooted guide paths and follower strands",
+      "result": "Root IDs, arc lengths and changes retained in editable recipe",
+      "owners": [
+        "AVERY good Action Figure",
+        "PlanetTHAT / Foundry / ONE Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/hair.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/hair-studio/lock-curl.js",
+      "next_test": "Use existing 640-root Avery guide subset; inspect root drift and arc-length error; restore.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r10",
+      "parent_id": "humanoit",
+      "title": "Hair brush and group controls",
+      "role": "Sculpt, part, shape, cut, trim, tint and pin selected guides",
+      "result": "Only selected groups change; layered edits remain reversible",
+      "owners": [
+        "AVERY good Action Figure",
+        "PlanetTHAT / Foundry / ONE Studio",
+        "Oh Negative / Grand Canvas"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/hair.md",
+      "next_test": "Apply one group-local cut, tint and pin; assert original untouched groups and undo.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r11",
+      "parent_id": "humanoit",
+      "title": "Hair style version mixing",
+      "role": "Blend matching source strands while protecting selected groups",
+      "result": "Two variants with preserved identities, finishes and guard groups",
+      "owners": [
+        "AVERY good Action Figure",
+        "PlanetTHAT / Foundry / ONE Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/hair.md",
+      "next_test": "Compare same source recipe two variants; refuse unmatched identity, keep pins and undo.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r12",
+      "parent_id": "humanoit",
+      "title": "Hair appearance and adaptive viewport",
+      "role": "Adjust width, root pigment, gloss, shadows, tip fullness; render fewer triangles without changing source",
+      "result": "Measure frame time and retained original geometry plus material fidelity",
+      "owners": [
+        "AVERY good Action Figure",
+        "Avery Skin",
+        "Oh Negative / Grand Canvas"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/hair.md",
+      "next_test": "Compare same groom full and adaptive views on FiveMac, record triangle/time/memory and silhouette.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r13",
+      "parent_id": "humanoit",
+      "title": "Groom dynamics and contact",
+      "role": "Shake test, wind and pins; inspect hair against shoulders/clothes",
+      "result": "Measure root drift, segment strain, penetration and settling rather than visual plausibility",
+      "owners": [
+        "AVERY good Action Figure",
+        "PlanetTHAT / Foundry / ONE Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/hair.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/hair-studio/locks/game-rig.js",
+      "next_test": "Pair existing Wave 09 18.7167% pre-projection stretch case with same initial geometry/units; record pre/post strain.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r14",
+      "parent_id": "humanoit",
+      "title": "Local portrait to editable hair (restricted)",
+      "role": "Investigate SAFE-Hair / GroomLab pose and strand extraction with separately licensed input",
+      "result": "Comparison on synthetic or authorized references only; no redistribution",
+      "owners": [
+        "AVERY good Action Figure",
+        "PlanetTHAT / Foundry / ONE Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/companion.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/hair.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/LICENSES.md",
+      "next_test": "Hold licensed weight/source acquisition; if authorized compare captured silhouette and guide topology; never send portraits externally.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r15",
+      "parent_id": "humanoit",
+      "title": "2D garment pattern meshing",
+      "role": "Construct panels, pleats, gathers, darts/tacks and seams into editable mesh",
+      "result": "Preserve physical pattern dimensions and seam correspondence",
+      "owners": [
+        "AVERY good Action Figure",
+        "PlanetTHAT / Foundry / ONE Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/clothing/pattern-mesh.js ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/clothing/pattern.js ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md",
+      "next_test": "Owned rectangular and curved panels; compare seam lengths, rest triangles, regenerate after fit.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r16",
+      "parent_id": "humanoit",
+      "title": "Garment drape and cloth backend",
+      "role": "Compare NeDO Metal/CPU and documented Warp CUDA candidate routes",
+      "result": "Matched solver settings with actual folds, contact distances, timing, memory and backend logs",
+      "owners": [
+        "PlanetTHAT / Foundry / ONE Studio",
+        "AVERY good Action Figure",
+        "SAH / Language Pie"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/companion.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/clothing/cloth-host.js ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/LICENSES.md",
+      "next_test": "One pinned coupon then layered synthetic garment; FiveMac first, DGX ARM compatibility separately; fail on unstable or deep contact.",
+      "function_owner": "Nephew One / PlanetTHAT / Foundry / ONE Studio source owner (nomination only)",
+      "result_owner": "Niece One / independent PlanetTHAT / Foundry / ONE Studio receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r17",
+      "parent_id": "humanoit",
+      "title": "Garment contact, skin clearance and layering",
+      "role": "Evaluate rest fit, cloth-to-body and cloth layer contact and collision handling",
+      "result": "Explicit intersections, penetration, seams, recovery and invalid pose handling",
+      "owners": [
+        "AVERY good Action Figure",
+        "PlanetTHAT / Foundry / ONE Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/clothing/cloth-contact.js ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/clothing/surface-clearance.js ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/reference-fit.md",
+      "next_test": "Run fixed pose and motion with two layers against synthetic body; compare to Avery coupon without body/self-contact.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r18",
+      "parent_id": "humanoit",
+      "title": "Garment material system",
+      "role": "Editable dye, optical/physical maps, weave, knit, finish and orientation",
+      "result": "Material edits preserve pattern, fit and mesh identity; strain not pressure",
+      "owners": [
+        "Avery Skin",
+        "AVERY good Action Figure",
+        "PlanetTHAT / Foundry / ONE Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/browser-and-mcp.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/clothing/knit-surface.js",
+      "next_test": "Same garment, fixed light swatch and stiffness; confirm color-only edit does not trigger geometry changes.",
+      "function_owner": "Nephew One / Avery Skin source owner (nomination only)",
+      "result_owner": "Niece One / independent Avery Skin receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r19",
+      "parent_id": "humanoit",
+      "title": "Interchangeable outfits and accessories",
+      "role": "Local authored designs, side/digit attachment and reversible outfit layers",
+      "result": "Preserve character ownership and original package revisions across swap",
+      "owners": [
+        "AVERY good Action Figure",
+        "Avery Skeleton",
+        "PlanetTHAT / Foundry / ONE Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/packages.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md",
+      "next_test": "Owned procedural accessory fit to moving bone; save variation and remove without changing master identity.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r20",
+      "parent_id": "humanoit",
+      "title": "Rigging, skin weights and animation clips",
+      "role": "Build neutral rig and retarget clips; portable four-weight export option",
+      "result": "Stable joint map, pose and deformation with appropriate unit conversions",
+      "owners": [
+        "Avery Skeleton",
+        "AVERY good Action Figure",
+        "SequenceTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/body/rig.js",
+      "next_test": "Retarget one owned idle/arm clip against original joints; detect inverted or folded mesh, restore.",
+      "function_owner": "Nephew One / Avery Skeleton source owner (nomination only)",
+      "result_owner": "Niece One / independent Avery Skeleton receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r21",
+      "parent_id": "humanoit",
+      "title": "Baked dynamic previews and cache identity",
+      "role": "Cache same-pose motion based on solver inputs; separate dyes from geometry changes",
+      "result": "Only actual dependent input changes invalidate bake; no stale physics preview",
+      "owners": [
+        "PlanetTHAT / Foundry / ONE Studio",
+        "AVERY good Action Figure",
+        "Oh Negative / Grand Canvas"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md",
+      "next_test": "Repeat same five-second loop, change dye then stiffness then body; verify appropriate cache hits/misses and invalidation.",
+      "function_owner": "Nephew One / PlanetTHAT / Foundry / ONE Studio source owner (nomination only)",
+      "result_owner": "Niece One / independent PlanetTHAT / Foundry / ONE Studio receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r22",
+      "parent_id": "humanoit",
+      "title": "Realistic and diagnostic view pathways",
+      "role": "Keep identical underlying geometry with Full, Clay, Wireframe and Rig, optionally stylized",
+      "result": "Matched views and honest export distinction; renderer swap never replaces data",
+      "owners": [
+        "Oh Negative / Grand Canvas",
+        "AVERY good Action Figure",
+        "Avery Skin"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/reference-fit.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md",
+      "next_test": "Capture identical camera matrices on four views; compare underlying geometry and preserve material state.",
+      "function_owner": "Nephew One / Oh Negative / Grand Canvas source owner (nomination only)",
+      "result_owner": "Niece One / independent Oh Negative / Grand Canvas receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r23",
+      "parent_id": "humanoit",
+      "title": "Project format and recovery",
+      "role": "Editable .humanoit, legacy extension imports, working copies and conflict-aware saves",
+      "result": "Exact working-copy identity, stale-save refusal, recover from interrupted session",
+      "owners": [
+        "AVERY good Action Figure",
+        "PlanetTHAT / Foundry / ONE Studio",
+        "I-LIT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/browser-and-mcp.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/app/project-catalog.js",
+      "next_test": "Use synthetic private folder, deliberate concurrent modification and interrupted save; master hash unchanged.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r24",
+      "parent_id": "humanoit",
+      "title": "Open interchange and measurement exports",
+      "role": "GLB/OBJ, PNG, measurement CSV, editable .hair and Alembic tooling",
+      "result": "Read own assets back into existing viewer and verify dimensions/joints/materials, preserve license notices",
+      "owners": [
+        "AVERY good Action Figure",
+        "PlanetTHAT / Foundry / ONE Studio",
+        "Oh Negative / Grand Canvas"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/README.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/hair-studio/alembicExport.ts",
+      "next_test": "Round-trip neutral and posed owned geometry plus curves; compare checksums where exact and tolerances otherwise.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r25",
+      "parent_id": "humanoit",
+      "title": "Local voice-to-expression (restricted)",
+      "role": "Potential local audio-to-face sequence; inspect speech mapping requirements",
+      "result": "Owned audio yields time-aligned expression only with licensed required model/mapping",
+      "owners": [
+        "Avery Eye",
+        "AVERY good Action Figure",
+        "SaidTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/companion.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/LICENSES.md",
+      "next_test": "HOLD missing face.bin/source rights; if approved silence then owned synthetic speech test timing and privacy.",
+      "function_owner": "Nephew One / Avery Eye source owner (nomination only)",
+      "result_owner": "Niece One / independent Avery Eye receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r26",
+      "parent_id": "humanoit",
+      "title": "MCP command contracts and permission scopes",
+      "role": "Separate inspection, control, file access and capture; expected-value checks and no unsafe automatic retry",
+      "result": "Local readback, granted edits, refusal and revocation reproducibly evidenced",
+      "owners": [
+        "Approval Engine / Adapter Engine",
+        "HermesTHAT / Hello",
+        "AVERY good Action Figure"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/browser-and-mcp.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/automation/protocol.js",
+      "next_test": "Synthetic no-capture/no-file session; inspect, deny write, explicitly grant one undoable change, revoke; no global config.",
+      "function_owner": "Nephew One / Approval Engine / Adapter Engine source owner (nomination only)",
+      "result_owner": "Niece One / independent Approval Engine / Adapter Engine receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r27",
+      "parent_id": "humanoit",
+      "title": "Local character-workbench orchestration",
+      "role": "Reviewable character build graph with one writer, part-specific checkpoints and matched captures",
+      "result": "Actual owner receives task, independent result verification, human approval and resume with no duplicated jobs",
+      "owners": [
+        "MakeWAY",
+        "Automata",
+        "PlanetTHAT / Foundry / ONE Studio",
+        "AVERY good Action Figure"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/skills/humanoit-wizard/SKILL.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/mcp/SKILL.md",
+      "next_test": "Local mock graph, reject one garment, retain siblings, resume exact revision; no providers or live dispatch.",
+      "function_owner": "Nephew One / MakeWAY source owner (nomination only)",
+      "result_owner": "Niece One / independent MakeWAY receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r28",
+      "parent_id": "humanoit",
+      "title": "Companion isolation and package verification",
+      "role": "Study local origin-bound native services, package hashes, scoped folder access and rollback",
+      "result": "Private synthetic pack only; untrusted origin/invalid digest refuse, restart and revoke cleanly",
+      "owners": [
+        "Approval Engine / Adapter Engine",
+        "StackTHAT",
+        "NetworkTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/companion.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/browser-and-mcp.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/SECURITY.md",
+      "next_test": "Inspect installer/update/dependency closure before execution in actual OS sandbox; block egress and production secrets.",
+      "function_owner": "Nephew One / Approval Engine / Adapter Engine source owner (nomination only)",
+      "result_owner": "Niece One / independent Approval Engine / Adapter Engine receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r29",
+      "parent_id": "humanoit",
+      "title": "Custom mesh fit and startup regression",
+      "role": "Inspect custom mesh worker handoff and fitted mesh report",
+      "result": "First init handled, no hang, scale/up-axis verified; timeout stops safely",
+      "owners": [
+        "AVERY good Action Figure",
+        "Avery Skeleton",
+        "Oh Negative / Grand Canvas"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/browser-and-mcp.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/src/conform/custom/worker.js",
+      "next_test": "Repeat upstream Issue #25 fix using owned synthetic mesh, confirm first message, bounded timeout, report errors; no external private asset.",
+      "function_owner": "Nephew One / AVERY good Action Figure source owner (nomination only)",
+      "result_owner": "Niece One / independent AVERY good Action Figure receiver (nomination only)",
+      "adoption_receipt": null
+    },
+    {
+      "id": "humanoit-r30",
+      "parent_id": "humanoit",
+      "title": "Source/license filtering and portability",
+      "role": "Separate original MIT source from excluded Epic/private artwork/data, Apache dependencies and GPL/research-only solvers",
+      "result": "A source-bound import/export license and dependency ledger; independently replaceable components",
+      "owners": [
+        "PlanetTHAT / Foundry / ONE Studio",
+        "StackTHAT",
+        "Open Source Filtration",
+        "SkillTHAT"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/humanoit/review.md",
+      "why": "Source evidence (not local proof): https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/LICENSES.md ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/LICENSE ; https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/package.json",
+      "next_test": "Audit exact package lock, SPDX notices, artifact contents and export rights prior to receipt; refuse unknown terms.",
+      "function_owner": "Nephew One / PlanetTHAT / Foundry / ONE Studio source owner (nomination only)",
+      "result_owner": "Niece One / independent PlanetTHAT / Foundry / ONE Studio receiver (nomination only)",
       "adoption_receipt": null
     },
     {

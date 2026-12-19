@@ -1,0 +1,39 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "humanoit",
+  "kind": "design",
+  "review_date": "2026-12-19",
+  "state": "source-reviewed-runtime-unverified",
+  "upstream": {
+    "repository": "azakhary/humanoit",
+    "url": "https://github.com/azakhary/humanoit",
+    "revision": "29ef3b4d429ff6211194d36fe369158e784d0e1c",
+    "version": "1.1.0",
+    "license": "MIT original code/docs and three specified texture maps only; asset and dependency-specific terms per LICENSES.md"
+  },
+  "existing_comparison": [
+    "AVERY good Action Figure",
+    "Avery Skeleton",
+    "Particular Frequency / TableTHAT",
+    "CameraTHAT",
+    "Avery Eye",
+    "Avery Skin",
+    "PlanetTHAT / Foundry / ONE Studio",
+    "Oh Negative / Grand Canvas",
+    "SAH / Language Pie",
+    "SequenceTHAT",
+    "I-LIT",
+    "SaidTHAT",
+    "Approval Engine / Adapter Engine",
+    "HermesTHAT / Hello",
+    "MakeWAY",
+    "Automata",
+    "StackTHAT",
+    "NetworkTHAT",
+    "Open Source Filtration",
+    "SkillTHAT"
+  ],
+  "installed": false,
+  "tested": false,
+  "decision": "isolated-evaluation"
+}
