@@ -1,0 +1,235 @@
+{
+  "schema": "gnm.oh-negative-source-review/v1",
+  "revision": "07c8dadc07b0d4893cd6e7c32801d234bc8069f3",
+  "canonical_local_unreachable": true,
+  "settings_partitions": [
+    "identity",
+    "appearance",
+    "layout",
+    "behavior",
+    "function",
+    "distribution"
+  ],
+  "primary_owner": "Oh Negative",
+  "projection": "ACT V5 separately qualified",
+  "slice_count": 24,
+  "rows": [
+    {
+      "slice": "spring-acceleration",
+      "group": "01-physics",
+      "source": "runtime/motion/src/physical.rs",
+      "blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
+      "disposition": "blocked",
+      "reason": "Existing generic motion/contact requires calibrated head/body tissue and eye-mouth contact witness; cannot stand in for biological physics.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "spring-step",
+      "group": "01-physics",
+      "source": "runtime/motion/src/physical.rs",
+      "blob": "ee4ec6a3d8c20a2387f95e3a3f7b5445f102edbb",
+      "disposition": "blocked",
+      "reason": "Existing generic motion/contact requires calibrated head/body tissue and eye-mouth contact witness; cannot stand in for biological physics.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "contact-position",
+      "group": "01-physics",
+      "source": "runtime/motion/src/cinematic.rs",
+      "blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
+      "disposition": "blocked",
+      "reason": "Existing generic motion/contact requires calibrated head/body tissue and eye-mouth contact witness; cannot stand in for biological physics.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "contact-velocity",
+      "group": "01-physics",
+      "source": "runtime/motion/src/cinematic.rs",
+      "blob": "a9ee8e9f9c4033f93286dfbe0940bcbcd7edf99f",
+      "disposition": "blocked",
+      "reason": "Existing generic motion/contact requires calibrated head/body tissue and eye-mouth contact witness; cannot stand in for biological physics.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "water-initialize",
+      "group": "02-materials",
+      "source": "runtime/motion/src/water.rs",
+      "blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "disposition": "not-applicable",
+      "reason": "Water simulation / EQ unrelated to initial private facial geometry fit; retain owner for later scene or voice work.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "water-impulse",
+      "group": "02-materials",
+      "source": "runtime/motion/src/water.rs",
+      "blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "disposition": "not-applicable",
+      "reason": "Water simulation / EQ unrelated to initial private facial geometry fit; retain owner for later scene or voice work.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "water-advance",
+      "group": "02-materials",
+      "source": "runtime/motion/src/water.rs",
+      "blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "disposition": "not-applicable",
+      "reason": "Water simulation / EQ unrelated to initial private facial geometry fit; retain owner for later scene or voice work.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "water-resize",
+      "group": "02-materials",
+      "source": "runtime/motion/src/water.rs",
+      "blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "disposition": "not-applicable",
+      "reason": "Water simulation / EQ unrelated to initial private facial geometry fit; retain owner for later scene or voice work.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "water-pixels",
+      "group": "02-materials",
+      "source": "runtime/motion/src/water.rs",
+      "blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "disposition": "not-applicable",
+      "reason": "Water simulation / EQ unrelated to initial private facial geometry fit; retain owner for later scene or voice work.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "water-stat",
+      "group": "02-materials",
+      "source": "runtime/motion/src/water.rs",
+      "blob": "0baad0f9087278b38f53c87a36fd0f7cea8ebe66",
+      "disposition": "not-applicable",
+      "reason": "Water simulation / EQ unrelated to initial private facial geometry fit; retain owner for later scene or voice work.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "refraction",
+      "group": "03-cinematography",
+      "source": "runtime/material/liquid-optics.mjs",
+      "blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
+      "disposition": "adapt",
+      "reason": "Retain actual renderer optics; compare eye/skin material response only after source maps and camera/lighting qualification.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "fresnel",
+      "group": "03-cinematography",
+      "source": "runtime/material/liquid-optics.mjs",
+      "blob": "0b9479ae498a546d70fab20246ac4221021d8bf6",
+      "disposition": "adapt",
+      "reason": "Retain actual renderer optics; compare eye/skin material response only after source maps and camera/lighting qualification.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "morph-retarget",
+      "group": "04-motion",
+      "source": "runtime/material/cinematic.mjs",
+      "blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+      "disposition": "adapt",
+      "reason": "Compare fitted expression retarget and motion metrics with actual GNM/OpenXR and existing owner; no active binding.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "scene-measure",
+      "group": "04-motion",
+      "source": "runtime/material/cinematic.mjs",
+      "blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+      "disposition": "adapt",
+      "reason": "Compare fitted expression retarget and motion metrics with actual GNM/OpenXR and existing owner; no active binding.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "scene-frame",
+      "group": "04-motion",
+      "source": "runtime/material/cinematic.mjs",
+      "blob": "87ba9fba83874a05d3515c512a73767c8e339d43",
+      "disposition": "adapt",
+      "reason": "Compare fitted expression retarget and motion metrics with actual GNM/OpenXR and existing owner; no active binding.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "preferred-context",
+      "group": "05-behavior-emotion",
+      "source": "runtime/material/dual-rate-bridge.mjs",
+      "blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+      "disposition": "blocked",
+      "reason": "Do not infer emotions from reconstructed face; use authorized expression signals only after independently qualified behavior route.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "advance-morph",
+      "group": "05-behavior-emotion",
+      "source": "runtime/material/dual-rate-bridge.mjs",
+      "blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+      "disposition": "blocked",
+      "reason": "Do not infer emotions from reconstructed face; use authorized expression signals only after independently qualified behavior route.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "read-morph",
+      "group": "05-behavior-emotion",
+      "source": "runtime/material/dual-rate-bridge.mjs",
+      "blob": "df0411cae4b9d05da47a506aa84f6743cd45d2b4",
+      "disposition": "blocked",
+      "reason": "Do not infer emotions from reconstructed face; use authorized expression signals only after independently qualified behavior route.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "field-publish",
+      "group": "06-pixel-intelligence",
+      "source": "runtime/web/fluid-worker.mjs",
+      "blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
+      "disposition": "adapt",
+      "reason": "Use existing pixel measurement/field result only after actual source fit and camera evidence, no synthetic texture proof.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "field-stats",
+      "group": "06-pixel-intelligence",
+      "source": "runtime/web/fluid-worker.mjs",
+      "blob": "b93c9d259556314e6bc1d807e0170103cc94b2b4",
+      "disposition": "adapt",
+      "reason": "Use existing pixel measurement/field result only after actual source fit and camera evidence, no synthetic texture proof.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "eq-initialize",
+      "group": "07-sound-frequency",
+      "source": "runtime/motion/src/equalizer.rs",
+      "blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "disposition": "not-applicable",
+      "reason": "Water simulation / EQ unrelated to initial private facial geometry fit; retain owner for later scene or voice work.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "eq-gain",
+      "group": "07-sound-frequency",
+      "source": "runtime/motion/src/equalizer.rs",
+      "blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "disposition": "not-applicable",
+      "reason": "Water simulation / EQ unrelated to initial private facial geometry fit; retain owner for later scene or voice work.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "eq-bypass",
+      "group": "07-sound-frequency",
+      "source": "runtime/motion/src/equalizer.rs",
+      "blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "disposition": "not-applicable",
+      "reason": "Water simulation / EQ unrelated to initial private facial geometry fit; retain owner for later scene or voice work.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    },
+    {
+      "slice": "eq-process",
+      "group": "07-sound-frequency",
+      "source": "runtime/motion/src/equalizer.rs",
+      "blob": "e9d48f775d0a85e79606ec95ba22c07353dd99f5",
+      "disposition": "not-applicable",
+      "reason": "Water simulation / EQ unrelated to initial private facial geometry fit; retain owner for later scene or voice work.",
+      "next_proof": "Owner source and target behavior must be independently reviewed; no mounted instance or execution claimed."
+    }
+  ],
+  "runtime_receiving": "HOLD"
+}

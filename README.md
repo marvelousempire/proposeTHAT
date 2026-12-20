@@ -104,7 +104,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**48 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**49 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -116,6 +116,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Design & media | [humanoit](experiments/humanoit/) · [record](records/humanoit.v2.json) | [upstream](https://github.com/azakhary/humanoit) | HOLD | Unverified | Unverified |
 | Design & media | [kokonutui](experiments/kokonutui/) · [record](records/kokonutui.v2.json) | [upstream](https://github.com/kokonut-labs/kokonutui) | RESEARCH | Unverified | Unverified |
 | Games | [awesome gamedev agent skills](experiments/awesome-gamedev-agent-skills/) · [record](records/awesome-gamedev-agent-skills.v2.json) | [upstream](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | HOLD | Unverified | Unverified |
+| Models | [gnm](experiments/gnm/) · [record](records/gnm.v2.json) | [upstream](https://github.com/google/GNM) | HOLD | Unverified | Unverified |
 | Models | [hermes local model lineup](experiments/hermes-local-model-lineup/) · [record](records/hermes-local-model-lineup.v2.json) | [upstream](https://github.com/unslothai/unsloth) | RESEARCH | Unverified | Unverified |
 | Models | [inkling 2 mini](experiments/inkling-2-mini/) · [record](records/inkling-2-mini.v2.json) | [upstream](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | TEST | Verified | Verified |
 | Models | [penclaw glm 5 3 offensive cyber](experiments/penclaw-glm-5-3-offensive-cyber/) · [record](records/penclaw-glm-5-3-offensive-cyber.v2.json) | [upstream](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber) | HOLD | Unverified | Unverified |
@@ -167,7 +168,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**267 tracked recommendations** linked to **48 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
+**274 tracked recommendations** linked to **49 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -253,6 +254,13 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [gitea-broken-push-mirrors-8](experiments/gitea-broken-push-mirrors-8/) | [Import GitHub-only refs before any mirror repair](experiments/gitea-broken-push-mirrors-8/recommendations.json) · `gitea-broken-push-mirrors-8-r01` | ClusterThat | PROPOSED / unverified | Run refdiff for the 4 diverged repos; import with plain pushes only; ask the boss for the credential source before recreating any mirror. |
 | [gitea-broken-push-mirrors-8](experiments/gitea-broken-push-mirrors-8/) | [Decide the archived ReadyPlay repos](experiments/gitea-broken-push-mirrors-8/recommendations.json) · `gitea-broken-push-mirrors-8-r02` | ClusterThat | PROPOSED / unverified | Boss decision: keep archived (remove mirrors after import) or unarchive. |
 | [gitea-broken-push-mirrors-8](experiments/gitea-broken-push-mirrors-8/) | [Give pockithub a credential](experiments/gitea-broken-push-mirrors-8/recommendations.json) · `gitea-broken-push-mirrors-8-r03` | ClusterThat | PROPOSED / unverified | Boss to name which GitHub token Gitea mirrors should use; never copy the gh keyring token without that approval. |
+| [gnm](experiments/gnm/) | [Real capture](experiments/gnm/recommendations.json) · `gnm-r01` | CameraTHAT | HOLD / unverified | Capture front/side expression footage, record measured scale and camera uncertainty. |
+| [gnm](experiments/gnm/) | [Target qualification](experiments/gnm/recommendations.json) · `gnm-r02` | SAH / ClusterTHAT | HOLD / unverified | Verify owner sandbox isolation, dry-run acquisition on each host, test JAX and Mitsuba native device. |
+| [gnm](experiments/gnm/) | [GNM head fit](experiments/gnm/recommendations.json) · `gnm-r03` | 3DThat | HOLD / unverified | Run two independent repetitions on same private subject; no fixture as proof. |
+| [gnm](experiments/gnm/) | [Expression mapper](experiments/gnm/recommendations.json) · `gnm-r04` | 3DThat / Avery | HOLD / unverified | Compare closure, pose and temporal drift with native source footage. |
+| [gnm](experiments/gnm/) | [ModelTHAT receiving](experiments/gnm/recommendations.json) · `gnm-r05` | ModelTHAT | HOLD / unverified | Test owner readback and deliberately changed asset refusal; review measured neck scale. |
+| [gnm](experiments/gnm/) | [Foundry manufacturing](experiments/gnm/recommendations.json) · `gnm-r06` | PlanetTHAT / Foundry / MakeWAY | HOLD / unverified | Run original service with actual Go >=1.22; verify SliceTHAT/SeedTHAT exact restoration, then materials, hair and tissue owner review. |
+| [gnm](experiments/gnm/) | [Independent acceptance](experiments/gnm/recommendations.json) · `gnm-r07` | SAH / TWO / HandbookTHAT | HOLD / unverified | Pair original and GNM output under identical recording, material and lighting; compare error and founder stranger test. |
 | [gods-eye-view](experiments/gods-eye-view/) | [World-watch canvas fit](experiments/gods-eye-view/recommendations.json) · `gods-eye-view-r01` | ACT V5 Grand Canvas, CameraTHAT, MonitorTHAT | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |
 | [gods-eye-view](experiments/gods-eye-view/) | [Public-feed freshness and privacy audit](experiments/gods-eye-view/recommendations.json) · `gods-eye-view-r02` | ACT V5 Grand Canvas, CameraTHAT, MonitorTHAT | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |
 | [gods-eye-view](experiments/gods-eye-view/) | [Reuse of globe and timeline MicroSlices](experiments/gods-eye-view/recommendations.json) · `gods-eye-view-r03` | ACT V5 Grand Canvas, CameraTHAT, MonitorTHAT | PROPOSED / unverified | Verify source license, owner overlap, actual requirements and run bounded approved local test |

@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 267,
-  "experiment_count": 48,
+  "count": 274,
+  "experiment_count": 49,
   "entries": [
     {
       "id": "act-v2-wordpress-watch-retarget-r01",
@@ -1566,6 +1566,132 @@
       "next_test": "Boss to name which GitHub token Gitea mirrors should use; never copy the gh keyring token without that approval.",
       "function_owner": "Nephew One / accepted source owner",
       "result_owner": "Niece One / accepted result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gnm-r01",
+      "parent_id": "gnm",
+      "title": "Real capture",
+      "role": "Receive and measure real capture through original owner",
+      "result": "Local consented capture with SHA and rights evidence",
+      "owners": [
+        "CameraTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gnm/review.md",
+      "why": "Source-reviewed owner route; target and actual native acceptance not yet proved.",
+      "next_test": "Capture front/side expression footage, record measured scale and camera uncertainty.",
+      "function_owner": "CameraTHAT",
+      "result_owner": "SAH/TWO independent owner and founder acceptance pending",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gnm-r02",
+      "parent_id": "gnm",
+      "title": "Target qualification",
+      "role": "Receive and measure target qualification through original owner",
+      "result": "Separate actual Mac and DGX runtime/device receipts",
+      "owners": [
+        "SAH / ClusterTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gnm/review.md",
+      "why": "Source-reviewed owner route; target and actual native acceptance not yet proved.",
+      "next_test": "Verify owner sandbox isolation, dry-run acquisition on each host, test JAX and Mitsuba native device.",
+      "function_owner": "SAH / ClusterTHAT",
+      "result_owner": "SAH/TWO independent owner and founder acceptance pending",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gnm-r03",
+      "parent_id": "gnm",
+      "title": "GNM head fit",
+      "role": "Receive and measure gnm head fit through original owner",
+      "result": "Actual fitted NPZ, editable OBJ and overlay",
+      "owners": [
+        "3DThat"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gnm/review.md",
+      "why": "Source-reviewed owner route; target and actual native acceptance not yet proved.",
+      "next_test": "Run two independent repetitions on same private subject; no fixture as proof.",
+      "function_owner": "3DThat",
+      "result_owner": "SAH/TWO independent owner and founder acceptance pending",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gnm-r04",
+      "parent_id": "gnm",
+      "title": "Expression mapper",
+      "role": "Receive and measure expression mapper through original owner",
+      "result": "Real video 68-channel OpenXR output",
+      "owners": [
+        "3DThat / Avery"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gnm/review.md",
+      "why": "Source-reviewed owner route; target and actual native acceptance not yet proved.",
+      "next_test": "Compare closure, pose and temporal drift with native source footage.",
+      "function_owner": "3DThat / Avery",
+      "result_owner": "SAH/TWO independent owner and founder acceptance pending",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gnm-r05",
+      "parent_id": "gnm",
+      "title": "ModelTHAT receiving",
+      "role": "Receive and measure modelthat receiving through original owner",
+      "result": "Hash-bound candidate review without replacing body",
+      "owners": [
+        "ModelTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gnm/review.md",
+      "why": "Source-reviewed owner route; target and actual native acceptance not yet proved.",
+      "next_test": "Test owner readback and deliberately changed asset refusal; review measured neck scale.",
+      "function_owner": "ModelTHAT",
+      "result_owner": "SAH/TWO independent owner and founder acceptance pending",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gnm-r06",
+      "parent_id": "gnm",
+      "title": "Foundry manufacturing",
+      "role": "Receive and measure foundry manufacturing through original owner",
+      "result": "Exact native owner route and preserved hold",
+      "owners": [
+        "PlanetTHAT / Foundry / MakeWAY"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gnm/review.md",
+      "why": "Source-reviewed owner route; target and actual native acceptance not yet proved.",
+      "next_test": "Run original service with actual Go >=1.22; verify SliceTHAT/SeedTHAT exact restoration, then materials, hair and tissue owner review.",
+      "function_owner": "PlanetTHAT / Foundry / MakeWAY",
+      "result_owner": "SAH/TWO independent owner and founder acceptance pending",
+      "adoption_receipt": null
+    },
+    {
+      "id": "gnm-r07",
+      "parent_id": "gnm",
+      "title": "Independent acceptance",
+      "role": "Receive and measure independent acceptance through original owner",
+      "result": "Same-person geometry and native render witness, full book",
+      "owners": [
+        "SAH / TWO / HandbookTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/gnm/review.md",
+      "why": "Source-reviewed owner route; target and actual native acceptance not yet proved.",
+      "next_test": "Pair original and GNM output under identical recording, material and lighting; compare error and founder stranger test.",
+      "function_owner": "SAH / TWO / HandbookTHAT",
+      "result_owner": "SAH/TWO independent owner and founder acceptance pending",
       "adoption_receipt": null
     },
     {

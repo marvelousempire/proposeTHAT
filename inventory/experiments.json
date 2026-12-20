@@ -1,12 +1,12 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 48,
+  "count": 49,
   "categories": {
     "Communications": 1,
     "Design & media": 4,
     "Games": 1,
-    "Models": 6,
+    "Models": 7,
     "Security": 3,
     "Skills": 1,
     "Tools & applications": 32
@@ -179,6 +179,18 @@
       "tested": false,
       "folder": "experiments/gitea-broken-push-mirrors-8/",
       "record": "records/gitea-broken-push-mirrors-8.v2.json"
+    },
+    {
+      "id": "gnm",
+      "category": "Models",
+      "kind": "model",
+      "source": "https://github.com/google/GNM",
+      "review_date": "2026-12-20",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/gnm/",
+      "record": "records/gnm.v2.json"
     },
     {
       "id": "gods-eye-view",
