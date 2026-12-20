@@ -1,0 +1,11 @@
+✔ local runtime must be an exact loopback origin (1.524109ms)
+✔ native IPC only accepts its own main frame (0.333834ms)
+✔ remote WordPress never inherits the privileged bridge (0.250799ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 154.981432

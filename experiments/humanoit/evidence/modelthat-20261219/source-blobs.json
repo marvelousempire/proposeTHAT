@@ -1,0 +1,584 @@
+{
+  "schema": "humanoit.modelthat-scoped-source-proof/v1",
+  "repository": "marvelousempire/that-app-studio",
+  "commit": "d47fd45e02997e4e30227758798cc9be9876137a",
+  "scope": "139 original ModelTHAT files and five direct source dependencies; Python namespace isolation excludes full Studio engine bootstrap; no product source changed",
+  "files": [
+    {
+      "path": "engine/app_directory.py",
+      "git_blob": "771ea0473cd26c11e69d911187aae419d6621323"
+    },
+    {
+      "path": "engine/family_catalog.py",
+      "git_blob": "a5e7c5d532b15991b20b71e39af3e8fb9d278ceb"
+    },
+    {
+      "path": "engine/runtime_state.py",
+      "git_blob": "08cf5b32ae474fa4d8ea2f8827a7653c82cc5dad"
+    },
+    {
+      "path": "engine/safe_process.py",
+      "git_blob": "c5adfcaa3fa704cd59114b093b3f2452f8394968"
+    },
+    {
+      "path": "modelthat/.gitignore",
+      "git_blob": "10c6ffce9763262e3e2ee38b6e3dce3a2e9553c4"
+    },
+    {
+      "path": "modelthat/AI-START-HERE.md",
+      "git_blob": "cb8f2411619d226d91bc9f10144c140932761f25"
+    },
+    {
+      "path": "modelthat/Makefile",
+      "git_blob": "bec84fd5aea420071f9e60d9911e6d6d7a9553ee"
+    },
+    {
+      "path": "modelthat/README.md",
+      "git_blob": "afb12c300637ace83095c224aa0765e6372f3245"
+    },
+    {
+      "path": "modelthat/__init__.py",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "modelthat/__main__.py",
+      "git_blob": "84c03ce6d352e74d479153fb5b2f26ff74a8632f"
+    },
+    {
+      "path": "modelthat/ai-firing-order.json",
+      "git_blob": "e6edadcd9b7269b6048376fa3ee35e748d3e1b90"
+    },
+    {
+      "path": "modelthat/app.dna.json",
+      "git_blob": "669cc21ccea4863c319ea01dc4d693f9a505a2cb"
+    },
+    {
+      "path": "modelthat/app.engine.json",
+      "git_blob": "889c7e76a6050ea65269920d7bfc41f3bab5e641"
+    },
+    {
+      "path": "modelthat/appearance.json",
+      "git_blob": "aaa07b82a325fd4c465e5d7b294ec7e71931eefe"
+    },
+    {
+      "path": "modelthat/bootstrap.manifest.json",
+      "git_blob": "9c9fec9189500e8be561ad07e3efe4f74172c347"
+    },
+    {
+      "path": "modelthat/data/face-pieces.json",
+      "git_blob": "3c43dc2f20ced039258ffeb1bae5a91ae2eb0615"
+    },
+    {
+      "path": "modelthat/data/piece-to-body-knobs.v1.json",
+      "git_blob": "4447d79cb77d9328dbdf4228f6d5d7f9a4ad6a8a"
+    },
+    {
+      "path": "modelthat/data/stock-people.json",
+      "git_blob": "ae98fcad2adb6f7783f0fb1efed4e32f0941b8f1"
+    },
+    {
+      "path": "modelthat/data/user-messages/coverage.json",
+      "git_blob": "287d0d338fc9bfcf86a1bcbf22454fb53d9afd6c"
+    },
+    {
+      "path": "modelthat/desktop/main.mjs",
+      "git_blob": "a648a6ebc9e7229f5fe3393b49a1340ca76cf755"
+    },
+    {
+      "path": "modelthat/desktop/preload.cjs",
+      "git_blob": "297e9da6d10a6c08c179e32a2b4c14415781cfb6"
+    },
+    {
+      "path": "modelthat/desktop/security.mjs",
+      "git_blob": "83b442c9b6ba36e2f50401c6dc1b10ea21180275"
+    },
+    {
+      "path": "modelthat/desktop/security.test.mjs",
+      "git_blob": "a0f283da7366a12a359387fb73e9db2f445f51ea"
+    },
+    {
+      "path": "modelthat/docs/ARCHITECTURE.md",
+      "git_blob": "ef7420d20275a387ad1d0be7670149739e0440c8"
+    },
+    {
+      "path": "modelthat/docs/BODY-RESHAPE-TOOLING-WHY-GUIDE.md",
+      "git_blob": "791d229bf1318e622f5873d37816bbce5fd4fa85"
+    },
+    {
+      "path": "modelthat/docs/COMMISSIONING.md",
+      "git_blob": "2c14d7631739c3da221bb0fa71962efc25b42c97"
+    },
+    {
+      "path": "modelthat/docs/COVERAGE-ORIGIN-OWNER.md",
+      "git_blob": "662ac1709a9f26c29148399dfe8ec785714d280b"
+    },
+    {
+      "path": "modelthat/docs/FACE-PIECES.md",
+      "git_blob": "a3f57f5bbe5305138d99b95a564ac16ef0700534"
+    },
+    {
+      "path": "modelthat/docs/HELLO.md",
+      "git_blob": "fd7fd53b63b67f6122b4540afaf167c5bf0a654f"
+    },
+    {
+      "path": "modelthat/docs/REMAINING.md",
+      "git_blob": "ab044bc58c4ef5f81b71569028e194d2ddb6f186"
+    },
+    {
+      "path": "modelthat/docs/TECH-EXPLOIT-MATRIX.md",
+      "git_blob": "d80577ca6e5110f92a3a3aa565b25e720bc2bacf"
+    },
+    {
+      "path": "modelthat/hello.contract.json",
+      "git_blob": "742271eaefea01877ef9e39083ed08ce187b09ed"
+    },
+    {
+      "path": "modelthat/hello/manifest.json",
+      "git_blob": "af6704408c639edebcb668eb37ed824911310124"
+    },
+    {
+      "path": "modelthat/intent.json",
+      "git_blob": "3323b13f4c56492e67642318e91d4b92f59bb338"
+    },
+    {
+      "path": "modelthat/parameters/body.json",
+      "git_blob": "d449e1d40dd02db75e33b872dbdf6f4e5d2b8e18"
+    },
+    {
+      "path": "modelthat/parameters/commission.json",
+      "git_blob": "7a505d09617705ec02c0d99eb0e94f3d1bbaa89b"
+    },
+    {
+      "path": "modelthat/parameters/completion.json",
+      "git_blob": "62d4363d874218477a7583566c3a824c329ed45b"
+    },
+    {
+      "path": "modelthat/parameters/export.json",
+      "git_blob": "71b7d0f226bdcff90e974e62063ae0d25d394ed5"
+    },
+    {
+      "path": "modelthat/parameters/eyes.json",
+      "git_blob": "8128a60f76d2979daaa92c30c724617ced0fdf39"
+    },
+    {
+      "path": "modelthat/parameters/face.json",
+      "git_blob": "456a4e9300f034769eb72af338ff5f6d214d78da"
+    },
+    {
+      "path": "modelthat/parameters/hair.json",
+      "git_blob": "d0ea91ce0b2afd979b700157fbfe7ff5bbbe8cde"
+    },
+    {
+      "path": "modelthat/parameters/head.json",
+      "git_blob": "5f0b2218eb38ff2b22da37cc8c466c5c39ab9dba"
+    },
+    {
+      "path": "modelthat/parameters/lighting.json",
+      "git_blob": "d87f25742899fdc3e1e489ef5b3b2d9e2d700575"
+    },
+    {
+      "path": "modelthat/parameters/projection.json",
+      "git_blob": "d905963163625b54b1e2b9bf3734b5953dd349a8"
+    },
+    {
+      "path": "modelthat/parameters/proof.json",
+      "git_blob": "70f0fbedac0c86417f4f967e4aec0c275b439c8b"
+    },
+    {
+      "path": "modelthat/parameters/render.json",
+      "git_blob": "95696e01aebc8f462337ddf06e9408b1d5f7ad93"
+    },
+    {
+      "path": "modelthat/parameters/rig.json",
+      "git_blob": "7d32ec71d84a1a4e7f408fcfb40f40e476dd443c"
+    },
+    {
+      "path": "modelthat/parameters/router.json",
+      "git_blob": "9db7c87c64930c9dd3ccd7b48298ceee1f722d7e"
+    },
+    {
+      "path": "modelthat/parameters/segmentation.json",
+      "git_blob": "5ff30dac9dbb5cec10453615286f1288cc2725a3"
+    },
+    {
+      "path": "modelthat/parameters/skin.json",
+      "git_blob": "dbb8dd2a335953f1bc889534b28362ea065972f7"
+    },
+    {
+      "path": "modelthat/parameters/source.json",
+      "git_blob": "12cb2f68b991c88e3af8349c7069cea3a68b1adc"
+    },
+    {
+      "path": "modelthat/parameters/wrap.json",
+      "git_blob": "e585f71410b5b1b6fbfedae86b10d5e4737a1934"
+    },
+    {
+      "path": "modelthat/phases/body/image-conditioned-fit/slice.bootstrap",
+      "git_blob": "45d9a0eaf710a1196d6318f3e6e35de7d4654d41"
+    },
+    {
+      "path": "modelthat/phases/body/preserve-body-silhouette/slice.bootstrap",
+      "git_blob": "d538c84b796d348fa7d5e24f639d5d0b558424da"
+    },
+    {
+      "path": "modelthat/phases/commission/dual-proof-state/slice.bootstrap",
+      "git_blob": "e15c5809eb7bc79cf2484d7ac12ff6fd975b4357"
+    },
+    {
+      "path": "modelthat/phases/completion/honest-hidden-completion/slice.bootstrap",
+      "git_blob": "c2296762577ee90f0c4c7ee339149e69c03613f7"
+    },
+    {
+      "path": "modelthat/phases/export/export-owned-model/slice.bootstrap",
+      "git_blob": "0b3b92b818bd23db393b89dbdffeded57973fbaa"
+    },
+    {
+      "path": "modelthat/phases/eyes/eye-detail-provenance/slice.bootstrap",
+      "git_blob": "e8a2db3e944797fbf83a7c29c9d46097b6f217af"
+    },
+    {
+      "path": "modelthat/phases/eyes/eyelid-tear-interface/slice.bootstrap",
+      "git_blob": "702a1d90430f503b6ecf60e2aed45826ce1ff8b9"
+    },
+    {
+      "path": "modelthat/phases/eyes/lashes-and-wetness/slice.bootstrap",
+      "git_blob": "2e5906e9cd12b2ba1ee0156f47d009cf18da6b8c"
+    },
+    {
+      "path": "modelthat/phases/eyes/living-eye-assembly/slice.bootstrap",
+      "git_blob": "81fba3fd34d3cb320880e491fab920ed45496751"
+    },
+    {
+      "path": "modelthat/phases/eyes/preserve-eye-credibility/slice.bootstrap",
+      "git_blob": "43355cc81b8f43be132230759f42d9a892df5c53"
+    },
+    {
+      "path": "modelthat/phases/face/compare-upscale-candidates/slice.bootstrap",
+      "git_blob": "1f88025bbee9e0b8f5ebf81d85c87be828389552"
+    },
+    {
+      "path": "modelthat/phases/face/dedicated-face-branch/slice.bootstrap",
+      "git_blob": "5b386bc4fb7ca44e393e1fe1847f43b919075ad1"
+    },
+    {
+      "path": "modelthat/phases/face/preserve-face-identity/slice.bootstrap",
+      "git_blob": "0907d6ba961a639b5f46994eca66577e60b1a33d"
+    },
+    {
+      "path": "modelthat/phases/face/upscale-native-face/slice.bootstrap",
+      "git_blob": "f472f42d8bcbdeacde3d9078a20267499a693cee"
+    },
+    {
+      "path": "modelthat/phases/hair/constrained-hair-completion/slice.bootstrap",
+      "git_blob": "ce9402937f819ffe1d2cd8dbe646af3ee103ab41"
+    },
+    {
+      "path": "modelthat/phases/hair/hair-envelope/slice.bootstrap",
+      "git_blob": "c850162909823de47c172db7fc15550b02818f40"
+    },
+    {
+      "path": "modelthat/phases/hair/hair-fibres/slice.bootstrap",
+      "git_blob": "7d25472642b99036dc33c2d050b4beb7934b5cdf"
+    },
+    {
+      "path": "modelthat/phases/hair/preserve-hairline/slice.bootstrap",
+      "git_blob": "62ff7a93519843e74f4d064ddcb8c7af2e7f2127"
+    },
+    {
+      "path": "modelthat/phases/head/geometry-texture-lock/slice.bootstrap",
+      "git_blob": "b1d617121ab35cd7563dfff2dff147b81e13e98a"
+    },
+    {
+      "path": "modelthat/phases/head/high-attention-refinement/slice.bootstrap",
+      "git_blob": "dfa16ed37296d65529a31558f7d22ead7b159828"
+    },
+    {
+      "path": "modelthat/phases/head/subject-head-geometry/slice.bootstrap",
+      "git_blob": "4d157f81def84b1c9211818109ab78ed7969ef41"
+    },
+    {
+      "path": "modelthat/phases/lighting/global-light-coherence/slice.bootstrap",
+      "git_blob": "ba0826d91d2ebd0077f2f98fea9bbe1d3f863864"
+    },
+    {
+      "path": "modelthat/phases/lighting/material-candidate-comparison/slice.bootstrap",
+      "git_blob": "1e21e90f9c1332843a66b600478307fe69d70dc9"
+    },
+    {
+      "path": "modelthat/phases/lighting/muscle-light-recovery/slice.bootstrap",
+      "git_blob": "a9b540dc7f90e9db2f525d5f9c836290efe696cb"
+    },
+    {
+      "path": "modelthat/phases/lighting/preserve-light-evidence/slice.bootstrap",
+      "git_blob": "ed9376fccdbe2d29b33243af71c76c8e69254a0e"
+    },
+    {
+      "path": "modelthat/phases/lighting/preserve-source-light/slice.bootstrap",
+      "git_blob": "3aa74ccc6898a18e225abaa0f612db33b167ae18"
+    },
+    {
+      "path": "modelthat/phases/projection/confidence-aware-wrap/slice.bootstrap",
+      "git_blob": "434349715cf2a3b9e29989d24be516db6f4ef310"
+    },
+    {
+      "path": "modelthat/phases/projection/regional-projection-policy/slice.bootstrap",
+      "git_blob": "566e937589b2c2b7af769335068ed5cc3e816027"
+    },
+    {
+      "path": "modelthat/phases/proof/critical-region-scorecard/slice.bootstrap",
+      "git_blob": "bb96ab94fec20d39b9d23bfe0c465d50691f1b9c"
+    },
+    {
+      "path": "modelthat/phases/proof/material-defect-budget/slice.bootstrap",
+      "git_blob": "1a4df880daa574b6335c04ae4addb78422efd644"
+    },
+    {
+      "path": "modelthat/phases/proof/source-supervised-compare/slice.bootstrap",
+      "git_blob": "9ed7bb9452d4f461824aff6ebbe8e304687cd524"
+    },
+    {
+      "path": "modelthat/phases/render/render-owned-view/slice.bootstrap",
+      "git_blob": "bf438456937a662773eee35530397c6e8d5c72cd"
+    },
+    {
+      "path": "modelthat/phases/rig/bind-pose/slice.bootstrap",
+      "git_blob": "0aea5988bc8bb18e332d45de7e9522faf5c19477"
+    },
+    {
+      "path": "modelthat/phases/router/defect-to-engine-router/slice.bootstrap",
+      "git_blob": "2aa8f72d70a540bf299f579664ef9cf13d384f80"
+    },
+    {
+      "path": "modelthat/phases/router/eligible-routing-policy/slice.bootstrap",
+      "git_blob": "3c0d469fc8efe8fb3f2383ef395ebb24a8d13870"
+    },
+    {
+      "path": "modelthat/phases/segmentation/source-hair-mask/slice.bootstrap",
+      "git_blob": "e41f0ed635fb431f16ff19cf2d8c20125323bb52"
+    },
+    {
+      "path": "modelthat/phases/skin/governed-pbr-skin/slice.bootstrap",
+      "git_blob": "e78fa083de7b9caf56a880eb67add22e66a1a352"
+    },
+    {
+      "path": "modelthat/phases/skin/preserve-skin-detail/slice.bootstrap",
+      "git_blob": "7127ba7695ca33ab0abbfa684224e6ec94c542c8"
+    },
+    {
+      "path": "modelthat/phases/skin/regional-specular-response/slice.bootstrap",
+      "git_blob": "0a2b7a34cf7c349d3eb9bb280a79bc82e921b472"
+    },
+    {
+      "path": "modelthat/phases/skin/skin-microdetail/slice.bootstrap",
+      "git_blob": "97b07192e753ba8a479ec4cd43235c7d573f500b"
+    },
+    {
+      "path": "modelthat/phases/source/deterministic-face-roi/slice.bootstrap",
+      "git_blob": "64e3e419de5d1642913892bb20410c5c512b1538"
+    },
+    {
+      "path": "modelthat/phases/wrap/seam-neighborhood-repair/slice.bootstrap",
+      "git_blob": "4f8216c3768c802ea51fd2ec82774ea560a0cb5e"
+    },
+    {
+      "path": "modelthat/projections.json",
+      "git_blob": "256d3e0d853ca37e6e02e3790b40dabf3c92ef9e"
+    },
+    {
+      "path": "modelthat/receipts/implementation-proof.json",
+      "git_blob": "a1c92a34bdbc9f32c9225e2dafcd5d29f5f0754d"
+    },
+    {
+      "path": "modelthat/requirements.txt",
+      "git_blob": "e7cc6c178b542946a555ad07fa55b5dde3fca566"
+    },
+    {
+      "path": "modelthat/runtime.config.example.json",
+      "git_blob": "14ee4b3289273978673a8c7344ce061e87389de0"
+    },
+    {
+      "path": "modelthat/runtime/__init__.py",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "modelthat/runtime/adapters.py",
+      "git_blob": "37cb44379c08dad78877f1c66acdc6d930f29ae1"
+    },
+    {
+      "path": "modelthat/runtime/app.py",
+      "git_blob": "23934f7707637657b57a61e11cc644b824d22a2d"
+    },
+    {
+      "path": "modelthat/runtime/body_reshape_plan.py",
+      "git_blob": "14859ce2544155b3a25ce6951818f2df85cd6df5"
+    },
+    {
+      "path": "modelthat/runtime/capture_bundle.py",
+      "git_blob": "920a9d732e31ce1f688214e350fd77df79d76251"
+    },
+    {
+      "path": "modelthat/runtime/compiler.py",
+      "git_blob": "3fb77e0019ef78676705e56a168e844bae668be9"
+    },
+    {
+      "path": "modelthat/runtime/core.py",
+      "git_blob": "4b8e233c3c390cb09275efb26c29164ddde7dc5a"
+    },
+    {
+      "path": "modelthat/runtime/coverage_status.py",
+      "git_blob": "cde9519ed17b2db3c282eaf6a2cc791ae96a6e71"
+    },
+    {
+      "path": "modelthat/runtime/execution.py",
+      "git_blob": "44b823d9fdc5c2412f583334b85ffb3ab81930dd"
+    },
+    {
+      "path": "modelthat/runtime/face_pieces.py",
+      "git_blob": "6aa865b0850f32e3b9e41710d428c5fe9eac3938"
+    },
+    {
+      "path": "modelthat/runtime/hello.py",
+      "git_blob": "c95fe2eff86856dd082e9506a83b664283c1b6fe"
+    },
+    {
+      "path": "modelthat/runtime/integration.py",
+      "git_blob": "152443b87d66edeb4bdecc634fee7d070be4cedf"
+    },
+    {
+      "path": "modelthat/runtime/piece_icons.py",
+      "git_blob": "cc8ea03886ea860e61140d948af00b6713ef314f"
+    },
+    {
+      "path": "modelthat/runtime/proof.py",
+      "git_blob": "517d2f5b9e4ba17f5310888f44540080bd1f7f13"
+    },
+    {
+      "path": "modelthat/runtime/search.py",
+      "git_blob": "079a9d11108c61cf2b331b760399e389ff627863"
+    },
+    {
+      "path": "modelthat/runtime/server.py",
+      "git_blob": "983145f11924e199a3097e8fe346a63e0de2baa2"
+    },
+    {
+      "path": "modelthat/runtime/source_origins.py",
+      "git_blob": "1e01334918d8a64ed25f8275bd44f0a8a7f60483"
+    },
+    {
+      "path": "modelthat/runtime/stock_people.py",
+      "git_blob": "6866c0eac0407e17d16e3ec1433f381c6a965946"
+    },
+    {
+      "path": "modelthat/runtime/store.py",
+      "git_blob": "e2be1dc4c5736bbac28ae7034e074fdc23079da3"
+    },
+    {
+      "path": "modelthat/runtime/wordpress.py",
+      "git_blob": "b4779797a7c4eb29d1d5a0b6b3fa51d71a5addc9"
+    },
+    {
+      "path": "modelthat/tests/browser_smoke.py",
+      "git_blob": "30f32a3df918256c2ea96be7e9f5c6bcbcbec701"
+    },
+    {
+      "path": "modelthat/tests/fixtures/checked-coverage-generated.json",
+      "git_blob": "062c326bed3626482d3b4743131782448608a079"
+    },
+    {
+      "path": "modelthat/tests/test_ai_start.py",
+      "git_blob": "5ad9f83a4e5e874a9abe721d7a8d612110ec8387"
+    },
+    {
+      "path": "modelthat/tests/test_body_reshape_plan.py",
+      "git_blob": "ab4e1a95de75445ecc1431396ccb32b11bd0c908"
+    },
+    {
+      "path": "modelthat/tests/test_capture_bundle.py",
+      "git_blob": "95c9861f3613f9808d54a5e00f6b8953020ab1d1"
+    },
+    {
+      "path": "modelthat/tests/test_comfy_transport.py",
+      "git_blob": "9740b79643899f2fb1ec2a2bdec8c88d5041925b"
+    },
+    {
+      "path": "modelthat/tests/test_coverage_status.py",
+      "git_blob": "5fc2279cc255b21b853c58b62945104be0899229"
+    },
+    {
+      "path": "modelthat/tests/test_experiments.py",
+      "git_blob": "466993aa86fb8963424d910e0ce9bd3c6f40baf7"
+    },
+    {
+      "path": "modelthat/tests/test_face_pieces.py",
+      "git_blob": "c9db26d32334bab68785b897a1ee00f52b6737be"
+    },
+    {
+      "path": "modelthat/tests/test_hello_actions.py",
+      "git_blob": "66906451b4465c359445b9e5e05ec611f119f709"
+    },
+    {
+      "path": "modelthat/tests/test_hello_controls.py",
+      "git_blob": "220e95a37be5e75aa95818f9d44b782c56827747"
+    },
+    {
+      "path": "modelthat/tests/test_hello_dom.py",
+      "git_blob": "1aec0e37b5702f9792b06d14cd5999a93ef60125"
+    },
+    {
+      "path": "modelthat/tests/test_hello_surface.py",
+      "git_blob": "fc76518ba375b6e62ac5da400838f11f22a9f0ea"
+    },
+    {
+      "path": "modelthat/tests/test_integration.py",
+      "git_blob": "611cc731a095f6a275bb8d19d904eddeb8681dd1"
+    },
+    {
+      "path": "modelthat/tests/test_owner_spawn.py",
+      "git_blob": "f310aed0a88dc8260a2729fd33866dd6ab05219f"
+    },
+    {
+      "path": "modelthat/tests/test_piece_icons.py",
+      "git_blob": "15f1f60be371414fd5a9532c0ddc2bb2ece9fa72"
+    },
+    {
+      "path": "modelthat/tests/test_runtime.py",
+      "git_blob": "744fb5cc37abb6d695ef4554826000c7cd2ddd46"
+    },
+    {
+      "path": "modelthat/tests/test_source_origins.py",
+      "git_blob": "99d415aff0fbe546270b2334bed13ea403dff0a9"
+    },
+    {
+      "path": "modelthat/tests/test_stock_people.py",
+      "git_blob": "38c5a321b0c327d32ee2f94267151ffda8b3b901"
+    },
+    {
+      "path": "modelthat/web/index.html",
+      "git_blob": "9671700ae4d728af5f14eee65d26be66d6d3adcd"
+    },
+    {
+      "path": "modelthat/web/modelthat.css",
+      "git_blob": "519516013d9884e39b62afac72d66a7b9a2a9099"
+    },
+    {
+      "path": "modelthat/web/modelthat.js",
+      "git_blob": "2b61276a2b7a1bdadd6a881c8ea2b0fce849891f"
+    },
+    {
+      "path": "modelthat/wordpress/cli.php",
+      "git_blob": "ae5bda2bca94fd00b44cdb6fe95c239af562424c"
+    },
+    {
+      "path": "modelthat/wordpress/modelthat.php",
+      "git_blob": "661f0c774fa6fc2b0e7a484338791fd36f8ce6ea"
+    },
+    {
+      "path": "modelthat/wordpress/widget.php",
+      "git_blob": "e665ee8106d9cbf7c102299f52a921ab0710a74e"
+    },
+    {
+      "path": "scripts/modelthat-serve.sh",
+      "git_blob": "5332602ca58f1dfac1635ccbf2825545edd31e02"
+    }
+  ]
+}
