@@ -1,0 +1,14 @@
+HOLD: Owner tool held the operation. Read slice-that-build.json in the retained run.
+Traceback (most recent call last):
+  File "/workspace/scratch/213ea650304b/Human-Foundry-Commissioning/tools/rehearse.py", line 14, in <module>
+    r=creation_service.rehearse(b,(root/'contracts/Blueprint.json').read_bytes())
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/213ea650304b/Human-Foundry-Commissioning/evidence/foundry-run/source/Foundry-Creation/Tools/creation_service.py", line 50, in rehearse
+    bins=bench.build_go();_,sm=b.call([bins['slice-that'],'--lossless',r/'Blueprint.json',r/'SliceBundle'],b.ROOT,r/'SliceTHAT.json');_,rm=b.call([bins['seed-that'],'--restore',r/'SliceBundle',r/'Restored.json'],b.ROOT,r/'SeedTHAT.json')
+         ^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/213ea650304b/Human-Foundry-Commissioning/evidence/foundry-run/source/Foundry-Creation/Tools/bench.py", line 83, in build_go
+    call(['go','build','-trimpath','-o',binary,'.'],OWNER/name/'engine',cache/(name+'-build.json'),180)
+  File "/workspace/scratch/213ea650304b/Human-Foundry-Commissioning/evidence/foundry-run/source/Foundry-Creation/Tools/bench.py", line 48, in call
+    if p.returncode:raise ValueError('Owner tool held the operation. Read '+log.name+' in the retained run.')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Owner tool held the operation. Read slice-that-build.json in the retained run.

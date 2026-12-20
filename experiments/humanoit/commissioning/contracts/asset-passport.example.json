@@ -1,0 +1,9 @@
+{
+  "schema": "avery.real-human.source/v1",
+  "asset": "/absolute/path/to/your/source.glb",
+  "sha256": "REPLACE_WITH_REAL_SHA256",
+  "provenance": "consented_scan",
+  "owner_authorized": false,
+  "source_rights": "Describe actual consent or license evidence retained locally",
+  "measured_height_m": null
+}

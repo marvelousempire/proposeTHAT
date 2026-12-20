@@ -1,0 +1,148 @@
+{
+  "schema": "boom.operations-order/v1-candidate",
+  "id": "BOOM-988E37B955A7",
+  "expanded_name": "Bootstrap Operations Order Manifest",
+  "status": "proposed-not-authorized-not-executed",
+  "order_type": "idea-not-sale",
+  "input_sha256": "988e37b955a7bbcdd979c799fb610664d3a88815e7490394749e41d59592ec20",
+  "may_execute": false,
+  "requires_human_review": true,
+  "sequencing_owner": "SequenceTHAT",
+  "assembly_owner": "MakeWAY",
+  "execution_owner": "Automata",
+  "steps": [
+    {
+      "id": "step-01",
+      "action": "Receive the exact creation blueprint",
+      "expected_result": "MakeWAY produces a held construction order",
+      "depends_on": [],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Receive the exact creation blueprint",
+        "expected_result": "MakeWAY produces a held construction order",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-02",
+      "action": "Inspect original component settings and owner references",
+      "expected_result": "Local product scope is explicit",
+      "depends_on": [
+        "step-01"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Inspect original component settings and owner references",
+        "expected_result": "Local product scope is explicit",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-03",
+      "action": "Decompose the blueprint through SliceTHAT",
+      "expected_result": "The lossless bundle preserves every byte",
+      "depends_on": [
+        "step-02"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Decompose the blueprint through SliceTHAT",
+        "expected_result": "The lossless bundle preserves every byte",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-04",
+      "action": "Restore through SeedTHAT",
+      "expected_result": "The restored blueprint matches the original",
+      "depends_on": [
+        "step-03"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Restore through SeedTHAT",
+        "expected_result": "The restored blueprint matches the original",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-05",
+      "action": "Retain evidence for Workflow Manifesto",
+      "expected_result": "Native domain effects and certificate remain held",
+      "depends_on": [
+        "step-04"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Retain evidence for Workflow Manifesto",
+        "expected_result": "Native domain effects and certificate remain held",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    }
+  ]
+}

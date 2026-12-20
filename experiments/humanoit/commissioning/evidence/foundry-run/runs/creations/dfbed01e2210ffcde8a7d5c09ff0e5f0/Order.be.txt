@@ -1,0 +1,6 @@
+Receive the exact creation blueprint; MakeWAY produces a held construction order
+Inspect original component settings and owner references; Local product scope is explicit
+Decompose the blueprint through SliceTHAT; The lossless bundle preserves every byte
+Restore through SeedTHAT; The restored blueprint matches the original
+Retain evidence for Workflow Manifesto; Native domain effects and certificate remain held
+# Blueprint SHA-256 dfbed01e2210ffcde8a7d5c09ff0e5f0a43abcbf7c4aa3378ab8f1b9d0ca86ea

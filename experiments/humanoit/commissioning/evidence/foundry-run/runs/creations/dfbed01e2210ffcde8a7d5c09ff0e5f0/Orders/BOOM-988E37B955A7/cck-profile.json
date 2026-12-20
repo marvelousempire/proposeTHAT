@@ -1,0 +1,168 @@
+{
+  "schema": "cckthat.profile/v1-candidate",
+  "profile_id": "BOOM-988E37B955A7",
+  "artifact_kind": "BOOM order certificate",
+  "owner": "CCKTHAT",
+  "status": "candidate-not-registered",
+  "input": {
+    "type": "raw-text",
+    "original_sha256": "988e37b955a7bbcdd979c799fb610664d3a88815e7490394749e41d59592ec20"
+  },
+  "fields": [
+    {
+      "id": "original_instructions",
+      "label": "Instructions",
+      "type": "longtext",
+      "required": true,
+      "value": "Receive the exact creation blueprint; MakeWAY produces a held construction order\nInspect original component settings and owner references; Local product scope is explicit\nDecompose the blueprint through SliceTHAT; The lossless bundle preserves every byte\nRestore through SeedTHAT; The restored blueprint matches the original\nRetain evidence for Workflow Manifesto; Native domain effects and certificate remain held\n# Blueprint SHA-256 dfbed01e2210ffcde8a7d5c09ff0e5f0a43abcbf7c4aa3378ab8f1b9d0ca86ea\n"
+    },
+    {
+      "id": "steps",
+      "label": "MicroSlices",
+      "type": "ordered-cards",
+      "required": true,
+      "value": [
+        {
+          "id": "step-01",
+          "action": "Receive the exact creation blueprint",
+          "expected_result": "MakeWAY produces a held construction order",
+          "depends_on": [],
+          "input": {
+            "type": "raw-text",
+            "required": true
+          },
+          "output": {
+            "type": "evidence-receipt",
+            "required": true
+          },
+          "status": "held-for-authorization",
+          "semantic_node": {
+            "formula": "R = A(I, S)",
+            "intent": null,
+            "state": null,
+            "action": "Receive the exact creation blueprint",
+            "expected_result": "MakeWAY produces a held construction order",
+            "observed_result": null,
+            "verified": false,
+            "requires_scribble_preflight": true
+          }
+        },
+        {
+          "id": "step-02",
+          "action": "Inspect original component settings and owner references",
+          "expected_result": "Local product scope is explicit",
+          "depends_on": [
+            "step-01"
+          ],
+          "input": {
+            "type": "raw-text",
+            "required": true
+          },
+          "output": {
+            "type": "evidence-receipt",
+            "required": true
+          },
+          "status": "held-for-authorization",
+          "semantic_node": {
+            "formula": "R = A(I, S)",
+            "intent": null,
+            "state": null,
+            "action": "Inspect original component settings and owner references",
+            "expected_result": "Local product scope is explicit",
+            "observed_result": null,
+            "verified": false,
+            "requires_scribble_preflight": true
+          }
+        },
+        {
+          "id": "step-03",
+          "action": "Decompose the blueprint through SliceTHAT",
+          "expected_result": "The lossless bundle preserves every byte",
+          "depends_on": [
+            "step-02"
+          ],
+          "input": {
+            "type": "raw-text",
+            "required": true
+          },
+          "output": {
+            "type": "evidence-receipt",
+            "required": true
+          },
+          "status": "held-for-authorization",
+          "semantic_node": {
+            "formula": "R = A(I, S)",
+            "intent": null,
+            "state": null,
+            "action": "Decompose the blueprint through SliceTHAT",
+            "expected_result": "The lossless bundle preserves every byte",
+            "observed_result": null,
+            "verified": false,
+            "requires_scribble_preflight": true
+          }
+        },
+        {
+          "id": "step-04",
+          "action": "Restore through SeedTHAT",
+          "expected_result": "The restored blueprint matches the original",
+          "depends_on": [
+            "step-03"
+          ],
+          "input": {
+            "type": "raw-text",
+            "required": true
+          },
+          "output": {
+            "type": "evidence-receipt",
+            "required": true
+          },
+          "status": "held-for-authorization",
+          "semantic_node": {
+            "formula": "R = A(I, S)",
+            "intent": null,
+            "state": null,
+            "action": "Restore through SeedTHAT",
+            "expected_result": "The restored blueprint matches the original",
+            "observed_result": null,
+            "verified": false,
+            "requires_scribble_preflight": true
+          }
+        },
+        {
+          "id": "step-05",
+          "action": "Retain evidence for Workflow Manifesto",
+          "expected_result": "Native domain effects and certificate remain held",
+          "depends_on": [
+            "step-04"
+          ],
+          "input": {
+            "type": "raw-text",
+            "required": true
+          },
+          "output": {
+            "type": "evidence-receipt",
+            "required": true
+          },
+          "status": "held-for-authorization",
+          "semantic_node": {
+            "formula": "R = A(I, S)",
+            "intent": null,
+            "state": null,
+            "action": "Retain evidence for Workflow Manifesto",
+            "expected_result": "Native domain effects and certificate remain held",
+            "observed_result": null,
+            "verified": false,
+            "requires_scribble_preflight": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "label": "Order status",
+      "type": "text",
+      "required": true,
+      "value": "proposed-not-authorized-not-executed"
+    }
+  ]
+}
