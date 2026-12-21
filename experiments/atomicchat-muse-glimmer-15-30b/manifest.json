@@ -1,0 +1,48 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "atomicchat-muse-glimmer-15-30b",
+  "review_date": "2026-12-21",
+  "kind": "local-llm-gguf",
+  "status": "approved-bounded-trial-hold-awaiting-owner-runtime-and-artifact-proof",
+  "upstream": {
+    "repository": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "revision": "726ee5fe760f14ab5cc2e28851e680cf5bdf96a9",
+    "license": "Apache-2.0 listed; exact license and artifact checksum verification pending"
+  },
+  "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+  "size_class": "30B (publisher hub reports 28B parameters)",
+  "candidate_quantizations": [
+    {
+      "quant": "Q4_K_M",
+      "approx_gb": 16.94
+    },
+    {
+      "quant": "Q5_K_M",
+      "approx_gb": 19.81
+    },
+    {
+      "quant": "Q6_K",
+      "approx_gb": 22.87
+    },
+    {
+      "quant": "Q8_0",
+      "approx_gb": 29.61
+    }
+  ],
+  "vision_projector_gb": 3.85,
+  "notes": "Publisher file sizes only. Standard model must be pinned and compared; exact hashes not yet retrieved. No model download in this environment.",
+  "recommended_first_quant": "Q4_K_M",
+  "target_candidates": [
+    "FiveMac M5 Max",
+    "DGX Spark"
+  ],
+  "hardware_verified": false,
+  "installed": false,
+  "tested": false,
+  "quality_measured": false,
+  "unsloth_training_compatibility": "unknown; GGUF is inference format",
+  "door": null,
+  "port": null,
+  "production_default_changed": false
+}
