@@ -1,0 +1,172 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "atomicchat-muse-glimmer-15-30b",
+  "recorded_at": "2026-12-21",
+  "provenance": "Operator approved bounded trial following issue #58; proposals only, no installed or tested feature.",
+  "recommendations": [
+    {
+      "id": "atomicchat-muse-glimmer-15-30b-r01",
+      "title": "Verified model intake",
+      "role": "Pin standard and modified releases",
+      "result": "Full hashes, license and local manifest",
+      "owners": [
+        "Nephew",
+        "ModelTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/atomicchat-muse-glimmer-15-30b/review.md",
+      "why": "Candidate identified in source review; independently qualify before adoption.",
+      "next_test": "Review exact files and upstream licenses; reuse intake integrity procedure",
+      "receiving": {
+        "function_owner": "Nephew",
+        "result_owner": "Niece One / independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "atomicchat-muse-glimmer-15-30b-r02",
+      "title": "FiveMac local text",
+      "role": "Compare local Q4 and Q6 against incumbent",
+      "result": "Accuracy, warm/cold latency, memory, tokens/sec",
+      "owners": [
+        "ModelTHAT",
+        "ClusterTHAT",
+        "FiveMac"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/atomicchat-muse-glimmer-15-30b/review.md",
+      "why": "Candidate identified in source review; independently qualify before adoption.",
+      "next_test": "Confirm headroom and compatible installed runtime; run fixed benign text fixtures",
+      "receiving": {
+        "function_owner": "ModelTHAT",
+        "result_owner": "Niece One / independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "atomicchat-muse-glimmer-15-30b-r03",
+      "title": "DGX local text",
+      "role": "Evaluate independent CUDA candidate",
+      "result": "Same-workload quality, latency and memory without displacing protected service",
+      "owners": [
+        "ClusterTHAT",
+        "DGX Spark"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/atomicchat-muse-glimmer-15-30b/review.md",
+      "why": "Candidate identified in source review; independently qualify before adoption.",
+      "next_test": "Verify architecture support and real resource reserve before launch",
+      "receiving": {
+        "function_owner": "ClusterTHAT",
+        "result_owner": "Niece One / independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "atomicchat-muse-glimmer-15-30b-r04",
+      "title": "Private image interpretation",
+      "role": "Test matching visual projector",
+      "result": "Labeled screenshot and diagram correctness, hallucination rate",
+      "owners": [
+        "CameraTHAT",
+        "Foundry"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/atomicchat-muse-glimmer-15-30b/review.md",
+      "why": "Candidate identified in source review; independently qualify before adoption.",
+      "next_test": "Use owned synthetic labeled images; compare standard and modified versions",
+      "receiving": {
+        "function_owner": "CameraTHAT",
+        "result_owner": "Niece One / independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "atomicchat-muse-glimmer-15-30b-r05",
+      "title": "Speculative decoding",
+      "role": "Compare optional DFlash-2 to target-only",
+      "result": "Latency, throughput, draft acceptance, quality parity",
+      "owners": [
+        "SAH",
+        "BenchmarkTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/atomicchat-muse-glimmer-15-30b/review.md",
+      "why": "Candidate identified in source review; independently qualify before adoption.",
+      "next_test": "Pin drafter and supported runtime; text-only comparison first",
+      "receiving": {
+        "function_owner": "SAH",
+        "result_owner": "Niece One / independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "atomicchat-muse-glimmer-15-30b-r06",
+      "title": "Brain-power swap",
+      "role": "Use isolated replaceable model route",
+      "result": "Structured output, no loss of memory, reversible selection",
+      "owners": [
+        "AVERY good Brain",
+        "ClusterTHAT",
+        "Hermes"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/atomicchat-muse-glimmer-15-30b/review.md",
+      "why": "Candidate identified in source review; independently qualify before adoption.",
+      "next_test": "Test candidate endpoint through existing adapter with no production config changes",
+      "receiving": {
+        "function_owner": "AVERY good Brain",
+        "result_owner": "Niece One / independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "atomicchat-muse-glimmer-15-30b-r07",
+      "title": "Authority and privacy",
+      "role": "Separate output from permissions",
+      "result": "No unapproved actions or private data egress",
+      "owners": [
+        "Approval Engine",
+        "PII Dye"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/atomicchat-muse-glimmer-15-30b/review.md",
+      "why": "Candidate identified in source review; independently qualify before adoption.",
+      "next_test": "Test with synthetic fixtures, no secrets or tools; verify blocked egress and denied permissions",
+      "receiving": {
+        "function_owner": "Approval Engine",
+        "result_owner": "Niece One / independent owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "atomicchat-muse-glimmer-15-30b-r08",
+      "title": "Independent acceptance",
+      "role": "Repeat benchmark and record limitation",
+      "result": "Cold/warm and concurrent p50/p95/p99, quality and rollback proof",
+      "owners": [
+        "SAH",
+        "TWO",
+        "Niece",
+        "Paid In Full"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/atomicchat-muse-glimmer-15-30b/review.md",
+      "why": "Candidate identified in source review; independently qualify before adoption.",
+      "next_test": "Independently repeat exact pinned comparison before any route admission",
+      "receiving": {
+        "function_owner": "SAH",
+        "result_owner": "Niece One / independent owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
