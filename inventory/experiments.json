@@ -1,12 +1,12 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 47,
+  "count": 48,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
     "Games": 1,
-    "Models": 6,
+    "Models": 7,
     "Security": 3,
     "Skills": 1,
     "Tools & applications": 32
@@ -59,6 +59,18 @@
       "tested": false,
       "folder": "experiments/artcraft-adobe-suite/",
       "record": "records/artcraft-adobe-suite.v2.json"
+    },
+    {
+      "id": "atomicchat-muse-glimmer-15-30b",
+      "category": "Models",
+      "kind": "local-llm-gguf",
+      "source": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "review_date": "2026-12-21",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/atomicchat-muse-glimmer-15-30b/",
+      "record": "records/atomicchat-muse-glimmer-15-30b.v2.json"
     },
     {
       "id": "avery-eye-setting-to-actor",
