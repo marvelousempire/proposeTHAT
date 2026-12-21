@@ -1,0 +1,40 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "nvidia-noca",
+  "kind": "software",
+  "review_date": "2026-12-21",
+  "status": "approved-bounded-terminal-lab-passed-full-receiving-hold",
+  "upstream": {
+    "url": "https://github.com/NVIDIA/NOCA",
+    "revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+    "license": "Apache-2.0 (root only; dependency closure pending)"
+  },
+  "role": "Selective standalone controllers behind existing computer-use and owner permissions",
+  "expected_result": "Actual independent result on each authorized disposable target",
+  "existing_owners": [
+    "HermesTHAT",
+    "AVERY good Brain",
+    "app-approval-engine",
+    "Automata",
+    "PlanetTHAT",
+    "ClusterTHAT",
+    "SAH",
+    "TWO",
+    "LedgerTHAT",
+    "Oh Negative",
+    "ACT V5",
+    "MakeWAY",
+    "Pineal"
+  ],
+  "installed": false,
+  "tested": true,
+  "test_scope": "23 exact upstream terminal ASGI, Bash and filesystem checks in restricted Linux namespace; no full product install",
+  "hardware_verified": false,
+  "output_verified": false,
+  "local_first_required": true,
+  "cloud_inference_allowed": false,
+  "private_data_egress_allowed": false,
+  "default_service_changed": false,
+  "door": null,
+  "port": null
+}

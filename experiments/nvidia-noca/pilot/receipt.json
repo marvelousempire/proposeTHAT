@@ -1,0 +1,58 @@
+{
+  "checks": [
+    "host home and workspace absent",
+    "no effective capabilities and no new privileges",
+    "fresh PID namespace",
+    "memory CPU and file limits",
+    "bounded temporary filesystem",
+    "external network unavailable",
+    "unauthenticated rejected",
+    "wrong credential rejected",
+    "docs protected",
+    "real application health",
+    "real bash command returned",
+    "actual file effect independently read",
+    "real upstream file read",
+    "upstream file write",
+    "host workspace inaccessible",
+    "host runtime read-only",
+    "real nonzero shell result",
+    "async accepted",
+    "async result observed",
+    "timeout returned failure",
+    "prior file unchanged after timeout",
+    "new shell returns distinct result",
+    "fixture shell closed"
+  ],
+  "dependencies": {
+    "fastapi": "0.141.1",
+    "httpx": "0.28.1",
+    "pydantic": "2.13.4",
+    "uvicorn": "0.52.1"
+  },
+  "fixed_command_ms_single_observation": 203.53,
+  "passed": 23,
+  "python": "3.12.16",
+  "revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+  "scope": "upstream terminal ASGI and real sandbox Bash/file actions; no HTTPS socket, OpenShell, desktop, browser, model, or production Approval Engine",
+  "observed_at": "2026-12-21",
+  "environment": "isolated Linux x86_64 test environment; not FiveMac or DGX",
+  "source_blob_count": 25,
+  "namespace_teardown_verified": true,
+  "evidence_basis": "direct real upstream ASGI application and Bash subprocess; independent fixture bytes read by test harness",
+  "full_dependency_set_qualified": false,
+  "aggregate_resource_cap_verified": false,
+  "tls_listener_tested": false,
+  "production_approval_verified": false,
+  "physical_owners_received": false,
+  "clean_repeat": {
+    "passed": 23,
+    "fixed_command_ms_single_observation": 204.04,
+    "same_checks": true,
+    "teardown_verified": true
+  },
+  "source_refusal_checks": {
+    "modified_blob_refused": true,
+    "unexpected_file_refused": true
+  }
+}

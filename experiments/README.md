@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**48 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -44,6 +44,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [meep squared spark](../experiments/meep-squared-spark/) · [record](../records/meep-squared-spark.v2.json) | [upstream](https://github.com/thinkube/meepsquared) | HOLD | Unverified | Unverified |
 | Tools & applications | [mlx tune 0 6 0](../experiments/mlx-tune-0-6-0/) · [record](../records/mlx-tune-0-6-0.v2.json) | [upstream](https://github.com/ARahim3/mlx-tune) | HOLD | Unverified | Unverified |
 | Tools & applications | [nas preferred gateway eth0](../experiments/nas-preferred-gateway-eth0/) · [record](../records/nas-preferred-gateway-eth0.v2.json) | [upstream](https://gitmore.app/averygoodman/yousirjuan) | HOLD | Unverified | Unverified |
+| Tools & applications | [nvidia noca](../experiments/nvidia-noca/) · [record](../records/nvidia-noca.v2.json) | [upstream](https://github.com/NVIDIA/NOCA) | HOLD | Unverified | Verified |
 | Tools & applications | [omarchy](../experiments/omarchy/) · [record](../records/omarchy.v2.json) | [upstream](https://github.com/omacom/omarchy) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [osint4all](../experiments/osint4all/) · [record](../records/osint4all.v2.json) | [upstream](https://osint4all.com/) | HOLD | Unverified | Unverified |
 | Tools & applications | [pineal hw verification 20261125](../experiments/pineal-hw-verification-20261125/) · [record](../records/pineal-hw-verification-20261125.v2.json) | [upstream](https://gitmore.app/boss/clusterthat) | HOLD | Unverified | Unverified |

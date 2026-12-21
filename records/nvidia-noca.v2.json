@@ -1,0 +1,323 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "nvidia-noca",
+    "kind": "software",
+    "source": "https://github.com/NVIDIA/NOCA",
+    "reviewed_at": "2026-12-21",
+    "upstream_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+    "license": "Apache-2.0 (root only; dependency closure pending)",
+    "prior_reviews": [
+      "experiments/nvidia-noca/review.md",
+      "experiments/hermes-cua-driver/review.md",
+      "https://github.com/marvelousempire/proposeTHAT/issues/61"
+    ]
+  },
+  "function_result": {
+    "role": "Selective standalone controllers behind existing computer-use and owner permissions",
+    "expected_result": "Actual independent result on each authorized disposable target",
+    "acceptance": [
+      "Compare against actual existing owners and observe one reproducible useful output",
+      "Apply docs/OH-NEGATIVE-PREPARATION.md using freshly reviewed, pinned Oh Negative source; ACT V5 remains a supported surface",
+      "Define bounded MicroSlices with Particular Frequency settings, owner, inputs, outputs, dependencies, refusal, recovery and observable evidence",
+      "Review all current Oh Negative capabilities for supported reuse and record applicability, reasons and evidence; unverified receivers and behavior remain on HOLD"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "HermesTHAT",
+      "AVERY good Brain",
+      "app-approval-engine",
+      "Automata",
+      "PlanetTHAT",
+      "ClusterTHAT",
+      "SAH",
+      "TWO",
+      "LedgerTHAT",
+      "Oh Negative",
+      "ACT V5",
+      "MakeWAY",
+      "Pineal"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "Original Hermes CUA candidate recorded; no current native proof",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/hermes-cua-driver/review.md",
+          "observed_at": "2026-12-21"
+        }
+      }
+    ],
+    "open_owners": [
+      "Verify all original product owners and accepted runtime evidence",
+      "Refresh Oh Negative source and capability inventory with exact revisions and observation dates; verify ACT V5 receiver support separately",
+      "Preserve Pineal knowledge and matrix ownership and ClusterTHAT runtime placement; preparation creates no replacement owner"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Original terminal app executed real Bash in the bounded fixture, verified file bytes and refusal/recovery",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/nvidia-noca/pilot/receipt.json",
+          "observed_at": "2026-12-21"
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Existing original approval, Brain, CUA and orchestration owners retain authority; native connection not established by this experiment",
+        "evidence": {
+          "state": "unknown",
+          "reference": "experiments/nvidia-noca/receiving.md",
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Computer-use control",
+      "Existing agent and model routing"
+    ],
+    "reusable_parts": [
+      "Desktop observation",
+      "Browser control",
+      "Terminal and file control",
+      "Lite/direct adapter",
+      "Isolation",
+      "Action approvals",
+      "Model placement",
+      "Evidence and recovery",
+      "Multi-target routing",
+      "Oh Negative cartridge"
+    ]
+  },
+  "hardware": {
+    "authority": "NetworkTHAT/YouSirJuan current physical readings still needed; lab is isolated Linux x86_64, not fleet",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured Apple Silicon runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured NVIDIA GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Reviewed upstream terminal controller source subset, Python 3.12, FastAPI, Pydantic, httpx, Bash; exact tested versions in receipt",
+      "Full upstream dependency lock and license closure, TLS, platform controllers and protected OpenShell owner pending"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "Original Python ASGI controller, no network socket in lab",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current toolchain and host availability unverified"
+      },
+      {
+        "id": "dgx-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current configuration and service contention unverified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Workload partition and service coordination unverified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Network, staged transfer and owner outputs unmeasured"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No verified cross-vendor model sharding; irrelevant to non-model candidates unless later justified"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No model or program placement qualified from source metadata"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Target account authority exceeds agent sandbox if not constrained",
+      "Persistent shell shared across callers; timeout and cancel may leave descendants",
+      "Full dependency lock, physical sandbox and target admission unknown"
+    ],
+    "data_boundary": "Synthetic fixture only, no model, no network listener or real user files; no claims about production",
+    "authorization": "pending",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/nvidia-noca",
+    "setup_state": "prepared",
+    "test_state": "passed",
+    "test_plan": [
+      "Pin exact source, license and dependency closure",
+      "Refresh current Oh Negative owner source and capability inventory; record reuse, adapt, blocked or not-applicable with a reason and source evidence for each capability",
+      "Prepare Oh Negative first and retain ACT V5 support under docs/OH-NEGATIVE-PREPARATION.md; keep source preparation separate from accepted receiver execution",
+      "Describe and review each MicroSlice's Particular Frequency settings, owner, inputs, outputs, dependencies, refusal, recovery and evidence before any execution",
+      "Compare current owners and hardware; retain Pineal knowledge and matrices and ClusterTHAT placement authority",
+      "Run isolated original-behavior check only through an authorized existing owner",
+      "Prove same-work result and recovery with exact output receipts before qualifying any surface or runtime",
+      "23 upstream ASGI sandbox checks passed; isolated actual Bash and file behavior only",
+      "Real AAE owner grant, TLS, original Hermes comparison, desktop/browser, model and physical receiving remain held"
+    ],
+    "rollback": "No production effect; abandon isolated experiment only"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Approved pilot passed narrow terminal fixture; canonical Forge, full dependencies, actual approval integration, independent council, FiveMac/DGX and other controllers remain unresolved",
+    "next_action": "Follow receiving.md on authorized canonical Forge; qualify protected target and real owner authorization before installation",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "https://github.com/NVIDIA/NOCA/commit/532a0fc983640b6540d47e6d6e0007792c27620c",
+      "observed_at": "2026-12-21"
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "verified",
+      "reference": "experiments/nvidia-noca/pilot/receipt.json",
+      "observed_at": "2026-12-21"
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}
