@@ -1,0 +1,12 @@
+{
+  "schema": "opentick-qualification-fixtures/v1",
+  "synthetic_only": true,
+  "cases": [
+    {"id":"sma-3","closes":[10,12,14,16],"period":3,"expected":[12,14]},
+    {"id":"ema-3","closes":[10,12,14,16],"period":3,"expected":[12,14]},
+    {"id":"rsi-flat","closes":[10,10,10,10],"period":3,"expected":[50]},
+    {"id":"rsi-rising","closes":[10,11,12,13],"period":3,"expected":[100]},
+    {"id":"gap-first-real-trade","previous_close":100,"first_trade":110,"expected_open":110},
+    {"id":"micro-dollar-exactness","price_micro":"1000000000000000","quantity_micro":"999999999999999","expected_notional_micro":"999999999999999000000000"}
+  ]
+}
