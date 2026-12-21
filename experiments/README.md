@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**48 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -15,6 +15,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Design & media | [comfyui photoshoot](../experiments/comfyui-photoshoot/) · [record](../records/comfyui-photoshoot.v2.json) | [upstream](https://github.com/ralksta/ComfyUI-Photoshoot) | HOLD | Unverified | Unverified |
 | Design & media | [kokonutui](../experiments/kokonutui/) · [record](../records/kokonutui.v2.json) | [upstream](https://github.com/kokonut-labs/kokonutui) | RESEARCH | Unverified | Unverified |
 | Games | [awesome gamedev agent skills](../experiments/awesome-gamedev-agent-skills/) · [record](../records/awesome-gamedev-agent-skills.v2.json) | [upstream](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | HOLD | Unverified | Unverified |
+| Models | [atomicchat muse glimmer 15 30b](../experiments/atomicchat-muse-glimmer-15-30b/) · [record](../records/atomicchat-muse-glimmer-15-30b.v2.json) | [upstream](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) | HOLD | Unverified | Unverified |
 | Models | [hermes local model lineup](../experiments/hermes-local-model-lineup/) · [record](../records/hermes-local-model-lineup.v2.json) | [upstream](https://github.com/unslothai/unsloth) | RESEARCH | Unverified | Unverified |
 | Models | [inkling 2 mini](../experiments/inkling-2-mini/) · [record](../records/inkling-2-mini.v2.json) | [upstream](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | TEST | Verified | Verified |
 | Models | [penclaw glm 5 3 offensive cyber](../experiments/penclaw-glm-5-3-offensive-cyber/) · [record](../records/penclaw-glm-5-3-offensive-cyber.v2.json) | [upstream](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber) | HOLD | Unverified | Unverified |
