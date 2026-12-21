@@ -1,0 +1,412 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "atomicchat-muse-glimmer-15-30b",
+    "kind": "model",
+    "source": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "reviewed_at": "2026-12-21",
+    "upstream_revision": "726ee5fe760f14ab5cc2e28851e680cf5bdf96a9",
+    "license": "Apache-2.0 (publisher listing; exact file review pending)",
+    "prior_reviews": [
+      "https://github.com/marvelousempire/proposeTHAT/issues/58",
+      "experiments/atomicchat-muse-glimmer-15-30b/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Qualification of replaceable local text and image inference",
+    "expected_result": "Measured comparison of standard and modified weights, visual accuracy and chat latency without changing production routes",
+    "acceptance": [
+      "Verify pinned full-file hashes and license",
+      "Independent same-workload accuracy/latency/memory comparison",
+      "No production route changes; prove denial of private data egress and unapproved tool access"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "Nephew model intake",
+      "ModelTHAT",
+      "ClusterTHAT",
+      "Hermes/Hello",
+      "SAH/TWO",
+      "CameraTHAT",
+      "Foundry",
+      "AVERY good Brain",
+      "Approval Engine",
+      "PII Dye"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "Existing model intake integrity documentation and storage registry on GitHub; live runtime unknown",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/nephew/blob/48ea0f0e08d6ca5d44840ad93e925827e04518f0/docs/operator/model-intake-integrity.md",
+          "observed_at": "2026-12-21"
+        }
+      }
+    ],
+    "open_owners": [
+      "Actual machine runtime and secure sandbox owner",
+      "Model admission and benchmark receipts"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Publisher offers multiple quantizations, separate vision projector and optional DFlash-2 draft; quality and speed on owner machines unmeasured",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Existing model intake, placement and measurement procedures; no new model registry needed",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "overlap": [
+      "Local chat and image inference, existing Qwen/Hermes candidate routes"
+    ],
+    "reusable_parts": [
+      "GGUF inference weights as separate candidate",
+      "Matching image projector",
+      "Optional compatible drafter evaluated separately"
+    ]
+  },
+  "hardware": {
+    "authority": "marvelousempire/yousirjuan docs/NETWORKTHAT.md + hardware/dgx-spark-official-spec.md; dated, not currently probed",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "marvelousempire/yousirjuan:docs/NETWORKTHAT.md (2026-11-10 profile)",
+        "configured_runtime": [
+          "Historical owner description only; fresh owner runtime and capacity readback required"
+        ],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": 128,
+        "compute": "Apple Metal, MLX/GGUF candidates; actual engine must be re-read",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [
+          "No current tuning evidence; do not change active services"
+        ],
+        "reserved_services": [
+          "Do not change active Hermes/MLX models or voice services"
+        ],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "marvelousempire/yousirjuan:hardware/dgx-spark-official-spec.md",
+        "configured_runtime": [
+          "Historical owner description only; fresh owner runtime and capacity readback required"
+        ],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": 128,
+        "compute": "NVIDIA CUDA, vLLM production; specialty llama.cpp only if admitted",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [
+          "No current tuning evidence; do not change active services"
+        ],
+        "reserved_services": [
+          "Do not stop or evict existing Qwen3-32B-FP8 without approved maintenance"
+        ],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "onemac",
+        "identity_evidence": "marvelousempire/yousirjuan:docs/NETWORKTHAT.md",
+        "configured_runtime": [
+          "Historical owner description only; fresh owner runtime and capacity readback required"
+        ],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": 8,
+        "compute": "CPU/Apple Metal limited; secondary I/O and orchestration candidate",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [
+          "No current tuning evidence; do not change active services"
+        ],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": [
+      {
+        "id": "fivemac-internal",
+        "machine": "fivemac",
+        "protocol": "internal NVMe",
+        "capacity_gb": 8000,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "hyperdrive-next-symb",
+        "machine": "fivemac",
+        "protocol": "Thunderbolt 5 attachment; verify negotiated speed and two 2 TB Samsung 990 Pro slots independently",
+        "capacity_gb": 4000,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "ugreen-dxp6800-pro",
+        "machine": "dgx-spark",
+        "protocol": "direct 10 GbE NAS path; verify current connection, filesystem and free space",
+        "capacity_gb": null,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-internal",
+        "machine": "dgx-spark",
+        "protocol": "internal NVMe",
+        "capacity_gb": 4000,
+        "mounted": "unknown",
+        "observed_at": null,
+        "negotiated_gbps": null,
+        "free_gb": null,
+        "measured_transfer_mb_s": null,
+        "link_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ]
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Pinned standard and modified GGUF and compatible local llama.cpp source/build",
+      "Exact image projector for vision trial",
+      "Proven isolated owner runtime and dry-run capacity check",
+      "Existing protected Qwen/Hermes routes remain unchanged"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "GGUF Q4_K_M 16.94 GB plus optional 3.85 GB vision projector; peak memory not measured",
+    "model_training": "unverified"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "five-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Metal/GGUF backend and active RAM headroom unmeasured"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Specialty GGUF route must not evict protected Qwen3 FP8"
+      },
+      {
+        "id": "parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Can parallelize different tasks; does not create one large shared GPU"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Needs measured network transfer and layer/task boundaries"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No cross-vendor distributed inference runtime and end-to-end proof; never sum RAM into VRAM"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No machine, network or runtime measurement obtained; initial trial is isolated single-machine only"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Reduced-refusal modification is not higher intelligence and does not grant tool authorization",
+      "Exact license and file integrity pending",
+      "Model output errors",
+      "Resource contention and untrusted image inputs"
+    ],
+    "data_boundary": "Owned synthetic inputs only, no private chats or credentials, no outbound inference, no production tool access",
+    "authorization": "pending",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/atomicchat-muse-glimmer-15-30b",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Check canonical Forge and existing Nephew inventory; confirm secure runtime and real free capacity",
+      "Pin exact licenses, standard/modified model hashes and vision projector",
+      "Compare incumbent and candidate Q4/Q6 on fixed benign text and labeled image fixtures",
+      "Measure warm/cold visible answer latency and p50/p95/p99, memory, throughput, correctness and output shape",
+      "Evaluate speculative decoding separately; require identical quality tests and route rollback",
+      "Test denied tool permissions and offline inference inside verified boundary; independent receipt"
+    ],
+    "rollback": "Stop only candidate process; remove experimental route and staged copy per owner approval; preserve existing weights, configuration, and conversations"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Operator approved bounded trial; current session has no detected llama.cpp runtime/GPU or adequate free memory/disk and no live FiveMac/DGX or canonical Forge access. Exact artifact hash and secure sandbox still pending.",
+    "next_action": "Existing owners inspect real isolated target and pin licenses/hashes, then run documented comparison and independent readback.",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF/tree/726ee5fe760f14ab5cc2e28851e680cf5bdf96a9",
+      "observed_at": "2026-12-21"
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}
