@@ -1,0 +1,30 @@
+{
+  "revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+  "files": {
+    "http_auth/__init__.py": "091db67d786b276e50983d2268aa18492928e746",
+    "http_auth/middleware.py": "e0da112372fcba6c24f630dfe5968750889c2597",
+    "http_auth/openapi.py": "5443dc5d9f8f20ad67c23c41bef590d479142c7e",
+    "requirements.txt": "9a715fbace698537e6efe91b5a992eb0457cc3e1",
+    "service_child_env.py": "449941afbaf2776865853b21ca1ec6cc98ac8513",
+    "service_transport.py": "a3e7ac0f43a5d0b560f87576b623e7d80c47e8f7",
+    "terminal_controller/README.md": "62df3fa8246d8280129f665f5823de1cd91f3a59",
+    "terminal_controller/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "terminal_controller/api/__init__.py": "fca5a32b3f6715b411ed566afa1f5ce97d874b95",
+    "terminal_controller/api/command_routes.py": "874ad185d511555d4c2c5492810e6499833122ef",
+    "terminal_controller/api/file_routes.py": "b4b17419847119d2f05e5131787ed462864e2dcc",
+    "terminal_controller/api/operation_routes.py": "ffe21b9c9d89db81741801cd531556a2e191cab5",
+    "terminal_controller/config/config.toml": "827bb8ef87b4025deba882ed1bc193eecb337dd0",
+    "terminal_controller/core/__init__.py": "248cebb821446ac515c797dafca003d5db50a75e",
+    "terminal_controller/core/config.py": "8fe6b1e1add1ed87a447ed479472e0a720a1c4b2",
+    "terminal_controller/core/lifespan.py": "8cb836b02e13fcfb4d8be38e3e640bcc13cde758",
+    "terminal_controller/core/runtime.py": "6e786ebb61fac519c2d373b1ddfb31033d6f3138",
+    "terminal_controller/launcher.py": "c62e2ce04f40de482aa76040a37b2d182926ec37",
+    "terminal_controller/main.py": "28b2d45fdc7e5998158f8f93569b64455afcdaf2",
+    "terminal_controller/models/__init__.py": "d98d57a9cea9461494b461089b0db2836a9dcb0b",
+    "terminal_controller/models/schemas.py": "28223d537f1661ff8b0d2c3197ef1f933f7b0f43",
+    "terminal_controller/run_server.py": "ac6c90b66077c40acae53b3fd11edf1b35a3c688",
+    "terminal_controller/services/__init__.py": "c319f62912585d3aac7edbc17a297eefa9a19f16",
+    "terminal_controller/services/terminal_service.py": "d846d16e46e947ab3987e235add8ea03e8fdf3f2",
+    "terminal_controller/utils/__init__.py": "b6278076d4a07830fc253810e864a7b0f204a268"
+  }
+}

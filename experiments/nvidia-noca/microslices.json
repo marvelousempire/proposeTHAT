@@ -1,0 +1,402 @@
+{
+  "schema": "proposethat.prepared-microslices/v1",
+  "purpose": "candidate definitions only; NOT native PF allocations or mounted instances",
+  "unique_definitions": 10,
+  "mounted_instances": 0,
+  "physical_owner_executions": 0,
+  "definitions": [
+    {
+      "id": "nvidia-noca-r01",
+      "function": "Observe a specific allowed window",
+      "result": "Correct fresh controls and stale refusal",
+      "function_owner": "HermesTHAT",
+      "result_owner": "Niece One / TWO",
+      "inputs": [
+        "exact authorized target/session, source-pinned operation and scoped settings"
+      ],
+      "outputs": [
+        "actual result or explicit refusal, owner receipt"
+      ],
+      "dependencies": [
+        "HermesTHAT",
+        "Oh Negative"
+      ],
+      "pf_binding": {
+        "identity": "nvidia-noca-r01",
+        "allocation": "pending existing Pineal/Particular Frequency owner",
+        "state": "unavailable in production"
+      },
+      "settings": {
+        "identity": "nvidia-noca-r01",
+        "appearance": "existing Oh Negative",
+        "layout": "existing work card",
+        "behavior": "refuse absent approval",
+        "function": "Observe a specific allowed window",
+        "distribution": "local owner only"
+      },
+      "refusal": "Unknown target, missing scope or approval, invalid/unresolved result; no automatic replay",
+      "recovery": "Inspect existing owner receipt; detach isolated candidate without altering prior path",
+      "acceptance": "Compare current CUA on disposable desktop",
+      "source_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+      "source_state": "prepared",
+      "code_state": "not built",
+      "receiving_state": "hold",
+      "observed_execution": "none",
+      "evidence": null
+    },
+    {
+      "id": "nvidia-noca-r02",
+      "function": "Operate indexed local page in separate guest profile",
+      "result": "Observe actual edited DOM and deny wrong origin",
+      "function_owner": "ACT V5",
+      "result_owner": "Niece One / TWO",
+      "inputs": [
+        "exact authorized target/session, source-pinned operation and scoped settings"
+      ],
+      "outputs": [
+        "actual result or explicit refusal, owner receipt"
+      ],
+      "dependencies": [
+        "ACT V5",
+        "Automata"
+      ],
+      "pf_binding": {
+        "identity": "nvidia-noca-r02",
+        "allocation": "pending existing Pineal/Particular Frequency owner",
+        "state": "unavailable in production"
+      },
+      "settings": {
+        "identity": "nvidia-noca-r02",
+        "appearance": "existing Oh Negative",
+        "layout": "existing work card",
+        "behavior": "refuse absent approval",
+        "function": "Operate indexed local page in separate guest profile",
+        "distribution": "local owner only"
+      },
+      "refusal": "Unknown target, missing scope or approval, invalid/unresolved result; no automatic replay",
+      "recovery": "Inspect existing owner receipt; detach isolated candidate without altering prior path",
+      "acceptance": "Run local page in isolated browser target",
+      "source_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+      "source_state": "prepared",
+      "code_state": "not built",
+      "receiving_state": "hold",
+      "observed_execution": "none",
+      "evidence": null
+    },
+    {
+      "id": "nvidia-noca-r03",
+      "function": "Execute one fixed Bash command and read/write fixture",
+      "result": "Actual file bytes, real command exit, refusal and recovery",
+      "function_owner": "Automata",
+      "result_owner": "Niece One / TWO",
+      "inputs": [
+        "exact authorized target/session, source-pinned operation and scoped settings"
+      ],
+      "outputs": [
+        "actual result or explicit refusal, owner receipt"
+      ],
+      "dependencies": [
+        "Automata",
+        "PlanetTHAT"
+      ],
+      "pf_binding": {
+        "identity": "nvidia-noca-r03",
+        "allocation": "pending existing Pineal/Particular Frequency owner",
+        "state": "unavailable in production"
+      },
+      "settings": {
+        "identity": "nvidia-noca-r03",
+        "appearance": "existing Oh Negative",
+        "layout": "existing work card",
+        "behavior": "refuse absent approval",
+        "function": "Execute one fixed Bash command and read/write fixture",
+        "distribution": "local owner only"
+      },
+      "refusal": "Unknown target, missing scope or approval, invalid/unresolved result; no automatic replay",
+      "recovery": "Inspect existing owner receipt; detach isolated candidate without altering prior path",
+      "acceptance": "Connect real AAE scoped adapter on disposable target; prove TLS and deny arbitrary operations",
+      "source_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+      "source_state": "prepared",
+      "code_state": "bounded original terminal test",
+      "receiving_state": "hold",
+      "observed_execution": "one bounded test session, original upstream operations",
+      "evidence": "experiments/nvidia-noca/pilot/receipt.json"
+    },
+    {
+      "id": "nvidia-noca-r04",
+      "function": "Use existing Brain decisions, not new planner",
+      "result": "One exact approved action through original controller",
+      "function_owner": "AVERY good Brain",
+      "result_owner": "Niece One / TWO",
+      "inputs": [
+        "exact authorized target/session, source-pinned operation and scoped settings"
+      ],
+      "outputs": [
+        "actual result or explicit refusal, owner receipt"
+      ],
+      "dependencies": [
+        "AVERY good Brain",
+        "Adapter Engine"
+      ],
+      "pf_binding": {
+        "identity": "nvidia-noca-r04",
+        "allocation": "pending existing Pineal/Particular Frequency owner",
+        "state": "unavailable in production"
+      },
+      "settings": {
+        "identity": "nvidia-noca-r04",
+        "appearance": "existing Oh Negative",
+        "layout": "existing work card",
+        "behavior": "refuse absent approval",
+        "function": "Use existing Brain decisions, not new planner",
+        "distribution": "local owner only"
+      },
+      "refusal": "Unknown target, missing scope or approval, invalid/unresolved result; no automatic replay",
+      "recovery": "Inspect existing owner receipt; detach isolated candidate without altering prior path",
+      "acceptance": "Compare original Hermes CUA and direct controller with same request",
+      "source_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+      "source_state": "prepared",
+      "code_state": "not built",
+      "receiving_state": "hold",
+      "observed_execution": "none",
+      "evidence": null
+    },
+    {
+      "id": "nvidia-noca-r05",
+      "function": "Separate agent from target authority and constrain effects",
+      "result": "Demonstrate guest and per-task containment with aggregate limits",
+      "function_owner": "Approval Engine",
+      "result_owner": "Niece One / TWO",
+      "inputs": [
+        "exact authorized target/session, source-pinned operation and scoped settings"
+      ],
+      "outputs": [
+        "actual result or explicit refusal, owner receipt"
+      ],
+      "dependencies": [
+        "Approval Engine",
+        "PlanetTHAT"
+      ],
+      "pf_binding": {
+        "identity": "nvidia-noca-r05",
+        "allocation": "pending existing Pineal/Particular Frequency owner",
+        "state": "unavailable in production"
+      },
+      "settings": {
+        "identity": "nvidia-noca-r05",
+        "appearance": "existing Oh Negative",
+        "layout": "existing work card",
+        "behavior": "refuse absent approval",
+        "function": "Separate agent from target authority and constrain effects",
+        "distribution": "local owner only"
+      },
+      "refusal": "Unknown target, missing scope or approval, invalid/unresolved result; no automatic replay",
+      "recovery": "Inspect existing owner receipt; detach isolated candidate without altering prior path",
+      "acceptance": "Prove existing sandbox provider and target process-tree cleanup",
+      "source_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+      "source_state": "prepared",
+      "code_state": "not built",
+      "receiving_state": "hold",
+      "observed_execution": "none",
+      "evidence": null
+    },
+    {
+      "id": "nvidia-noca-r06",
+      "function": "Bind existing signed approval to exact machine/session/effect",
+      "result": "Reject replay, expired, wrong user and stale observation",
+      "function_owner": "app-approval-engine",
+      "result_owner": "Niece One / TWO",
+      "inputs": [
+        "exact authorized target/session, source-pinned operation and scoped settings"
+      ],
+      "outputs": [
+        "actual result or explicit refusal, owner receipt"
+      ],
+      "dependencies": [
+        "app-approval-engine",
+        "Automata"
+      ],
+      "pf_binding": {
+        "identity": "nvidia-noca-r06",
+        "allocation": "pending existing Pineal/Particular Frequency owner",
+        "state": "unavailable in production"
+      },
+      "settings": {
+        "identity": "nvidia-noca-r06",
+        "appearance": "existing Oh Negative",
+        "layout": "existing work card",
+        "behavior": "refuse absent approval",
+        "function": "Bind existing signed approval to exact machine/session/effect",
+        "distribution": "local owner only"
+      },
+      "refusal": "Unknown target, missing scope or approval, invalid/unresolved result; no automatic replay",
+      "recovery": "Inspect existing owner receipt; detach isolated candidate without altering prior path",
+      "acceptance": "Verify real signed one-use assertion with existing owner",
+      "source_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+      "source_state": "prepared",
+      "code_state": "not built",
+      "receiving_state": "hold",
+      "observed_execution": "none",
+      "evidence": null
+    },
+    {
+      "id": "nvidia-noca-r07",
+      "function": "Use admitted local routes for planning and execution",
+      "result": "Model identity and local-only outcome measured on both seats",
+      "function_owner": "ClusterTHAT",
+      "result_owner": "Niece One / TWO",
+      "inputs": [
+        "exact authorized target/session, source-pinned operation and scoped settings"
+      ],
+      "outputs": [
+        "actual result or explicit refusal, owner receipt"
+      ],
+      "dependencies": [
+        "ClusterTHAT",
+        "Pineal",
+        "HermesTHAT"
+      ],
+      "pf_binding": {
+        "identity": "nvidia-noca-r07",
+        "allocation": "pending existing Pineal/Particular Frequency owner",
+        "state": "unavailable in production"
+      },
+      "settings": {
+        "identity": "nvidia-noca-r07",
+        "appearance": "existing Oh Negative",
+        "layout": "existing work card",
+        "behavior": "refuse absent approval",
+        "function": "Use admitted local routes for planning and execution",
+        "distribution": "local owner only"
+      },
+      "refusal": "Unknown target, missing scope or approval, invalid/unresolved result; no automatic replay",
+      "recovery": "Inspect existing owner receipt; detach isolated candidate without altering prior path",
+      "acceptance": "Probe approved exact FiveMac and DGX model endpoints",
+      "source_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+      "source_state": "prepared",
+      "code_state": "not built",
+      "receiving_state": "hold",
+      "observed_execution": "none",
+      "evidence": null
+    },
+    {
+      "id": "nvidia-noca-r08",
+      "function": "Retain action/outcome and reconcile uncertain effects",
+      "result": "Independent result and no replay on interruption",
+      "function_owner": "SAH",
+      "result_owner": "Niece One / TWO",
+      "inputs": [
+        "exact authorized target/session, source-pinned operation and scoped settings"
+      ],
+      "outputs": [
+        "actual result or explicit refusal, owner receipt"
+      ],
+      "dependencies": [
+        "SAH",
+        "TWO",
+        "LedgerTHAT"
+      ],
+      "pf_binding": {
+        "identity": "nvidia-noca-r08",
+        "allocation": "pending existing Pineal/Particular Frequency owner",
+        "state": "unavailable in production"
+      },
+      "settings": {
+        "identity": "nvidia-noca-r08",
+        "appearance": "existing Oh Negative",
+        "layout": "existing work card",
+        "behavior": "refuse absent approval",
+        "function": "Retain action/outcome and reconcile uncertain effects",
+        "distribution": "local owner only"
+      },
+      "refusal": "Unknown target, missing scope or approval, invalid/unresolved result; no automatic replay",
+      "recovery": "Inspect existing owner receipt; detach isolated candidate without altering prior path",
+      "acceptance": "Join actual owner receipt and test ambiguous-effect recovery",
+      "source_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+      "source_state": "prepared",
+      "code_state": "not built",
+      "receiving_state": "hold",
+      "observed_execution": "none",
+      "evidence": null
+    },
+    {
+      "id": "nvidia-noca-r09",
+      "function": "Dispatch two isolated independent jobs",
+      "result": "Correct result per target with no cross-session access",
+      "function_owner": "ClusterTHAT",
+      "result_owner": "Niece One / TWO",
+      "inputs": [
+        "exact authorized target/session, source-pinned operation and scoped settings"
+      ],
+      "outputs": [
+        "actual result or explicit refusal, owner receipt"
+      ],
+      "dependencies": [
+        "ClusterTHAT",
+        "Automata"
+      ],
+      "pf_binding": {
+        "identity": "nvidia-noca-r09",
+        "allocation": "pending existing Pineal/Particular Frequency owner",
+        "state": "unavailable in production"
+      },
+      "settings": {
+        "identity": "nvidia-noca-r09",
+        "appearance": "existing Oh Negative",
+        "layout": "existing work card",
+        "behavior": "refuse absent approval",
+        "function": "Dispatch two isolated independent jobs",
+        "distribution": "local owner only"
+      },
+      "refusal": "Unknown target, missing scope or approval, invalid/unresolved result; no automatic replay",
+      "recovery": "Inspect existing owner receipt; detach isolated candidate without altering prior path",
+      "acceptance": "Prove two guest targets without changing production",
+      "source_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+      "source_state": "prepared",
+      "code_state": "not built",
+      "receiving_state": "hold",
+      "observed_execution": "none",
+      "evidence": null
+    },
+    {
+      "id": "nvidia-noca-r10",
+      "function": "Map reversible source-linked definitions into existing canvas",
+      "result": "Actual accepted card and same-work result",
+      "function_owner": "MakeWAY",
+      "result_owner": "Niece One / TWO",
+      "inputs": [
+        "exact authorized target/session, source-pinned operation and scoped settings"
+      ],
+      "outputs": [
+        "actual result or explicit refusal, owner receipt"
+      ],
+      "dependencies": [
+        "MakeWAY",
+        "Oh Negative",
+        "Foundry"
+      ],
+      "pf_binding": {
+        "identity": "nvidia-noca-r10",
+        "allocation": "pending existing Pineal/Particular Frequency owner",
+        "state": "unavailable in production"
+      },
+      "settings": {
+        "identity": "nvidia-noca-r10",
+        "appearance": "existing Oh Negative",
+        "layout": "existing work card",
+        "behavior": "refuse absent approval",
+        "function": "Map reversible source-linked definitions into existing canvas",
+        "distribution": "local owner only"
+      },
+      "refusal": "Unknown target, missing scope or approval, invalid/unresolved result; no automatic replay",
+      "recovery": "Inspect existing owner receipt; detach isolated candidate without altering prior path",
+      "acceptance": "Compile actual node anatomy, qualify original receiver and ACT V5 separately",
+      "source_revision": "532a0fc983640b6540d47e6d6e0007792c27620c",
+      "source_state": "prepared",
+      "code_state": "not built",
+      "receiving_state": "hold",
+      "observed_execution": "none",
+      "evidence": null
+    }
+  ]
+}

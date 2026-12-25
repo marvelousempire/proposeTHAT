@@ -104,7 +104,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**48 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -144,6 +144,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Tools & applications | [meep squared spark](experiments/meep-squared-spark/) · [record](records/meep-squared-spark.v2.json) | [upstream](https://github.com/thinkube/meepsquared) | HOLD | Unverified | Unverified |
 | Tools & applications | [mlx tune 0 6 0](experiments/mlx-tune-0-6-0/) · [record](records/mlx-tune-0-6-0.v2.json) | [upstream](https://github.com/ARahim3/mlx-tune) | HOLD | Unverified | Unverified |
 | Tools & applications | [nas preferred gateway eth0](experiments/nas-preferred-gateway-eth0/) · [record](records/nas-preferred-gateway-eth0.v2.json) | [upstream](https://gitmore.app/averygoodman/yousirjuan) | HOLD | Unverified | Unverified |
+| Tools & applications | [nvidia noca](experiments/nvidia-noca/) · [record](records/nvidia-noca.v2.json) | [upstream](https://github.com/NVIDIA/NOCA) | HOLD | Unverified | Verified |
 | Tools & applications | [omarchy](experiments/omarchy/) · [record](records/omarchy.v2.json) | [upstream](https://github.com/omacom/omarchy) | RESEARCH | Unverified | Unverified |
 | Tools & applications | [osint4all](experiments/osint4all/) · [record](records/osint4all.v2.json) | [upstream](https://osint4all.com/) | HOLD | Unverified | Unverified |
 | Tools & applications | [pineal hw verification 20261125](experiments/pineal-hw-verification-20261125/) · [record](records/pineal-hw-verification-20261125.v2.json) | [upstream](https://gitmore.app/boss/clusterthat) | HOLD | Unverified | Unverified |
@@ -166,7 +167,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**237 tracked recommendations** linked to **47 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
+**247 tracked recommendations** linked to **48 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -298,6 +299,16 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [netops-skill](experiments/netops-skill/) | [Control-channel protection](experiments/netops-skill/recommendations.json) · `netops-skill-r02` | NetworkTHAT, Automata | PROPOSED / unverified | Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations. |
 | [netops-skill](experiments/netops-skill/) | [Redacted diagnostic bundles](experiments/netops-skill/recommendations.json) · `netops-skill-r03` | MonitorTHAT, StackTHAT | PROPOSED / unverified | Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations. |
 | [netops-skill](experiments/netops-skill/) | [Exact-plan change review](experiments/netops-skill/recommendations.json) · `netops-skill-r04` | Automata, NetworkTHAT | PROPOSED / unverified | Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations. |
+| [nvidia-noca](experiments/nvidia-noca/) | [Desktop observation](experiments/nvidia-noca/recommendations.json) · `nvidia-noca-r01` | HermesTHAT, Oh Negative | HOLD / unverified | Compare current CUA on disposable desktop |
+| [nvidia-noca](experiments/nvidia-noca/) | [Browser control](experiments/nvidia-noca/recommendations.json) · `nvidia-noca-r02` | ACT V5, Automata | HOLD / unverified | Run local page in isolated browser target |
+| [nvidia-noca](experiments/nvidia-noca/) | [Terminal and file control](experiments/nvidia-noca/recommendations.json) · `nvidia-noca-r03` | Automata, PlanetTHAT | TEST / verified | Connect real AAE scoped adapter on disposable target; prove TLS and deny arbitrary operations |
+| [nvidia-noca](experiments/nvidia-noca/) | [Lite/direct adapter](experiments/nvidia-noca/recommendations.json) · `nvidia-noca-r04` | AVERY good Brain, Adapter Engine | HOLD / unverified | Compare original Hermes CUA and direct controller with same request |
+| [nvidia-noca](experiments/nvidia-noca/) | [Isolation](experiments/nvidia-noca/recommendations.json) · `nvidia-noca-r05` | Approval Engine, PlanetTHAT | TEST / unverified | Prove existing sandbox provider and target process-tree cleanup |
+| [nvidia-noca](experiments/nvidia-noca/) | [Action approvals](experiments/nvidia-noca/recommendations.json) · `nvidia-noca-r06` | app-approval-engine, Automata | HOLD / unverified | Verify real signed one-use assertion with existing owner |
+| [nvidia-noca](experiments/nvidia-noca/) | [Model placement](experiments/nvidia-noca/recommendations.json) · `nvidia-noca-r07` | ClusterTHAT, Pineal, HermesTHAT | HOLD / unverified | Probe approved exact FiveMac and DGX model endpoints |
+| [nvidia-noca](experiments/nvidia-noca/) | [Evidence and recovery](experiments/nvidia-noca/recommendations.json) · `nvidia-noca-r08` | SAH, TWO, LedgerTHAT | TEST / unverified | Join actual owner receipt and test ambiguous-effect recovery |
+| [nvidia-noca](experiments/nvidia-noca/) | [Multi-target routing](experiments/nvidia-noca/recommendations.json) · `nvidia-noca-r09` | ClusterTHAT, Automata | HOLD / unverified | Prove two guest targets without changing production |
+| [nvidia-noca](experiments/nvidia-noca/) | [Oh Negative cartridge](experiments/nvidia-noca/recommendations.json) · `nvidia-noca-r10` | MakeWAY, Oh Negative, Foundry | HOLD / unverified | Compile actual node anatomy, qualify original receiver and ACT V5 separately |
 | [omarchy](experiments/omarchy/) | [Keyboard-driven launcher and window focus](experiments/omarchy/recommendations.json) · `omarchy-r01` | ACT V5, Automata, Chromatophore | PROPOSED / unverified | Test local disposable UI prototype |
 | [omarchy](experiments/omarchy/) | [Agent-readable desktop diagnostics](experiments/omarchy/recommendations.json) · `omarchy-r02` | Hello Avery Goodman, Nephew One, MonitorTHAT | PROPOSED / unverified | Compare local diagnostic receipts |
 | [omarchy](experiments/omarchy/) | [Theme and command palette patterns](experiments/omarchy/recommendations.json) · `omarchy-r03` | Chromatophore, ACT V5, SkillTHAT | PROPOSED / unverified | Test reduced-motion and keyboard behavior |

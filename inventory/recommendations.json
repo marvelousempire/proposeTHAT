@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 237,
-  "experiment_count": 47,
+  "count": 247,
+  "experiment_count": 48,
   "entries": [
     {
       "id": "act-v2-wordpress-watch-retarget-r01",
@@ -2473,6 +2473,199 @@
       "next_test": "Review dependency closure; prove isolation; run fixed public or synthetic fixtures without private mounts or network mutations.",
       "function_owner": "Automata",
       "result_owner": "Independent owner readback",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nvidia-noca-r01",
+      "parent_id": "nvidia-noca",
+      "title": "Desktop observation",
+      "role": "Observe a specific allowed window",
+      "result": "Correct fresh controls and stale refusal",
+      "owners": [
+        "HermesTHAT",
+        "Oh Negative"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nvidia-noca/review.md",
+      "why": "Selective reuse; preserve existing authority, compare first. Owner-specific acceptance remains open.",
+      "next_test": "Compare current CUA on disposable desktop",
+      "function_owner": "HermesTHAT / named implementation owner",
+      "result_owner": "Niece One / TWO independent receiving owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nvidia-noca-r02",
+      "parent_id": "nvidia-noca",
+      "title": "Browser control",
+      "role": "Operate indexed local page in separate guest profile",
+      "result": "Observe actual edited DOM and deny wrong origin",
+      "owners": [
+        "ACT V5",
+        "Automata"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nvidia-noca/review.md",
+      "why": "Selective reuse; preserve existing authority, compare first. Owner-specific acceptance remains open.",
+      "next_test": "Run local page in isolated browser target",
+      "function_owner": "ACT V5 / named implementation owner",
+      "result_owner": "Niece One / TWO independent receiving owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nvidia-noca-r03",
+      "parent_id": "nvidia-noca",
+      "title": "Terminal and file control",
+      "role": "Execute one fixed Bash command and read/write fixture",
+      "result": "Actual file bytes, real command exit, refusal and recovery",
+      "owners": [
+        "Automata",
+        "PlanetTHAT"
+      ],
+      "status": "test",
+      "evidence_state": "verified",
+      "source_ref": "experiments/nvidia-noca/review.md",
+      "why": "Selective reuse; preserve existing authority, compare first. Bounded original controller fixture passed; no owner integration.",
+      "next_test": "Connect real AAE scoped adapter on disposable target; prove TLS and deny arbitrary operations",
+      "function_owner": "Automata / named implementation owner",
+      "result_owner": "Niece One / TWO independent receiving owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nvidia-noca-r04",
+      "parent_id": "nvidia-noca",
+      "title": "Lite/direct adapter",
+      "role": "Use existing Brain decisions, not new planner",
+      "result": "One exact approved action through original controller",
+      "owners": [
+        "AVERY good Brain",
+        "Adapter Engine"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nvidia-noca/review.md",
+      "why": "Selective reuse; preserve existing authority, compare first. Owner-specific acceptance remains open.",
+      "next_test": "Compare original Hermes CUA and direct controller with same request",
+      "function_owner": "AVERY good Brain / named implementation owner",
+      "result_owner": "Niece One / TWO independent receiving owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nvidia-noca-r05",
+      "parent_id": "nvidia-noca",
+      "title": "Isolation",
+      "role": "Separate agent from target authority and constrain effects",
+      "result": "Demonstrate guest and per-task containment with aggregate limits",
+      "owners": [
+        "Approval Engine",
+        "PlanetTHAT"
+      ],
+      "status": "test",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nvidia-noca/review.md",
+      "why": "Selective reuse; preserve existing authority, compare first. Owner-specific acceptance remains open.",
+      "next_test": "Prove existing sandbox provider and target process-tree cleanup",
+      "function_owner": "Approval Engine / named implementation owner",
+      "result_owner": "Niece One / TWO independent receiving owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nvidia-noca-r06",
+      "parent_id": "nvidia-noca",
+      "title": "Action approvals",
+      "role": "Bind existing signed approval to exact machine/session/effect",
+      "result": "Reject replay, expired, wrong user and stale observation",
+      "owners": [
+        "app-approval-engine",
+        "Automata"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nvidia-noca/review.md",
+      "why": "Selective reuse; preserve existing authority, compare first. Owner-specific acceptance remains open.",
+      "next_test": "Verify real signed one-use assertion with existing owner",
+      "function_owner": "app-approval-engine / named implementation owner",
+      "result_owner": "Niece One / TWO independent receiving owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nvidia-noca-r07",
+      "parent_id": "nvidia-noca",
+      "title": "Model placement",
+      "role": "Use admitted local routes for planning and execution",
+      "result": "Model identity and local-only outcome measured on both seats",
+      "owners": [
+        "ClusterTHAT",
+        "Pineal",
+        "HermesTHAT"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nvidia-noca/review.md",
+      "why": "Selective reuse; preserve existing authority, compare first. Owner-specific acceptance remains open.",
+      "next_test": "Probe approved exact FiveMac and DGX model endpoints",
+      "function_owner": "ClusterTHAT / named implementation owner",
+      "result_owner": "Niece One / TWO independent receiving owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nvidia-noca-r08",
+      "parent_id": "nvidia-noca",
+      "title": "Evidence and recovery",
+      "role": "Retain action/outcome and reconcile uncertain effects",
+      "result": "Independent result and no replay on interruption",
+      "owners": [
+        "SAH",
+        "TWO",
+        "LedgerTHAT"
+      ],
+      "status": "test",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nvidia-noca/review.md",
+      "why": "Selective reuse; preserve existing authority, compare first. Owner-specific acceptance remains open.",
+      "next_test": "Join actual owner receipt and test ambiguous-effect recovery",
+      "function_owner": "SAH / named implementation owner",
+      "result_owner": "Niece One / TWO independent receiving owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nvidia-noca-r09",
+      "parent_id": "nvidia-noca",
+      "title": "Multi-target routing",
+      "role": "Dispatch two isolated independent jobs",
+      "result": "Correct result per target with no cross-session access",
+      "owners": [
+        "ClusterTHAT",
+        "Automata"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nvidia-noca/review.md",
+      "why": "Selective reuse; preserve existing authority, compare first. Owner-specific acceptance remains open.",
+      "next_test": "Prove two guest targets without changing production",
+      "function_owner": "ClusterTHAT / named implementation owner",
+      "result_owner": "Niece One / TWO independent receiving owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "nvidia-noca-r10",
+      "parent_id": "nvidia-noca",
+      "title": "Oh Negative cartridge",
+      "role": "Map reversible source-linked definitions into existing canvas",
+      "result": "Actual accepted card and same-work result",
+      "owners": [
+        "MakeWAY",
+        "Oh Negative",
+        "Foundry"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/nvidia-noca/review.md",
+      "why": "Selective reuse; preserve existing authority, compare first. Owner-specific acceptance remains open.",
+      "next_test": "Compile actual node anatomy, qualify original receiver and ACT V5 separately",
+      "function_owner": "MakeWAY / named implementation owner",
+      "result_owner": "Niece One / TWO independent receiving owner",
       "adoption_receipt": null
     },
     {

@@ -1,7 +1,7 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 47,
+  "count": 48,
   "categories": {
     "Communications": 1,
     "Design & media": 3,
@@ -9,7 +9,7 @@
     "Models": 6,
     "Security": 3,
     "Skills": 1,
-    "Tools & applications": 32
+    "Tools & applications": 33
   },
   "entries": [
     {
@@ -347,6 +347,18 @@
       "tested": true,
       "folder": "experiments/netops-skill/",
       "record": "records/netops-skill.v2.json"
+    },
+    {
+      "id": "nvidia-noca",
+      "category": "Tools & applications",
+      "kind": "software",
+      "source": "https://github.com/NVIDIA/NOCA",
+      "review_date": "2026-12-21",
+      "decision": "hold",
+      "installed": false,
+      "tested": true,
+      "folder": "experiments/nvidia-noca/",
+      "record": "records/nvidia-noca.v2.json"
     },
     {
       "id": "omarchy",
