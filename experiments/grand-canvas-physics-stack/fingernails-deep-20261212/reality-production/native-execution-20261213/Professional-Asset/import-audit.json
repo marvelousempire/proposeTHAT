@@ -1,0 +1,657 @@
+{
+  "schema": "3dthat.professional-asset.native-receiving/v1",
+  "sourceAssetSha256": "f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399",
+  "receiverSha256": "d2a9829b3d1b31ea9df626f58fe9238bdf2789a3ecf523bf815e87abf28cdbb0",
+  "sourceRepository": "KhronosGroup/glTF-Sample-Assets",
+  "sourceGitBlobSha": "6652347f769f090f76688b727134aef92a9213b9",
+  "sourceCreator": "Eric Chadwick / Wayfair, LLC, 2020",
+  "blender": "4.3.2",
+  "geometry": [
+    {
+      "name": "SheenChair_fabric",
+      "sourceVertices": 14350,
+      "nativeVertices": 14350,
+      "triangles": 26176,
+      "sourceBoundsMetres": {
+        "min": [
+          -0.41402238607406616,
+          -0.2935403287410736,
+          0.2265738695859909
+        ],
+        "max": [
+          0.41253557801246643,
+          0.276725172996521,
+          0.6861773133277893
+        ]
+      },
+      "nativeBoundsMetres": {
+        "min": [
+          -0.41402238607406616,
+          -0.293540358543396,
+          0.2265738844871521
+        ],
+        "max": [
+          0.41253557801246643,
+          0.2767251133918762,
+          0.6861773133277893
+        ]
+      },
+      "maxBoundsErrorMetres": 5.960464477539063e-08,
+      "uvLayers": [
+        "UVMap",
+        "UVMap.001"
+      ]
+    },
+    {
+      "name": "SheenChair_wood",
+      "sourceVertices": 5508,
+      "nativeVertices": 5508,
+      "triangles": 9792,
+      "sourceBoundsMetres": {
+        "min": [
+          -0.3916984498500824,
+          -0.2655283808708191,
+          0.005148434545844793
+        ],
+        "max": [
+          0.3903724253177643,
+          0.27543532848358154,
+          0.6404843330383301
+        ]
+      },
+      "nativeBoundsMetres": {
+        "min": [
+          -0.3916984498500824,
+          -0.2655284106731415,
+          0.005148450843989849
+        ],
+        "max": [
+          0.3903724253177643,
+          0.27543526887893677,
+          0.6404843330383301
+        ]
+      },
+      "maxBoundsErrorMetres": 5.960464477539063e-08,
+      "uvLayers": [
+        "UVMap",
+        "UVMap.001"
+      ]
+    },
+    {
+      "name": "SheenChair_metal",
+      "sourceVertices": 2520,
+      "nativeVertices": 2520,
+      "triangles": 3840,
+      "sourceBoundsMetres": {
+        "min": [
+          -0.33995118737220764,
+          -0.22082294523715973,
+          -6.979428144404665e-05
+        ],
+        "max": [
+          0.33995118737220764,
+          0.2393346130847931,
+          0.5014813542366028
+        ]
+      },
+      "nativeBoundsMetres": {
+        "min": [
+          -0.33995118737220764,
+          -0.22082294523715973,
+          -6.977785233175382e-05
+        ],
+        "max": [
+          0.33995118737220764,
+          0.2393345683813095,
+          0.5014813542366028
+        ]
+      },
+      "maxBoundsErrorMetres": 4.470348358154297e-08,
+      "uvLayers": [
+        "UVMap",
+        "UVMap.001"
+      ]
+    },
+    {
+      "name": "SheenChair_label",
+      "sourceVertices": 81,
+      "nativeVertices": 81,
+      "triangles": 128,
+      "sourceBoundsMetres": {
+        "min": [
+          -0.1365484893321991,
+          -0.10549104958772659,
+          0.234312042593956
+        ],
+        "max": [
+          0.1355188488960266,
+          0.05136511102318764,
+          0.2494862973690033
+        ]
+      },
+      "nativeBoundsMetres": {
+        "min": [
+          -0.1365484893321991,
+          -0.10549106448888779,
+          0.2343120574951172
+        ],
+        "max": [
+          0.1355188488960266,
+          0.051365092396736145,
+          0.2494862973690033
+        ]
+      },
+      "maxBoundsErrorMetres": 1.862645149230957e-08,
+      "uvLayers": [
+        "UVMap",
+        "UVMap.001"
+      ]
+    }
+  ],
+  "dimensionsMetresInBlenderAxes": [
+    0.8265579640865326,
+    0.5702654719352722,
+    0.6862470911801211
+  ],
+  "sourceTextures": [
+    {
+      "bytes": 1744462,
+      "sha256": "38d8f40054c43370aeb85ae286efcdaf34d15b58af3eb4ef71c579cf9cef34ad"
+    },
+    {
+      "bytes": 109972,
+      "sha256": "0623123fbc212728589129fdacd5db5f36a162099a7ba8388e99a4948192e0be"
+    },
+    {
+      "bytes": 133702,
+      "sha256": "f70cffab27db1c53211d3882354adf25752096e17e4f02dced5fc48c4b042b28"
+    },
+    {
+      "bytes": 181170,
+      "sha256": "b090fa7da19eb6553c70dd7e355a198961740f81d834135b70f51f0589e0f133"
+    },
+    {
+      "bytes": 146100,
+      "sha256": "ee96adac2b6da29ee778b9b61fa9e4ff74ad6a72d67d92754abe39d488c3911f"
+    },
+    {
+      "bytes": 567793,
+      "sha256": "23ee1533678d2460e993286ff81d40d3148386e5f512d85e0b4a3cd4b0d013e1"
+    },
+    {
+      "bytes": 96313,
+      "sha256": "ae9fdb308858ddec38803b23c57a425b557c8cc106df339adee30c6ea6334bbb"
+    }
+  ],
+  "nativePackedTextures": [
+    {
+      "name": "Image_0",
+      "bytes": 1744462,
+      "sha256": "38d8f40054c43370aeb85ae286efcdaf34d15b58af3eb4ef71c579cf9cef34ad",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "Image_1",
+      "bytes": 109972,
+      "sha256": "0623123fbc212728589129fdacd5db5f36a162099a7ba8388e99a4948192e0be",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "Image_2",
+      "bytes": 133702,
+      "sha256": "f70cffab27db1c53211d3882354adf25752096e17e4f02dced5fc48c4b042b28",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "Image_3",
+      "bytes": 181170,
+      "sha256": "b090fa7da19eb6553c70dd7e355a198961740f81d834135b70f51f0589e0f133",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "Image_4",
+      "bytes": 146100,
+      "sha256": "ee96adac2b6da29ee778b9b61fa9e4ff74ad6a72d67d92754abe39d488c3911f",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "Image_5",
+      "bytes": 567793,
+      "sha256": "23ee1533678d2460e993286ff81d40d3148386e5f512d85e0b4a3cd4b0d013e1",
+      "size": [
+        1024,
+        512
+      ]
+    },
+    {
+      "name": "Image_6",
+      "bytes": 96313,
+      "sha256": "ae9fdb308858ddec38803b23c57a425b557c8cc106df339adee30c6ea6334bbb",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "fabric Mystere Mango Velvet",
+      "metallic": 0.0,
+      "metallicLinked": false,
+      "roughness": 0.800000011920929,
+      "roughnessLinked": false,
+      "sheenWeight": 1.0,
+      "sheenTint": [
+        1.0,
+        0.32899999618530273,
+        0.10000000149011612,
+        1.0
+      ],
+      "sheenRoughness": 0.800000011920929,
+      "normalStrengths": [
+        0.6000000238418579
+      ],
+      "textureTransforms": [
+        {
+          "name": "Mapping",
+          "location": [
+            -3.0,
+            -9.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            7.0,
+            7.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Mapping.001",
+          "location": [
+            -0.5,
+            -1.5,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Mapping.002",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "textureNodeCount": 3
+    },
+    {
+      "name": "wood Brown",
+      "metallic": 0.0,
+      "metallicLinked": true,
+      "roughness": 0.5,
+      "roughnessLinked": true,
+      "sheenWeight": 0.0,
+      "sheenTint": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sheenRoughness": 0.5,
+      "normalStrengths": [],
+      "textureTransforms": [
+        {
+          "name": "Mapping",
+          "location": [
+            -0.6020911335945129,
+            -3.113609790802002,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0872664675116539
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Mapping.001",
+          "location": [
+            -0.6020911335945129,
+            -3.113609790802002,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0872664675116539
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Mapping.002",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "textureNodeCount": 3
+    },
+    {
+      "name": "metal",
+      "metallic": 1.0,
+      "metallicLinked": false,
+      "roughness": 0.30000001192092896,
+      "roughnessLinked": false,
+      "sheenWeight": 0.0,
+      "sheenTint": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sheenRoughness": 0.5,
+      "normalStrengths": [],
+      "textureTransforms": [
+        {
+          "name": "Mapping",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "textureNodeCount": 1
+    },
+    {
+      "name": "label",
+      "metallic": 0.0,
+      "metallicLinked": false,
+      "roughness": 1.0,
+      "roughnessLinked": false,
+      "sheenWeight": 0.0,
+      "sheenTint": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sheenRoughness": 0.5,
+      "normalStrengths": [],
+      "textureTransforms": [
+        {
+          "name": "Mapping",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Mapping.001",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "textureNodeCount": 2
+    },
+    {
+      "name": "fabric Mystere Peacock Velvet",
+      "metallic": 1.0,
+      "metallicLinked": false,
+      "roughness": 0.800000011920929,
+      "roughnessLinked": false,
+      "sheenWeight": 1.0,
+      "sheenTint": [
+        0.013000000268220901,
+        0.2840000092983246,
+        0.2980000078678131,
+        1.0
+      ],
+      "sheenRoughness": 0.800000011920929,
+      "normalStrengths": [
+        0.6000000238418579
+      ],
+      "textureTransforms": [
+        {
+          "name": "Mapping",
+          "location": [
+            -3.0,
+            -9.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            7.0,
+            7.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Mapping.001",
+          "location": [
+            -0.5,
+            -1.5,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Mapping.002",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "textureNodeCount": 3
+    },
+    {
+      "name": "wood Black",
+      "metallic": 0.0,
+      "metallicLinked": true,
+      "roughness": 0.5,
+      "roughnessLinked": true,
+      "sheenWeight": 0.0,
+      "sheenTint": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sheenRoughness": 0.5,
+      "normalStrengths": [],
+      "textureTransforms": [
+        {
+          "name": "Mapping",
+          "location": [
+            -0.6020911335945129,
+            -3.113609790802002,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0872664675116539
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Mapping.001",
+          "location": [
+            -0.6020911335945129,
+            -3.113609790802002,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0872664675116539
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Mapping.002",
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "textureNodeCount": 3
+    }
+  ],
+  "variants": [
+    "Mango Velvet",
+    "Peacock Velvet"
+  ],
+  "renderedVariant": "Mango Velvet (source default)",
+  "importCaveats": [
+    "Blender maps glTF sheen into its own Principled BRDF; numerical visual equivalence is not established.",
+    "Baked occlusion texture is retained in the glTF settings node for re-export, but does not affect Blender shading. Cycles computes geometric light transport.",
+    "Peacock Velvet metallicFactor 1.0 is the source author's expressly nonphysical appearance workaround. It is retained and is not used in the default Mango render.",
+    "Source dimensions are preserved in metres; correspondence to a manufactured real product is not claimed."
+  ],
+  "assetAltered": false,
+  "roomFurnitureReplaced": false,
+  "physicsQualified": false,
+  "visualAcceptance": false,
+  "independentSAHQualification": false
+}

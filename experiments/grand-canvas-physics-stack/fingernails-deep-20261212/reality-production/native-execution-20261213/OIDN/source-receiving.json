@@ -1,0 +1,19 @@
+{
+  "repository": "RenderKit/oidn",
+  "workflow_run_id": 47389147414,
+  "workflow_event": "push",
+  "branch": "local-ci-tools",
+  "revision": "068e16958ed41a39f82ecd266a6353aa251352c4",
+  "conclusion": "success",
+  "artifact_id": 15868878464,
+  "artifact_name": "build-cpu-ubuntu-2204",
+  "workflow_url": "https://github.com/RenderKit/oidn/actions/runs/47389147414",
+  "commit_message": "CI: use locally installed SDE (CI_TOOLS_SDE)",
+  "changed_files": [
+    {
+      "filename": ".github/workflows/internal.ci.yml",
+      "patch": "@@ -467,7 +467,7 @@ jobs:\n       artifact-path: test.log\n       artifact-on-failure: true\n       cmd: |\n-        export OIDN_SDE_DIR_LINUX=$STORAGE_PATH/packages/apps/sde/lin\n+        export OIDN_SDE_DIR_LINUX=$CI_TOOLS_SDE\n         scripts/test.py --device cpu --arch sse4 --minimal --log test.log\n \n   test-rockylinux8-avx2:"
+    }
+  ],
+  "scope": "Original upstream CPU build artifact at exact CI revision; not claimed identical to v2.5.1 release archive. Local isolated qualification required before using its output."
+}

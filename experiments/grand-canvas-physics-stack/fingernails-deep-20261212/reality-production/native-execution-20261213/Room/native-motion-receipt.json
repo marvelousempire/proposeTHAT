@@ -1,0 +1,360 @@
+{
+  "schema": "dream-machine.native-window-run/v1",
+  "engine": {
+    "name": "Blender",
+    "version": "4.3.2",
+    "renderer": "Cycles",
+    "device": "CPU",
+    "threads": 4,
+    "samples": 16,
+    "denoising": false,
+    "cloth": "Blender original cloth modifier",
+    "rigid_body": "Blender original rigid-body world"
+  },
+  "source": {
+    "file": "Personal-Reality-Room.blend",
+    "sha256": "8f3b4b9fe3f9e81993903a347b83c123ce560aa26dd2b66c7b056dab88962576"
+  },
+  "program": {
+    "file": "commission-window.py",
+    "sha256": "ed3d75a5f341fe59a0b6d7230abc4b274691f2f126185845e6570db5f30c06ca"
+  },
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "scope": "Prescribed one-way window-linked force field, native cloth/contact, native rigid-body, native Cycles",
+  "native_replay": {
+    "cache": "unbaked",
+    "rule": "Recompute consecutive frames 1 through 240 before rendering. Direct arbitrary-frame scrubbing is not qualified.",
+    "window_owner": "Window state \u2014 one owner",
+    "opening_property": "opening_fraction",
+    "field_strength_property": "wind_strength"
+  },
+  "not_claimed": [
+    "CFD",
+    "measured wind speed",
+    "two-way fabric/air coupling",
+    "qualified material constants",
+    "acoustics",
+    "humidity",
+    "temperature",
+    "Avery dynamics",
+    "Mac or DGX execution",
+    "founder acceptance"
+  ],
+  "maximum_qualification_level": 2,
+  "performance_measured": true,
+  "numerical_sanity": {
+    "state": "PASS",
+    "checks": {
+      "curtain_pins_under_10_micrometres": true,
+      "edges_within_five_percent_of_rest": true,
+      "collider_vertex_penetration_under_one_mm": true,
+      "closed_start_curtain_drift_under_two_mm": true,
+      "curtain_bottom_stays_below_one_metre": true,
+      "independent_brass_reference_stays_on_table": true
+    },
+    "scope": "Finite native simulation, rest-edge preservation, fixed attachments and vertex/collider sanity only; not physical accuracy or material qualification",
+    "observed": {
+      "Native curtain": {
+        "max_displacement_m": 0.20522395098015844,
+        "min_edge_ratio": 0.9967323973100803,
+        "max_edge_ratio": 1.0031775336190567,
+        "max_pin_displacement_m": 2.457562461863554e-07,
+        "max_collider_penetration_m": 0.0,
+        "final_displacement_m": 0.03159672637218063
+      },
+      "Native loose paper": {
+        "max_displacement_m": 0.013367239069284944,
+        "min_edge_ratio": 0.9999635266838087,
+        "max_edge_ratio": 1.0001569734605669,
+        "max_pin_displacement_m": 0,
+        "max_collider_penetration_m": 0.0,
+        "final_displacement_m": 0.013297473539354808
+      }
+    }
+  },
+  "preserved_source_objects": 656,
+  "physics": {
+    "gravity_m_s2": 9.80665,
+    "fps": 24,
+    "frames": 240,
+    "quality": 12,
+    "field_id": "room-window-prescribed-field-001",
+    "strength_native_units": 20.0,
+    "curtain_mass_kg": 0.45,
+    "paper_mass_kg": 0.005,
+    "tension_damping": 0.05,
+    "compression_damping": 0.05,
+    "shear_damping": 0.05,
+    "bending_damping": 0.01,
+    "shared_field_receivers": [
+      "Native curtain",
+      "Native loose paper"
+    ],
+    "rigid_body_wind_weight": 0.0,
+    "brass_reference": "Original independent rigid-body gravity/contact reference. Excluded from this uncalibrated cloth wind field; no claim of aerodynamic coupling.",
+    "contact_metric": "Signed nearest distance to original evaluated collider triangle surfaces; negative means inside. No continuous collision or convergence proof.",
+    "mass_basis": "Declared experiment inputs, not measured specimens"
+  },
+  "timing": {
+    "simulation_seconds": 41.11277178,
+    "total_seconds": 398.9906836809996
+  },
+  "renders": [
+    {
+      "frame": 1,
+      "file": "window-001.png",
+      "sha256": "61013921fd1d7e82f12ea5f648b5df4eb7e0935b50e82b7f25da65903b8a05b7",
+      "seconds": 9.255821570999615
+    },
+    {
+      "frame": 7,
+      "file": "window-007.png",
+      "sha256": "de7d336af1620e82ef8d34ba822207bc63e5d3bd1d050335347eb077002bd274",
+      "seconds": 8.20562337499996
+    },
+    {
+      "frame": 13,
+      "file": "window-013.png",
+      "sha256": "ae252ec35dfcd02f19eb5b9f3703bff83f15a5a852ef5a8f71e65349a5fe3e77",
+      "seconds": 8.332990124999924
+    },
+    {
+      "frame": 19,
+      "file": "window-019.png",
+      "sha256": "07ae262b7c5a2ccccfcb81f9864032e7faea1418f0524e8db6d804144a86b2f8",
+      "seconds": 8.687032930999976
+    },
+    {
+      "frame": 25,
+      "file": "window-025.png",
+      "sha256": "74a12fc29cf473bb40311b765bbe0364abf21a7d233de90c19089dd27db7a133",
+      "seconds": 8.43879300799972
+    },
+    {
+      "frame": 31,
+      "file": "window-031.png",
+      "sha256": "e2a8ec9314128aefe5ac883202220a241b5641ac6f49bc2e56ad3847d83fc10e",
+      "seconds": 8.185351737000019
+    },
+    {
+      "frame": 37,
+      "file": "window-037.png",
+      "sha256": "3b9dd535e7d7a161e8cc3f28c3feced0a0309ba153bbd17e80231c91d031dbef",
+      "seconds": 8.893923466999695
+    },
+    {
+      "frame": 43,
+      "file": "window-043.png",
+      "sha256": "060f72eff84fd48816284a13ffdeb99d9e7c69607bff935e55f79625cc179532",
+      "seconds": 9.114898659000119
+    },
+    {
+      "frame": 49,
+      "file": "window-049.png",
+      "sha256": "5fd932c5cf56b19c78ddeca5051b34d8550ff2bd2d9dd11a14dff2a549e60d27",
+      "seconds": 9.53453168499982
+    },
+    {
+      "frame": 55,
+      "file": "window-055.png",
+      "sha256": "203451db937dbba29158e2e3e458124620c57cc6715d1a2f212fa489d4cddb3b",
+      "seconds": 8.334412464999787
+    },
+    {
+      "frame": 61,
+      "file": "window-061.png",
+      "sha256": "3c8672c90ecd0ee767f5d1f95cc84d2112428fedbf7235004324da178008938c",
+      "seconds": 8.843347555000037
+    },
+    {
+      "frame": 67,
+      "file": "window-067.png",
+      "sha256": "42ee451d3f3e34303c9f8f3dc537a4b4aa6d4a511a54a4ee038999dba98fe0a2",
+      "seconds": 8.307253860999936
+    },
+    {
+      "frame": 73,
+      "file": "window-073.png",
+      "sha256": "1a01fe9bd333b8cfacfb4796b89e96e040e230573f81f66fff10388c44f67ea3",
+      "seconds": 8.855789582999932
+    },
+    {
+      "frame": 79,
+      "file": "window-079.png",
+      "sha256": "41c3cd231ab02a14a3703910b98a9aa9922628135b4b684ffe6e07102e4ef3ba",
+      "seconds": 9.677497527000014
+    },
+    {
+      "frame": 85,
+      "file": "window-085.png",
+      "sha256": "3d32d63ffcd8880b490c10a981faf6f26196ba09e9d21c62aec15eb1d82e5e3a",
+      "seconds": 9.566148105000138
+    },
+    {
+      "frame": 91,
+      "file": "window-091.png",
+      "sha256": "a13896a60b235d1fd1ac128c965d4566305a87eb8e69b38f920aeb92fa388c96",
+      "seconds": 8.560647191000044
+    },
+    {
+      "frame": 97,
+      "file": "window-097.png",
+      "sha256": "32c11ec3d36945238f6e962fe868a43f3e4261db85957470537ac59a32684672",
+      "seconds": 8.382985389000169
+    },
+    {
+      "frame": 103,
+      "file": "window-103.png",
+      "sha256": "468a39a0663cb52bb95a1ae11dcf4aa54a3778b8e6f193f0615554849ff1bac6",
+      "seconds": 8.870503604000078
+    },
+    {
+      "frame": 109,
+      "file": "window-109.png",
+      "sha256": "44b33d3eb06c059b5df18c70274421def29ccfe341c8c8b08c57fc9408cdde53",
+      "seconds": 8.642346452999845
+    },
+    {
+      "frame": 115,
+      "file": "window-115.png",
+      "sha256": "048e6aae7c9246350cf3ab48941697550b71d93da0a45d19b65d664e636dd714",
+      "seconds": 8.336111145000359
+    },
+    {
+      "frame": 121,
+      "file": "window-121.png",
+      "sha256": "51677ea1c448544164d5c64285ab7b732e97420395c7b181f209db4aab789615",
+      "seconds": 7.829650941000182
+    },
+    {
+      "frame": 127,
+      "file": "window-127.png",
+      "sha256": "045b7d2a33d0459742b44bea68e3f0b50c2842fb644e4a583866be2313f63b50",
+      "seconds": 8.949717028000123
+    },
+    {
+      "frame": 133,
+      "file": "window-133.png",
+      "sha256": "49892c1bc3d5ce73319bdfa5ce5d810d2f39ed7189e4949edd25abba5d514e89",
+      "seconds": 9.21621651400028
+    },
+    {
+      "frame": 139,
+      "file": "window-139.png",
+      "sha256": "31ff7e981c2cd867ebbba09f58ebb9f8356dea15469f485ea4c3c1e7616cd619",
+      "seconds": 8.934538210000028
+    },
+    {
+      "frame": 145,
+      "file": "window-145.png",
+      "sha256": "aee7401aab8762db930fdd1787c471fb0e28baecd757beada5f3f5fcaf38b9a3",
+      "seconds": 8.469509107999784
+    },
+    {
+      "frame": 151,
+      "file": "window-151.png",
+      "sha256": "b11b9e9bcc45440f3c55fe0bfee11b3198fd84f0bace92d5ae2f288cc9e53b82",
+      "seconds": 8.868716539000161
+    },
+    {
+      "frame": 157,
+      "file": "window-157.png",
+      "sha256": "591342bee8442c2d1e21a075ca2240355de2dbd52229acc1ba0cccb143463163",
+      "seconds": 9.226174170999911
+    },
+    {
+      "frame": 163,
+      "file": "window-163.png",
+      "sha256": "734d8faa0411e5a56888de6ab5b1391340e23c74c3825d465c0bb15d7f084716",
+      "seconds": 8.86755055499998
+    },
+    {
+      "frame": 169,
+      "file": "window-169.png",
+      "sha256": "19447b9739521611a51dc154cdc5c856c924792a96f5b9d3348f7c8f140abd3a",
+      "seconds": 8.46204047099991
+    },
+    {
+      "frame": 175,
+      "file": "window-175.png",
+      "sha256": "1469ab111151e66c8369619b3698927dae1cf35e47d4b70257718aaa44e7a3bf",
+      "seconds": 8.857412937999925
+    },
+    {
+      "frame": 181,
+      "file": "window-181.png",
+      "sha256": "ca8097353a6f6facf640ae260a56f1004e8206daeef53f7560b0afa128bc83b7",
+      "seconds": 8.427472082999884
+    },
+    {
+      "frame": 187,
+      "file": "window-187.png",
+      "sha256": "2b84ea7c210cb7d1c547bb8a9d02d1e7d8b414b4511f86898da7586e4b71e89f",
+      "seconds": 8.226654327999768
+    },
+    {
+      "frame": 193,
+      "file": "window-193.png",
+      "sha256": "a0f43eb073d3e64ed997dfac98a865af5964a6d77d3c0bb075faa3039c117306",
+      "seconds": 8.357355204000214
+    },
+    {
+      "frame": 199,
+      "file": "window-199.png",
+      "sha256": "824557e45b71382666924fd5bcd351d2ad0793c055d9d63d90edc6e1c4f083d9",
+      "seconds": 8.726762537000013
+    },
+    {
+      "frame": 205,
+      "file": "window-205.png",
+      "sha256": "08ae4adcf3d7d3903872fa5dac894f8022178d2409fe7583f9a9cb1e03e0c9eb",
+      "seconds": 8.270800805000363
+    },
+    {
+      "frame": 211,
+      "file": "window-211.png",
+      "sha256": "62d4f57c2ded1ce97a95db319483c0e907b471c78b08ee764a9ed6ff0c92a567",
+      "seconds": 8.343197400999998
+    },
+    {
+      "frame": 217,
+      "file": "window-217.png",
+      "sha256": "7c35b97a59faf263785c3105ceceb3e7d388f46a72508e700d4a74f8bef6754a",
+      "seconds": 9.684857074999854
+    },
+    {
+      "frame": 223,
+      "file": "window-223.png",
+      "sha256": "ac0edabde714afa1615cdd08fffa31e022b00b24be756fa8b7a321198fe1c864",
+      "seconds": 8.665525592999984
+    },
+    {
+      "frame": 229,
+      "file": "window-229.png",
+      "sha256": "f1549ebb428a2e6dd4ed53285608ee506756e38215394e447681af6c14af0e82",
+      "seconds": 8.814819082999747
+    },
+    {
+      "frame": 235,
+      "file": "window-235.png",
+      "sha256": "512175a636a68080d15b6daeeae2c830b636985bc8c541b2fd2b2e9a8b951a12",
+      "seconds": 7.989703026999905
+    },
+    {
+      "frame": 240,
+      "file": "window-240.png",
+      "sha256": "38c21b0152eed6c946796855eafe376f4083d5c8f69a84f62ae0373ce9a016f5",
+      "seconds": 7.870366224999998
+    }
+  ],
+  "outputs": {
+    "measurements.json": "b6d2cc3aa26070245223fb3af54019c458519a517853f04ab691a8c6553ada1d",
+    "native-cloth-frames.json": "a8fe5a9d0c88eea9ca8254c25ecae6f8c416cfcd5dd303b8f59078bbb5425629",
+    "Window-Commissioning.blend": "bf2cec639c7940cecdff63a8a3649c466f418ef8e5eed6a2d3a7d05085e19119",
+    "commission-window.source.py": "ed3d75a5f341fe59a0b6d7230abc4b274691f2f126185845e6570db5f30c06ca",
+    "numerical-sanity.json": "f799e1e706f1f8cf63a23aea8e77fdf2f98a7213023576ab0f4a6e0c7b5650d2"
+  }
+}

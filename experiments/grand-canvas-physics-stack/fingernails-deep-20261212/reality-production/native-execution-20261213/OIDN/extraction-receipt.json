@@ -1,0 +1,148 @@
+{
+  "schema": "stackthat.native-dependency.receiving/v1",
+  "identity": "Original RenderKit/oidn CI candidate 2.5.2 at 068e16958ed41a39f82ecd266a6353aa251352c4",
+  "releaseStatus": "CI build candidate; not the published 2.5.1 release",
+  "archiveSha256": "ab9d93b7cf5b6dd48a8628c7ce4f695c474cc1abaed64744dcf46bc92d049052",
+  "directory": "/workspace/scratch/25bd5b25d756/engine-work/oidn/official-ci-068e16958ed4",
+  "systemInstall": false,
+  "files": [
+    {
+      "path": "bin/oidnBenchmark",
+      "bytes": 231240,
+      "sha256": "ff70d44031c4e9a967fe142d699bfbdcc0ff92bb311eb46447c26161cac87e07",
+      "mode": "0o755"
+    },
+    {
+      "path": "bin/oidnDenoise",
+      "bytes": 102776,
+      "sha256": "5046918ab57c824afd09a08d76f54bbef938fd851ff9fec57462de2ea8880955",
+      "mode": "0o755"
+    },
+    {
+      "path": "bin/oidnTest",
+      "bytes": 1185144,
+      "sha256": "39ade535adafa41452e55683926e8415e257abe36e2cf65fa5d5d1d3ec7eca02",
+      "mode": "0o755"
+    },
+    {
+      "path": "doc/CHANGELOG.md",
+      "bytes": 21197,
+      "sha256": "6ea593a4ce5a2b2a238b8bd52db36bb771dc1c68fe3305474801f8c1223fc995",
+      "mode": "0o644"
+    },
+    {
+      "path": "doc/LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "mode": "0o644"
+    },
+    {
+      "path": "doc/README.md",
+      "bytes": 123680,
+      "sha256": "9b047e60fd193d9ec3f7e8c3b6028a47071726485f34af3b7449a159474f08f6",
+      "mode": "0o644"
+    },
+    {
+      "path": "doc/readme.pdf",
+      "bytes": 3193212,
+      "sha256": "2112cf88c55b62df9826a3d6c23a1dde772a137317552e71fa94fc462ba3235c",
+      "mode": "0o644"
+    },
+    {
+      "path": "doc/third-party-programs-DPCPP.txt",
+      "bytes": 6006,
+      "sha256": "9063626e7d3dfff306d6033d84b51adadbe459c7482f0296e92f597190ad33ea",
+      "mode": "0o644"
+    },
+    {
+      "path": "doc/third-party-programs.txt",
+      "bytes": 34574,
+      "sha256": "43905db59c86bc1de8cee0f24878d9a127c319d87c57f53f68d904043eefe98f",
+      "mode": "0o644"
+    },
+    {
+      "path": "doc/third-party-programs-oneTBB.txt",
+      "bytes": 11631,
+      "sha256": "1634857eb058dce5278c57a832b8974190785145f4be9acdbdb511f3a0c4091c",
+      "mode": "0o644"
+    },
+    {
+      "path": "include/OpenImageDenoise/oidn.h",
+      "bytes": 24768,
+      "sha256": "f59758986a79ed60739a9a7a13a39a99cc6c4b35a04d9135769480124fa1f0af",
+      "mode": "0o644"
+    },
+    {
+      "path": "include/OpenImageDenoise/config.h",
+      "bytes": 2216,
+      "sha256": "0e5ec18fc99659213f1bd01b4d7b294ea69387aba620e470b940793c7a10ba75",
+      "mode": "0o644"
+    },
+    {
+      "path": "lib/cmake/OpenImageDenoise-2.5.2/OpenImageDenoiseConfig.cmake",
+      "bytes": 1355,
+      "sha256": "a0dc1935797f8bc48c82922f2e1ea4e2e8a8e6ee2eb250b236177317fe69a99d",
+      "mode": "0o644"
+    },
+    {
+      "path": "lib/cmake/OpenImageDenoise-2.5.2/OpenImageDenoiseConfigVersion.cmake",
+      "bytes": 2878,
+      "sha256": "ca2af942db5c734414f5f34a28ebc0556b739c6a8b77c8ded10002517817be38",
+      "mode": "0o644"
+    },
+    {
+      "path": "include/OpenImageDenoise/oidn.hpp",
+      "bytes": 38715,
+      "sha256": "5bb445d4600b32a204115b80d0d27a58033cac8386a1a7df245c5db6727beeed",
+      "mode": "0o644"
+    },
+    {
+      "path": "lib/cmake/OpenImageDenoise-2.5.2/OpenImageDenoiseTargets-release.cmake",
+      "bytes": 1490,
+      "sha256": "a5fdb3b9bc165afee5393b66aa1a05d7ca2affdd349f97c21a11ab177e66a298",
+      "mode": "0o644"
+    },
+    {
+      "path": "lib/cmake/OpenImageDenoise-2.5.2/OpenImageDenoiseTargets.cmake",
+      "bytes": 3902,
+      "sha256": "fb83f701bb7d9fbc6c57e951487aa04075dabf435c21ecedf1679b6c7ad90d23",
+      "mode": "0o644"
+    },
+    {
+      "path": "lib/libOpenImageDenoise.so",
+      "bytes": 153616,
+      "sha256": "30d1dfb42451aad1bee9a7dd78efe976f7090a7e56802c7f32bee5ac09534b98",
+      "mode": "0o644"
+    },
+    {
+      "path": "lib/libOpenImageDenoise.so.2",
+      "bytes": 153616,
+      "sha256": "30d1dfb42451aad1bee9a7dd78efe976f7090a7e56802c7f32bee5ac09534b98",
+      "mode": "0o644"
+    },
+    {
+      "path": "lib/libOpenImageDenoise.so.2.5.2",
+      "bytes": 153616,
+      "sha256": "30d1dfb42451aad1bee9a7dd78efe976f7090a7e56802c7f32bee5ac09534b98",
+      "mode": "0o644"
+    },
+    {
+      "path": "lib/libOpenImageDenoise_device_cpu.so.2.5.2",
+      "bytes": 725456,
+      "sha256": "fabf8e4e260e359acbd379d31d0c1137e4f76883b898a11fc20ed5e53f42e1c9",
+      "mode": "0o644"
+    },
+    {
+      "path": "lib/libOpenImageDenoise_core.so.2.5.2",
+      "bytes": 50694192,
+      "sha256": "79dd4e6f821c2240cfeb51afe2486ce58b70b838a66464e3a4f9e96a7a8f590d",
+      "mode": "0o644"
+    },
+    {
+      "path": "lib/libtbb.so.2",
+      "bytes": 272688,
+      "sha256": "b87fa093b87cea647c2872fd436182aca1ca686ee7938396023b375d30b681e9",
+      "mode": "0o644"
+    }
+  ]
+}

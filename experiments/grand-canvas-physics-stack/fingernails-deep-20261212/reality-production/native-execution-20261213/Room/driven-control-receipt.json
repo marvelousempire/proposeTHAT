@@ -1,0 +1,113 @@
+{
+  "schema": "dream-machine.native-window-run/v1",
+  "engine": {
+    "name": "Blender",
+    "version": "4.3.2",
+    "renderer": "Cycles",
+    "device": "CPU",
+    "threads": 4,
+    "samples": 128,
+    "denoising": false,
+    "cloth": "Blender original cloth modifier",
+    "rigid_body": "Blender original rigid-body world"
+  },
+  "source": {
+    "file": "Personal-Reality-Room.blend",
+    "sha256": "8f3b4b9fe3f9e81993903a347b83c123ce560aa26dd2b66c7b056dab88962576"
+  },
+  "program": {
+    "file": "commission-window.py",
+    "sha256": "ed3d75a5f341fe59a0b6d7230abc4b274691f2f126185845e6570db5f30c06ca"
+  },
+  "host": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "scope": "Prescribed one-way window-linked force field, native cloth/contact, native rigid-body, native Cycles",
+  "native_replay": {
+    "cache": "unbaked",
+    "rule": "Recompute consecutive frames 1 through 240 before rendering. Direct arbitrary-frame scrubbing is not qualified.",
+    "window_owner": "Window state \u2014 one owner",
+    "opening_property": "opening_fraction",
+    "field_strength_property": "wind_strength"
+  },
+  "not_claimed": [
+    "CFD",
+    "measured wind speed",
+    "two-way fabric/air coupling",
+    "qualified material constants",
+    "acoustics",
+    "humidity",
+    "temperature",
+    "Avery dynamics",
+    "Mac or DGX execution",
+    "founder acceptance"
+  ],
+  "maximum_qualification_level": 2,
+  "performance_measured": true,
+  "numerical_sanity": {
+    "state": "PASS",
+    "checks": {
+      "curtain_pins_under_10_micrometres": true,
+      "edges_within_five_percent_of_rest": true,
+      "collider_vertex_penetration_under_one_mm": true,
+      "closed_start_curtain_drift_under_two_mm": true,
+      "curtain_bottom_stays_below_one_metre": true,
+      "independent_brass_reference_stays_on_table": true
+    },
+    "scope": "Finite native simulation, rest-edge preservation, fixed attachments and vertex/collider sanity only; not physical accuracy or material qualification",
+    "observed": {
+      "Native curtain": {
+        "max_displacement_m": 0.20522395098015844,
+        "min_edge_ratio": 0.9967323973100803,
+        "max_edge_ratio": 1.0031775336190567,
+        "max_pin_displacement_m": 2.457562461863554e-07,
+        "max_collider_penetration_m": 0.0,
+        "final_displacement_m": 0.03159672637218063
+      },
+      "Native loose paper": {
+        "max_displacement_m": 0.013367239069284944,
+        "min_edge_ratio": 0.9999635266838087,
+        "max_edge_ratio": 1.0001569734605669,
+        "max_pin_displacement_m": 0,
+        "max_collider_penetration_m": 0.0,
+        "final_displacement_m": 0.013297473539354808
+      }
+    }
+  },
+  "preserved_source_objects": 656,
+  "physics": {
+    "gravity_m_s2": 9.80665,
+    "fps": 24,
+    "frames": 240,
+    "quality": 12,
+    "field_id": "room-window-prescribed-field-001",
+    "strength_native_units": 20.0,
+    "curtain_mass_kg": 0.45,
+    "paper_mass_kg": 0.005,
+    "tension_damping": 0.05,
+    "compression_damping": 0.05,
+    "shear_damping": 0.05,
+    "bending_damping": 0.01,
+    "shared_field_receivers": [
+      "Native curtain",
+      "Native loose paper"
+    ],
+    "rigid_body_wind_weight": 0.0,
+    "brass_reference": "Original independent rigid-body gravity/contact reference. Excluded from this uncalibrated cloth wind field; no claim of aerodynamic coupling.",
+    "contact_metric": "Signed nearest distance to original evaluated collider triangle surfaces; negative means inside. No continuous collision or convergence proof.",
+    "mass_basis": "Declared experiment inputs, not measured specimens"
+  },
+  "timing": {
+    "simulation_seconds": 48.27319882599977,
+    "total_seconds": 50.57832740399999
+  },
+  "renders": [],
+  "outputs": {
+    "measurements.json": "b6d2cc3aa26070245223fb3af54019c458519a517853f04ab691a8c6553ada1d",
+    "native-cloth-frames.json": "a8fe5a9d0c88eea9ca8254c25ecae6f8c416cfcd5dd303b8f59078bbb5425629",
+    "Window-Commissioning.blend": "a34aa32f336c1ae871fc7c693da2984fead2d6e0ba9a0550d7575b3b639fb3e2",
+    "commission-window.source.py": "ed3d75a5f341fe59a0b6d7230abc4b274691f2f126185845e6570db5f30c06ca",
+    "numerical-sanity.json": "f799e1e706f1f8cf63a23aea8e77fdf2f98a7213023576ab0f4a6e0c7b5650d2"
+  }
+}

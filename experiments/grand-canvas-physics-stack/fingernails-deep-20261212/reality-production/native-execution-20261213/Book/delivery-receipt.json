@@ -1,0 +1,59 @@
+{
+  "schema": "dream-machine.book-native-delivery/v1",
+  "state": "PASS",
+  "files": [
+    {
+      "name": "DREAM-MACHINE-Living-Book.html",
+      "bytes": 42905945,
+      "sha256": "b991ecfd0d01f35d57db5bf45e0d04177cc8c8efe92c6bcbc45a811792ba89b9"
+    },
+    {
+      "name": "DREAM-MACHINE-Full-Fat-Book.zip",
+      "bytes": 69586762,
+      "sha256": "63f41ff09e3ad7423c50f5e5b12ec0a12267558f2accfb3e70e9817da00810ab"
+    }
+  ],
+  "archive_files": 1232,
+  "archive_uncompressed_bytes": 122135407,
+  "zip_crc_check": true,
+  "archived_checksum_rows_verified": 1231,
+  "open_book_command_mode": "0o755",
+  "source_root": "/workspace/scratch/25bd5b25d756/book-work/DREAM-MACHINE",
+  "preservation_receipt": "/workspace/scratch/25bd5b25d756/book-work/DREAM-MACHINE/Evidence/native-production/preservation.json",
+  "current_chapters": 134,
+  "previous_chapters_preserved": 133,
+  "same_added_chapter": "part-25",
+  "owner_tests": 73,
+  "local_server_page_readbacks": 134,
+  "browser_checks": 26,
+  "repeat_rebuild_byte_identical": true,
+  "raw_book_delivery_unchanged": {
+    "path": "/workspace/scratch/25bd5b25d756/book-work/delivery",
+    "files": [
+      {
+        "name": "DREAM-MACHINE-Living-Book.html",
+        "bytes": 41687108,
+        "sha256": "330ef0daec4a82e1ec70e55124b3b80cc7ade5ebc8620f5a0643c2e13c370f04"
+      },
+      {
+        "name": "DREAM-MACHINE-Full-Fat-Book.zip",
+        "bytes": 67099985,
+        "sha256": "634324a8faa6d3d6a14900a6b90e39c7928c8a2f2e79d8691b3f4adec11854ea"
+      }
+    ]
+  },
+  "oidn_observation": {
+    "version": "2.5.2",
+    "build": "Original upstream CPU CI candidate",
+    "source_revision": "068e16958ed41a39f82ecd266a6353aa251352c4",
+    "frame": 120,
+    "input_sha256": "773afd5e72328b4b90fa106d7edb079e5200ec67138e875955097ecf85cf9167",
+    "output_sha256": "542eebfd18f9cd8ba0bc8997e13513b22f622112ede1ff3bc11039a84480d986",
+    "sequence_receipt_sha256": "7e16231380b9ff3548fb2c09b40ea308d13bbcfcf10d6a80feaa14d1ee582603",
+    "physical_qualification": false,
+    "visual_acceptance": false
+  },
+  "receiver_observation": "Dated raw 34-core/44-browser-check snapshot retained; the book comparison does not claim extension of that receiver build",
+  "remote_writes_performed": false,
+  "personal_machine_changes": false
+}

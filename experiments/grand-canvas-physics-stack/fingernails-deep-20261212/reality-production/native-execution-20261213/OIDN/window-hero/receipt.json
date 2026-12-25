@@ -1,0 +1,119 @@
+{
+  "schema": "dream-machine.original-oidn-sequence/v1",
+  "set": "window-hero",
+  "tool": {
+    "name": "Intel Open Image Denoise",
+    "version": "2.5.2",
+    "status": "Original upstream CI candidate; not stable release 2.5.1",
+    "repository": "RenderKit/oidn",
+    "revision": "068e16958ed41a39f82ecd266a6353aa251352c4",
+    "workflowRun": 47389147414,
+    "artifactId": 15868878464,
+    "archiveSha256": "ab9d93b7cf5b6dd48a8628c7ce4f695c474cc1abaed64744dcf46bc92d049052",
+    "executableSha256": "5046918ab57c824afd09a08d76f54bbef938fd851ff9fec57462de2ea8880955",
+    "extractionReceipt": "/workspace/scratch/25bd5b25d756/engine-work/oidn/extraction-receipt.json",
+    "extractionReceiptSha256": "1254d2314bb933938b22aba54b43b98bdc837c12d1d6744e313d2313d7064ad7",
+    "sourceReceivingReceipt": "/workspace/scratch/25bd5b25d756/engine-work/oidn/source-receiving.json",
+    "sourceReceivingReceiptSha256": "070df31eb0136fa33a68b97f0f43c1438ce967c904c6f8bde6070d54dc3599b5"
+  },
+  "operation": {
+    "filter": "RT",
+    "device": "CPU",
+    "quality": "high",
+    "ldr": true,
+    "srgb": true,
+    "threads": 4,
+    "requestedMaxMemoryMiB": 1024,
+    "colourOnly": true,
+    "auxiliaryGuides": [],
+    "stage": "LDR/sRGB after native AgX display transform",
+    "wrapperSource": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/denoise_native_frame.source.py",
+    "wrapperSha256": "df341940b2064bc3b78b9ce08a738b1df25be23df61455856b5792b6fba7e3c0"
+  },
+  "rawNativeReceipt": "/workspace/scratch/25bd5b25d756/native-room-work/native-window-hero-final/receipt.json",
+  "rawNativeReceiptSha256": "01d03306f56918b54a201dcec1b192a4335a63d856964ceac7d78c1d313b33e3",
+  "frozenPhysicsProgramSha256": "ed3d75a5f341fe59a0b6d7230abc4b274691f2f126185845e6570db5f30c06ca",
+  "rawNativeSamples": 128,
+  "frameCount": 3,
+  "dimensions": [
+    1280,
+    800
+  ],
+  "frames": [
+    {
+      "frame": 1,
+      "rawNativePng": "/workspace/scratch/25bd5b25d756/native-room-work/native-window-hero-final/window-001.png",
+      "rawPreservedPng": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/raw/window-001.png",
+      "rawSha256": "1326c4ade402c811bdf07e66024c408ffc96c2529c4be8fff7450b4d0a884c44",
+      "outputPng": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/window-001-oidn.png",
+      "outputSha256": "75462bbfe257a3ede453c041ddeda2d4d76b83afa531fd38417d473edf8cbfc8",
+      "floatOutputPfm": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/float/window-001-oidn.pfm",
+      "floatOutputSha256": "b8f69a941a547d3234ad4f9d65394cdead373e11f36a8d14b67c377f729d271c",
+      "recordPath": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/records/window-001.json",
+      "recordSha256": "311159df603421c95156e81ee1dc736bde528d4ac148b31cf0ddda6a740dbf1f",
+      "nativeProcessWallSeconds": 1.3647948650000217,
+      "nativeProcessPeakResidentKiB": 608700,
+      "pixelAndProvenanceReadback": "PASS"
+    },
+    {
+      "frame": 120,
+      "rawNativePng": "/workspace/scratch/25bd5b25d756/native-room-work/native-window-hero-final/window-120.png",
+      "rawPreservedPng": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/raw/window-120.png",
+      "rawSha256": "773afd5e72328b4b90fa106d7edb079e5200ec67138e875955097ecf85cf9167",
+      "outputPng": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/window-120-oidn.png",
+      "outputSha256": "542eebfd18f9cd8ba0bc8997e13513b22f622112ede1ff3bc11039a84480d986",
+      "floatOutputPfm": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/float/window-120-oidn.pfm",
+      "floatOutputSha256": "18d1c83b3b24e326549545ac967055a1889f746f860d108889feded26266bd98",
+      "recordPath": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/records/window-120.json",
+      "recordSha256": "c523c7788cd898fc11f2495378b4adadf9b0def8768436c0c02c8678a1952ef1",
+      "nativeProcessWallSeconds": 1.5720154689997798,
+      "nativeProcessPeakResidentKiB": 608700,
+      "pixelAndProvenanceReadback": "PASS"
+    },
+    {
+      "frame": 240,
+      "rawNativePng": "/workspace/scratch/25bd5b25d756/native-room-work/native-window-hero-final/window-240.png",
+      "rawPreservedPng": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/raw/window-240.png",
+      "rawSha256": "b13a98d8162d42e9cc90cfc6c3bd2cfb371392401fbf4a4af8a39ee089a6f179",
+      "outputPng": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/window-240-oidn.png",
+      "outputSha256": "a7c84580a4670204f2e5b5873164d658dbc5264a2c12ecee63adf5c1006cb2ee",
+      "floatOutputPfm": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/float/window-240-oidn.pfm",
+      "floatOutputSha256": "6f16c0bee2ef2f07e16085038bf5e1bd8c4b57ea87243431a84893d505c53dca",
+      "recordPath": "/workspace/scratch/25bd5b25d756/engine-work/oidn/window-hero/records/window-240.json",
+      "recordSha256": "2ca2e38a823277b4439c869788935751a052146e68c958e3fc72af12bca08b8b",
+      "nativeProcessWallSeconds": 1.2136813450001682,
+      "nativeProcessPeakResidentKiB": 608632,
+      "pixelAndProvenanceReadback": "PASS"
+    }
+  ],
+  "timing": {
+    "scope": "Original CLI process intervals, including CLI file IO and process startup; excludes wrapper format conversion and verification",
+    "sumSeconds": 4.15049167899997,
+    "minSeconds": 1.2136813450001682,
+    "medianSeconds": 1.3647948650000217,
+    "maxSeconds": 1.5720154689997798,
+    "maxResidentKiB": 608700
+  },
+  "independentReadback": {
+    "status": "PASS",
+    "nativeRawHashesUnchanged": true,
+    "allRawInputsPreserved": true,
+    "dimensionsUnchanged": true,
+    "inputRgbPfmRoundtripExact": true,
+    "alphaExact": true,
+    "displayPngMatchesOriginalEngineFloatOutputQuantization": true,
+    "observedRuntimeFilesMatchReceivedArchive": true
+  },
+  "qualification": {
+    "physicalFidelity": false,
+    "visualAcceptance": false,
+    "intendedDeviceAcceptance": false,
+    "temporalDenoising": false,
+    "limits": [
+      "Colour-only denoising can remove detail or introduce bias.",
+      "LDR/sRGB postprocessing does not establish a scene-linear guided HDR result.",
+      "Motion images are filtered independently; no temporal denoiser is claimed.",
+      "CI build, local CPU operation; not a stable-release or intended-device qualification."
+    ]
+  }
+}

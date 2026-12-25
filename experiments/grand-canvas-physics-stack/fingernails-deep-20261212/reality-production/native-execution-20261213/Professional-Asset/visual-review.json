@@ -1,0 +1,14 @@
+{
+  "schema": "3dthat.professional-asset.visual-review/v1",
+  "reviewType": "Assistant visual inspection; not user approval or numerical reference qualification",
+  "imagePath": "native-render-01/SheenChair-Mango-Cycles.png",
+  "imageSha256": "dd2f12fdc5e4fa708ae8335f44d7bc53455851a539de6575830457b09edcc77f",
+  "referencePath": "source/mango-reference-original.jpg",
+  "referenceSha256": "edb5a409c9ab53edcc848de3428bb818e02cad22efd91a7ae08a5e6bc791e303",
+  "observation": "The native result is visibly paler than the author reference. Source texture bytes and material inputs survived, but appearance has not been matched. Lighting and renderer were not controlled to be equal; no numerical BRDF error is inferred.",
+  "status": "HOLD for reference appearance qualification",
+  "userAccepted": false,
+  "physicsQualified": false,
+  "roomReplaced": false,
+  "requiredNextProof": "Matched environment, exposure and color management, followed by renderer/material response comparison against the appropriate primary references."
+}

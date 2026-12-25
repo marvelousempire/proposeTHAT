@@ -1,0 +1,18 @@
+{
+  "drop_height_m": 1.0,
+  "gravity_m_s2": 9.80665,
+  "expected_contact_s": 0.45160075575178754,
+  "expected_inbound_speed_m_s": 4.428690551393267,
+  "contact_time_relative_error_max": 0.01,
+  "inbound_speed_relative_error_max": 0.01,
+  "maximum_penetration_m": 0.002,
+  "settled_centre_error_m": 0.002,
+  "purpose": "Vacuum rigid-body and planar-contact reference only",
+  "excluded": [
+    "cloth",
+    "real air",
+    "acoustics",
+    "real material restitution",
+    "whole-room qualification"
+  ]
+}

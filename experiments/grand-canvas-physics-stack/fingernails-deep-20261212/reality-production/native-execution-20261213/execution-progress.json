@@ -1,0 +1,164 @@
+{
+  "schema": "dream-machine.execution-observation/v1",
+  "date": "2026-12-13",
+  "order_id": "BOOM-9E30C8DD9E11",
+  "original_order_sha256": "33b4afab2f59b0a3a23e29f8b296c760a3d37923053caa9aa2b1106d861fa358",
+  "authorization": {
+    "source": "Founder instruction in this conversation",
+    "instruction": "Do this now.",
+    "scope": "Continue the existing reality-production work and relevant source updates.",
+    "automata_dispatch_occurred": false
+  },
+  "note": "The generated original plan is historical and remains unchanged. This dated execution observation records authorized work actually done. Partial work does not satisfy downstream acceptance dependencies.",
+  "formal_qualification": {
+    "operational_scope": "Named native Linux specimens",
+    "level": 2,
+    "independent_sah_level_3": false,
+    "complete_runtime_integration": false,
+    "founder_experience": false,
+    "whole_room_qualified": false,
+    "living": false
+  },
+  "steps": [
+    {
+      "id": "step-01",
+      "original_action": "Recover the exact approved Personal Reality room and Avery sources, then freeze the room layout, abyss, map controls, identities and recovery copy",
+      "state": "completed-for-recovered-sources",
+      "observation": "Exact approved-room lineage, native Blender room, Avery engineering asset and original ONE Studio recovered. Original production HTML and ten source/native files remain byte-identical; original room browser journey passes.",
+      "evidence": "Preservation/source-preservation.json"
+    },
+    {
+      "id": "step-02",
+      "original_action": "Reconcile existing owner sources, production routes, the full known capability atlas and the original DREAM MACHINE assembly record",
+      "state": "partial",
+      "observation": "Original MakeWAY cohort reconciled to 30 source owners and 12 unchanged build roles; makeTHAT included. Twelve owner contracts read. This is not an exhaustive live-machine or all-repository inventory.",
+      "evidence": "Factory/verification.json"
+    },
+    {
+      "id": "step-03",
+      "original_action": "Read the actual Mac, DGX and intended presentation targets and define the room window experiment with measurable acceptance",
+      "state": "target-access-blocked",
+      "observation": "Actual Linux CPU host recorded and bounded window/gravity contracts frozen. No authenticated Mac or DGX execution route is available in this workspace.",
+      "evidence": "Dependencies/blender-runtime.json"
+    },
+    {
+      "id": "step-04",
+      "original_action": "Map scientific properties and the eight qualification levels onto the existing node profiles while keeping personal meaning separately editable",
+      "state": "partial",
+      "observation": "Each native run records measured units, assumptions and qualification limits. Existing PFNM identity remains unchanged; general property-passport receiving into PF/CCK is still open.",
+      "evidence": "Room/native-render-receipt.json"
+    },
+    {
+      "id": "step-05",
+      "original_action": "Select the smallest complete production composition for the room and lock exact engines, models, assets and dependencies for each target",
+      "state": "partial",
+      "observation": "Blender/Cycles CPU, glTF inputs and the exact original OIDN2.5.2 CPU CI artifact are pinned and operated locally. The complete target-specific composition and installer receiving remain open.",
+      "evidence": "Dependencies/blender-dependency-witness.json"
+    },
+    {
+      "id": "step-06",
+      "original_action": "Use the established installers and original lab operations to receive each selected engine and run a benign exact-source specimen",
+      "state": "partial-operational",
+      "observation": "Original Cycles, native cloth, native rigid body and glTF import operated, with artifacts and independent native readback. No claim that all proposed engines or the target machines are commissioned. Original OIDN processed three native hero stills and41 native motion images; exact source, binary, input and output evidence is attached.",
+      "evidence": "Room/independent-replay.json"
+    },
+    {
+      "id": "step-07",
+      "original_action": "Measure optics, contact, friction, deformation, flow, heat, moisture and acoustics on bounded reference specimens",
+      "state": "partial-reference",
+      "observation": "One-metre vacuum gravity/contact specimen passes four predeclared comparisons. Cloth numerical sanity and a matched zero-force control pass; measured real cloth, material, air, acoustic and thermal references remain open.",
+      "evidence": "Gravity/receipt.json"
+    },
+    {
+      "id": "step-08",
+      "original_action": "Create the room asset brief in makeTHAT and manufacture qualified geometry, materials and editable source through the existing specialist routes",
+      "state": "partial",
+      "observation": "Professional CC0 SheenChair received, imported, rendered and independently reopened with original textures/license. Window, curtain and paper operate in the preserved room. No makeTHAT job dispatch or fully qualified professional room is claimed.",
+      "evidence": "Professional-Asset/source-receipt.json"
+    },
+    {
+      "id": "step-09",
+      "original_action": "Bind window geometry, world time, gravity and environmental fields through existing owner interfaces",
+      "state": "partial",
+      "observation": "One native owner controls aperture, window hinge and the prescribed force used by curtain and paper. Shared native time is recorded. Cross-owner runtime binding remains open.",
+      "evidence": "Room/native-render-receipt.json"
+    },
+    {
+      "id": "step-10",
+      "original_action": "Connect window boundary conditions to shared airflow and then to curtain, paper, dust and slow temperature and moisture changes",
+      "state": "partial-controlled-force",
+      "observation": "Both fabrics respond to one prescribed force. This is not a solved airflow field, measured wind speed, two-way coupling, dust transport, heat or moisture.",
+      "evidence": "Room/final-matched-zero-driven.json"
+    },
+    {
+      "id": "step-11",
+      "original_action": "Render and sonify the same open and closed window geometry with qualified optical materials and acoustic boundaries",
+      "state": "partial-optical-output",
+      "observation": "Actual Cycles renders of closed/open/closed-again geometry and actual sampled motion were produced. Qualified optical measurements and spatial audio remain open. Original OIDN image cleanup is operated and separately recorded; no additional physical qualification follows.",
+      "evidence": "Room/native-render-receipt.json"
+    },
+    {
+      "id": "step-12",
+      "original_action": "Improve and receive the same Avery identity into the room and bind hair, garment and contact behavior to its shared conditions",
+      "state": "partial-independent-avery",
+      "observation": "The original Avery engineering asset was rendered through its existing receiver with the recorded fixes in a separate specimen; see Avery PR19. Avery hair, tissue, contact and shared-room integration remain open.",
+      "evidence": "https://github.com/marvelousempire/action-figure-avery-goodman/pull/19"
+    },
+    {
+      "id": "step-13",
+      "original_action": "Expose the actual active providers in the existing callable Breadboard and exchange one qualified provider while preserving the world",
+      "state": "not-demonstrated",
+      "observation": "Original owners and reversible source pins are preserved. No live Breadboard engine replacement or state migration is demonstrated by these files.",
+      "evidence": "Factory/verification.json"
+    },
+    {
+      "id": "step-14",
+      "original_action": "Bind user-chosen personal meanings to qualified expression controls with editable, reversible local associations",
+      "state": "preserved-not-expanded",
+      "observation": "Existing personal meanings, local notes, map controls and room behavior are preserved. No private data were inferred and no new meaning-to-physical-control route is claimed.",
+      "evidence": "Preservation/source-preservation.json"
+    },
+    {
+      "id": "step-15",
+      "original_action": "Run the shared window experiment across open, partial, closed, failure and recovery cases with synchronized evidence",
+      "state": "partial-recorded-native-test",
+      "observation": "Native window opens, drives cloth and paper, closes and continues settling. Zero-force control and independent cache-cleared replay exist. Recorded renders are not the complete live interactive window acceptance matrix.",
+      "evidence": "Room/native-motion-receipt.json"
+    },
+    {
+      "id": "step-16",
+      "original_action": "Operate the same qualified world on actual Mac and intended phone targets and verify the declared portable and workstation modes",
+      "state": "target-access-blocked",
+      "observation": "Actual Linux browser checks cover offline receiving at multiple widths. Actual Mac/DGX and iPhone Safari execution and receiving remain unverified.",
+      "evidence": "ONE-Studio/browser-test-receipt.json"
+    },
+    {
+      "id": "step-17",
+      "original_action": "Compare the experienced room with its physical and visual references and prove persistence, evolution and interaction of qualified systems",
+      "state": "not-qualified",
+      "observation": "No founder visual or experiential acceptance, complete physical qualification, or Living level is assigned.",
+      "evidence": "Room/native-render-receipt.json"
+    },
+    {
+      "id": "step-18",
+      "original_action": "Assemble the accepted world through the original DREAM MACHINE factory, refresh all affected setup and teaching records, and independently reproduce delivery",
+      "state": "partial-delivery",
+      "observation": "Original ONE Studio, full book and factory sources extended, with real evidence. Full owner build correctly holds without complete source checkouts and Rust tools; canonical Gitea and target delivery remain open.",
+      "evidence": "Factory/verification.json"
+    }
+  ],
+  "source_changes": [
+    {
+      "owner": "MakeWAY",
+      "pull_request": "https://github.com/marvelousempire/makeWAY/pull/48",
+      "commit": "c6e89a71e711eed87558e14b066487c9b0ab2f32",
+      "merged": false
+    },
+    {
+      "owner": "Avery",
+      "pull_request": "https://github.com/marvelousempire/action-figure-avery-goodman/pull/19",
+      "commit": "0897b2f52be8f6f0cb3bcf26b95ae35fbc8baac2",
+      "merged": false
+    }
+  ]
+}

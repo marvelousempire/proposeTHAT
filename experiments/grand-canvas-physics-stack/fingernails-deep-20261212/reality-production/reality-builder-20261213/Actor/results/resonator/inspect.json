@@ -1,0 +1,90 @@
+{
+  "blender": "4.3.2",
+  "engine": "CYCLES",
+  "meshes": [
+    "arc",
+    "base",
+    "foot",
+    "marble",
+    "pipe--1",
+    "pipe--2",
+    "pipe--3",
+    "pipe--4",
+    "pipe--5",
+    "pipe-0",
+    "pipe-1",
+    "pipe-2",
+    "pipe-3",
+    "pipe-4",
+    "pipe-5",
+    "stone",
+    "wall"
+  ],
+  "modifiers": {
+    "stone": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "wall": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "base": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "foot": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe--5": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe--4": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe--3": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe--2": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe--1": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe-0": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe-1": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe-2": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe-3": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe-4": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pipe-5": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ]
+  },
+  "resolution": [
+    1152,
+    864
+  ],
+  "samples": 48
+}

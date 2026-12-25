@@ -1,0 +1,622 @@
+{
+  "schema": "dream-machine.book-native-extension-preservation/v1",
+  "state": "PASS",
+  "date": "2026-12-13",
+  "original_zip_sha256": "08a9f784aab57c5a5af9ffb018ec1875ebc0cb2cd51e31b90f62b6dbdb4827ce",
+  "original_file_count": 1155,
+  "missing_original_files": [],
+  "original_chapter_count": 133,
+  "current_chapter_count": 134,
+  "all_original_chapter_objects_equal": true,
+  "new_body_part": "part-25",
+  "body_parts": 25,
+  "instrument_placements": 57,
+  "foot_to_foot_routes": 39,
+  "foot_to_foot_cards": 109,
+  "added_cards": 5,
+  "added_native_images": 3,
+  "original_runtime_and_room_and_embedded_app_files": [
+    {
+      "path": "Originals/DREAM-MACHINE-Personal-Reality-Complete.zip",
+      "sha256": "9aa0a7708de5a0245f35819fe1dbddf09d41cc02b2ace9deb6d4f19d144a7d64",
+      "unchanged": true
+    },
+    {
+      "path": "Originals/DREAM-MACHINE-Personal-Reality.html",
+      "sha256": "2df01b3690e7e9d845a68b0401866d7f82aaa8683ba5f18eade5fbf21c7e4159",
+      "unchanged": true
+    },
+    {
+      "path": "Originals/DREAM_MACHINE_Apple_Atomic_Design.html",
+      "sha256": "20ed5fb9334f7812893002a51ea5ecc1320add738267c24e520e851d41207def",
+      "unchanged": true
+    },
+    {
+      "path": "Originals/DreamMachineRestored.html",
+      "sha256": "abe60b3ab82c2fada0c43f90959fdbb0544d784aaf6261a9cd18f785985b149f",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/captions.py",
+      "sha256": "3bb6eb8e353aa83abdcc278195c8b6cc6b113766f07ff76ad74cc039be4d8bf3",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/app.css",
+      "sha256": "776f01624c986170cb91b5ba0f1be550b5465facfe00bdd3cca611cfe8bb6c2f",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/app.mjs",
+      "sha256": "8dc0eced251640b242d225ee21ad12fcad191b485db4ee261fc47761e4752296",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/book-structures.mjs",
+      "sha256": "269532c435015a71d12b1fd9fd1f6ebe1a7672e57ab20e279bda38e4a678a8f6",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/build.json",
+      "sha256": "4f5a4574896774d496771f7421da82b004ad34ef623164041a7d5810c05de150",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/canvas-pages.mjs",
+      "sha256": "4eda4f6156eb4c8bcdfa4229d1c543a606b2ad04759ea2c88746bc480dfef5c8",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagram-assets.mjs",
+      "sha256": "cf2c34c7ff392a1ea409c2b7b476bbe026a64fed98dae25be1111da472010a34",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/approval-engine-reading-map.svg",
+      "sha256": "1bf0a62f438c86dde524b958ef434c5566a02d378494f027c1a2aa80756eb0f2",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/family-work-compiled-reading-map.svg",
+      "sha256": "1172b0ed404efce6bb552b0ff1170806c9f8416a3396cd48b96e187f541af794",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/handbookthat-reading-map.svg",
+      "sha256": "ce842e8dfb6215194674156ae22b7c5447d54ccf5a9949cccb3dcfa2b5ef8f2c",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/manifest.json",
+      "sha256": "0f64146373f7fc31d757f48e58aef44d2375539f971ec55829fd8b40a01edfe9",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/nephew-modernization-reading-map.svg",
+      "sha256": "2f09d2294a1d07d80daa618c5de36c12b0f6dcce807540bf8e58c0382c789db8",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/raven-board.svg",
+      "sha256": "66d7d5adc0290b876a451312b9622c454ed11e73f5154bf839101e9357cbc337",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/raven-engine-lights.svg",
+      "sha256": "c6f8d4450718dd852519df66fb780c25d74d01183b4af4c6941ecec32c08e55a",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/raven-mail.svg",
+      "sha256": "de0b1cbfc7275e0e2dc585d6f71f1d80d7b78e6703bdb880f7adbdf6798821aa",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/raven-mesh.svg",
+      "sha256": "a90e6650ef39e0c6eb492aacfabe45da74b2a57f5c43039764af82083df2689d",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/raven-ownership.svg",
+      "sha256": "49d099ebc422a366e15d94e6d074a968f1ff6343d9b9f5049b4bf4c3c86db5e3",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/raven-proof.svg",
+      "sha256": "dae2b9e8a860a5163b690f33d2338b13342e55266c06c821155b6f78bc65bcb7",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/raven-reading-map.svg",
+      "sha256": "419a9ff1327616d78550a34143f43c8cb29166fd31d3c5389843c62a30472bf1",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/stubthat-reading-map.svg",
+      "sha256": "d52304a4e8d0d8690f420d0ea8829b54fd2db58ba0067313bffb6939e0af2fec",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/super-fast-look-reading-map.svg",
+      "sha256": "6d5dd4d3f956fa882c5589ebf6cd5c1e683ea5c25891072df7ba00f8240b05c7",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/telegram-media-reading-map.svg",
+      "sha256": "5c2eeec4857b32a250a832269cb4a9fbb3c48f3c7c88ca5fadf24c0a96e3103e",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/very-fast-look-reading-map.svg",
+      "sha256": "82a3c780ed90b0e5ce25aae9caa017c9c99c935f377c726c0fc5e3735e2c55f8",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/workflow-clock.png",
+      "sha256": "b0a95b6e7e4d9414e601923d84cfbad3e2453cb1c5f0f39bc0d9a4b13a3b2e17",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/diagrams/workflow-flow-modes.gif",
+      "sha256": "a51d8ab6309afb9ac6c2bda8646f497d43cfc0ea7f47c8940a918c35e660b92f",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/document-workspace.mjs",
+      "sha256": "c5e6123d28e0cb3daefe2d1e9eeda5570d5a1a5acd7acd804f6c910409c5fb83",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/factory-register.mjs",
+      "sha256": "d0ae93c7b38b7d4618e39ba042d5392a197d0ffa4f7dec2a53e6ab8194e012ae",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/foot-to-foot.mjs",
+      "sha256": "4e3113a9d1e3ff83173b2ac1f55a1e3776f741e27822d7a06909438c030815ca",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/full-fat-model.mjs",
+      "sha256": "dd1e799e81ef4cb3c791ec872a64c286d5f3126e82351300da7d2b56eda05fe9",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/full-fat-ui.mjs",
+      "sha256": "6600736e536369e0a80b02e4aab24615e160af6e8bff76b4ee3bb6e10d8de167",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/full-fat.css",
+      "sha256": "1212d5d1b55f633a41b66113e349cd8c31c48f8fc8bbe4810f624c354749cad9",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/index.html",
+      "sha256": "8c2babe62ae630e5425e8c65db04e567dd34333181332583003b30ce02eaff47",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/instrument-model.mjs",
+      "sha256": "31bcf400290f8b2c3a4ebd62794bbf8aa2577d07533070727eca0f9d2bdfdad8",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/instrument-ui.mjs",
+      "sha256": "da2eadbad172dab437764e5aa2afe0cdce58d50606e927578f90f8c653d42618",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/instrument.css",
+      "sha256": "e09c06de96d146412cc28264c13aa7496abf565cf128c18804039b032127f31f",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/living-instruments.mjs",
+      "sha256": "58a24799799934ea500da7adc6109ee7c66886c01023a146bae01d91d88d7815",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/markdown.mjs",
+      "sha256": "e74b51ccd25c224266ab19032138ef9224f8eeaeb1aedca671bc39205f9e3f14",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/pfn-science-instruments.mjs",
+      "sha256": "91f3d37fdf0ac23b92a91f365fd4a1e4cdee22e29afc0cbe5b2bbae258ca24b0",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/publication-canvas.mjs",
+      "sha256": "28c7ea78d3f50674dfe48ad8524dba3b09b1a400e79b703aca553cc008601fdf",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/publication-navigation.mjs",
+      "sha256": "d03a327dd3fae9469e89012d2cafe37ddd1db6b4d2d95e7e85e7087cc6adcf7d",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/publication.mjs",
+      "sha256": "75e88ae3d6d783a443850cbe7ea4c48a521574ab36b1838abd3f7aa56d14b497",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/quiet-reading.mjs",
+      "sha256": "14b0090cd8281f936dc0cb0ddc757cfa509199a03158d0f9f8e25f102f01a43c",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/reading-profiles.mjs",
+      "sha256": "2dfa47a78101422877fec8d1fafe9dc61011732ee825dbd6855e7d319b1fd05a",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/reading-route.mjs",
+      "sha256": "2a65694963a75193d8b8fff81fa3bfaeb1b1c154c7bf68d9ad5d3d7ad0f4a812",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/recap-flow.mjs",
+      "sha256": "b49a9d895720655207ad297ed2ce0e9eb7be044aa3aab2b49443bf5ccf9e72f0",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/science-book-instruments.mjs",
+      "sha256": "ab5b151024aad5abe34d53683c7aefc2a91c142d9d3c15ac1dde7f23f61b2a63",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/extraction-factory/Open-Source-Filtration-Living-Canvas-Fixed.html",
+      "sha256": "e9e0bef1e98342c27e74719535273675766ffeb20bc6e6da5d6919b380b6850d",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/extraction-factory/qualification.mjs",
+      "sha256": "7f5fecba050f463d9e4cbaa9efd3a7b0456a01aa348a677fe2a774b0afa94650",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/extraction-factory/register.mjs",
+      "sha256": "babe2b5b86073365f2bee27cbd19fc31c1b0b841f60adc2177640d6b18733456",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/gte-transit/canvas.css",
+      "sha256": "c70e7c839960311f7703377b9251ce4288e0e6b66349128c7d494afec618775d",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/gte-transit/presentation.mjs",
+      "sha256": "920663790f361b402cfea999e31d0a4b74bb3e970de9c11b77a3242ea5b45ae8",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/gte-transit/transit-model.mjs",
+      "sha256": "75074c321948046ee96881692ad89be50fc8a0c6305703e66d15f71674d6501f",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/gte-transit/transit-source.mjs",
+      "sha256": "fde22032ca35a26a7475fa5baa99401bba340f0e7662a8f7155ee12fba2ff61f",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/gte-transit/transit-ui.mjs",
+      "sha256": "a9b6409d09ebe609fd74ed35b94ac84884fa76e0a7b1454b924a48225e2e0784",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/particular-frequency/Particular-Frequency-Living.html",
+      "sha256": "b6bc48e4ed03efa1649dbf04366027ef3ecae6e0dfde75c611dbf25879cee818",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/particular-frequency/Particular-Frequency-Scenario-Flow.html",
+      "sha256": "cfd09f27e45c42f1112fd8a02eee162a8655e9ba8f682ccb4b85668c708b6060",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/particular-frequency/Particular-Frequency.html",
+      "sha256": "3c91f3a362a4dcc72463c657564ff856d315d441f58b49ed327783b89d797d1f",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/particular-frequency/model.json",
+      "sha256": "f84c956005a1d6464a6dc65137fedac5e59e6841c7545f550a8a832b0c88b720",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/particular-frequency/neutral-meters.json",
+      "sha256": "d61d801acb6b215fd309ef0fff192469b4621fcbdfb83af398461de4996a6779",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/particular-frequency/node-characterization.json",
+      "sha256": "6d17f340e102389e308ec6370c5f7ddebc78f9e0f46ea79760188c1ad10c5982",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/pfn-science/geometry.mjs",
+      "sha256": "4eb7888ecd9d99639ebefd46b78a8d079b27af3e4e962e0112597443173530e3",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/pfn-science/records.mjs",
+      "sha256": "570bb877b48535afe92aec4abb2fa202bd0a5eb99de94ed3c02d67ea794dcfb5",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/pfn-science/valves.mjs",
+      "sha256": "673a6747298286eb5ff1c51c41c35c82e657b4ea0b4c33c0b8ed84718174676f",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/recap-renderer/renderer.mjs",
+      "sha256": "ef771dd162e5d21c30021147ba24ba7721fd57080195fc6dbb407c321ad89c9d",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/recap-renderer/src/core/arsenal.mjs",
+      "sha256": "63ec5dcb7737d37ab8585862f40e8b143500629bc2b1a95603b93c6ee8cb9133",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/recap-renderer/src/core/presentation-set.mjs",
+      "sha256": "eac0861eb2d2fe6fe22e817d198b14e2c03867cf89254c0f1f705206f12eaaf1",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/recap-renderer/src/core/recap.mjs",
+      "sha256": "95f8f72fa5bdff802cff8420c201b22e412c89f2c305df8021eecf9c4612b649",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/public/vendor/recap-renderer/styles.mjs",
+      "sha256": "ea796107dfd920bee756949ec0ab2225989b18a073a0abd364a72b0be4a9fc31",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/reading_models.py",
+      "sha256": "4ec72b5160b08a11b4b21361919d23bca8917636fae71119ab21dcb2c0c2e7dd",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/server.py",
+      "sha256": "3c306acf10ba6fcbcc53592253a26c64854ac7a55687405448153dc205d7b91b",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/source_refresh.py",
+      "sha256": "b8a0615d090272ab4ce37ea6377537e053be68763b00224a28469f7e0bb925ce",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/handbookTHAT/runtime/workspace_owner.py",
+      "sha256": "1e1a99d2b0e0ca4981185c5195668662eb3b75e3471547aaacaf4fc840384300",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/act-motion.wasm",
+      "sha256": "de93ad216ef0ad9f7c44f2712a7369585e5b05e9309002773e0956658e94361c",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/avery-hash.js",
+      "sha256": "374f7602b2f326d29485cf5843e5365d0536bf87b0447607f202590cb6389db0",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/foundation.js",
+      "sha256": "8395b3c245e41a2c16fd8a8a3266dd3cb095866b8e623e05ded9508c467581e3",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/frames/0-day-linen.jpg",
+      "sha256": "fc8c07d932821a37d298946a98e6c4538de4c200e71be165b97f2c094c676bfc",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/frames/0-day-olive.jpg",
+      "sha256": "8cbadb13135db9b22913c5efd83372a3f53394991ab0dc34823d900ea51b0830",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/frames/0-lamp-linen.jpg",
+      "sha256": "d0f6f4d16a645c6da59ee9ec2f728ca5f989c75c05b4158fd697bbeb44171453",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/frames/0-lamp-olive.jpg",
+      "sha256": "b541332193ff28bff055c8ed500dd694a5c1325521a5fbfaf6c4787eab1c3e70",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/frames/1-day-linen.jpg",
+      "sha256": "97b24169ac319a3d524ebf9e842751c8d17ec86477dd4f47a4fb2b2d29aa94bc",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/frames/1-day-olive.jpg",
+      "sha256": "c69d1764ff5293528fef1513f507d9efb6c7c77089e16e043a75af87aa00f94b",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/frames/1-lamp-linen.jpg",
+      "sha256": "93fc171a65edc3007a4a0fa026d6824d628282781263c958a624f919a294fb10",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/frames/1-lamp-olive.jpg",
+      "sha256": "3647f7ab65b6a12196380c1ceb4a8bf4835a17fe26ebf43ce2f6d6d030da68ff",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/frames/scene.json",
+      "sha256": "23b29805232bdf77d3f7049764d9ca56b095d2066dc330f625646f7ef00919bc",
+      "unchanged": true
+    },
+    {
+      "path": "Owner/real-room/room.js",
+      "sha256": "826ed60e6053ca566f8ddd3ba3d7c2e9241eabeb60f696bacd427a8cdd150867",
+      "unchanged": true
+    }
+  ],
+  "changed_original_files_excluding_checksum_manifest": [
+    {
+      "path": "Book/dream-machine.json",
+      "original_sha256": "b1d4825ee4e0aa64c5281bb359799f5e9e240ecab79876d8c0a63adae6e7ad49",
+      "current_sha256": "e6488993ca2c11ddc4f6e0a2522c95c97a4c007085be035f4f1f57f42935c549"
+    },
+    {
+      "path": "DREAM-MACHINE-Living-Book.html",
+      "original_sha256": "f6dbd81641e4c2fe2daad6a9a61945b470dbc2319a49ce769089af0a387f293c",
+      "current_sha256": "b991ecfd0d01f35d57db5bf45e0d04177cc8c8efe92c6bcbc45a811792ba89b9"
+    },
+    {
+      "path": "Evidence/build.json",
+      "original_sha256": "928ca8f8d5324bfa0598e6ad2c802cd22ca8fd18db492f73def2d7607b384ef7",
+      "current_sha256": "946c039ddd7c8bc9d79fba23cdcbda7e5bb5ee222c615656f4b9e5b0628a94ee"
+    },
+    {
+      "path": "MicroSlices/index.json",
+      "original_sha256": "665b1b769e1e1b27c55946a65edc7e5e0af2bd1ddf167fbb1d726e8ffaaf8024",
+      "current_sha256": "df22c598f69dfb7d126f762412caf807bf0eaf1eda202ae87d39e46c25dea1d7"
+    },
+    {
+      "path": "Owner/handbookTHAT/handbooks/dream-machine.json",
+      "original_sha256": "b1d4825ee4e0aa64c5281bb359799f5e9e240ecab79876d8c0a63adae6e7ad49",
+      "current_sha256": "e6488993ca2c11ddc4f6e0a2522c95c97a4c007085be035f4f1f57f42935c549"
+    },
+    {
+      "path": "Owner/handbookTHAT/tests/dream-machine-book.test.mjs",
+      "original_sha256": "48c312371e795c76ab7bfe30d5479dc64511e4d642f08bea566751fe86252871",
+      "current_sha256": "257e340957529280b218e2e34e17aed7ed59f76ec1ffdbc6271d11ea5eb3f96f"
+    },
+    {
+      "path": "Owner/handbookTHAT/tests/foot-to-foot-reader.test.mjs",
+      "original_sha256": "b49e66e36e8004d42135c800bd159c9520906c4f56a01e4d2b10cca6c9384843",
+      "current_sha256": "eb1020578e21b5d2c67030252560d3034eaac9f2e6caf9a9dc19b1b0823f5fad"
+    },
+    {
+      "path": "Owner/handbookTHAT/tests/foot-to-foot.test.mjs",
+      "original_sha256": "036ea620592b4cbed5760c9890e29b162726a32c1a8c256ae8c22397fafe3e03",
+      "current_sha256": "a9eafed2197fbfb16ae0eacbe3424ffc9fec9d2c211eb87ca176ac76efc0c747"
+    },
+    {
+      "path": "Portable/host.js",
+      "original_sha256": "d91107f86b8424a505409c5d38d7194e0f828a0be2ed1a433ded74d4d1cf3987",
+      "current_sha256": "167734324ad5752f3f45ee9b94888cec6d7cda8cf1711bc77cfa1cd721921fc7"
+    },
+    {
+      "path": "README-FIRST.md",
+      "original_sha256": "1f40976fba6b6cac923db57134c9cd819708341ebb1d1e90627ec389907a8612",
+      "current_sha256": "aad2264865cc1984daae75e56bcb23649f781718a23f0f03c688de6e4d26627e"
+    },
+    {
+      "path": "Tools/assemble.py",
+      "original_sha256": "0648110e8daf60b7bf0ec6aca3e799cc5c9bdd7f03ee426140db18104c6b1218",
+      "current_sha256": "6b306e3018cc42ebdca45937567e2fc144763d73dc9564549fd1a4bac4bdd0d9"
+    },
+    {
+      "path": "Tools/build_portable.py",
+      "original_sha256": "0fe6d757131b3b1f938b018610055b7494a0a2c8bc81fe892cfa92bba142587a",
+      "current_sha256": "9bbb83d40cd17d64fcdef87d001ee7e9e0b90ebcbe0a20819a8152ce243edd7f"
+    },
+    {
+      "path": "Tools/compose.py",
+      "original_sha256": "afa78aaeffaedceb1bd7529937d5ca04059cec3f023bb55ceb79ecf401b0f6a7",
+      "current_sha256": "b6fda6c3cd495f404845f2c239752c67f4e33ae5f69faefb065fa120f1a4303c"
+    },
+    {
+      "path": "Tools/test-living.mjs",
+      "original_sha256": "676fd50db4eae744c31e41314b3834a9b3ce30f827209ffe9e6ceb58c999cbaa",
+      "current_sha256": "5d606832cc0b93aa99e2b22878022a4fa66cf2068b8500549d3e724e65a6c3b5"
+    },
+    {
+      "path": "Tools/verify_slices.py",
+      "original_sha256": "1a886323f9ff78390980eb42caa00fb3672b4547f59bcf92ab74b3914d09aeb8",
+      "current_sha256": "3fd366ca1704ce974b902b38dc5cf0160c245b990ae0e5ac988eaac73b9e4a07"
+    }
+  ],
+  "checksum_manifest": "The original SHA256SUMS is retained under Evidence/native-production/original-SHA256SUMS. The root SHA256SUMS is refreshed for the complete current package and independently checked.",
+  "verification": {
+    "owner_node_tests": 73,
+    "served_pages": 134,
+    "browser_checks": 26,
+    "browser_version": "153.0.8010.0",
+    "repeat_rebuild_byte_identical": true,
+    "rebuild_outputs": {
+      "DREAM-MACHINE-Living-Book.html": "b991ecfd0d01f35d57db5bf45e0d04177cc8c8efe92c6bcbc45a811792ba89b9",
+      "Book/dream-machine.json": "e6488993ca2c11ddc4f6e0a2522c95c97a4c007085be035f4f1f57f42935c549",
+      "Evidence/build.json": "946c039ddd7c8bc9d79fba23cdcbda7e5bb5ee222c615656f4b9e5b0628a94ee"
+    },
+    "baseline_checks_passed": true
+  },
+  "receiver_observation": {
+    "entry_sha256": "50f835b1b93079cfb633256a82bbccc6483e0570da47efd9df5557d6c751c7a9",
+    "node_checks": 34,
+    "browser_checks": 44,
+    "kinds": [
+      "Avery Cycles",
+      "gravity reference",
+      "native window cloth and Cycles"
+    ],
+    "original_script_bodies_retained": 17
+  },
+  "source_reviews": {
+    "makeway_pr48": {
+      "state": "open, unmerged",
+      "head": "c6e89a71e711eed87558e14b066487c9b0ab2f32"
+    },
+    "avery_pr19": {
+      "state": "open, unmerged",
+      "head": "0897b2f52be8f6f0cb3bcf26b95ae35fbc8baac2"
+    }
+  },
+  "held": [
+    "Book controls do not dispatch a native engine",
+    "Chair is not admitted to the ONE Studio receiver",
+    "The separate OIDN book comparison does not extend the dated 34/44 ONE Studio receiver observation",
+    "No live SAH or TWO service established",
+    "No full CFD, real wind speed, real-world material qualification or whole-room physical qualification",
+    "No installed Mac, DGX, Safari or physical iPhone acceptance",
+    "No visual or founder acceptance"
+  ],
+  "browser_check_correction": "The first new browser check attempted the existing footer Return while the original room deliberately hides that footer. Only the harness changed to use the existing room Read route and book search. The failed log remains retained; room controls were unchanged.",
+  "added_original_denoiser_images": 1,
+  "total_source_bound_images": 4,
+  "raw_book_observation": {
+    "retained_unchanged": true,
+    "files": [
+      {
+        "name": "DREAM-MACHINE-Living-Book.html",
+        "bytes": 41687108,
+        "sha256": "330ef0daec4a82e1ec70e55124b3b80cc7ade5ebc8620f5a0643c2e13c370f04"
+      },
+      {
+        "name": "DREAM-MACHINE-Full-Fat-Book.zip",
+        "bytes": 67099985,
+        "sha256": "634324a8faa6d3d6a14900a6b90e39c7928c8a2f2e79d8691b3f4adec11854ea"
+      }
+    ],
+    "source_snapshot": "Evidence/native-production/raw-book-observation/"
+  },
+  "oidn_observation": {
+    "sequence_receipt_sha256": "7e16231380b9ff3548fb2c09b40ea308d13bbcfcf10d6a80feaa14d1ee582603",
+    "frame_record_sha256": "c523c7788cd898fc11f2495378b4adadf9b0def8768436c0c02c8678a1952ef1",
+    "version": "2.5.2",
+    "status": "Original upstream CPU CI candidate, not the stable 2.5.1 release",
+    "revision": "068e16958ed41a39f82ecd266a6353aa251352c4",
+    "shown_frame": 120,
+    "raw_sha256": "773afd5e72328b4b90fa106d7edb079e5200ec67138e875955097ecf85cf9167",
+    "output_sha256": "542eebfd18f9cd8ba0bc8997e13513b22f622112ede1ff3bc11039a84480d986",
+    "independent_readback": "PASS",
+    "upstream_test_cases": 4,
+    "upstream_assertions": 162,
+    "physics_changed": false,
+    "visual_acceptance": false,
+    "receiver_snapshot_extended_by_this_book": false,
+    "scope": "Separate original CPU RT denoising of display-referred colour-only LDR/sRGB; original raw bytes retained, no synthetic guide passes and no image-accuracy or target qualification."
+  }
+}

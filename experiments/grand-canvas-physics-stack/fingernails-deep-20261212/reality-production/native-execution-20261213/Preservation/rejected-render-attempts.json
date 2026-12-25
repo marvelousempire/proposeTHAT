@@ -1,0 +1,6 @@
+{
+  "status": "rejected before delivery",
+  "reason": "Uncalibrated global WIND also affected separate brass rigid-body reference; corrected source explicitly excludes rigid-body world from this field. Both render sessions interrupted; exit130.",
+  "superseded_source_sha256": "6b329981f4996c0e0e63d390335f73c405f8cbee5ad8e3fcd29b13f8b319e144",
+  "accepted_source_sha256": "ed3d75a5f341fe59a0b6d7230abc4b274691f2f126185845e6570db5f30c06ca"
+}

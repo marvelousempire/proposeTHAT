@@ -1,0 +1,30 @@
+{
+  "state": "PASS",
+  "checks": {
+    "curtain_pins_under_10_micrometres": true,
+    "edges_within_five_percent_of_rest": true,
+    "collider_vertex_penetration_under_one_mm": true,
+    "closed_start_curtain_drift_under_two_mm": true,
+    "curtain_bottom_stays_below_one_metre": true,
+    "independent_brass_reference_stays_on_table": true
+  },
+  "scope": "Finite native simulation, rest-edge preservation, fixed attachments and vertex/collider sanity only; not physical accuracy or material qualification",
+  "observed": {
+    "Native curtain": {
+      "max_displacement_m": 0.20522395098015844,
+      "min_edge_ratio": 0.9967323973100803,
+      "max_edge_ratio": 1.0031775336190567,
+      "max_pin_displacement_m": 2.457562461863554e-07,
+      "max_collider_penetration_m": 0.0,
+      "final_displacement_m": 0.03159672637218063
+    },
+    "Native loose paper": {
+      "max_displacement_m": 0.013367239069284944,
+      "min_edge_ratio": 0.9999635266838087,
+      "max_edge_ratio": 1.0001569734605669,
+      "max_pin_displacement_m": 0,
+      "max_collider_penetration_m": 0.0,
+      "final_displacement_m": 0.013297473539354808
+    }
+  }
+}

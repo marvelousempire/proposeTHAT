@@ -1,0 +1,18 @@
+{
+  "id": "green-reading-light",
+  "mode": "quick",
+  "wall_seconds": 5.662,
+  "files": {
+    "inspect.json": "2f42443f3fa21ecfdfd25ad6de098b043bee9076dd3bfcd3adc1491be39b1714",
+    "inspect.log": "288a371ec4dbf1265416e9cf73acbf7363113d5860ea97c63657d968574df670",
+    "trajectory.json": "d5523005d7d27a0ac0dcb052f52f3e1f0d10123d281e4df99c600c04350ba400",
+    "model.glb": "515984c2b8c7c3a36eac87c7a0bc467dde7ec64d868594d74c6b3350ac50d58c",
+    "frame.png": "73b9bb7c79e3e2f830b016c8f1c397ed9f35338c719179eb8aad5b667f33223f",
+    "project.blend": "e580d6e216d0cb12cb6b1b6b1bd8ea4f570f5cf776ee90ee66b6e57b5c76c68b",
+    "render.log": "d6e157b58539da96cee2df329a5ae34a821bff98f06688a4bec342d8a5cd20df",
+    "scene.json": "0c21772a34b435ad630fbf4cb1b4ae4b1e41e1f8e797be275c017bf57268c1f6"
+  },
+  "compiler": "3c9d6fd8fc0b480c4b40d113660f60e8034269c697354fb6dc74080074240c4d",
+  "native": "3880d8a9a557345898fca064f933ffd62a19fee045d1fc36ece0330548a82c54",
+  "field_certification": false
+}

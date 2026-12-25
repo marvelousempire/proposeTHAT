@@ -1,0 +1,33 @@
+{
+  "schema": "dream-machine.native-execution/v1",
+  "command": [
+    "/usr/bin/blender",
+    "-b",
+    "/workspace/scratch/25bd5b25d756/native-room-work/app/owner/room-studio/Personal-Reality-Room.blend",
+    "--threads",
+    "4",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/workspace/scratch/25bd5b25d756/native-room-work/app/owner/room-studio/commission-window.py",
+    "--",
+    "--out",
+    "/workspace/scratch/25bd5b25d756/native-room-work/native-window-hero-final",
+    "--wind-strength",
+    "20",
+    "--quality",
+    "12",
+    "--width",
+    "1280",
+    "--samples",
+    "128",
+    "--render-frames",
+    "1,120,240"
+  ],
+  "startedAt": "2026-12-13T10:57:32.995695+00:00",
+  "finishedAt": "2026-12-13T11:10:53.203762+00:00",
+  "returnCode": 0,
+  "wallSeconds": 800.2080725809997,
+  "childMaxResidentKiB": 471460,
+  "scope": "Actual Linux CPU Cycles of shared native window/cloth field; original brass gravity reference excluded from wind; no CFD, targetdevice or founderacceptance"
+}

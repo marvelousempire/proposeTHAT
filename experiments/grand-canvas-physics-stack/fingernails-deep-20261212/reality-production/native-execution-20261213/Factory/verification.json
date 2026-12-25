@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "baseline_makeway_revision": "11e2bde15d39e5aae88a178a44a1e6a68ea589cb",
+  "original_revision_pins_preserved": 26,
+  "original_build_roles_preserved": 12,
+  "observed_contract_files": 12,
+  "baseline_runtime_tests_passed": 19,
+  "candidate_runtime_tests_passed": 24,
+  "runs": [
+    {
+      "name": "cohort",
+      "command": [
+        "make",
+        "--no-print-directory",
+        "runtime-cohort"
+      ],
+      "cwd": "/workspace/scratch/25bd5b25d756/factory-work",
+      "exit_code": 0
+    },
+    {
+      "name": "runtime-check",
+      "command": [
+        "make",
+        "--no-print-directory",
+        "runtime-check"
+      ],
+      "cwd": "/workspace/scratch/25bd5b25d756/factory-work",
+      "exit_code": 0
+    },
+    {
+      "name": "doctor",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "runtime_factory.py",
+        "doctor",
+        "--sources",
+        "/workspace/scratch/25bd5b25d756/factory-work/_review/source-cohort"
+      ],
+      "cwd": "/workspace/scratch/25bd5b25d756/factory-work/orders/dream-canvas-factory-001",
+      "exit_code": 2
+    },
+    {
+      "name": "build-preflight",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "runtime_factory.py",
+        "build",
+        "--sources",
+        "/workspace/scratch/25bd5b25d756/factory-work/_review/source-cohort",
+        "--output",
+        "/workspace/scratch/25bd5b25d756/factory-work/_review/build-output",
+        "--isolated-runner"
+      ],
+      "cwd": "/workspace/scratch/25bd5b25d756/factory-work/orders/dream-canvas-factory-001",
+      "exit_code": 2
+    }
+  ],
+  "complete_owner_build_verified": false,
+  "build_output_created": false,
+  "canonical_receiving_verified": false,
+  "installed_target_verified": false,
+  "full_delivery": "HOLD"
+}

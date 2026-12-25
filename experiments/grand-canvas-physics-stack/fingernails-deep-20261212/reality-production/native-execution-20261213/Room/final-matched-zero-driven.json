@@ -1,0 +1,45 @@
+{
+  "schema": "dream-machine.matched-native-wind-check/v1",
+  "quality": 12,
+  "frames": 240,
+  "native_strengths": [
+    0,
+    20
+  ],
+  "construction_program_sha256": "ed3d75a5f341fe59a0b6d7230abc4b274691f2f126185845e6570db5f30c06ca",
+  "source_blend_sha256": "8f3b4b9fe3f9e81993903a347b83c123ce560aa26dd2b66c7b056dab88962576",
+  "input_receipt_sha256": {
+    "cloth-final-zero": "02eb39820e4a09233c6f682cc8a315eb6e40b5e96d2e432d3355a8fd9ba4592a",
+    "cloth-final-20": "58b5b39bbe14732e5b4dc86753ef9187c1970c29dbfb6205046bf8f63bd643e7"
+  },
+  "matched_objects": {
+    "Native curtain": {
+      "peak_max_difference_m": 0.20518031767935235,
+      "open_frame_121": {
+        "frame": 121,
+        "max_difference_m": 0.20281907643266694,
+        "rms_difference_m": 0.06550563205498273
+      },
+      "after_close_frame_240": {
+        "frame": 240,
+        "max_difference_m": 0.031604553690884295,
+        "rms_difference_m": 0.007598837869049661
+      }
+    },
+    "Native loose paper": {
+      "peak_max_difference_m": 0.00801144312842572,
+      "open_frame_121": {
+        "frame": 121,
+        "max_difference_m": 0.005468824919486765,
+        "rms_difference_m": 0.003319056266165987
+      },
+      "after_close_frame_240": {
+        "frame": 240,
+        "max_difference_m": 0.007871542034442786,
+        "rms_difference_m": 0.004328020415923164
+      }
+    }
+  },
+  "rigid_body_excluded_from_native_wind": true,
+  "physical_accuracy_qualified": false
+}

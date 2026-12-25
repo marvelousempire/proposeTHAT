@@ -1,0 +1,18 @@
+{
+  "id": "resonator",
+  "mode": "full",
+  "wall_seconds": 48.791,
+  "files": {
+    "model.glb": "ae980a0ac2e3f073f1befb3aecff6b753aa0433a0f713727658adaf27d3c522d",
+    "scene.json": "8affa0131f6903a07c84cee3b71e885a8b17b42c73eac47d23bd0973f94fb62c",
+    "trajectory.json": "74eaccec4834dad847d5443c1fee13a45240d613906e3c046652b4649a007ddc",
+    "project.blend": "6894dfd8849668182fe428990984f7483a5f9c35c4e927100d52d6f6b348d1bb",
+    "inspect.log": "36d3d3a45ebc2b8376f9bb45dcf3f078db32a4ee16eebcd1242e9ec2cbde84f7",
+    "frame.png": "ba1ec857a79cb6632418f1a596dfa5e26db668774323975bd05c532fca5fddcd",
+    "inspect.json": "d397704d0c5a538f33f094477739fc5adabb898003266ee3686fdf007368ee9a",
+    "render.log": "338d9ca0285c410469c2161e88c51fc90cf5bb14972d1b612a59549d2b706729"
+  },
+  "compiler": "a9cc553f33f099542e539d1c97bcfb8dc245081e3e86d1dd40a8ca34124bf17d",
+  "native": "3bc3d59e02d7dd9fa004505557a508942e512d67c8bd402174a3abc7d6c69bee",
+  "field_certification": false
+}

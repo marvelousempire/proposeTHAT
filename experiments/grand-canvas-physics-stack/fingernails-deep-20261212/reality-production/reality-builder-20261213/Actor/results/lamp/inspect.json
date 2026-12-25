@@ -1,0 +1,109 @@
+{
+  "blender": "4.3.2",
+  "engine": "CYCLES",
+  "meshes": [
+    "baffle",
+    "base",
+    "button",
+    "cap",
+    "collar",
+    "crown",
+    "diffuser",
+    "foot",
+    "hem",
+    "inlay",
+    "loop",
+    "neck",
+    "pad",
+    "plaster",
+    "seat",
+    "shade",
+    "shelf",
+    "socket",
+    "switch",
+    "yoke"
+  ],
+  "modifiers": {
+    "shelf": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "plaster": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "pad": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "foot": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "inlay": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "base": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "seat": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "yoke": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "neck": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "collar": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "shade": [
+      "SOLIDIFY",
+      "BEVEL"
+    ],
+    "hem": [
+      "SOLIDIFY",
+      "BEVEL"
+    ],
+    "cap": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "crown": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "button": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "diffuser": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "baffle": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "socket": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ],
+    "switch": [
+      "BEVEL",
+      "WEIGHTED_NORMAL"
+    ]
+  },
+  "resolution": [
+    1152,
+    864
+  ],
+  "samples": 48
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "dream-machine.original-oidn-independent-readback/v1",
+  "status": "PASS",
+  "sequenceReceiptSha256": "7e16231380b9ff3548fb2c09b40ea308d13bbcfcf10d6a80feaa14d1ee582603",
+  "verifierSha256": "d45d77f9b549d2b5cd9b5dcb7a0e71c8f603a6e46e240d0c3fa71ded180244b3",
+  "frameCount": 3,
+  "checks": {
+    "status": "PASS",
+    "nativeRawHashesUnchanged": true,
+    "allRawInputsPreserved": true,
+    "dimensionsUnchanged": true,
+    "inputRgbPfmRoundtripExact": true,
+    "alphaExact": true,
+    "displayPngMatchesOriginalEngineFloatOutputQuantization": true,
+    "observedRuntimeFilesMatchReceivedArchive": true
+  },
+  "sourceFrameNumbers": [
+    1,
+    120,
+    240
+  ],
+  "scope": "Actual source/output pixels, float files, dimensions, runtime and receipt hashes independently reopened; no clean-reference image-quality metric is inferred."
+}

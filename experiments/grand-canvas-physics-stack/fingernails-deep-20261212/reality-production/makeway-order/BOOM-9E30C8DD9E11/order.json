@@ -1,0 +1,499 @@
+{
+  "schema": "boom.operations-order/v1-candidate",
+  "id": "BOOM-9E30C8DD9E11",
+  "expanded_name": "Bootstrap Operations Order Manifest",
+  "status": "proposed-not-authorized-not-executed",
+  "order_type": "idea-not-sale",
+  "input_sha256": "9e30c8dd9e1105781c78d48b2eb88b056cf5760e90f0f35ee75397ddfc900232",
+  "may_execute": false,
+  "requires_human_review": true,
+  "sequencing_owner": "SequenceTHAT",
+  "assembly_owner": "MakeWAY",
+  "execution_owner": "Automata",
+  "steps": [
+    {
+      "id": "step-01",
+      "action": "Recover the exact approved Personal Reality room and Avery sources, then freeze the room layout, abyss, map controls, identities and recovery copy",
+      "expected_result": "A source manifest, hashes, matched screenshots, current controls and reversible baseline exist without substituting Avery Canvas 07 for the approved room",
+      "depends_on": [],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Recover the exact approved Personal Reality room and Avery sources, then freeze the room layout, abyss, map controls, identities and recovery copy",
+        "expected_result": "A source manifest, hashes, matched screenshots, current controls and reversible baseline exist without substituting Avery Canvas 07 for the approved room",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-02",
+      "action": "Reconcile existing owner sources, production routes, the full known capability atlas and the original DREAM MACHINE assembly record",
+      "expected_result": "Every in-scope capability has its existing owner, current evidence, dependencies, target, missing connection and next action",
+      "depends_on": [
+        "step-01"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Reconcile existing owner sources, production routes, the full known capability atlas and the original DREAM MACHINE assembly record",
+        "expected_result": "Every in-scope capability has its existing owner, current evidence, dependencies, target, missing connection and next action",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-03",
+      "action": "Read the actual Mac, DGX and intended presentation targets and define the room window experiment with measurable acceptance",
+      "expected_result": "Dated host receipts and a frozen scene contract specify units, time, source assets, test cases, resource budgets and reference tolerances",
+      "depends_on": [
+        "step-02"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Read the actual Mac, DGX and intended presentation targets and define the room window experiment with measurable acceptance",
+        "expected_result": "Dated host receipts and a frozen scene contract specify units, time, source assets, test cases, resource budgets and reference tolerances",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-04",
+      "action": "Map scientific properties and the eight qualification levels onto the existing node profiles while keeping personal meaning separately editable",
+      "expected_result": "Typed property passports and per-capability per-target qualification records preserve the existing 18 characteristics and 54 dimensions",
+      "depends_on": [
+        "step-03"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Map scientific properties and the eight qualification levels onto the existing node profiles while keeping personal meaning separately editable",
+        "expected_result": "Typed property passports and per-capability per-target qualification records preserve the existing 18 characteristics and 54 dimensions",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-05",
+      "action": "Select the smallest complete production composition for the room and lock exact engines, models, assets and dependencies for each target",
+      "expected_result": "A reviewed named stack and installation recipes declare versions, hashes, licenses, formats, hardware fit, alternatives and rollback",
+      "depends_on": [
+        "step-04"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Select the smallest complete production composition for the room and lock exact engines, models, assets and dependencies for each target",
+        "expected_result": "A reviewed named stack and installation recipes declare versions, hashes, licenses, formats, hardware fit, alternatives and rollback",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-06",
+      "action": "Use the established installers and original lab operations to receive each selected engine and run a benign exact-source specimen",
+      "expected_result": "Each selected route produces a real reopened artifact or numerical trace on its named target with startup, stop, failure and recovery evidence",
+      "depends_on": [
+        "step-05"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Use the established installers and original lab operations to receive each selected engine and run a benign exact-source specimen",
+        "expected_result": "Each selected route produces a real reopened artifact or numerical trace on its named target with startup, stop, failure and recovery evidence",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-07",
+      "action": "Measure optics, contact, friction, deformation, flow, heat, moisture and acoustics on bounded reference specimens",
+      "expected_result": "Versioned reference comparisons, accuracy limits, convergence and target cost are attached to every selected physical capability",
+      "depends_on": [
+        "step-06"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Measure optics, contact, friction, deformation, flow, heat, moisture and acoustics on bounded reference specimens",
+        "expected_result": "Versioned reference comparisons, accuracy limits, convergence and target cost are attached to every selected physical capability",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-08",
+      "action": "Create the room asset brief in makeTHAT and manufacture qualified geometry, materials and editable source through the existing specialist routes",
+      "expected_result": "The preserved room receives real window, curtain, paper, cushion and material assets with scale, provenance and collision geometry",
+      "depends_on": [
+        "step-07"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Create the room asset brief in makeTHAT and manufacture qualified geometry, materials and editable source through the existing specialist routes",
+        "expected_result": "The preserved room receives real window, curtain, paper, cushion and material assets with scale, provenance and collision geometry",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-09",
+      "action": "Bind window geometry, world time, gravity and environmental fields through existing owner interfaces",
+      "expected_result": "All consumers read the same world, coordinates, window aperture, environmental revision and simulation time with explicit coupling contracts",
+      "depends_on": [
+        "step-08"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Bind window geometry, world time, gravity and environmental fields through existing owner interfaces",
+        "expected_result": "All consumers read the same world, coordinates, window aperture, environmental revision and simulation time with explicit coupling contracts",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-10",
+      "action": "Connect window boundary conditions to shared airflow and then to curtain, paper, dust and slow temperature and moisture changes",
+      "expected_result": "The visible objects respond to the same spatial airflow with measured contact and deformation and declared thermal and particle assumptions",
+      "depends_on": [
+        "step-09"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Connect window boundary conditions to shared airflow and then to curtain, paper, dust and slow temperature and moisture changes",
+        "expected_result": "The visible objects respond to the same spatial airflow with measured contact and deformation and declared thermal and particle assumptions",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-11",
+      "action": "Render and sonify the same open and closed window geometry with qualified optical materials and acoustic boundaries",
+      "expected_result": "Light transmission, reflections, visible dust, outdoor sound and room response change consistently with the actual aperture and material state",
+      "depends_on": [
+        "step-10"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Render and sonify the same open and closed window geometry with qualified optical materials and acoustic boundaries",
+        "expected_result": "Light transmission, reflections, visible dust, outdoor sound and room response change consistently with the actual aperture and material state",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-12",
+      "action": "Improve and receive the same Avery identity into the room and bind hair, garment and contact behavior to its shared conditions",
+      "expected_result": "Avery belongs visually and physically to the room with consistent scale, lighting, airflow, contacts and preserved controls",
+      "depends_on": [
+        "step-11"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Improve and receive the same Avery identity into the room and bind hair, garment and contact behavior to its shared conditions",
+        "expected_result": "Avery belongs visually and physically to the room with consistent scale, lighting, airflow, contacts and preserved controls",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-13",
+      "action": "Expose the actual active providers in the existing callable Breadboard and exchange one qualified provider while preserving the world",
+      "expected_result": "Inspect, change settings, pause, disconnect, replace and restore work on the real bound machinery with clear effect limits",
+      "depends_on": [
+        "step-12"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Expose the actual active providers in the existing callable Breadboard and exchange one qualified provider while preserving the world",
+        "expected_result": "Inspect, change settings, pause, disconnect, replace and restore work on the real bound machinery with clear effect limits",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-14",
+      "action": "Bind user-chosen personal meanings to qualified expression controls with editable, reversible local associations",
+      "expected_result": "The same room can express goals, memories or other chosen meanings while physical values retain honest provenance",
+      "depends_on": [
+        "step-13"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Bind user-chosen personal meanings to qualified expression controls with editable, reversible local associations",
+        "expected_result": "The same room can express goals, memories or other chosen meanings while physical values retain honest provenance",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-15",
+      "action": "Run the shared window experiment across open, partial, closed, failure and recovery cases with synchronized evidence",
+      "expected_result": "One uncut operating demonstration and its measured traces prove the room responses share causes and preserve prior achievements",
+      "depends_on": [
+        "step-14"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Run the shared window experiment across open, partial, closed, failure and recovery cases with synchronized evidence",
+        "expected_result": "One uncut operating demonstration and its measured traces prove the room responses share causes and preserve prior achievements",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-16",
+      "action": "Operate the same qualified world on actual Mac and intended phone targets and verify the declared portable and workstation modes",
+      "expected_result": "Each target has real interaction, quality, frame-time, memory, save/reopen and recovery evidence with no hidden mode changes",
+      "depends_on": [
+        "step-15"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Operate the same qualified world on actual Mac and intended phone targets and verify the declared portable and workstation modes",
+        "expected_result": "Each target has real interaction, quality, frame-time, memory, save/reopen and recovery evidence with no hidden mode changes",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-17",
+      "action": "Compare the experienced room with its physical and visual references and prove persistence, evolution and interaction of qualified systems",
+      "expected_result": "Capability levels 6 and 7 are assigned only to exact demonstrated scopes and target builds with founder acceptance separately recorded",
+      "depends_on": [
+        "step-16"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Compare the experienced room with its physical and visual references and prove persistence, evolution and interaction of qualified systems",
+        "expected_result": "Capability levels 6 and 7 are assigned only to exact demonstrated scopes and target builds with founder acceptance separately recorded",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    },
+    {
+      "id": "step-18",
+      "action": "Assemble the accepted world through the original DREAM MACHINE factory, refresh all affected setup and teaching records, and independently reproduce delivery",
+      "expected_result": "A working Door and complete source/package, owner MicroSlices, setup profiles, evidence and rollback reproduce the accepted world without losing its identity",
+      "depends_on": [
+        "step-17"
+      ],
+      "input": {
+        "type": "raw-text",
+        "required": true
+      },
+      "output": {
+        "type": "evidence-receipt",
+        "required": true
+      },
+      "status": "held-for-authorization",
+      "semantic_node": {
+        "formula": "R = A(I, S)",
+        "intent": null,
+        "state": null,
+        "action": "Assemble the accepted world through the original DREAM MACHINE factory, refresh all affected setup and teaching records, and independently reproduce delivery",
+        "expected_result": "A working Door and complete source/package, owner MicroSlices, setup profiles, evidence and rollback reproduce the accepted world without losing its identity",
+        "observed_result": null,
+        "verified": false,
+        "requires_scribble_preflight": true
+      }
+    }
+  ]
+}

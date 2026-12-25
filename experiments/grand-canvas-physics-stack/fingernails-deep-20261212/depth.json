@@ -1,0 +1,255 @@
+{
+  "schema": "proposethat.hyperrealism-dependency-depth/v1",
+  "date": "2026-12-12",
+  "state": "partial-source-research",
+  "upstream_revision_pinning": "pending; observed public branch manifests are not a resolved lockfile",
+  "studies": [
+    {
+      "id": "HYP-12-06",
+      "subject": "Rapier / Parry",
+      "mechanism": "Rigid-body mass, center of mass, inertia, joints, contact impulses, continuous collision detection; experimental optional FEM branch is not admitted.",
+      "sources": [
+        "https://github.com/dimforge/rapier/blob/master/crates/rapier3d/Cargo.toml",
+        "https://github.com/dimforge/parry/blob/master/crates/parry3d/Cargo.toml",
+        "https://rapier.rs/docs/user_guides/templates_injected/rigid_body_ccd/"
+      ],
+      "dependencies": [
+        [
+          "Rapier",
+          "Parry3D",
+          "collision geometry"
+        ],
+        [
+          "Rapier",
+          "nalgebra",
+          "non-SPIR-V linear algebra"
+        ],
+        [
+          "Rapier",
+          "glamx",
+          "geometric math"
+        ],
+        [
+          "Rapier",
+          "simba",
+          "numeric/SIMD abstractions"
+        ],
+        [
+          "Rapier",
+          "wide",
+          "vector operations"
+        ],
+        [
+          "Rapier",
+          "Rayon",
+          "optional parallel feature"
+        ],
+        [
+          "Parry",
+          "spade",
+          "optional triangulation, default feature"
+        ],
+        [
+          "Parry",
+          "rstar",
+          "optional spatial index"
+        ],
+        [
+          "Parry",
+          "simba",
+          "numeric math"
+        ],
+        [
+          "Parry",
+          "glamx",
+          "geometry math"
+        ]
+      ],
+      "trial": "Rigid drop, sliding, stacking, torque, high-speed collision and cross-platform replay. Test native ARM64 versus WASM. Keep ACT UI motion separate.",
+      "limit": "Branch manifests only; no exact selected package lock, compiled engine or actual runtime evidence."
+    },
+    {
+      "id": "HYP-12-07",
+      "subject": "IPC / IPC Toolkit",
+      "mechanism": "Barrier-based contact, continuous collision detection and friction; reference nonlinear elasticity with implicit integration. Toolkit alone does not supply an entire material solver.",
+      "sources": [
+        "https://github.com/ipc-sim/ipc-toolkit/blob/main/CMakeLists.txt",
+        "https://github.com/ipc-sim/IPC/blob/main/README.md"
+      ],
+      "dependencies": [
+        [
+          "IPC Toolkit",
+          "Eigen",
+          "matrix and sparse math"
+        ],
+        [
+          "IPC Toolkit",
+          "libigl",
+          "geometry predicates"
+        ],
+        [
+          "IPC Toolkit",
+          "oneTBB",
+          "parallel scheduling"
+        ],
+        [
+          "IPC Toolkit",
+          "Tight Inclusion",
+          "conservative CCD"
+        ],
+        [
+          "IPC Toolkit",
+          "Scalable CCD",
+          "broad phase and optional GPU path"
+        ],
+        [
+          "IPC Toolkit",
+          "TinyAD",
+          "automatic differentiation"
+        ],
+        [
+          "IPC Toolkit",
+          "spdlog",
+          "logging"
+        ],
+        [
+          "IPC reference",
+          "OSQP",
+          "optimization dependency"
+        ],
+        [
+          "IPC reference",
+          "SuiteSparse/CHOLMOD",
+          "optional sparse factorization, enabled by default"
+        ],
+        [
+          "IPC reference",
+          "CCD-Wrapper",
+          "continuous collision methods"
+        ]
+      ],
+      "trial": "Cloth contact and compressed foam reference against independently measured displacement/strain/contact and refinement. Test offline first.",
+      "limit": "Reference engine and toolkit differ. No browser speed, material calibration or guaranteed performance assumed."
+    },
+    {
+      "id": "HYP-12-01",
+      "subject": "Newton / Warp",
+      "mechanism": "Shared scene and replaceable solvers for rigid, soft, cloth and granular systems. Investigate each rather than install entire robotics toolkit.",
+      "sources": [
+        "https://newton-physics.github.io/newton/stable/",
+        "https://github.com/newton-physics/newton/blob/main/pyproject.toml"
+      ],
+      "dependencies": [
+        [
+          "Newton",
+          "warp-lang>=1.17.0",
+          "mandatory per observed main manifest"
+        ],
+        [
+          "Newton sim",
+          "mujoco",
+          "optional simulation"
+        ],
+        [
+          "Newton sim",
+          "mujoco-warp",
+          "optional accelerated simulation"
+        ],
+        [
+          "Newton importers",
+          "usd-exchange",
+          "aarch64 path in observed manifest"
+        ],
+        [
+          "Newton importers",
+          "usd-core",
+          "non-aarch64 conditional path"
+        ],
+        [
+          "Newton importers",
+          "scipy",
+          "convex hull"
+        ],
+        [
+          "Newton importers",
+          "trimesh",
+          "mesh ops"
+        ],
+        [
+          "Newton importers",
+          "coacd",
+          "convex decomposition"
+        ],
+        [
+          "Newton remesh",
+          "Open3D",
+          "mesh processing"
+        ],
+        [
+          "Newton remesh",
+          "pyfqmr",
+          "mesh simplification"
+        ]
+      ],
+      "trial": "Headless DGX Spark compatibility and bounded isolated cloth/rigid solver comparison; driver, wheel, memory and resident service guard before run.",
+      "limit": "Observed upstream main manifest not a release lock. CUDA/ARM64 compatibility and Apple GPU support not inferred."
+    },
+    {
+      "id": "HYP-05-01",
+      "subject": "OpenPBR / MaterialX",
+      "mechanism": "Layered optical material model: diffuse/metal base, specular, transmission, subsurface, coating, fiber fuzz, thin film and emission. Separate optical roughness from mechanical friction and mass.",
+      "sources": [
+        "https://github.com/AcademySoftwareFoundation/OpenPBR/blob/main/index.html",
+        "https://github.com/AcademySoftwareFoundation/OpenPBR/blob/main/reference/open_pbr_surface.mtlx"
+      ],
+      "dependencies": [
+        [
+          "OpenPBR",
+          "MaterialX",
+          "reference shader graph"
+        ]
+      ],
+      "trial": "Same linen, oak, marble, glass and metal under fixed calibrated reference lighting across offline and live providers. Inspect grazing-angle fuzz, transmission and color.",
+      "limit": "An interchange shader specification is not calibrated material data or a complete mechanical material model."
+    },
+    {
+      "id": "HYP-10-04",
+      "subject": "PBRT / Cycles",
+      "mechanism": "Reference light transport; sampling, light paths, reflection/scattering, spectral and volume effects, noise and variance. Cycles adaptive sampling controls render cost; denoising can erase detail.",
+      "sources": [
+        "https://www.pbrt.org/",
+        "https://docs.blender.org/manual/en/5.0/render/cycles/render_settings/sampling.html"
+      ],
+      "dependencies": [],
+      "trial": "Render same asset under fixed lens, geometry, source intensity and exposure; compare reference image and live output. Record sample count and render time, no guarantee of caustic quality.",
+      "limit": "No specific release dependency closure or actual reference render run."
+    },
+    {
+      "id": "HYP-08-02",
+      "subject": "Blender cloth",
+      "mechanism": "Independent tension, compression, shear, angular bending, damping, air resistance, internal springs and optional pressure. Settings are not measured material constants without calibration.",
+      "sources": [
+        "https://docs.blender.org/manual/en/latest/physics/cloth/settings/physical_properties.html"
+      ],
+      "dependencies": [],
+      "trial": "Hanging linen, pin constraints, self-contact, drape under measured mass per area, bending and wind; use photo or measured reference and mesh/time convergence.",
+      "limit": "Not an admitted real-time solver or calibrated fabric."
+    },
+    {
+      "id": "HYP-16-01",
+      "subject": "Poly Haven",
+      "mechanism": "CC0 asset source for models, textures and HDRIs. Source-specific rights, hashes and asset suitability still required; website terms separate.",
+      "sources": [
+        "https://polyhaven.com/license"
+      ],
+      "dependencies": [],
+      "trial": "Choose real licensed sofa/table and HDRI only after exact asset inspection; verify units, textures, geometry, attribution and import.",
+      "limit": "No actual asset downloaded or accepted."
+    }
+  ],
+  "edges": 31,
+  "independent_council": "not run",
+  "installation": "not performed",
+  "tests": "no engine or device test",
+  "next": "Pin exact source and license, compute dependency closure per selected feature/platform, receive original ACT/Avery baseline, run matched trials using original SAH/TWO owners"
+}

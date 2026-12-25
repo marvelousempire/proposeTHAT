@@ -1,0 +1,51 @@
+{
+  "drape": {
+    "frame": "1a115d1913d817214cca162b85e31ba49114bb3f54110db3f4ac51ea78eef164",
+    "glb": "acafd4759faed8a38ebcbbeadff1427cd8f18a77b5f14843b9ff022d0c2d466d",
+    "parts": 7,
+    "resolution": [
+      1152,
+      864
+    ],
+    "version": "4.3.2",
+    "build_seconds": 54.36,
+    "video": {
+      "source": "137fdbe0155cfb0fbfc1ef5b8ca9fbbd8a09fd7da5dbd541261b22b678cb4984",
+      "frames": 43,
+      "fps": 30,
+      "samples": 10,
+      "filter": "hqdn3d=2:1:2:1",
+      "mp4": "cf86ef2ced2b1a64930d5c0750c525c2ab1c88167f1e58d8c40d3cb9e832d7b5"
+    }
+  },
+  "resonator": {
+    "frame": "ba1ec857a79cb6632418f1a596dfa5e26db668774323975bd05c532fca5fddcd",
+    "glb": "ae980a0ac2e3f073f1befb3aecff6b753aa0433a0f713727658adaf27d3c522d",
+    "parts": 17,
+    "resolution": [
+      1152,
+      864
+    ],
+    "version": "4.3.2",
+    "build_seconds": 48.791,
+    "video": {
+      "source": "6894dfd8849668182fe428990984f7483a5f9c35c4e927100d52d6f6b348d1bb",
+      "frames": 46,
+      "fps": 30,
+      "samples": 10,
+      "filter": "hqdn3d=2:1:2:1",
+      "mp4": "bd02c4d8583e5d9fe2145ce6745d7cb6f58d9ab8dfa14f9a511226828c574f44"
+    }
+  },
+  "lamp": {
+    "frame": "e3fe60baf3c9b658484eaf6e22d2672e02eb52f791851722c335f23428b89e5f",
+    "glb": "08fde831275e7291ee149a1d650dc6c3d6960e103cfae897cda19391d7a662d9",
+    "parts": 20,
+    "resolution": [
+      1152,
+      864
+    ],
+    "version": "4.3.2",
+    "build_seconds": 55.771
+  }
+}

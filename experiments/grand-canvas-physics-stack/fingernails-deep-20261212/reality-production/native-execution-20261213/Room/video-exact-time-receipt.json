@@ -1,0 +1,30 @@
+{
+  "schema": "dream-machine.native-frame-encoding/v1",
+  "source_receipt_sha256": "5a52ab908db3e4d6594ab6bbfc35941d466ce3b9ba351d7dc8bae291fcc15057",
+  "frames": 41,
+  "native_sample_frames_per_second": 4,
+  "file": "Window-Native-Run-exact-time.mp4",
+  "sha256": "21fc88c2321adabcaee4a90ad67ff10b8d5a1259b879151458d4d2017b9908c5",
+  "mode": "Exact native renders held until the next sampled solver frame; 240 presentation frames at24fps; no generated intermediate physics or images",
+  "resolution": "640x400",
+  "samples_per_native_frame": 16,
+  "scope": "Noisy CPU motion inspection; not real-time rendering, physical/visual/target acceptance",
+  "presentation_duration_s": 10.0,
+  "encoded_frames": 240,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 640,
+        "height": 400,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "240"
+      }
+    ],
+    "format": {
+      "duration": "10.000000",
+      "size": "716813"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "3dthat.professional-asset.native-production/v1",
+  "sourceAssetSha256": "f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399",
+  "receiverSha256": "d2a9829b3d1b31ea9df626f58fe9238bdf2789a3ecf523bf815e87abf28cdbb0",
+  "sceneSha256": "9c3c8a71f40b88827c1b8813787059aa5f8a3779305822ce298f0b283b289c1b",
+  "blender": "4.3.2",
+  "device": "CPU",
+  "denoisingEnabled": false,
+  "renderSettings": {
+    "width": 1280,
+    "height": 960,
+    "samples": 128,
+    "threads": 4
+  },
+  "meshCount": 4,
+  "triangles": 39936,
+  "images": [
+    {
+      "name": "SheenChair-Mango-Cycles.png",
+      "bytes": 1149751,
+      "sha256": "dd2f12fdc5e4fa708ae8335f44d7bc53455851a539de6575830457b09edcc77f"
+    }
+  ],
+  "scope": "Separate native receiving specimen of original professionally authored asset; no room replacement or physical accuracy acceptance",
+  "visualAcceptance": false,
+  "physicsQualified": false
+}

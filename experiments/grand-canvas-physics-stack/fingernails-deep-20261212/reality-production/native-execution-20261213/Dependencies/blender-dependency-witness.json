@@ -1,0 +1,26 @@
+{
+  "scope": "Preinstalled native dependencies used, not packages installed during this task",
+  "blenderVersion": "4.3.2",
+  "files": [
+    {
+      "path": "/usr/bin/blender",
+      "bytes": 94967000,
+      "sha256": "0dfe9af0f3e67643ecf15327fa5e14e7315f61d1a81afdcafe76a71b1918e2b4"
+    },
+    {
+      "path": "/usr/share/blender/scripts/addons_core/io_scene_gltf2/blender/imp/pbrMetallicRoughness.py",
+      "bytes": 38816,
+      "sha256": "424d0dbb82c23cb09c8296e08302c499a63fc3932ee2b1e1df01fe128a9d465f"
+    },
+    {
+      "path": "/usr/share/blender/scripts/addons_core/io_scene_gltf2/blender/imp/material.py",
+      "bytes": 3916,
+      "sha256": "5cf3ddf771f00fc2493d06b4792083f423e00742b46c735dd9c78c273ee40aa1"
+    },
+    {
+      "path": "/usr/share/blender/scripts/addons_core/io_scene_gltf2/blender/imp/texture.py",
+      "bytes": 9598,
+      "sha256": "793910607f00db6ff939dc018133c16426276e104bf92727383ad219c3ad413b"
+    }
+  ]
+}

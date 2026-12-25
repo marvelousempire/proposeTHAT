@@ -1,0 +1,26 @@
+Filters: physical device,device creation,buffer read/write,single filter
+0.000 s: enumeration
+0.001 s: physical device
+0.000 s: invalid ID
+0.000 s: physical device
+0.000 s: do nothing
+0.000 s: device creation
+0.000 s: get error
+0.000 s: device creation
+0.000 s: commit
+0.000 s: device creation
+0.001 s: sync
+0.001 s: buffer read/write
+0.001 s: async
+0.001 s: buffer read/write
+0.000 s: partial offset
+0.001 s: buffer read/write
+0.000 s: zero-size
+0.001 s: buffer read/write
+0.037 s: single filter: 1 frame
+0.043 s: single filter
+0.058 s: single filter: 3 frames
+0.064 s: single filter
+===============================================================================
+All tests passed (162 assertions in 4 test cases)
+
