@@ -1,0 +1,21 @@
+{
+  "schema": "proposethat.experiment/v1",
+  "id": "ideogram-4-6-dev",
+  "review_date": "2026-12-12",
+  "status": "source-intake",
+  "kind": "image-editing-model",
+  "upstream": {
+    "repository": "ideogram-oss/ideogram4.6",
+    "url": "https://github.com/ideogram-oss/ideogram4.6",
+    "revision": "8d4685de27e2ba222dee8c757842c923f4cbb67d",
+    "license": "Apache-2.0 code; Ideogram 4.6 Non-Commercial Model Agreement for weights; conditional commercial use, separate hosting/API rights"
+  },
+  "requirements_summary": "Pinned local upstream or qualified ComfyUI; PyTorch MPS/CUDA/ROCm as appropriate; BF16 38 GB, FP8 21 GB, NF4 14 GB downloads; actual host, weight revisions, licensing and no-egress test pending",
+  "installed": false,
+  "tested": false,
+  "output_verified": false,
+  "hardware_verified": false,
+  "door": null,
+  "port": null,
+  "approved_target": null
+}

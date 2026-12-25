@@ -1,0 +1,11 @@
+# Visual Adjustment — MicroSliced V2 (December 12, 2026)
+
+[Exact tested ZIP](./Visual-Adjustment-Ideogram-MicroSliced-v2.zip) · [SHA-256](./Visual-Adjustment-Ideogram-MicroSliced-v2.sha256)
+
+Unzip and open **Start Here.html**. A self-contained offline browser tool, with 14 ordered child MicroSlices + root (five-file anatomy), six independently declared settings partitions, reproducible Node assembly, 86 total archive files and actual browser receipts. No install or Terminal is required for local editing. The archive contains original source, executable HTML, source and browser tests, source hashes, detailed engineering notes and screenshot evidence. The earlier failed receiving ZIP remains historical; this is a separate revision, not a claim of repaired Ideogram inference.
+
+322 executed Chromium assertions passed on the exact HTML loaded in memory (sandbox file:// and loopback navigation blocked); 42 measured configurations across seven screen sizes, two modes and three panels. Actual image editing, selection, exact decoded RGBA protection, candidate comparison, accept/reject/undo, file I/O, explicit result repair and manual request handoff tested using local fixtures. Existing ACT choice-source gate at blob 4fbf1cfcfe938906545c651b035d2d310a24113e passed; no native menus. No external HTTP(S) requests or uncaught errors. Fixed desktop viewport and internal scroll; narrow reflow. Direct Mac file launch and native/browser-Suit receiving unverified.
+
+HOLD: no installed model, actual inference, shared owner renderer, native Oh Negative Rust compiler, registered Particular Frequency/Matrix Keys addresses, Canonical Resolver registration or independent human Five Star acceptance. The built-in local pixel tool is not an AI model. Manual export of source/mask/JSON, actual external approved ComfyUI use and import of same-size output remain separate. Model weight license and host approval still apply. Do not label this as commissioned runtime. Canonical Gitea unavailable from this session. 
+
+Archive SHA256: a5d3cae37a75172326cd4e1abc39053a4670ea0a65a5aea734df0082481cd178. Exact Git blob: 12ad4995cab7fac3320285a7fbf6a950d4eea385. Entry SHA256: 851140bdf7253af819a4e2634bf4d9725069490eb4acfac5d2290eb51304a04e.

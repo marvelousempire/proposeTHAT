@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "assertions": 67,
+  "checks": [
+    "real original detailed components",
+    "exact detailed triangle count",
+    "three real initial moments",
+    "master preserved",
+    "actual calculateTHAT sum",
+    "actual frozen sources",
+    "material real state",
+    "material pixels changed",
+    "ledger reflects selection",
+    "new moment created",
+    "pose actual bend",
+    "pose finite",
+    "rig bone invariance",
+    "pose moment frozen",
+    "seek prior exact moment",
+    "light control actual",
+    "branch retained",
+    "original compare real",
+    "compare retains work",
+    "return restores actual render",
+    "original WASM hinge applied",
+    "original sleeve present",
+    "attachment adds original detailed mesh",
+    "frozen physical result",
+    "actual catalog",
+    "source dialog opens",
+    "original ingredient searchable",
+    "ingredient receipt actual",
+    "owner entrances included",
+    "export actual branch and preserved master",
+    "1440x900 no horizontal overflow",
+    "1440x900 usable canvas",
+    "1440x900 no dropdowns",
+    "1440x900 reachable action",
+    "1440x900 effective card targets",
+    "1280x800 no horizontal overflow",
+    "1280x800 usable canvas",
+    "1280x800 no dropdowns",
+    "1280x800 reachable action",
+    "1280x800 effective card targets",
+    "1920x1080 no horizontal overflow",
+    "1920x1080 usable canvas",
+    "1920x1080 no dropdowns",
+    "1920x1080 reachable action",
+    "1920x1080 effective card targets",
+    "1024x768 no horizontal overflow",
+    "1024x768 usable canvas",
+    "1024x768 no dropdowns",
+    "1024x768 reachable action",
+    "1024x768 effective card targets",
+    "768x1024 no horizontal overflow",
+    "768x1024 usable canvas",
+    "768x1024 no dropdowns",
+    "768x1024 reachable action",
+    "768x1024 effective card targets",
+    "390x844 no horizontal overflow",
+    "390x844 usable canvas",
+    "390x844 no dropdowns",
+    "390x844 reachable action",
+    "390x844 effective card targets",
+    "844x390 no horizontal overflow",
+    "844x390 usable canvas",
+    "844x390 no dropdowns",
+    "844x390 reachable action",
+    "844x390 effective card targets",
+    "no uncaught browser exceptions",
+    "no external HTTP requests"
+  ],
+  "screen_sizes": [
+    [
+      1440,
+      900
+    ],
+    [
+      1280,
+      800
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      844,
+      390
+    ]
+  ],
+  "file_url_launch_in_sandbox": false,
+  "backend": "depth-buffered CPU 3D, original cinematic construction",
+  "external_requests": 0,
+  "page_errors": [],
+  "entry_sha256": "4fc2b53a97bde4e6c03419e43499a8d8561e582dcf25df06836f8029a72dfc50",
+  "native_mac_tested": false,
+  "photorealism_accepted": false,
+  "real_ideogram_tested": false
+}

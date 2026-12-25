@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 237,
-  "experiment_count": 47,
+  "count": 249,
+  "experiment_count": 48,
   "entries": [
     {
       "id": "act-v2-wordpress-watch-retarget-r01",
@@ -1916,6 +1916,234 @@
       "next_test": "Verify deny-by-default egress",
       "function_owner": "Nephew One / named implementation owner",
       "result_owner": "Niece One / named result owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r01",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "Targeted image edit",
+      "role": "Investigate and prepare targeted image edit",
+      "result": "Perform a single requested change while retaining protected attributes.",
+      "owners": [
+        "ComfyUI",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Perform a single requested change while retaining protected attributes.",
+      "next_test": "Color a synthetic coat; compare protected pixels and visual target, reject changed protected areas.",
+      "function_owner": "ComfyUI",
+      "result_owner": "Oh Negative",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r02",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "Character and expression continuity",
+      "role": "Investigate and prepare character and expression continuity",
+      "result": "Create character variants without replacing the identity master.",
+      "owners": [
+        "ComfyUI",
+        "DREAM MACHINE"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Create character variants without replacing the identity master.",
+      "next_test": "Five chained edits on a synthetic character; independent identity and feature review against original.",
+      "function_owner": "ComfyUI",
+      "result_owner": "DREAM MACHINE",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r03",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "Multi-reference composition",
+      "role": "Investigate and prepare multi-reference composition",
+      "result": "Combine a subject, product and style using ordered references.",
+      "owners": [
+        "ComfyUI",
+        "Grand Canvas"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Combine a subject, product and style using ordered references.",
+      "next_test": "Test distinct references and swapped order; reject wrong subject or unsupported reference size.",
+      "function_owner": "ComfyUI",
+      "result_owner": "Grand Canvas",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r04",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "Private product photoshoot variants",
+      "role": "Investigate and prepare private product photoshoot variants",
+      "result": "Extend existing Photoshoot presets rather than create a parallel studio.",
+      "owners": [
+        "ComfyUI",
+        "That App Studio"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Extend existing Photoshoot presets rather than create a parallel studio.",
+      "next_test": "Use same synthetic product across five backgrounds and verify label, shape and contact sheet.",
+      "function_owner": "ComfyUI",
+      "result_owner": "That App Studio",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r05",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "Lettering corrections",
+      "role": "Investigate and prepare lettering corrections",
+      "result": "Edit specific image text while keeping approved layout.",
+      "owners": [
+        "ComfyUI",
+        "Concept That"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Edit specific image text while keeping approved layout.",
+      "next_test": "Exact string comparison on synthetic poster; review remaining layout and symbols.",
+      "function_owner": "ComfyUI",
+      "result_owner": "Concept That",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r06",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "Reusable visual settings",
+      "role": "Investigate and prepare reusable visual settings",
+      "result": "Store validated prompts, seed, style, and settings as reusable owner-controlled presets.",
+      "owners": [
+        "TableTHAT",
+        "Niece"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Store validated prompts, seed, style, and settings as reusable owner-controlled presets.",
+      "next_test": "Save/reopen and reapply exact intent; prove settings match and no unapproved prompt rewrite.",
+      "function_owner": "TableTHAT",
+      "result_owner": "Niece",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r07",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "Frequency-driven appearance",
+      "role": "Investigate and prepare frequency-driven appearance",
+      "result": "Map a permitted appearance attribute to one bounded image operation; not infer voting or feelings from pixels.",
+      "owners": [
+        "Pineal",
+        "Freak PET / Part Freak"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Map a permitted appearance attribute to one bounded image operation; not infer voting or feelings from pixels.",
+      "next_test": "One owner-assigned key drives one hair or color change on synthetic asset; verify legend, protected identity and refusal.",
+      "function_owner": "Pineal",
+      "result_owner": "Freak PET / Part Freak",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r08",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "4K asset export",
+      "role": "Investigate and prepare 4k asset export",
+      "result": "Create high-resolution still assets with predictable area and resource limits.",
+      "owners": [
+        "ComfyUI",
+        "Grand Canvas"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Create high-resolution still assets with predictable area and resource limits.",
+      "next_test": "Measure 4096×4096 and invalid dimensions; verify image size, memory cap and no overwrite.",
+      "function_owner": "ComfyUI",
+      "result_owner": "Grand Canvas",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r09",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "Snapback and immutable edit history",
+      "role": "Investigate and prepare snapback and immutable edit history",
+      "result": "Protect original assets and compare raw versus restored edit output.",
+      "owners": [
+        "I-LIT",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Protect original assets and compare raw versus restored edit output.",
+      "next_test": "Run snapback on/off same-size edit and subtle global restyle; test hashes, exact protected pixel policy and undo.",
+      "function_owner": "I-LIT",
+      "result_owner": "Oh Negative",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r10",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "Private detachable worker",
+      "role": "Investigate and prepare private detachable worker",
+      "result": "Bind existing local ComfyUI runtime through approved worker admission and removable interface.",
+      "owners": [
+        "ClusterTHAT",
+        "Automata"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Bind existing local ComfyUI runtime through approved worker admission and removable interface.",
+      "next_test": "Compare qualified MPS/CUDA candidates on 1024 fixtures, deny outbound network, test cancellation/restart.",
+      "function_owner": "ClusterTHAT",
+      "result_owner": "Automata",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r11",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "Licensed style training",
+      "role": "Investigate and prepare licensed style training",
+      "result": "Evaluate opt-in style/character LoRA using owned synthetic or cleared training data.",
+      "owners": [
+        "ComfyUI",
+        "DREAM MACHINE"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Evaluate opt-in style/character LoRA using owned synthetic or cleared training data.",
+      "next_test": "Audit license and dataset rights, train small fixture only after consent, test holdout and no data leakage.",
+      "function_owner": "ComfyUI",
+      "result_owner": "DREAM MACHINE",
+      "adoption_receipt": null
+    },
+    {
+      "id": "ideogram-4-6-dev-r12",
+      "parent_id": "ideogram-4-6-dev",
+      "title": "License and independent acceptance",
+      "role": "Investigate and prepare license and independent acceptance",
+      "result": "Separate open code from model license, vendor hosted benchmark from Dev, and source from executed proof.",
+      "owners": [
+        "ResearchTHAT",
+        "Architecture of Truth"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/ideogram-4-6-dev/review.md",
+      "why": "Separate open code from model license, vendor hosted benchmark from Dev, and source from executed proof.",
+      "next_test": "Verify eligibility, independent evidence and matching baseline; require actual ResearchTHAT/TWO/HOCC and Niece receipts before adoption.",
+      "function_owner": "ResearchTHAT",
+      "result_owner": "Architecture of Truth",
       "adoption_receipt": null
     },
     {

@@ -1,0 +1,57 @@
+{
+  "baseline_entry": "775303b01aac762539c411abf3e9a70f4923440f1b37cc22ee0c5670243e1a5e",
+  "final_entry": "0af83bccf04514c647127261aead3e417d9c45b301bb3c500201b0313d0346da",
+  "edits": [
+    {
+      "path": "Engineering/Sources/app.js",
+      "before": "b2e45d8dcb5dc6eda15fc5e4c9f41026a399a73d9ede5e45a62c605b2061e290",
+      "after": "47011a01174a0de71b36825cafa52e2b893702bf059c78d4dae64fbd3892372d",
+      "replacements": [
+        [
+          "function stopMotion(){playing=false",
+          "function stopMotion(){cancelCoordinatedPreview();playing=false"
+        ],
+        [
+          "'Circuit','Calculate'];",
+          "'Circuit','Calculate','Motion Lab'];"
+        ],
+        [
+          "}else if(group==='Calculate'){renderCalculate();",
+          "}else if(group==='Motion Lab'){renderMotionLab();\n }else if(group==='Calculate'){renderCalculate();"
+        ],
+        [
+          "()=>{group=t;renderTabs();renderControls()}",
+          "()=>{cancelCoordinatedPreview();group=t;renderTabs();renderControls()}"
+        ],
+        [
+          "function freeze(){guard",
+          "function freeze(){cancelCoordinatedPreview();guard"
+        ]
+      ],
+      "suffix": ""
+    },
+    {
+      "path": "Engineering/Sources/style.css",
+      "before": "af5f8813f33b5fcd1e22b312196e09b5e6e6a2424a6f6886d95677577182f748",
+      "after": "032e7f88c317c6b1a0ff215029cf4ff8ef924a819a13d2c9ad2d9e38dd334009",
+      "replacements": [],
+      "suffix": "#controls input[type=number]{font:inherit;color:var(--ink);width:100%;min-height:44px;border:1px solid var(--line);border-radius:12px;background:transparent;padding:6px;min-width:0}#controls .motion-coordinates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#controls .motion-coordinates label{font-size:12px;color:var(--muted);margin-bottom:4px}\n"
+    },
+    {
+      "path": "Engineering/build.mjs",
+      "before": "6266aae9a2312d63704662de53012425473c392cfc506933a69deb67609bcfc5",
+      "after": "267be479951ab53ec78b642f1fa3efb4dcd09d36e35f5eb13f1dc8fb1e7dddf2",
+      "replacements": [
+        [
+          "read('guarded-hinge.js')+'\\n;\\n'+read('app.js')",
+          "read('guarded-hinge.js')+'\\n;\\n'+read('coordinated-motion.js')+'\\n;\\n'+read('app.js')"
+        ]
+      ],
+      "suffix": ""
+    }
+  ],
+  "additions": {
+    "Engineering/Sources/coordinated-motion.js": "84594bbb16e51be09818c04aea982664273a49e2ffdceea5489e83c93513bdf2",
+    "Engineering/test-coordinated-motion.py": "fd5bdce80eb21853ba0ca080d3d0701b16c370c8a6c72a3da5359e06e4028073"
+  }
+}

@@ -1,0 +1,28 @@
+name: Ideogram receiving candidate
+on:
+  pull_request:
+    paths:
+      - 'experiments/ideogram-4-6-dev/**'
+      - '.github/workflows/ideogram-receiving.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: experiments/ideogram-4-6-dev/receiving
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node test.mjs && node cli-test.mjs && bash -n Receive-Ideogram.command
+      - name: Verify exact archive and extracted source
+        run: |
+          sha256sum -c Ideogram-4.6-Dev-Receiving.sha256
+          temp=$(mktemp -d)
+          unzip -q Ideogram-4.6-Dev-Receiving.zip -d "$temp"
+          for f in README.md CDRM.md Receive-Ideogram.command receive.mjs test.mjs cli-test.mjs sandbox-receipt.txt; do cmp "$f" "$temp/$f"; done
+          test -x "$temp/Receive-Ideogram.command"
