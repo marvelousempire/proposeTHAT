@@ -1,0 +1,5 @@
+# Coordinated Motion Lab
+
+Source overlay for the exact Guarded Hinge update, not a replacement renderer. Copy the five source/receipt files together. Run `node apply-overlay.mjs /path/to/fresh/extracted/Guarded-Hinge` to reconstruct the exact browser-tested entry. The original chat ZIP SHA-256 is 20c7737e80b7909eab584257474c79fb5a0f2da6db569938f06a6701eb334bca. New delivered archive SHA-256 cb4a57c4a4d53515f191846f64ea7c364a9dcf2cd15028be577a75d401674995, 182 entries, 2969516 bytes. Full new ZIP is delivered in chat, not this source overlay.
+
+Motion Lab solves two Cartesian hand targets via exact original Avery pose owner and both Honeycomb routes. Preview never commits. Reject stale plans, unreachable targets and blocked lanes; recompute imported motion evidence. Apply final pose and freeze through the existing Atomic Registry. 39 new Chromium checks; 150 previous checks rerun on final exact entry, all passed. 17 forward steps, 410 degrees combined, final errors 0.001570 and 0.002111 model units. No native ACT/physical dynamics/collision/hardware authorization, Five Star or deployment claim.
