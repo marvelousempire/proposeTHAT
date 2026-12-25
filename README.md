@@ -104,7 +104,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**48 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -115,6 +115,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Design & media | [comfyui photoshoot](experiments/comfyui-photoshoot/) · [record](records/comfyui-photoshoot.v2.json) | [upstream](https://github.com/ralksta/ComfyUI-Photoshoot) | HOLD | Unverified | Unverified |
 | Design & media | [kokonutui](experiments/kokonutui/) · [record](records/kokonutui.v2.json) | [upstream](https://github.com/kokonut-labs/kokonutui) | RESEARCH | Unverified | Unverified |
 | Games | [awesome gamedev agent skills](experiments/awesome-gamedev-agent-skills/) · [record](records/awesome-gamedev-agent-skills.v2.json) | [upstream](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | HOLD | Unverified | Unverified |
+| Models | [atomicchat muse glimmer 15 30b](experiments/atomicchat-muse-glimmer-15-30b/) · [record](records/atomicchat-muse-glimmer-15-30b.v2.json) | [upstream](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) | HOLD | Unverified | Unverified |
 | Models | [hermes local model lineup](experiments/hermes-local-model-lineup/) · [record](records/hermes-local-model-lineup.v2.json) | [upstream](https://github.com/unslothai/unsloth) | RESEARCH | Unverified | Unverified |
 | Models | [inkling 2 mini](experiments/inkling-2-mini/) · [record](records/inkling-2-mini.v2.json) | [upstream](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | TEST | Verified | Verified |
 | Models | [penclaw glm 5 3 offensive cyber](experiments/penclaw-glm-5-3-offensive-cyber/) · [record](records/penclaw-glm-5-3-offensive-cyber.v2.json) | [upstream](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber) | HOLD | Unverified | Unverified |
@@ -166,7 +167,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**237 tracked recommendations** linked to **47 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
+**245 tracked recommendations** linked to **48 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -185,6 +186,14 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [artcraft-adobe-suite](experiments/artcraft-adobe-suite/) | [PdfCraft document actions](experiments/artcraft-adobe-suite/recommendations.json) · `artcraft-adobe-suite-r06` | DocumentTHAT, HandbookTHAT, ACT V5 | PROPOSED / unverified | Roundtrip synthetic PDF |
 | [artcraft-adobe-suite](experiments/artcraft-adobe-suite/) | [Craft Anything clean-room method](experiments/artcraft-adobe-suite/recommendations.json) · `artcraft-adobe-suite-r07` | ExtractTHAT, StubTHAT, SkillTHAT | PROPOSED / unverified | Use only self-authored sample program |
 | [artcraft-adobe-suite](experiments/artcraft-adobe-suite/) | [Other ArtCraft family projects](experiments/artcraft-adobe-suite/recommendations.json) · `artcraft-adobe-suite-r08` | gameTHAT, Creative Canvas, MakeTHAT | PROPOSED / unverified | Pin each child revision and scope separately |
+| [atomicchat-muse-glimmer-15-30b](experiments/atomicchat-muse-glimmer-15-30b/) | [Verified model intake](experiments/atomicchat-muse-glimmer-15-30b/recommendations.json) · `atomicchat-muse-glimmer-15-30b-r01` | Nephew, ModelTHAT | HOLD / unverified | Review exact files and upstream licenses; reuse intake integrity procedure |
+| [atomicchat-muse-glimmer-15-30b](experiments/atomicchat-muse-glimmer-15-30b/) | [FiveMac local text](experiments/atomicchat-muse-glimmer-15-30b/recommendations.json) · `atomicchat-muse-glimmer-15-30b-r02` | ModelTHAT, ClusterTHAT, FiveMac | HOLD / unverified | Confirm headroom and compatible installed runtime; run fixed benign text fixtures |
+| [atomicchat-muse-glimmer-15-30b](experiments/atomicchat-muse-glimmer-15-30b/) | [DGX local text](experiments/atomicchat-muse-glimmer-15-30b/recommendations.json) · `atomicchat-muse-glimmer-15-30b-r03` | ClusterTHAT, DGX Spark | HOLD / unverified | Verify architecture support and real resource reserve before launch |
+| [atomicchat-muse-glimmer-15-30b](experiments/atomicchat-muse-glimmer-15-30b/) | [Private image interpretation](experiments/atomicchat-muse-glimmer-15-30b/recommendations.json) · `atomicchat-muse-glimmer-15-30b-r04` | CameraTHAT, Foundry | HOLD / unverified | Use owned synthetic labeled images; compare standard and modified versions |
+| [atomicchat-muse-glimmer-15-30b](experiments/atomicchat-muse-glimmer-15-30b/) | [Speculative decoding](experiments/atomicchat-muse-glimmer-15-30b/recommendations.json) · `atomicchat-muse-glimmer-15-30b-r05` | SAH, BenchmarkTHAT | HOLD / unverified | Pin drafter and supported runtime; text-only comparison first |
+| [atomicchat-muse-glimmer-15-30b](experiments/atomicchat-muse-glimmer-15-30b/) | [Brain-power swap](experiments/atomicchat-muse-glimmer-15-30b/recommendations.json) · `atomicchat-muse-glimmer-15-30b-r06` | AVERY good Brain, ClusterTHAT, Hermes | HOLD / unverified | Test candidate endpoint through existing adapter with no production config changes |
+| [atomicchat-muse-glimmer-15-30b](experiments/atomicchat-muse-glimmer-15-30b/) | [Authority and privacy](experiments/atomicchat-muse-glimmer-15-30b/recommendations.json) · `atomicchat-muse-glimmer-15-30b-r07` | Approval Engine, PII Dye | HOLD / unverified | Test with synthetic fixtures, no secrets or tools; verify blocked egress and denied permissions |
+| [atomicchat-muse-glimmer-15-30b](experiments/atomicchat-muse-glimmer-15-30b/) | [Independent acceptance](experiments/atomicchat-muse-glimmer-15-30b/recommendations.json) · `atomicchat-muse-glimmer-15-30b-r08` | SAH, TWO, Niece, Paid In Full | HOLD / unverified | Independently repeat exact pinned comparison before any route admission |
 | [avery-eye-setting-to-actor](experiments/avery-eye-setting-to-actor/) | [Interpretation-to-settings intake](experiments/avery-eye-setting-to-actor/recommendations.json) · `avery-eye-setting-to-actor-r01` | Founder's Settings Harvest, Avery's Eye, SkillTHAT | PROPOSED / unverified | Receive one new speech/text instruction and independently check no important meaning was lost |
 | [avery-eye-setting-to-actor](experiments/avery-eye-setting-to-actor/) | [CCK micro-slice work matrix](experiments/avery-eye-setting-to-actor/recommendations.json) · `avery-eye-setting-to-actor-r02` | CCKTHAT, TableTHAT, SchemaTHAT | PROPOSED / unverified | Save the generated 16-row work matrix through official CCK and reopen it |
 | [avery-eye-setting-to-actor](experiments/avery-eye-setting-to-actor/) | [Evidence-first Paid in Full officer](experiments/avery-eye-setting-to-actor/recommendations.json) · `avery-eye-setting-to-actor-r03` | actorTHAT, Paid in Full, skillTHAT | PROPOSED / unverified | Run authentic source-pinned case and compare with observed browser/host receipts |
