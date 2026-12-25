@@ -1,0 +1,13 @@
+PASS Serves exact creation edition
+PASS Original handbook route preserved
+PASS Unauthenticated rehearsal refused
+PASS Foreign origin refused
+PASS Malformed envelope refused
+Traceback (most recent call last):
+  File "/workspace/scratch/213ea650304b/owner-foundry/Foundry-Creation/Tools/test_creation_service.py", line 23, in <module>
+    a=json.loads(req('/api/creation/rehearse',raw,token));ck(label+' actual owner order and exact restore',a['exact_match'] and a['blueprint_sha256']==sha(raw) and a['steps']==5 and not a['may_execute'] and a['certificate'] is None and not a['ticket_released']);assert a['segments']>0
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/213ea650304b/owner-foundry/Foundry-Creation/Tools/test_creation_service.py", line 18, in req
+    assert code==expect,(path,code,expect,raw[:300]);return raw
+           ^^^^^^^^^^^^
+AssertionError: ('/api/creation/rehearse', 400, 200, b'{"error": "Owner tool held the operation. Read slice-that-build.json in the retained run."}')

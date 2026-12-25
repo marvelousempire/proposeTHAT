@@ -1,0 +1,39 @@
+{
+  "schema": "cckthat.form/v1-candidate",
+  "profile_id": "BOOM-988E37B955A7",
+  "status": "design-data-only-not-installed",
+  "presentation": {
+    "type": "POS-cards",
+    "dropdowns": false,
+    "popups": false,
+    "detail": "same-canvas"
+  },
+  "cards": [
+    {
+      "id": "instructions",
+      "title": "Instructions",
+      "field_ids": [
+        "original_instructions"
+      ]
+    },
+    {
+      "id": "microslices",
+      "title": "MicroSlices",
+      "field_ids": [
+        "steps"
+      ]
+    },
+    {
+      "id": "review",
+      "title": "Review",
+      "field_ids": [
+        "status"
+      ]
+    }
+  ],
+  "filling": {
+    "human": true,
+    "ai_proposal": true,
+    "requires_review": true
+  }
+}

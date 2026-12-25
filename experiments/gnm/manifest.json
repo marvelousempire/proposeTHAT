@@ -1,0 +1,5 @@
+{
+  "schema":"proposethat.experiment/v1","id":"gnm","kind":"model","review_date":"2026-12-20","state":"approved-source-receiving-runtime-held",
+  "upstream":{"repository":"google/GNM","url":"https://github.com/google/GNM","revision":"90ba15b0d4ab97c32414a363463f66e8e9215b18","version":"package 3.0.0 / GNM v4 prediction Dec 17","license":"Apache-2.0 code/models per upstream; exact checkpoint and dependency review still required"},
+  "existing_comparison":["CameraTHAT","3DThat","ModelTHAT","Foundry","MakeWAY","Oh Negative","ACT V5","Language Pie","SAH","TWO","HandbookTHAT"],"installed":false,"tested":false,"decision":"isolated-evaluation"
+}

@@ -1,0 +1,2 @@
+# Tools
+Python 3, Node.js, actual Go compiler >=1.22; original pinned Foundry archive; Blender Cycles. Candidate professional engines in contracts/engine-routes.json, no adapters or licenses fabricated. Use launcher on FiveMac, existing verified SSH alias for DGX. Target host inventory captures searched locations, not exhaustive installations. GPU render, OpenUSD, Houdini, facial, cloth and muscle native outputs remain untested.

@@ -1,0 +1,14 @@
+{
+  "schema": "foundry.engine-receiving/v1",
+  "state": "HOLD",
+  "routes": [
+    {"stage":"capture/reconstruction","owner":"3dthat / ModelTHAT","candidates":["COLMAP","Metashape","SMPL-X","SMPLer-X","4DHumans"],"state":"candidate_only"},
+    {"stage":"head/facial","owner":"ModelTHAT / 3DThat","candidates":["Faceform Wrap","ZBrush","ZWrap","MetaHuman Animator"],"state":"candidate_only"},
+    {"stage":"muscle/contact","owner":"Foundry anatomy owner","candidates":["Houdini FX","Otis","Newton","Warp","libuipc"],"state":"candidate_only"},
+    {"stage":"hair/cloth","owner":"Foundry / Strand Lab","candidates":["Houdini Vellum","Marvelous Designer"],"state":"candidate_only"},
+    {"stage":"materials","owner":"ModelTHAT","candidates":["Substance 3D Painter","Blender"],"state":"candidate_only"},
+    {"stage":"native render","owner":"Foundry / ModelTHAT","candidates":["Blender Cycles"],"receiver":"tools/render_local.py","state":"source_receiver_only_uncommissioned"},
+    {"stage":"inspection","owner":"SAH and TWO","candidates":["independent witness"],"state":"pending"}
+  ],
+  "policy":"No route may execute automatically from presence. No license, platform, output, GPU or human-quality acceptance inferred. No original owner overwritten."
+}

@@ -1,0 +1,371 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "humanoit",
+    "kind": "design",
+    "source": "https://github.com/azakhary/humanoit",
+    "reviewed_at": "2026-12-19",
+    "upstream_revision": "29ef3b4d429ff6211194d36fe369158e784d0e1c",
+    "license": "MIT original code/docs and three specified texture maps only; asset and dependency-specific terms per LICENSES.md",
+    "prior_reviews": [
+      "experiments/humanoit/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Evaluate Humanoit as an isolated design/physics and local automation donor for AVERY good Action Figure and Foundry; do not replace original owners",
+    "expected_result": "A source-linked inventory of 30 separately testable capabilities; qualified reversible interfaces only after matched tests",
+    "acceptance": [
+      "Pin source and separate rights; no third-party execution until sandbox/authorization",
+      "Compare same owned fixture to Wave 09 and PlanetTHAT native baseline; record units, accuracy, latency, memory, contact and rollback",
+      "Apply Oh Negative preparation first and ACT V5 independently; preserve original data, identity, settings and MicroSlice ownership",
+      "MakeWAY and independent owner receiving only after Language Pie and SAH evidence; no replacement of existing engines"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "AVERY good Action Figure",
+      "Avery Skeleton",
+      "Particular Frequency / TableTHAT",
+      "CameraTHAT",
+      "Avery Eye",
+      "Avery Skin",
+      "PlanetTHAT / Foundry / ONE Studio",
+      "Oh Negative / Grand Canvas",
+      "SAH / Language Pie",
+      "SequenceTHAT",
+      "I-LIT",
+      "SaidTHAT",
+      "Approval Engine / Adapter Engine",
+      "HermesTHAT / Hello",
+      "MakeWAY",
+      "Automata",
+      "StackTHAT",
+      "NetworkTHAT",
+      "Open Source Filtration",
+      "SkillTHAT"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "Wave 09 capability ledger: 330 meshes, 640 roots, 15 cells/46 vertices, local contact/barrier, pinned cloth coupon without body/self-contact; 18.7167% pre-projection stretch remains HOLD",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/action-figure-avery-goodman/blob/3b7ec4af162575371974f3b34e29821bcd1a1acc/receiving/cinematic-realism/wave-09/capability-ledger.json",
+          "observed_at": "2026-12-19"
+        }
+      },
+      {
+        "statement": "PlanetTHAT 0.7 Strand Lab paired CPU owned reference and Foundry blueprint round-trip; WASI guest does not provide native OS sandbox",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/planetTHAT/blob/2e2f923ba0bbe70f780d7e87b9621ab265267111/universe/README.md",
+          "observed_at": "2026-12-19"
+        }
+      },
+      {
+        "statement": "Oh Negative 07c8dad source has seven groups/24 cinematic declarations, six settings partitions and inert cartridge composer",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/oh-negative-node/tree/07c8dadc07b0d4893cd6e7c32801d234bc8069f3/capabilities/cinematic",
+          "observed_at": "2026-12-19"
+        }
+      }
+    ],
+    "open_owners": [
+      "Actual live ResearchTHAT/TWO/HOCC receipts and owner acknowledgements not obtained",
+      "Full canonical Gitea and FiveMac fresh owner readback unavailable; DGX Spark ARM native support unproved",
+      "Every proposed receiver, particularly garment/body binding, owner-approved package rights, and AI boundary requires qualification"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Integrated editable parametric body/face, hair and wardrobe; native cloth bakes and rig/export paths documented",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/editor.md",
+          "observed_at": "2026-12-19"
+        }
+      },
+      {
+        "statement": "Granular measurement/diagnostic export, local MCP scopes, source-backed wizard and working-copy safeguards",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/azakhary/humanoit/blob/29ef3b4d429ff6211194d36fe369158e784d0e1c/docs/browser-and-mcp.md",
+          "observed_at": "2026-12-19"
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Existing Avery identity/mesh/pose and scientific strand instruments; existing local permissions/Foundry/Grand Canvas/MakeWAY/PF architecture and prior physics evidence",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/action-figure-avery-goodman/blob/3b7ec4af162575371974f3b34e29821bcd1a1acc/receiving/cinematic-realism/wave-09/capability-ledger.json",
+          "observed_at": "2026-12-19"
+        }
+      }
+    ],
+    "overlap": [
+      "Three.js visualization, strand simulation, mesh morph, cloth/contact and motion records; compare not duplicate"
+    ],
+    "reusable_parts": [
+      "humanoit-r01 Parametric body measurements",
+      "humanoit-r02 Multi-view reference fit",
+      "humanoit-r03 Local contours and pose-aware sculpt",
+      "humanoit-r04 Face landmarks and expressions",
+      "humanoit-r05 Protected facial smoothing",
+      "humanoit-r06 Hands and separate digit controls",
+      "humanoit-r07 Nails, feet and asymmetric fit",
+      "humanoit-r08 Eye and skin material studies",
+      "humanoit-r09 Editable hair guide authoring",
+      "humanoit-r10 Hair brush and group controls",
+      "humanoit-r11 Hair style version mixing",
+      "humanoit-r12 Hair appearance and adaptive viewport",
+      "humanoit-r13 Groom dynamics and contact",
+      "humanoit-r14 Local portrait to editable hair (restricted)",
+      "humanoit-r15 2D garment pattern meshing",
+      "humanoit-r16 Garment drape and cloth backend",
+      "humanoit-r17 Garment contact, skin clearance and layering",
+      "humanoit-r18 Garment material system",
+      "humanoit-r19 Interchangeable outfits and accessories",
+      "humanoit-r20 Rigging, skin weights and animation clips",
+      "humanoit-r21 Baked dynamic previews and cache identity",
+      "humanoit-r22 Realistic and diagnostic view pathways",
+      "humanoit-r23 Project format and recovery",
+      "humanoit-r24 Open interchange and measurement exports",
+      "humanoit-r25 Local voice-to-expression (restricted)",
+      "humanoit-r26 MCP command contracts and permission scopes",
+      "humanoit-r27 Local character-workbench orchestration",
+      "humanoit-r28 Companion isolation and package verification",
+      "humanoit-r29 Custom mesh fit and startup regression",
+      "humanoit-r30 Source/license filtering and portability"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT current facts required",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max Apple silicon candidate; publisher documents Metal/CPU cloth and optional SAFE-Hair Metal; fresh availability/versions/capacity unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "Fresh YouSirJuan NetworkTHAT identity required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "GB10 ARM64 NVIDIA candidate; upstream documents Windows x64 CUDA, not DGX Spark support; require ARM64 Wheel/PyTorch/CUDA compatibility and service budget",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Node 22.12+; React/Three.js 0.181.2 Vite, desktop Chrome/Edge and required local Companion; default model needs licensed pack",
+      "Optional garment solver uv and Xcode CLT on Apple silicon, NeDO/Metal or documented CPU; Windows x64 CUDA Warp; DGX ARM64 unverified",
+      "Optional SAFE-Hair local model/data is research-only; voice requires licensed face.bin and speech assets; Google/Tripo off"
+    ],
+    "installed_runtime_evidence": [],
+    "format": ".humanoit / .hair / GLB / OBJ / CSV / PNG; Alembic source tooling",
+    "model_training": "not-applicable"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "FiveMac browser + isolated Companion/Metal/CPU candidate; actual runtime unverified"
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "DGX Spark Linux ARM64 support for optional solver and dependencies unverified; no assumption Windows CUDA transfers"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Independent benchmark jobs only after verified placement and resource limits; no shared GPU"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Possible neutral file/curve transfer between independently owned isolated jobs; test license/data boundary, latency and hashes"
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Cross-machine model sharding not required or qualified"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "All modes require current owner-backed evidence"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "MIT does not cover most character models, artwork, private data or all third party components; optional SAFE-Hair internal noncommercial; GPL/Apache cloth components separately review",
+      "Companion approval includes provider settings, stores provider keys in plain local JSON, and can update; optional services can send data/cost money; do not enable",
+      "Upstream Issue #25 worker startup hang fixed Dec 18 at pinned commit; no independent current local proof",
+      "Browser capture and MCP can disclose private model/image; no external provider, no project access by default",
+      "Do not use general OS permission, existing model services, camera, voice or photos for fixture"
+    ],
+    "data_boundary": "Offline by default in real isolated environment; synthetic/owned assets, deny network and private folders; no copied Epic assets or keys, no provider requests; owner-approved allowlisted dependency retrieval in separate stage",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/humanoit",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Review exact source/license, dependency closure and disabled updates/providers; prove OS sandbox before executing upstream",
+      "Source tests: npm run test:public only after reviewed dependencies; no character pack needed according to upstream; no installer or full test until authorized",
+      "First matched pilot: owned 640-guide Avery subset → one named lock edit → inspect roots/arc length/strain → export and restore, with baseline Wave 09 unchanged",
+      "Second: pattern coupon then layered contact; measure native backends, visual and numerical accuracy, timing and memory; separate Mac and Spark evidence",
+      "Prepare Oh Negative owner source composition, six settings partitions, PF/CCK contracts and all seven cinematic groups; actual compiler and ACT V5 receiving separate",
+      "Benchmark new glue options Rust/Go/Python/Node/Bash for the same workload using SAH, without rewriting qualified upstream; require Niece result and explicit human acceptance"
+    ],
+    "rollback": "No effects authorized. Preserve original Avery, PlanetTHAT and project files; stop experiment-owned processes only and delete isolated disposable runtime only after preserving permitted receipts."
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Source-backed functional overlap and gaps are established; rights, canonical owner, installation, runtime, benchmark, independent council and acceptance remain unverified",
+    "next_action": "Reconcile GitHub candidate with canonical Gitea and actual owners; obtain approved native OS sandbox; qualify synthetic owned fixture with disabled external providers",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "https://github.com/azakhary/humanoit/tree/29ef3b4d429ff6211194d36fe369158e784d0e1c",
+      "observed_at": "2026-12-19"
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

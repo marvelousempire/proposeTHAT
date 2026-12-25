@@ -1,0 +1,4 @@
+{
+  "state": "HOLD",
+  "reason": "Owner tool held the operation. Read slice-that-build.json in the retained run."
+}

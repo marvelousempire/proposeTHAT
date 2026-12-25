@@ -1,0 +1,326 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "gnm",
+    "kind": "model",
+    "source": "https://github.com/google/GNM",
+    "reviewed_at": "2026-12-20",
+    "upstream_revision": "90ba15b0d4ab97c32414a363463f66e8e9215b18",
+    "license": "Apache-2.0 code/models per upstream; exact checkpoint and dependency review still required",
+    "prior_reviews": [
+      "experiments/gnm/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Head reconstruction and expression candidate for real human production",
+    "expected_result": "Export actual fitted geometry and parameters into the original 3DThat/ModelTHAT/Foundry pipeline, without replacing the body and while preserving Oh Negative and ACT V5 owner receiving requirements.",
+    "acceptance": [
+      "Compare against actual existing owners and observe one reproducible useful output",
+      "Apply docs/OH-NEGATIVE-PREPARATION.md using freshly reviewed, pinned Oh Negative source; ACT V5 remains a supported surface",
+      "Define bounded MicroSlices with Particular Frequency settings, owner, inputs, outputs, dependencies, refusal, recovery and observable evidence",
+      "Review all current Oh Negative capabilities for supported reuse and record applicability, reasons and evidence; unverified receivers and behavior remain on HOLD"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "Oh Negative",
+      "ACT V5",
+      "Pineal",
+      "stackTHAT",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "Automata",
+      "3DThat",
+      "ModelTHAT",
+      "PlanetTHAT / Foundry",
+      "CameraTHAT",
+      "SAH",
+      "TWO",
+      "HandbookTHAT"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "3DThat face-fit and dense-face-fit station; eyelid fitting rejected in current STATE.md",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/3dthat/blob/b1b415098da4d2470c627ea5411f6633aa752629/STATE.md",
+          "observed_at": "2026-12-20"
+        }
+      },
+      {
+        "statement": "ModelTHAT existing owner linked controls; source receiver added",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/that-app-studio/pull/293",
+          "observed_at": "2026-12-20"
+        }
+      },
+      {
+        "statement": "Foundry original verified archive, real held MakeWAY order",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/planetTHAT/pull/10",
+          "observed_at": "2026-12-20"
+        }
+      }
+    ],
+    "open_owners": [
+      "Verify all original product owners and accepted runtime evidence",
+      "Refresh Oh Negative source and capability inventory with exact revisions and observation dates; verify ACT V5 receiver support separately",
+      "Preserve Pineal knowledge and matrix ownership and ClusterTHAT runtime placement; preparation creates no replacement owner"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Anatomical v4 head and intraoral geometry; 729 landmarks; 253 identity and 383 expression parameters; 68 OpenXR channels",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/google/GNM/blob/90ba15b0d4ab97c32414a363463f66e8e9215b18/gnm/prediction/README.md",
+          "observed_at": "2026-12-20"
+        }
+      },
+      {
+        "statement": "Reported 0.748 mm versus FLAME 0.971 mm on held-out 3D scans, not our video accuracy",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://arxiv.org/abs/2607.23687",
+          "observed_at": "2026-12-20"
+        }
+      }
+    ],
+    "our_advantages": [],
+    "overlap": [],
+    "reusable_parts": []
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT must provide fresh owner observations",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured Apple Silicon runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured NVIDIA GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "Python 3.12+",
+      "TensorFlow and LiteRT / JAX / Mitsuba / LLVM / ffmpeg",
+      "GNM exact v4 weights, verified dependency and weight closure, owner sandbox"
+    ],
+    "installed_runtime_evidence": [],
+    "format": "GNM v4/TFLite; NPZ and OBJ candidate export; native overlay",
+    "model_training": "unverified"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current toolchain and host availability unverified"
+      },
+      {
+        "id": "dgx-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current configuration and service contention unverified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Workload partition and service coordination unverified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Network, staged transfer and owner outputs unmeasured"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No verified cross-vendor model sharding; irrelevant to non-model candidates unless later justified"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No model or program placement qualified from source metadata"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Unreviewed source and dependencies",
+      "Unknown current hardware capacity and permission scope",
+      "Private facial data, inferred anatomy and camera scale; no external upload",
+      "Source import or dependency risks; existing sandbox acquisition and default-deny private fit",
+      "ARM64 GPU compatibility not demonstrated"
+    ],
+    "data_boundary": "Private by default; no model execution or public service exposure",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/gnm",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Pin exact source, license and dependency closure",
+      "Refresh current Oh Negative owner source and capability inventory; record reuse, adapt, blocked or not-applicable with a reason and source evidence for each capability",
+      "Prepare Oh Negative first and retain ACT V5 support under docs/OH-NEGATIVE-PREPARATION.md; keep source preparation separate from accepted receiver execution",
+      "Describe and review each MicroSlice's Particular Frequency settings, owner, inputs, outputs, dependencies, refusal, recovery and evidence before any execution",
+      "Compare current owners and hardware; retain Pineal knowledge and matrices and ClusterTHAT placement authority",
+      "Run isolated original-behavior check only through an authorized existing owner",
+      "Prove same-work result and recovery with exact output receipts before qualifying any surface or runtime",
+      "Execute actual native GNM once each target is accessible; export NPZ/OBJ and OpenXR, compare repeated input to baseline",
+      "Run original Foundry on exact owner archive; current Go build blocked"
+    ],
+    "rollback": "No production effect; abandon isolated experiment only"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Founder approved qualification; source receiver and refusal tests passed; no target access or real input; original Foundry Go build held.",
+    "next_action": "FiveMac local agent reconciles owner PRs; run existing sandbox and acquisition, actual consented capture and native fit on both hosts; SAH/TWO verify.",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "https://github.com/google/GNM/tree/90ba15b0d4ab97c32414a363463f66e8e9215b18",
+      "observed_at": "2026-12-20"
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

@@ -1,0 +1,254 @@
+test_machine_firing_order_has_complete_loop (test_ai_start.ModelThatAIStartTests.test_machine_firing_order_has_complete_loop) ... ok
+test_start_file_exists_and_blocks_legacy_default (test_ai_start.ModelThatAIStartTests.test_start_file_exists_and_blocks_legacy_default) ... ok
+test_body_reshape_plan (unittest.loader._FailedTest.test_body_reshape_plan) ... ERROR
+test_changed_photo_is_refused (test_capture_bundle.CaptureBundleTests.test_changed_photo_is_refused) ... ok
+test_complete_bundle_passes_and_writes_receipt (test_capture_bundle.CaptureBundleTests.test_complete_bundle_passes_and_writes_receipt) ... ok
+test_path_escape_is_refused (test_capture_bundle.CaptureBundleTests.test_path_escape_is_refused) ... ok
+test_comfy_transport (unittest.loader._FailedTest.test_comfy_transport) ... ERROR
+test_generated_only_has_zero_camera_support (test_coverage_status.CoverageTests.test_generated_only_has_zero_camera_support) ... ok
+test_malformed_evidence_and_support_are_refused (test_coverage_status.CoverageTests.test_malformed_evidence_and_support_are_refused) ... ok
+test_missing_owner_shows_unknown_instead_of_an_observed_value (test_coverage_status.CoverageTests.test_missing_owner_shows_unknown_instead_of_an_observed_value) ... ok
+test_owner_urls_are_exact_and_loopback_only (test_coverage_status.CoverageTests.test_owner_urls_are_exact_and_loopback_only) ... ok
+test_percent_rounding_matches_the_web_and_swift_views (test_coverage_status.CoverageTests.test_percent_rounding_matches_the_web_and_swift_views) ... ok
+test_unknown_missing_stale_and_invalid_claims_are_refused (test_coverage_status.CoverageTests.test_unknown_missing_stale_and_invalid_claims_are_refused) ... ok
+test_whole_and_region_camera_claims_are_refused (test_coverage_status.CoverageTests.test_whole_and_region_camera_claims_are_refused) ... ok
+test_experiments (unittest.loader._FailedTest.test_experiments) ... ERROR
+test_face_pieces (unittest.loader._FailedTest.test_face_pieces) ... ERROR
+test_hello_actions (unittest.loader._FailedTest.test_hello_actions) ... ERROR
+test_hello_controls (unittest.loader._FailedTest.test_hello_controls) ... ERROR
+test_visible_control_templates_use_semantic_action_ids (test_hello_dom.HelloDomParityTests.test_visible_control_templates_use_semantic_action_ids) ... ok
+test_hello_surface (unittest.loader._FailedTest.test_hello_surface) ... ERROR
+test_catalog_is_manifest_projection (test_integration.IntegrationTests.test_catalog_is_manifest_projection) ... ok
+test_manifest_migration_is_explicit_and_preserves_history (test_integration.IntegrationTests.test_manifest_migration_is_explicit_and_preserves_history) ... ok
+test_no_running_port_is_claimed_by_catalog (test_integration.IntegrationTests.test_no_running_port_is_claimed_by_catalog) ... ok
+test_phase_priority_is_rechecked_after_each_dependency (test_integration.IntegrationTests.test_phase_priority_is_rechecked_after_each_dependency) ... ok
+test_preferred_catalog_hook_replaces_stale_modelthat_row (test_integration.IntegrationTests.test_preferred_catalog_hook_replaces_stale_modelthat_row) ... ERROR
+test_owner_spawn (unittest.loader._FailedTest.test_owner_spawn) ... ERROR
+test_crop_box_keeps_eyes_inside_the_still (test_piece_icons.PieceIconTests.test_crop_box_keeps_eyes_inside_the_still) ... ok
+test_edit_zones_give_the_mouth_and_forehead_room (test_piece_icons.PieceIconTests.test_edit_zones_give_the_mouth_and_forehead_room) ... ok
+test_icon_canvas_is_square (test_piece_icons.PieceIconTests.test_icon_canvas_is_square) ... ok
+test_runtime (unittest.loader._FailedTest.test_runtime) ... ERROR
+test_source_origins (unittest.loader._FailedTest.test_source_origins) ... ERROR
+test_stock_people (unittest.loader._FailedTest.test_stock_people) ... ERROR
+
+======================================================================
+ERROR: test_body_reshape_plan (unittest.loader._FailedTest.test_body_reshape_plan)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_body_reshape_plan
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_body_reshape_plan.py", line 11, in <module>
+    from modelthat.runtime.app import Runtime
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/app.py", line 12, in <module>
+    from .execution import execute, invalidated, route
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/execution.py", line 7, in <module>
+    from engine.safe_process import run as run_process
+ModuleNotFoundError: No module named 'engine'
+
+
+======================================================================
+ERROR: test_comfy_transport (unittest.loader._FailedTest.test_comfy_transport)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_comfy_transport
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_comfy_transport.py", line 11, in <module>
+    from modelthat.runtime.app import Runtime
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/app.py", line 12, in <module>
+    from .execution import execute, invalidated, route
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/execution.py", line 7, in <module>
+    from engine.safe_process import run as run_process
+ModuleNotFoundError: No module named 'engine'
+
+
+======================================================================
+ERROR: test_experiments (unittest.loader._FailedTest.test_experiments)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_experiments
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_experiments.py", line 3, in <module>
+    from modelthat.runtime.app import Runtime
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/app.py", line 12, in <module>
+    from .execution import execute, invalidated, route
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/execution.py", line 7, in <module>
+    from engine.safe_process import run as run_process
+ModuleNotFoundError: No module named 'engine'
+
+
+======================================================================
+ERROR: test_face_pieces (unittest.loader._FailedTest.test_face_pieces)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_face_pieces
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_face_pieces.py", line 7, in <module>
+    from modelthat.runtime.app import Runtime
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/app.py", line 12, in <module>
+    from .execution import execute, invalidated, route
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/execution.py", line 7, in <module>
+    from engine.safe_process import run as run_process
+ModuleNotFoundError: No module named 'engine'
+
+
+======================================================================
+ERROR: test_hello_actions (unittest.loader._FailedTest.test_hello_actions)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_hello_actions
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_hello_actions.py", line 7, in <module>
+    from modelthat.runtime.app import Runtime
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/app.py", line 12, in <module>
+    from .execution import execute, invalidated, route
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/execution.py", line 7, in <module>
+    from engine.safe_process import run as run_process
+ModuleNotFoundError: No module named 'engine'
+
+
+======================================================================
+ERROR: test_hello_controls (unittest.loader._FailedTest.test_hello_controls)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_hello_controls
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_hello_controls.py", line 4, in <module>
+    from modelthat.runtime.app import Runtime
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/app.py", line 12, in <module>
+    from .execution import execute, invalidated, route
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/execution.py", line 7, in <module>
+    from engine.safe_process import run as run_process
+ModuleNotFoundError: No module named 'engine'
+
+
+======================================================================
+ERROR: test_hello_surface (unittest.loader._FailedTest.test_hello_surface)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_hello_surface
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_hello_surface.py", line 5, in <module>
+    from modelthat.runtime.app import Runtime
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/app.py", line 12, in <module>
+    from .execution import execute, invalidated, route
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/execution.py", line 7, in <module>
+    from engine.safe_process import run as run_process
+ModuleNotFoundError: No module named 'engine'
+
+
+======================================================================
+ERROR: test_preferred_catalog_hook_replaces_stale_modelthat_row (test_integration.IntegrationTests.test_preferred_catalog_hook_replaces_stale_modelthat_row)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_integration.py", line 29, in test_preferred_catalog_hook_replaces_stale_modelthat_row
+    with patch.dict(sys.modules,{'engine.studio_app_routes':routes,'engine.when_you_need':needs}):spec.loader.exec_module(module)
+                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1132, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1190, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/213ea650304b/owner-modelthat/engine/family_catalog.py'
+
+======================================================================
+ERROR: test_owner_spawn (unittest.loader._FailedTest.test_owner_spawn)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_owner_spawn
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_owner_spawn.py", line 9, in <module>
+    from engine.safe_process import ProcessResult
+ModuleNotFoundError: No module named 'engine'
+
+
+======================================================================
+ERROR: test_runtime (unittest.loader._FailedTest.test_runtime)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_runtime
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_runtime.py", line 8, in <module>
+    from modelthat.runtime.app import Runtime
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/app.py", line 12, in <module>
+    from .execution import execute, invalidated, route
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/execution.py", line 7, in <module>
+    from engine.safe_process import run as run_process
+ModuleNotFoundError: No module named 'engine'
+
+
+======================================================================
+ERROR: test_source_origins (unittest.loader._FailedTest.test_source_origins)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_source_origins
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_source_origins.py", line 8, in <module>
+    from modelthat.runtime.app import Runtime
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/app.py", line 12, in <module>
+    from .execution import execute, invalidated, route
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/execution.py", line 7, in <module>
+    from engine.safe_process import run as run_process
+ModuleNotFoundError: No module named 'engine'
+
+
+======================================================================
+ERROR: test_stock_people (unittest.loader._FailedTest.test_stock_people)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_stock_people
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/tests/test_stock_people.py", line 7, in <module>
+    from modelthat.runtime.app import Runtime
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/app.py", line 12, in <module>
+    from .execution import execute, invalidated, route
+  File "/workspace/scratch/213ea650304b/owner-modelthat/modelthat/runtime/execution.py", line 7, in <module>
+    from engine.safe_process import run as run_process
+ModuleNotFoundError: No module named 'engine'
+
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.097s
+
+FAILED (errors=12)

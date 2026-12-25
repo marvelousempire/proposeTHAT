@@ -1,0 +1,4 @@
+NATIVE_ENGINE_PROBE {"version": "4.3.2", "machine": "x86_64", "cycles_built": true, "selected_engine": "CYCLES", "render_device": "CPU", "gpu_render_verified": false, "asset_rendered": false}
+Blender 4.3.2
+
+Blender quit

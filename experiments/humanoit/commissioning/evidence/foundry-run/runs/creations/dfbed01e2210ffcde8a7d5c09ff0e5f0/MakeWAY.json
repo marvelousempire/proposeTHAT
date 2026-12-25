@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "node",
+    "/workspace/scratch/213ea650304b/Human-Foundry-Commissioning/evidence/foundry-run/source/Foundry-Creation/Owners/makeWAY/tools/boom-intake.mjs",
+    "/workspace/scratch/213ea650304b/Human-Foundry-Commissioning/evidence/foundry-run/runs/creations/dfbed01e2210ffcde8a7d5c09ff0e5f0/Order.be.txt",
+    "/workspace/scratch/213ea650304b/Human-Foundry-Commissioning/evidence/foundry-run/runs/creations/dfbed01e2210ffcde8a7d5c09ff0e5f0/Orders"
+  ],
+  "returncode": 0,
+  "elapsed_ms": 46.587,
+  "stdout": "{\n  \"saved\": \"/workspace/scratch/213ea650304b/Human-Foundry-Commissioning/evidence/foundry-run/runs/creations/dfbed01e2210ffcde8a7d5c09ff0e5f0/Orders/BOOM-988E37B955A7\",\n  \"steps\": 5,\n  \"authorized\": false,\n  \"executed\": false,\n  \"cck_registered\": false\n}\n",
+  "stderr": ""
+}

@@ -1,0 +1,218 @@
+{
+  "schema": "dream-machine.product/v1",
+  "id": "p-avery-human-commissioning-20261219",
+  "type": "actor",
+  "name": "Avery Good — real human commissioning",
+  "purpose": "Receive an authorized real human source, professional production stages and independent acceptance. No synthetic substitute or dispatch certificate.",
+  "context": null,
+  "theme": {
+    "accent": "#76b6a0",
+    "padding": 16,
+    "radius": 12
+  },
+  "nodes": [
+    {
+      "id": "n-stage-1",
+      "kind": "section",
+      "label": "Source capture and reconstruction",
+      "value": null,
+      "children": [
+        {
+          "id": "n-owner-1",
+          "kind": "owner",
+          "label": "Owner connection",
+          "value": "3dthat / ModelTHAT",
+          "children": []
+        },
+        {
+          "id": "n-engine-1",
+          "kind": "notes",
+          "label": "Candidate engines / gate",
+          "value": "COLMAP, Metashape, SMPL-X, SMPLer-X, 4DHumans; consented original scan or licensed photogrammetry",
+          "children": []
+        },
+        {
+          "id": "n-pass-1",
+          "kind": "check",
+          "label": "Qualified on target host",
+          "value": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "n-stage-2",
+      "kind": "section",
+      "label": "Head and facial topology",
+      "value": null,
+      "children": [
+        {
+          "id": "n-owner-2",
+          "kind": "owner",
+          "label": "Owner connection",
+          "value": "ModelTHAT / 3DThat",
+          "children": []
+        },
+        {
+          "id": "n-engine-2",
+          "kind": "notes",
+          "label": "Candidate engines / gate",
+          "value": "Faceform Wrap, ZBrush, ZWrap, MetaHuman Animator",
+          "children": []
+        },
+        {
+          "id": "n-pass-2",
+          "kind": "check",
+          "label": "Qualified on target host",
+          "value": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "n-stage-3",
+      "kind": "section",
+      "label": "Anatomy, muscles and contact",
+      "value": null,
+      "children": [
+        {
+          "id": "n-owner-3",
+          "kind": "owner",
+          "label": "Owner connection",
+          "value": "Foundry / anatomy owner",
+          "children": []
+        },
+        {
+          "id": "n-engine-3",
+          "kind": "notes",
+          "label": "Candidate engines / gate",
+          "value": "Houdini FX, Otis, Warp / Newton / libuipc only after qualification",
+          "children": []
+        },
+        {
+          "id": "n-pass-3",
+          "kind": "check",
+          "label": "Qualified on target host",
+          "value": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "n-stage-4",
+      "kind": "section",
+      "label": "Hair, textiles and dynamics",
+      "value": null,
+      "children": [
+        {
+          "id": "n-owner-4",
+          "kind": "owner",
+          "label": "Owner connection",
+          "value": "Foundry / Strand Lab",
+          "children": []
+        },
+        {
+          "id": "n-engine-4",
+          "kind": "notes",
+          "label": "Candidate engines / gate",
+          "value": "Houdini Vellum, Marvelous Designer, Blender groom",
+          "children": []
+        },
+        {
+          "id": "n-pass-4",
+          "kind": "check",
+          "label": "Qualified on target host",
+          "value": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "n-stage-5",
+      "kind": "section",
+      "label": "Optical material calibration",
+      "value": null,
+      "children": [
+        {
+          "id": "n-owner-5",
+          "kind": "owner",
+          "label": "Owner connection",
+          "value": "ModelTHAT",
+          "children": []
+        },
+        {
+          "id": "n-engine-5",
+          "kind": "notes",
+          "label": "Candidate engines / gate",
+          "value": "Substance 3D Painter, calibrated skin maps, Blender Cycles",
+          "children": []
+        },
+        {
+          "id": "n-pass-5",
+          "kind": "check",
+          "label": "Qualified on target host",
+          "value": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "n-stage-6",
+      "kind": "section",
+      "label": "Native render and scene exchange",
+      "value": null,
+      "children": [
+        {
+          "id": "n-owner-6",
+          "kind": "owner",
+          "label": "Owner connection",
+          "value": "Foundry / ModelTHAT",
+          "children": []
+        },
+        {
+          "id": "n-engine-6",
+          "kind": "notes",
+          "label": "Candidate engines / gate",
+          "value": "Blender Cycles Metal or CUDA/OptiX only after GPU witness; OpenUSD exchange candidate",
+          "children": []
+        },
+        {
+          "id": "n-pass-6",
+          "kind": "check",
+          "label": "Qualified on target host",
+          "value": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "n-stage-7",
+      "kind": "section",
+      "label": "Acceptance",
+      "value": null,
+      "children": [
+        {
+          "id": "n-owner-7",
+          "kind": "owner",
+          "label": "Owner connection",
+          "value": "SAH and TWO independent witness",
+          "children": []
+        },
+        {
+          "id": "n-engine-7",
+          "kind": "notes",
+          "label": "Candidate engines / gate",
+          "value": "Source identity and license; scale; skin and eye detail; motion and contact; founder review; real host receipts",
+          "children": []
+        },
+        {
+          "id": "n-pass-7",
+          "kind": "check",
+          "label": "Qualified on target host",
+          "value": false,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

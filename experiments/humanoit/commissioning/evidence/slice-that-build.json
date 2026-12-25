@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "go",
+    "build",
+    "-trimpath",
+    "-o",
+    "/tmp/foundry-owner-tools-e9z5t32m/slice-that",
+    "."
+  ],
+  "returncode": 1,
+  "elapsed_ms": 1.486,
+  "stdout": "",
+  "stderr": "Go: Unknown option: build\n"
+}

@@ -1,12 +1,12 @@
 {
   "schema": "proposethat.living-inventory/v1",
   "source": "experiments/*/manifest.json + records/*.v2.json",
-  "count": 47,
+  "count": 49,
   "categories": {
     "Communications": 1,
-    "Design & media": 3,
+    "Design & media": 4,
     "Games": 1,
-    "Models": 6,
+    "Models": 7,
     "Security": 3,
     "Skills": 1,
     "Tools & applications": 32
@@ -181,6 +181,18 @@
       "record": "records/gitea-broken-push-mirrors-8.v2.json"
     },
     {
+      "id": "gnm",
+      "category": "Models",
+      "kind": "model",
+      "source": "https://github.com/google/GNM",
+      "review_date": "2026-12-20",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/gnm/",
+      "record": "records/gnm.v2.json"
+    },
+    {
       "id": "gods-eye-view",
       "category": "Tools & applications",
       "kind": "software",
@@ -239,6 +251,18 @@
       "tested": false,
       "folder": "experiments/hermes-local-model-lineup/",
       "record": "records/hermes-local-model-lineup.v2.json"
+    },
+    {
+      "id": "humanoit",
+      "category": "Design & media",
+      "kind": "design",
+      "source": "https://github.com/azakhary/humanoit",
+      "review_date": "2026-12-19",
+      "decision": "hold",
+      "installed": false,
+      "tested": false,
+      "folder": "experiments/humanoit/",
+      "record": "records/humanoit.v2.json"
     },
     {
       "id": "inkling-2-mini",
