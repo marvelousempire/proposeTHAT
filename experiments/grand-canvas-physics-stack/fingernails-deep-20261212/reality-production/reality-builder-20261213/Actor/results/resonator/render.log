@@ -1,0 +1,100 @@
+Blender 4.3.2
+Fra:10 Mem:17.68M (Peak 22.30M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | stone
+Fra:10 Mem:17.68M (Peak 22.30M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | foot
+Fra:10 Mem:19.70M (Peak 22.30M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe-5
+Fra:10 Mem:20.25M (Peak 22.30M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | marble
+Fra:10 Mem:20.31M (Peak 22.30M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | arc
+Fra:10 Mem:20.61M (Peak 22.30M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe--5
+Fra:10 Mem:21.72M (Peak 22.30M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe--4
+Fra:10 Mem:21.75M (Peak 22.30M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe--3
+Fra:10 Mem:22.48M (Peak 22.48M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe--2
+Fra:10 Mem:22.64M (Peak 22.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe-4
+Fra:10 Mem:23.41M (Peak 23.41M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe--1
+Fra:10 Mem:23.20M (Peak 23.41M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe-0
+Fra:10 Mem:23.34M (Peak 23.41M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe-1
+Fra:10 Mem:23.35M (Peak 23.41M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe-3
+Fra:10 Mem:24.55M (Peak 24.55M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | pipe-2
+Fra:10 Mem:23.76M (Peak 24.55M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:10 Mem:20.21M (Peak 24.55M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:10 Mem:20.21M (Peak 24.55M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:10 Mem:20.21M (Peak 24.55M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:10 Mem:20.21M (Peak 24.55M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:10 Mem:20.32M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Procedurals
+Fra:10 Mem:20.32M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Background
+Fra:10 Mem:20.32M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Camera
+Fra:10 Mem:20.32M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Meshes Flags
+Fra:10 Mem:20.32M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects
+Fra:10 Mem:20.32M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:10 Mem:20.32M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:10 Mem:20.32M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Particle Systems
+Fra:10 Mem:20.32M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:10 Mem:20.32M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Meshes
+Fra:10 Mem:20.93M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:10 Mem:21.60M (Peak 24.55M) | Time:00:00.04 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:10 Mem:21.60M (Peak 24.55M) | Time:00:00.04 | Mem:0.70M, Peak:0.70M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:10 Mem:21.60M (Peak 24.55M) | Time:00:00.04 | Mem:0.70M, Peak:0.70M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:10 Mem:21.60M (Peak 24.55M) | Time:00:00.04 | Mem:1.91M, Peak:1.91M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:10 Mem:21.60M (Peak 24.55M) | Time:00:00.05 | Mem:3.35M, Peak:4.57M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:10 Mem:21.60M (Peak 24.55M) | Time:00:00.05 | Mem:3.35M, Peak:4.57M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:3.35M, Peak:4.57M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.89M, Peak:5.89M | Scene, ViewLayer | Updating Objects Flags
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.89M, Peak:5.89M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.89M, Peak:5.89M | Scene, ViewLayer | Updating Images
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.89M, Peak:5.89M | Scene, ViewLayer | Updating Camera Volume
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.89M, Peak:5.89M | Scene, ViewLayer | Updating Lookup Tables
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.97M, Peak:5.97M | Scene, ViewLayer | Updating Lights
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.97M, Peak:5.97M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.97M, Peak:5.97M | Scene, ViewLayer | Updating Integrator
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.97M, Peak:5.97M | Scene, ViewLayer | Updating Film
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.89M, Peak:5.97M | Scene, ViewLayer | Updating Lookup Tables
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.98M, Peak:5.98M | Scene, ViewLayer | Updating Baking
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.98M, Peak:5.98M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:10 Mem:24.14M (Peak 24.55M) | Time:00:00.05 | Mem:5.98M, Peak:5.98M | Scene, ViewLayer | Sample 0/48
+Fra:10 Mem:58.34M (Peak 58.34M) | Time:00:01.08 | Remaining:00:48.68 | Mem:40.15M, Peak:40.15M | Scene, ViewLayer | Sample 1/48
+Fra:10 Mem:58.34M (Peak 58.34M) | Time:00:30.87 | Remaining:00:14.00 | Mem:40.15M, Peak:40.15M | Scene, ViewLayer | Sample 33/48
+Fra:10 Mem:73.53M (Peak 103.90M) | Time:00:44.93 | Mem:40.15M, Peak:40.15M | Scene, ViewLayer | Sample 48/48
+Fra:10 Mem:73.53M (Peak 103.90M) | Time:00:44.93 | Mem:40.15M, Peak:40.15M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/fdfa3d25c0cd/Forge/Actor/results/resonator/frame.png'
+Time: 00:45.22 (Saving: 00:00.28)
+
+Info: Saved "project.blend"
+ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so
+01:50:24 | INFO: Starting glTF 2.0 export
+01:50:24 | INFO: Extracting primitive: Cube
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cube.001
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cube.002
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cube.003
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Sphere
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Torus
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder.001
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder.002
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder.003
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder.004
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder.005
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder.006
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder.007
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder.008
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder.009
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Extracting primitive: Cylinder.010
+01:50:24 | INFO: Primitives created: 1
+01:50:24 | INFO: Finished glTF 2.0 export in 0.1801154613494873 s
+
+
+Blender quit

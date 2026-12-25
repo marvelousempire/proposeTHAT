@@ -1,0 +1,481 @@
+{
+  "id": "loop-lamp",
+  "units": "m",
+  "frames": 1,
+  "shot": 1,
+  "camera": [
+    0.46,
+    -1.17,
+    0.322
+  ],
+  "target": [
+    0,
+    0,
+    0.198
+  ],
+  "lens": 60,
+  "lights": [
+    {
+      "at": [
+        -0.48,
+        -0.42,
+        0.72
+      ],
+      "watts": 6,
+      "size": 0.48,
+      "color": [
+        1,
+        0.84,
+        0.71
+      ]
+    },
+    {
+      "at": [
+        0.64,
+        -0.21,
+        0.52
+      ],
+      "watts": 5,
+      "size": 0.49,
+      "color": [
+        0.68,
+        0.86,
+        1
+      ]
+    },
+    {
+      "at": [
+        0.41,
+        0.13,
+        0.62
+      ],
+      "watts": 3,
+      "size": 0.38,
+      "color": [
+        1,
+        0.72,
+        0.46
+      ]
+    },
+    {
+      "at": [
+        0,
+        0,
+        0.284
+      ],
+      "watts": 4,
+      "size": 0.2,
+      "color": [
+        1,
+        0.54,
+        0.24
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "name": "shelf",
+      "shape": "box",
+      "at": [
+        0,
+        0.034,
+        -0.022
+      ],
+      "size": [
+        2,
+        0.4,
+        0.044
+      ],
+      "material": "travertine",
+      "rim": 0.003,
+      "role": "support"
+    },
+    {
+      "name": "plaster",
+      "shape": "box",
+      "at": [
+        0,
+        0.249,
+        0.3
+      ],
+      "size": [
+        2,
+        0.03,
+        2
+      ],
+      "material": "deep-teal"
+    },
+    {
+      "name": "pad",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.002
+      ],
+      "size": [
+        0.155,
+        0.155,
+        0.004
+      ],
+      "material": "cork",
+      "rim": 0.001
+    },
+    {
+      "name": "foot",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.014
+      ],
+      "size": [
+        0.17,
+        0.17,
+        0.02
+      ],
+      "material": "bronze",
+      "rim": 0.006
+    },
+    {
+      "name": "inlay",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.0135
+      ],
+      "size": [
+        0.165,
+        0.165,
+        0.002999999999999999
+      ],
+      "material": "brushed-brass",
+      "rim": 0.001
+    },
+    {
+      "name": "base",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.027
+      ],
+      "size": [
+        0.146,
+        0.146,
+        0.008
+      ],
+      "material": "toasted-copper",
+      "rim": 0.003
+    },
+    {
+      "name": "seat",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.0345
+      ],
+      "size": [
+        0.063,
+        0.063,
+        0.009000000000000001
+      ],
+      "material": "brushed-brass",
+      "rim": 0.002
+    },
+    {
+      "name": "loop",
+      "shape": "ring",
+      "at": [
+        0,
+        0,
+        0.15
+      ],
+      "size": [
+        0.146,
+        0.236,
+        0.032
+      ],
+      "material": "brushed-brass",
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "tube": 0.177
+    },
+    {
+      "name": "yoke",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.268
+      ],
+      "size": [
+        0.041,
+        0.041,
+        0.014000000000000012
+      ],
+      "material": "bronze",
+      "rim": 0.003
+    },
+    {
+      "name": "neck",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.3115
+      ],
+      "size": [
+        0.023,
+        0.023,
+        0.07499999999999996
+      ],
+      "material": "brushed-brass",
+      "rim": 0.002
+    },
+    {
+      "name": "collar",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.32999999999999996
+      ],
+      "size": [
+        0.042,
+        0.042,
+        0.03999999999999998
+      ],
+      "material": "gunmetal",
+      "rim": 0.003
+    },
+    {
+      "name": "shade",
+      "shape": "cone",
+      "at": [
+        0,
+        0,
+        0.356
+      ],
+      "size": [
+        0.304,
+        0.304,
+        0.096
+      ],
+      "material": "toasted-copper",
+      "top": 0.074,
+      "thickness": 0.002
+    },
+    {
+      "name": "hem",
+      "shape": "cone",
+      "at": [
+        0,
+        0,
+        0.306
+      ],
+      "size": [
+        0.3136,
+        0.3136,
+        0.004
+      ],
+      "material": "brushed-brass",
+      "top": 0.304,
+      "thickness": 0.00059
+    },
+    {
+      "name": "cap",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.4075
+      ],
+      "size": [
+        0.075,
+        0.075,
+        0.008999999999999952
+      ],
+      "material": "brushed-brass",
+      "rim": 0.003
+    },
+    {
+      "name": "crown",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.418
+      ],
+      "size": [
+        0.048,
+        0.048,
+        0.014000000000000012
+      ],
+      "material": "bronze",
+      "rim": 0.004
+    },
+    {
+      "name": "button",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.4295
+      ],
+      "size": [
+        0.026,
+        0.026,
+        0.01100000000000001
+      ],
+      "material": "brushed-brass",
+      "rim": 0.004
+    },
+    {
+      "name": "diffuser",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.3015
+      ],
+      "size": [
+        0.246,
+        0.246,
+        0.03300000000000003
+      ],
+      "material": "opal",
+      "rim": 0.008
+    },
+    {
+      "name": "baffle",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.2905
+      ],
+      "size": [
+        0.051,
+        0.051,
+        0.0050000000000000044
+      ],
+      "material": "brushed-brass",
+      "rim": 0.001
+    },
+    {
+      "name": "socket",
+      "shape": "cylinder",
+      "at": [
+        0,
+        0,
+        0.2945
+      ],
+      "size": [
+        0.04,
+        0.04,
+        0.013000000000000012
+      ],
+      "material": "bronze",
+      "rim": 0.003
+    },
+    {
+      "name": "switch",
+      "shape": "cylinder",
+      "at": [
+        0.041,
+        -0.034,
+        0.0375
+      ],
+      "size": [
+        0.016,
+        0.016,
+        0.016999999999999998
+      ],
+      "material": "brushed-brass",
+      "rim": 0.002
+    }
+  ],
+  "materials": {
+    "travertine": {
+      "rgb": [
+        0.42,
+        0.31,
+        0.21
+      ],
+      "roughness": 0.57,
+      "metallic": 0,
+      "grain": 0.52
+    },
+    "deep-teal": {
+      "rgb": [
+        0.018,
+        0.047,
+        0.054
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "grain": 0.2
+    },
+    "toasted-copper": {
+      "rgb": [
+        0.4,
+        0.063,
+        0.024
+      ],
+      "roughness": 0.35,
+      "metallic": 0.24
+    },
+    "brushed-brass": {
+      "rgb": [
+        0.75,
+        0.43,
+        0.15
+      ],
+      "roughness": 0.27,
+      "metallic": 0.89
+    },
+    "bronze": {
+      "rgb": [
+        0.115,
+        0.058,
+        0.03
+      ],
+      "roughness": 0.32,
+      "metallic": 0.76
+    },
+    "cork": {
+      "rgb": [
+        0.023,
+        0.019,
+        0.017
+      ],
+      "roughness": 0.72,
+      "metallic": 0
+    },
+    "opal": {
+      "rgb": [
+        1,
+        0.59,
+        0.26
+      ],
+      "roughness": 0.35,
+      "metallic": 0,
+      "glow": 5.7
+    },
+    "gunmetal": {
+      "rgb": [
+        0.029,
+        0.024,
+        0.016
+      ],
+      "roughness": 0.27,
+      "metallic": 0.66
+    }
+  }
+}

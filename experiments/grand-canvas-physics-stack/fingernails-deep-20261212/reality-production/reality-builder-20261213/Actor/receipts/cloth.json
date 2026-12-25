@@ -1,0 +1,9 @@
+{
+  "frames": 43,
+  "vertices": 14450,
+  "low_at_start_m": 1.628000020980835,
+  "low_at_end_m": 0.8132502436637878,
+  "change_m": 0.8147497773170471,
+  "top_at_end_m": 1.5007432699203491,
+  "scope": "Extrema of evaluated mesh, no field calibration"
+}

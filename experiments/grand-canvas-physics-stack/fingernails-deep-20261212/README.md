@@ -31,3 +31,8 @@ The founder expanded this investigation into a reusable reality production syste
 [Read the precise execution plan](reality-production/EXECUTION-PLAN.md) · [Original MakeWAY 18-step order](reality-production/makeway-order/BOOM-9E30C8DD9E11/order.json) · [Owner, acceptance and recovery details](reality-production/planning-details.json) · [Actual plan-generation receipt](reality-production/generation-receipt.json).
 
 The plan includes makeTHAT, ModelThat, 3DTHAT, the original installers and manufacturing owners; reconciles whole-stack setup; preserves the existing room, abyss and maps; defines measurable properties without replacing PFNM anatomy; and records the founder's eight qualification levels. The original MakeWAY BOOM engine generated 18 ordered cards and five supporting files. Generated plan and sidecar were independently read back and structurally verified. These are planning outputs, not engine installation, native commissioning, a new render, or completed reality delivery. Existing historical research remains unchanged. Canonical Gitea, original ONE Studio bindings and physical target receiving remain separate work.
+
+
+## Reality Builder · December 13
+
+[Three native studies, two-light test, stereo sample and operating instructions](reality-production/reality-builder-20261213/README.md). The earlier experiments stay intact. The new evidence covers generated references and simulated contact. Physical qualification remains open.

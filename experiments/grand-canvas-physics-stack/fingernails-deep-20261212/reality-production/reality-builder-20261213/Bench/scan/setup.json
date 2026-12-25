@@ -1,0 +1,52 @@
+{
+  "source": "synthetic",
+  "light_centres_m": {
+    "key": [
+      -0.28,
+      -0.38,
+      0.25
+    ],
+    "check": [
+      0.35,
+      -0.26,
+      0.14
+    ]
+  },
+  "sphere_radius_m": 0.1,
+  "camera": [
+    0,
+    -0.72,
+    0
+  ],
+  "focal_length_mm": 110,
+  "sensor_mm": 36,
+  "light_diameter_m": 0.125,
+  "light_power_blender": 0.12,
+  "encoding": "Raw RGB PNG 16 bit, no display transform",
+  "resolution": [
+    256,
+    256
+  ],
+  "candidates": [
+    0.17,
+    0.23,
+    0.29,
+    0.35,
+    0.41,
+    0.47,
+    0.53,
+    0.59
+  ],
+  "material": {
+    "rgb": [
+      0.4,
+      0.063,
+      0.024
+    ],
+    "roughness": 0.35,
+    "metallic": 0.24
+  },
+  "renderer": "4.3.2",
+  "seed_reference": 73,
+  "seed_sweep": 5
+}

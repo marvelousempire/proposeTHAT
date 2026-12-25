@@ -1,0 +1,27 @@
+{
+  "schema": "dm-trials/1",
+  "origin": "test",
+  "id": "practice-only",
+  "mass_kg": 0.84,
+  "cloth_g": 47.5,
+  "area_m2": 0.25,
+  "roughness": 0.205,
+  "decay_s": 0.57,
+  "wind_mps": 2,
+  "slide_mps": 1.4,
+  "slide_stop_m": 0.25,
+  "drops": [
+    [
+      0.79,
+      0.067
+    ],
+    [
+      0.79,
+      0.069
+    ],
+    [
+      0.47,
+      0.04
+    ]
+  ]
+}

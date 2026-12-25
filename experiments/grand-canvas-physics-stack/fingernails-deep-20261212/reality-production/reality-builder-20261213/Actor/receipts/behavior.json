@@ -1,0 +1,4 @@
+{
+  "code": 0,
+  "text": "test_cone (test_builder.TestBuilder.test_cone) ... ok\ntest_empty_mass (test_builder.TestBuilder.test_empty_mass) ... ok\ntest_families (test_builder.TestBuilder.test_families) ... ok\ntest_foreign_execution (test_builder.TestBuilder.test_foreign_execution) ... ok\ntest_held_file (test_builder.TestBuilder.test_held_file) ... ok\ntest_identifiers (test_builder.TestBuilder.test_identifiers) ... ok\ntest_invalid (test_builder.TestBuilder.test_invalid) ... ok\ntest_outside (test_builder.TestBuilder.test_outside) ... ok\ntest_rearrange (test_builder.TestBuilder.test_rearrange) ... ok\ntest_units (test_builder.TestBuilder.test_units) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.006s\n\nOK"
+}

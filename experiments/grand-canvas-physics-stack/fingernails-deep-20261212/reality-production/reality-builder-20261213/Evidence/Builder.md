@@ -1,0 +1,25 @@
+# What was witnessed on December 13, 2026
+
+## Start with the files
+
+The input was DREAM-MACHINE-Today.html with SHA-256 47961adf64abe6d1cf73f2d6bfac76b5c993c39ba17ce5adda57ae96d811ac6e. We worked in a copy. The first 133 entries come from the daily edition. Part 25 and its evidence come from the native production edition. Part 26 adds the new builder. Earlier reports in this folder describe earlier sessions. The current tests are in combined-results.log, response.json, Bench/optics.json, Actor/receipts and Live/qa. The book keeps 135 entries and 58 embedded instrument placements. The separate My day app keeps the working calendar, timers, journal and map.
+
+## Three kinds of evidence
+
+1. Blender 4.3.2 and Cycles ran on a Linux CPU. The actor built, saved and reopened the drape, ball and lamp studies. Counts were 7, 17 and 20 meshes. It exported matching GLB names and kept the editable projects. The first two builds used the preserved earlier operator in Actor/history/first-operators. The lamp used the extension for tapered shades. The green variation was run from the same code printed in Part 26. Check its separate low-sample PNG and receipt here.
+2. The Three.js room ran in a software graphics harness using ANGLE and Mesa llvmpipe. Its nine different frame captures reported zero GL errors. The renderer warning in the log concerns a library initialization signature. The window and the focus change were exercised there. Three.js and Blender use different lights, cameras and geometry detail. The animated demonstrations in Studio are saved Blender clips. The ordinary room runs its own physics. The fixed camera has simulated movement over prepared Cycles renders.
+3. Chrome used the fixed camera during the browser test. It opened the studio and dropped the Bright ball from 79 cm. The reading was 416.7 ms and 23.22 cm. It applied the synthetic trial with 3.17 mm check error, played the drape clip, displayed native Python and exported a jade variation. In Part 26 the three embedded studies loaded at 1152 pixels wide, the new cards advanced and Open builder launched the workshop. A 390 × 844 browser frame showed both selectable abyss modes, the map, a 369-pixel-wide builder without horizontal overflow, both light controls and matching image errors. Chrome reported a successful fitted-lamp download in the standalone page. The download event could not be verified inside the narrow test frame. No physical phone, Mac or DGX was tested.
+
+## Limits of these results
+
+The 18 optical renders test a known synthetic surface under two lighting arrangements. The first light selected roughness 0.35. The image error was 0.97% under that light and 1.42% under the other light. The code also rejects a mismatched second-light capture. The example limits serve this exercise. They do not establish measured reflectance, photometric units, textile coefficients or product certification.
+
+The complete acoustic sample is a convolution of the app's exported impact and closed-room responses at 48 kHz, with one gain applied across all three examples. The order is Soft, Studio and Bright. The first 12.93 seconds of the demonstration movie are silent. The final six seconds contain this comparison. The browser accepted the playback control. No physical microphone, speakers or listener were available for verification. The WAV import requires a deconvolved response, 10 ms to 5 s, no more than 8,400,000 bytes and one or two channels. A captured response was not supplied.
+
+The room uses 26 checked source assets and 24 texture maps. Color/roughness captures, physical drop trials, measured forces, swatch stiffness, measured light distribution, response and timing on the target machines and approval of the experience remain open. The app does not drive a force-feedback device.
+
+## Owner boundary and recovery
+
+The original skillTHAT creation and checking scripts were received from marvelousempire/skillTHAT at 03a793c800c9b1f579b8b0398f7aca889fcc1ddf. The new packet uses a local number. Its program revision a1c20c45f72145be0fcb6b28cf0b97405d747981 belongs to a local example Git history in Actor/actor.bundle. The upstream check requires a named owner. This isolated program uses that owner label so the unmodified check can execute. It establishes the checks against the included local source. The upstream organization has not issued that revision or assigned this number. No central registry, actorTHAT, Aces, Bishop, SAH service, native machine or Gitea installation was commissioned. The single candidate record is Actor/comp-card.json. Additional optics and room tests run outside the pinned actor program.
+
+The owner MakeWAY intake tool generated Orders/BOOM-98E04D05F039 from builder-order.txt. Its eight steps remain an unregistered draft in MakeWAY. Local build commands and actual tests are recorded separately. The validator runs in an isolated temporary copy to protect the original evidence. Older owner applications and source snapshots remain included for recovery. Run make receipt on a clean extraction before editing. Open source examples only from trusted copies.
