@@ -1,0 +1,19 @@
+{
+  "source": {
+    "repository": "storytold/craft-anything",
+    "revision": "bb3209f684b1c46c7bb03a7786a9bef06c02738a",
+    "path": "docs/tools.md",
+    "blob": "73b1e7b44b5a66f017c627bced07c962d407248a"
+  },
+  "license_files": {
+    "LICENSE-MIT": "8e63994018e4058c76afe447b01e1a10120b7c58",
+    "LICENSE-APACHE": "f433b1a53f5b830a205fd2df78e2b34974656c7b"
+  },
+  "checks": {
+    "documented_tool_count": 311,
+    "distinct_ids": 311,
+    "toolsets": 17,
+    "group_counts_match": true
+  },
+  "limits": "Documentation identity only; dependency audit, runtime and delivery held."
+}
