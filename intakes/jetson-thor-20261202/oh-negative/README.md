@@ -1,0 +1,3 @@
+# Jetson Thor — Oh Negative source preparation
+
+15 bounded contracts, 35 distinct recommendations, three pages of five cards. The nine Presidential Q Cards remain separate evidence projections in the research packet. Review the [source packet](preparation.json), [capability inventory](../qualification/oh-negative-capability-review.json) and [research](../deep-research/README.md). Use existing owners, no new runtime. `make check` validates declared relationships; `make compile OH_NEGATIVE_BIN=/absolute/qualified/o-negative-node OUT=/absolute/new/destination` invokes actual owner compiler, not a simulated compiler. The compiler and actual receiving have NOT been run. Source composition never proves a working Door.

@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.scene",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/scene.json"
+  ],
+  "input": "Approved evidence frame and qualified model",
+  "output": "Source-linked scene answer and unknowns",
+  "recovery": "Revert to full qualified input"
+}

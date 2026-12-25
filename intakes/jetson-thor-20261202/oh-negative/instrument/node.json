@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.instrument",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/instrument.json"
+  ],
+  "input": "Admitted result receipt and settings",
+  "output": "One real instrument projection; source, age and unknowns",
+  "recovery": "Keep current surface; reopen last accepted result"
+}

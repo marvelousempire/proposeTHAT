@@ -1,0 +1,43 @@
+{
+  "schema": "proposethat.qualification-tool-test/v1",
+  "observed_at": "2026-12-03T03:53:01.772350+00:00",
+  "environment": "Linux x86_64 hosted test environment, not operator fleet",
+  "source_blob": "7d1c26848b056333abcc038cb6430fddba73020f",
+  "source_sha256": "6678234006c9172fd505301c39b04fc01d9cd1d382a6677d265886ab13e887e3",
+  "fixture_sha256": "95be1f9601bf01094d4cf9d0711741740a98c994e3a3ae31d284548a478964ce",
+  "ffmpeg_version": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "ffmpeg_sha256": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a",
+  "cases": [
+    {
+      "streams": 1,
+      "frames": 90,
+      "wall_s": 0.23865777700001445,
+      "aggregate_fps": 377.1090183245717,
+      "receipt_sha256": "b7973105c95f3b1262d31aa390d4ad4f8194f70141835a68257ddbdacd588d8b"
+    },
+    {
+      "streams": 4,
+      "frames": 360,
+      "wall_s": 0.4700879270000087,
+      "aggregate_fps": 765.8141792694739,
+      "receipt_sha256": "00716aa09b70dbab07cd2f23b0592bffc9167da9cedcfc2a120157bcf3666673"
+    }
+  ],
+  "negative_cases": [
+    {
+      "case": "existing output",
+      "exit": 2
+    },
+    {
+      "case": "eight streams",
+      "exit": 2
+    },
+    {
+      "case": "invalid MP4",
+      "exit": 2,
+      "no_success_receipt": true
+    }
+  ],
+  "scope": "Software decoding of one repeated synthetic clip. No AI inference, physical camera, acceleration, chat, sustained load, operator machine, hardware acquisition, installation or product receiving proven.",
+  "decision": "HOLD"
+}

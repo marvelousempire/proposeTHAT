@@ -1,0 +1,88 @@
+{
+  "schema": "proposethat.structural-review-receipt/v1",
+  "scope": "Exact inspected pure validator functions from current pinned PR #220 executed in hosted V8, import/CLI removed; SHA256 adapter tested against two known vectors. Not native Node CLI, actual owner authentication, source completeness or independent empirical review.",
+  "libraryRevision": "502c9b8c676b1b9e04ef8450e8131d517fb0dba4",
+  "sourceBlobs": {
+    "research-depth.mjs": "f263ab70226979e8346dc31bf60c397584009e0c",
+    "research-council.mjs": "f05e97537aefece5699cedecb22854de1c00390a",
+    "research-work-plan.mjs": "37ad7a8234856374f16bb67987fb659f79322f3f",
+    "research-review.mjs": "b5d522c1bce18f53f1a723cec5fd24c43d2ba6af"
+  },
+  "digest": "578eb6a93ee42977d42894d49c71638ef65a2fa6088d49f585aaa846cbcde01f",
+  "decision": "PARTIAL",
+  "depthErrors": [],
+  "councilErrors": [],
+  "combinedErrors": [],
+  "decisions": [
+    {
+      "id": "capture",
+      "owner": "ResearchTHAT",
+      "action": "hold",
+      "reason": "permission or owner readiness missing",
+      "dependencyDigests": {}
+    },
+    {
+      "id": "calculate",
+      "owner": "BenchmarkTHAT / SAH",
+      "action": "hold",
+      "reason": "permission or owner readiness missing",
+      "dependencyDigests": {}
+    },
+    {
+      "id": "audit",
+      "owner": "TWO / Aces independent reviewer",
+      "action": "hold",
+      "reason": "permission or owner readiness missing",
+      "dependencyDigests": {}
+    },
+    {
+      "id": "cards",
+      "owner": "House of Cue Cards within TWO",
+      "action": "hold",
+      "reason": "permission or owner readiness missing",
+      "dependencyDigests": {}
+    },
+    {
+      "id": "receive",
+      "owner": "MakeWAY / Oh Negative",
+      "action": "hold",
+      "reason": "permission or owner readiness missing",
+      "dependencyDigests": {}
+    },
+    {
+      "id": "final",
+      "owner": "ProposeTHAT / Five Star Delivery",
+      "action": "hold",
+      "reason": "permission or owner readiness missing",
+      "dependencyDigests": {}
+    }
+  ],
+  "negativeCases": {
+    "falseCompletionRefused": [
+      "evidence digest or investigation identity mismatch",
+      "depth: completion requires no open gaps, full primary-source coverage and independent acceptance",
+      "council: missing research receipt",
+      "council: missing two receipt",
+      "council: missing cards receipt",
+      "council: card not accepted",
+      "council: card not accepted",
+      "council: card not accepted",
+      "council: card not accepted",
+      "council: card not accepted",
+      "council: card not accepted",
+      "council: card not accepted",
+      "council: card not accepted",
+      "council: card not accepted",
+      "council: open gaps",
+      "council: researcher cannot independently review own work",
+      "council: TWO findings not resolved",
+      "council: House POW gate not passed",
+      "unfinished work or unverified prior result"
+    ],
+    "changedEvidenceRefused": [
+      "evidence digest or investigation identity mismatch"
+    ]
+  },
+  "nativeReceipts": "absent",
+  "nativeNodeCli": "not run"
+}

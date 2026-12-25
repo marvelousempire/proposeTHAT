@@ -1,0 +1,938 @@
+{
+  "investigationId": "jetson-thor",
+  "asOf": "2026-12-02T23:01:07-05:00",
+  "method": "AI Skills Library PR #220 candidate 502c9b8c676b1b9e04ef8450e8131d517fb0dba4; ProposeTHAT main b2c562033cd0ca4d59dce7fd2c4b6204889e5db6; no native receipts",
+  "depth": {
+    "identity": "NVIDIA Jetson AGX Thor developer kit / Jetson T5000 and T4000; T3000/T2000 announced; original named request 2026-12-02; one existing ProposeTHAT PR #32. Hardware, vendor SDK and separate software/model sources are distinct.",
+    "originalPurpose": "NVIDIA states that onboard reasoning, multimodal sensing and low-latency interaction in robotics require specialized edge compute. General availability August 25, 2025. Family interpretation is a candidate physical-AI worker, not a necessary purchase.",
+    "claimantRationale": "NVIDIA's stated approach combines Blackwell low-precision inference, large shared memory, specialized engines, sensor transport and workload isolation to run increasingly capable models close to the sensor. Commercial interest in modules, SDK adoption and partner sales; private motives unknown.",
+    "causalChain": "Sensor -> admitted timestamped capture -> decode/ISP -> bounded preprocessing -> qualified perception -> typed observation -> contextual reasoning -> existing owner authorization -> simulated or separately authorized action -> independent result. Protect the foreground conversation and reject stale data; not a claim of installed flow.",
+    "construction": "SoM, carrier, ARM CPU, Blackwell GPU and Tensor Cores, PVA, codec blocks, unified LPDDR5X, cache, PCIe/NVMe, camera and Ethernet interfaces, power/cooling. T5000 128GB, T4000 64GB; exact mechanical, electrical, supported sensors and software require full verified datasheet, carrier and firmware.",
+    "scientificMechanism": "Matrix multiply, reduced precision and sparsity, memory traffic and roofline reasoning, exact-prefix and recurrent-state reuse, speculative verification, sensor sampling, pixel encoding, clock alignment, queue backpressure, serial-link latency, energy and thermal throttling. Distinguish measured values from arithmetic examples.",
+    "limits": "No universal TOPS-to-tokens conversion, no automatic cross-node VRAM pooling, no automatic camera permission, no model-derived physical safety, no vendor benchmark transferred to family machines. Current version compatibility, rights, host resources and real workload unresolved.",
+    "counterevidenceSearch": "Compared MLCommons methodology/reference, vLLM prefix limits, NVIDIA's own release limitations, actual supported MIG profiles, SIPL driver mismatch, DeepStream known issues, Apple and DGX primary specs; broad independent comparison searches yielded no verified controlled family-equivalent result. Explicitly preserve adverse facts and no-result searches.",
+    "alternatives": "Current FiveMac media/MLX/Vision, current Spark CUDA/media and compatible Edge-LLM, existing local services; Orin Nano Super $399 MSRP, AGX Orin $3499, T4000 $2999 module volume price, T5000 kit $5499, future T3000/T2000 unknown price and actual supply; compare total cost and actual quality. No purchase authorization.",
+    "familyValue": "Priority is avoiding redundant work and protecting fast ordinary local conversation while CameraTHAT/Eye can reason over admitted recordings. Potential lower network transfers, faster local inference, measured memory/thermal posture and reusable sensor contracts. Value and dollars saved unknown.",
+    "searchScope": "December 2 2026 ET / December 3 UTC; public web queries for launch, specs/datasheet, JetPack, MLPerf and independent benchmarks, Edge-LLM release/model support/known issues/license, sensor bridge/SIPL/MIG, Orin and smaller modules, DeepStream/Isaac, Mac/Spark specs, NVIDIA skills, FP4/cache. GitHub main and exact existing PR sources inspected. PDF text retrieved but image screenshots denied; tag-specific LICENSE failed; main license inspected. No private queries sent to public web.",
+    "stopReason": "Bounded current public and owner-mirror pass completed; material primary source, exact license/artifact, independent review, fleet, native House, compiled receiver, and economics gaps remain. Do not mark complete.",
+    "independentReview": "Not received. Research performed by current assistant; no claimed ResearchTHAT native execution, TWO review, House POW or Niece independence. Submit frozen evidence to actual owners.",
+    "primarySourceCoverage": "partial",
+    "reviewAccepted": false,
+    "status": "partial",
+    "claims": [
+      {
+        "id": "jetson-thor-c01",
+        "originalClaim": "Thor launched to enable local multimodal reasoning and real-world robotics.",
+        "rationale": "Avoid cloud round trips and coordinate perception, reasoning and action.",
+        "source": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+        "interpretation": "The design goal is local heterogeneous computing, not a universal speed guarantee.",
+        "directEvidence": "Vendor launch and named adoption announcements, 2025-08-25.",
+        "relatedEvidence": "Robotics workloads include deadlines and sensor bandwidth; compare current local pipeline.",
+        "counterevidence": "Cloud-free operation still requires local models, compatible sensors and installed runtime; adopter names are not measured outcomes.",
+        "verdict": "verified",
+        "confidence": "High for stated design goal and date; low for specific deployments.",
+        "nextStep": "Compare actual needs, existing services and local deadline tests.",
+        "directSources": [
+          "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics"
+        ]
+      },
+      {
+        "id": "jetson-thor-c02",
+        "originalClaim": "Up to 7.5x AI compute and 3.5x energy efficiency vs AGX Orin.",
+        "rationale": "FP4 Tensor Cores, larger memory and workload specialization.",
+        "source": "https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/",
+        "interpretation": "Advertised maxima compare differing precision and workloads; not all models run faster by these ratios.",
+        "directEvidence": "Publisher headline, not matched family experiment.",
+        "relatedEvidence": "T5000 sparse FP4 2070 vs Orin advertised 275 TOPS; ratio 7.53 is not same-precision measured speed.",
+        "counterevidence": "Different arithmetic, sustained clocks, runtime and accuracy; no independent matched run recovered.",
+        "verdict": "mixed",
+        "confidence": "High headline attribution; low universal implication.",
+        "nextStep": "Benchmark same model/precision/accuracy, joules per successful task and full wall power.",
+        "directSources": [
+          "https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/"
+        ]
+      },
+      {
+        "id": "jetson-thor-c03",
+        "originalClaim": "T5000 peak 2070 sparse FP4 TFLOPS; 128 GB; 273 GB/s.",
+        "rationale": "Tensor Cores exploit low precision and eligible structured sparsity.",
+        "source": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
+        "interpretation": "Peak operations and bytes per second are different bottlenecks.",
+        "directEvidence": "Vendor quick specifications; module datasheet DS-11945-001 v1.3 extracted text gives 1035 dense FP4, 517 dense FP8 at MAXN.",
+        "relatedEvidence": "DGX Spark 273 GB/s; Apple M5 Max 460/614 GB/s.",
+        "counterevidence": "Peak sparse throughput cannot be used as dense inference throughput or speed at lower power.",
+        "verdict": "verified",
+        "confidence": "High for published peak specs; zero actual family performance proof.",
+        "nextStep": "Confirm exact module, power profile, supported kernels, achieved compute and bandwidth.",
+        "directSources": [
+          "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/"
+        ]
+      },
+      {
+        "id": "jetson-thor-c04",
+        "originalClaim": "T5000 has 14 ARM cores, 2560 CUDA cores and PVA v3.",
+        "rationale": "Separate serial work, parallel processing and vision operations.",
+        "source": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
+        "interpretation": "A CUDA core is not a CPU core; the counts do not rank dissimilar accelerators.",
+        "directEvidence": "Vendor module specifications and datasheet extraction; PVA support depends on software.",
+        "relatedEvidence": "DGX Spark has 6144 CUDA cores and 20 CPU cores, but fewer advertised sparse FP4 operations.",
+        "counterevidence": "Core count alone does not predict performance; PVA coverage limited; DeepStream 9.1 explicitly lacks DLA on Thor.",
+        "verdict": "verified",
+        "confidence": "High for declared configuration; low for our algorithm speed.",
+        "nextStep": "Probe actual supported VPI/PVA operators and compare CPU/GPU/native path.",
+        "directSources": [
+          "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/"
+        ]
+      },
+      {
+        "id": "jetson-thor-c05",
+        "originalClaim": "MIG partitions GPU workloads for predictable execution.",
+        "rationale": "Hardware slices reduce interference between workloads.",
+        "source": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/latest/supported-mig-profiles.html",
+        "interpretation": "Thor integrated GPU permits at most two simultaneous instances, compute plus graphics; memory remains CPU-shared.",
+        "directEvidence": "NVIDIA profile table and Jetson setup instructions.",
+        "relatedEvidence": "Isolation can reduce contention if legal profiles and workload fit.",
+        "counterevidence": "0 GB dedicated VRAM is expected; full 3g profile cannot coexist; enabling changes display/service posture; no guaranteed p99 deadline.",
+        "verdict": "mixed",
+        "confidence": "High for documented restrictions; unknown actual QoS.",
+        "nextStep": "Trial only on approved unused Thor; compare p95/p99, shared RAM and media resource allocation; no production MIG changes.",
+        "directSources": [
+          "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/latest/supported-mig-profiles.html"
+        ]
+      },
+      {
+        "id": "jetson-thor-c06",
+        "originalClaim": "Dual media engines and PVA offload vision work.",
+        "rationale": "Fixed-function codec pipelines avoid doing every pixel operation on CUDA.",
+        "source": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
+        "interpretation": "Decode/encode and inference are distinct; zero-copy is an implementation property.",
+        "directEvidence": "Module datasheet extracted text lists two encode and two decode engines for T5000, one each on T4000.",
+        "relatedEvidence": "Spark has one encode and one decode engine; Apple M5 Max has media engines too.",
+        "counterevidence": "Codec support and multi-stream capacity depend on profiles, data movement, driver and total load. JPEG decode restrictions exist in DeepStream on Thor.",
+        "verdict": "verified",
+        "confidence": "High for declared hardware; no measured multi-camera inference.",
+        "nextStep": "Compare approved hardware decode vs software, pixel format and accuracy, actual camera and scene pipeline.",
+        "directSources": [
+          "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/"
+        ]
+      },
+      {
+        "id": "jetson-thor-c07",
+        "originalClaim": "Sensor bridge and SIPL unify high-speed sensor access.",
+        "rationale": "A shared transport and GPU-directed buffers may reduce copies and wiring friction.",
+        "source": "https://nvidia-holoscan.github.io/sensor-bridge/",
+        "interpretation": "HSB uses sensor adapters/FPGA and Ethernet; SIPL is a camera integration framework.",
+        "directEvidence": "Official HSB source documentation and SIPL guide.",
+        "relatedEvidence": "Raw image traffic calculation shows why nearby preprocessing matters.",
+        "counterevidence": "SIPL requires matched drivers and tuning; Argus drivers incompatible; Ethernet alone does not imply RDMA, synchronization or end-to-end real time.",
+        "verdict": "mixed",
+        "confidence": "High for design; unknown supported hardware and timing.",
+        "nextStep": "Verify sensor model, carrier, drivers, timestamp sync, measured copies and packet loss; no live feed.",
+        "directSources": [
+          "https://nvidia-holoscan.github.io/sensor-bridge/"
+        ]
+      },
+      {
+        "id": "jetson-thor-c08",
+        "originalClaim": "TensorRT Edge-LLM runs agent models on Thor and DGX Spark.",
+        "rationale": "Optimized inference engine, hardware kernels, compact weights, persistent cache.",
+        "source": "https://nvidia.github.io/TensorRT-Edge-LLM/0.12.0/overview.html",
+        "interpretation": "Potential adoption without buying Thor. C++ deployment core is not a promise of dependency-free whole serving stack.",
+        "directEvidence": "v0.12.0 support docs and current platform matrix; release tag observed short 513dcd1, 2026-11-13.",
+        "relatedEvidence": "Repo main license Apache-2.0; NVIDIA proprietary runtime, model and wheel terms separate.",
+        "counterevidence": "Exact v0.12 tag license fetch failed; exact Spark image/ABI and our custom checkpoint format unverified; no install performed.",
+        "verdict": "verified",
+        "confidence": "High for official support statement; unknown local compatibility.",
+        "nextStep": "Review exact tag full commit, dependency licenses, trusted artifacts, SM121 support and installed Spark stack.",
+        "directSources": [
+          "https://nvidia.github.io/TensorRT-Edge-LLM/0.12.0/overview.html"
+        ]
+      },
+      {
+        "id": "jetson-thor-c09",
+        "originalClaim": "Vendor reported 52.33 t/s, median TTFT 247.12 ms, 87.94% BFCL score and 6.4x faster workload.",
+        "rationale": "NVFP4, FP8 cache, speculative decoding and reused context.",
+        "source": "https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor/",
+        "interpretation": "Qwen3.6-27B single-device MAXN MLPerf Edge Agentic submission, September 16 2026.",
+        "directEvidence": "NVIDIA reports 1007 turns, 24m36s vs llama.cpp 2h37m; MLCommons method and reference confirm workload context.",
+        "relatedEvidence": "MLCommons v6.1 peer-reviewed suite and Q4_K_M reference, separate accuracy gate 86.23% baseline and 83.64% floor.",
+        "counterevidence": "Quantization/runtime/cache differ; BFCL gate is single-turn, not whole agent correctness; no isolated causality or browser TTFT or Spark result.",
+        "verdict": "mixed",
+        "confidence": "High reported specific result; low transferability.",
+        "nextStep": "Reproduce exact public suite and then owned tasks; log model/quant/cache and first useful browser text.",
+        "directSources": [
+          "https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor/"
+        ]
+      },
+      {
+        "id": "jetson-thor-c10",
+        "originalClaim": "Approximately 96% hot prompt tokens in vendor run.",
+        "rationale": "Reuse matching prefix KV and recurrent state instead of processing history again.",
+        "source": "https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor/",
+        "interpretation": "Huge potential for multi-turn agents, not all queries.",
+        "directEvidence": "NVIDIA report; vLLM independent implementation documents exact-prefix reuse.",
+        "relatedEvidence": "Existing ClusterTHAT context-cache proof separates occupied memory and actual hit.",
+        "counterevidence": "Changed earlier token invalidates later blocks; cache hit reduces prefill not decode, cold prompts differ; session/tenant isolation essential.",
+        "verdict": "mixed",
+        "confidence": "High stated specific benchmark; no local cache result.",
+        "nextStep": "Record per-turn exact token match, hit/miss and state hash; cold/warm paired tests.",
+        "directSources": [
+          "https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor/"
+        ]
+      },
+      {
+        "id": "jetson-thor-c11",
+        "originalClaim": "NVFP4 stores 4-bit elements with fine scaling.",
+        "rationale": "Smaller weights/activations reduce memory movement while preserving some numeric range.",
+        "source": "https://docs.nvidia.com/deeplearning/transformer-engine/features/low_precision_training/nvfp4/nvfp4.html",
+        "interpretation": "E2M1 element times local FP8 factor and global FP32 factor; block scaling overhead remains.",
+        "directEvidence": "NVIDIA Transformer Engine documentation.",
+        "relatedEvidence": "Dense streaming calculation and quantization comparison.",
+        "counterevidence": "Scale overhead, unsupported kernels, outliers and quality loss mean actual weight size and accuracy vary; GGUF Q4 is not NVFP4.",
+        "verdict": "verified",
+        "confidence": "High for encoding scheme; unknown quality on our tasks.",
+        "nextStep": "Compare exact approved checkpoint, BFCL, retrieval grounding, structured output and original quant.",
+        "directSources": [
+          "https://docs.nvidia.com/deeplearning/transformer-engine/features/low_precision_training/nvfp4/nvfp4.html"
+        ]
+      },
+      {
+        "id": "jetson-thor-c12",
+        "originalClaim": "Speculative decoding can accelerate accepted tokens.",
+        "rationale": "Draft candidates are checked by the main model in a batch.",
+        "source": "https://github.com/NVIDIA/TensorRT-Edge-LLM/releases",
+        "interpretation": "Benefit depends on acceptance rate, draft cost, target kernels and model support.",
+        "directEvidence": "Official release notes list DFlash, MTP, DSpark, EAGLE and JetSpec on specific checkpoints.",
+        "relatedEvidence": "NVIDIA benchmark uses tree-based MTP; not a guarantee for our Qwen quant.",
+        "counterevidence": "Low acceptance, memory overhead, unsupported model or slow verification can erase speedup; independently compare outputs.",
+        "verdict": "mixed",
+        "confidence": "High for feature availability; unknown task result.",
+        "nextStep": "Measure accepted tokens per verification, draft overhead, latency, quality with speculation off/on.",
+        "directSources": [
+          "https://github.com/NVIDIA/TensorRT-Edge-LLM/releases"
+        ]
+      },
+      {
+        "id": "jetson-thor-c13",
+        "originalClaim": "Latest Edge-LLM v0.12.0 includes Qwen3.8-Flash-Next and newer speculation.",
+        "rationale": "Expand model support and batching.",
+        "source": "https://github.com/NVIDIA/TensorRT-Edge-LLM/releases",
+        "interpretation": "Investigate v0.10.1, v0.11.0 and v0.12.0, not blind upgrades.",
+        "directEvidence": "Published release history plus current supported-model page.",
+        "relatedEvidence": "Our active quant may not be convertible without changing the exact model identity.",
+        "counterevidence": "Known lower Thor prefill for some NVFP4/FP8 paths vs 0.10.1; Conv3D vision-tower quantization failure; server interface may be experimental.",
+        "verdict": "mixed",
+        "confidence": "High release attribution; unknown local fit.",
+        "nextStep": "Pin exact versions and compare cold/warm separately; no existing model/default changes.",
+        "directSources": [
+          "https://github.com/NVIDIA/TensorRT-Edge-LLM/releases"
+        ]
+      },
+      {
+        "id": "jetson-thor-c14",
+        "originalClaim": "DeepStream and Isaac ROS provide perception building blocks.",
+        "rationale": "GStreamer stages and ROS graph expose reusable sensor and perception pipelines.",
+        "source": "https://docs.nvidia.com/deepstream/text/DS_Release_notes",
+        "interpretation": "Candidate engine components, not a competing CameraTHAT owner.",
+        "directEvidence": "DeepStream 9.2 says JetPack 7.2.1 compatible; Isaac ROS 5.1 Nov16 says JP 7.2.1 and DS9.1.",
+        "relatedEvidence": "DS 9.1 provides multiview 3D tracking, analytics and telemetry; current native Apple frame seam is Apple Vision-specific.",
+        "counterevidence": "JetPack 7.2.2 is listed latest but whole combination not independently qualified; CUDA unified buffer, DLA/JPEG and Spark plugin limitations recorded in DS9.1.",
+        "verdict": "mixed",
+        "confidence": "High documented features; unknown compatibility and correctness.",
+        "nextStep": "Create exact version matrix; isolate a read-only recorded-frame adapter and negative cases.",
+        "directSources": [
+          "https://docs.nvidia.com/deepstream/text/DS_Release_notes"
+        ]
+      },
+      {
+        "id": "jetson-thor-c15",
+        "originalClaim": "Agent skills automate device diagnosis and memory optimization.",
+        "rationale": "Measure resident memory and tune services or runtime settings; avoid unnecessary loads.",
+        "source": "https://github.com/NVIDIA-AI-IOT/jetson-device-skills",
+        "interpretation": "Teach existing SAH and SkillTHAT from reusable methods, not install all skills.",
+        "directEvidence": "Public Jetson device and BSP skill catalog; NVIDIA July 15 reports partner memory reductions up to 15GB.",
+        "relatedEvidence": "Existing SAH health/benchmark authority and Pineal machine fit.",
+        "counterevidence": "Partner outcomes are vendor-reported; methods may change services, clocks, flashing or privileges. No broad installer or auto-adoption.",
+        "verdict": "mixed",
+        "confidence": "High available method; unknown effect on our machines.",
+        "nextStep": "Inspect exact individual skill source/licensing; prefer read-only snapshots; independently test memory before/after.",
+        "directSources": [
+          "https://github.com/NVIDIA-AI-IOT/jetson-device-skills"
+        ]
+      },
+      {
+        "id": "jetson-thor-c16",
+        "originalClaim": "T3000 and T2000 provide smaller cheaper Thor-class options.",
+        "rationale": "Same architecture but reduced RAM and peak compute for mainstream devices.",
+        "source": "https://blogs.nvidia.com/blog/jetson-thor-robotics-edge-ai-agent/",
+        "interpretation": "T3000 32GB, 865 FP4 TFLOPS, 273 GB/s; T2000 16GB, 400 FP4 TFLOPS; expected Q1 2027.",
+        "directEvidence": "NVIDIA July 15 announcement and T3000 emulation direction.",
+        "relatedEvidence": "Same T3000 bandwidth may make some memory-bound tasks similar if model fits.",
+        "counterevidence": "Price and supply not verified; 32GB may not fit model+cache+services; T2000 emulation later; claims of comparable inference are workload-dependent.",
+        "verdict": "mixed",
+        "confidence": "High announced intent; low unshipped performance and cost.",
+        "nextStep": "Recheck availability, exact SKU, BOM, emulation vs real device after release.",
+        "directSources": [
+          "https://blogs.nvidia.com/blog/jetson-thor-robotics-edge-ai-agent/"
+        ]
+      },
+      {
+        "id": "jetson-thor-c17",
+        "originalClaim": "World and vision-language-action models can reason about and act in physical space.",
+        "rationale": "Combine visual/semantic state with candidate action or prediction.",
+        "source": "https://blogs.nvidia.com/blog/jetson-thor-robotics-edge-ai-agent/",
+        "interpretation": "Cosmos 3 Edge 4B announced; Isaac ROS and GR00T are candidates for simulation and perception.",
+        "directEvidence": "NVIDIA describes model and intended uses; ROS releases mention simulation/reference architectures.",
+        "relatedEvidence": "CameraTHAT, Eye, Automata own existing perception and action boundaries.",
+        "counterevidence": "Predicted scene is not measured truth, model output is not safety-certified command; no unattended actuation or person identification.",
+        "verdict": "mixed",
+        "confidence": "High announced scope; unknown real reliability.",
+        "nextStep": "Offline held-out simulation, uncertainty/refusal, human approved action only, independent safety review.",
+        "directSources": [
+          "https://blogs.nvidia.com/blog/jetson-thor-robotics-edge-ai-agent/"
+        ]
+      },
+      {
+        "id": "jetson-thor-c18",
+        "originalClaim": "130W T5000 envelope and configurable power support sustained edge workloads.",
+        "rationale": "DVFS and thermal controls balance speed, heat and energy.",
+        "source": "https://docs.nvidia.com/jetson/archives/r39.2/DeveloperGuide/SD/PlatformPowerAndPerformance/JetsonThor.html",
+        "interpretation": "40–130W module range is not whole-system AC draw or thermal limit of all environments.",
+        "directEvidence": "Vendor specs and Jetson power docs describe voltage and thermal throttling.",
+        "relatedEvidence": "Spark 140W SoC TDP; wall draw not equivalent to module TDP.",
+        "counterevidence": "MAXN is not constant real throughput; cooling, ambient, peripherals, rails and workload affect power.",
+        "verdict": "mixed",
+        "confidence": "High specified envelope; no measured energy or cooling proof.",
+        "nextStep": "Record wall watt-hours, clocks, ambient and p95 over sustained test; stop on owner thermal/capacity limits.",
+        "directSources": [
+          "https://docs.nvidia.com/jetson/archives/r39.2/DeveloperGuide/SD/PlatformPowerAndPerformance/JetsonThor.html"
+        ]
+      },
+      {
+        "id": "jetson-thor-c19",
+        "originalClaim": "Thor is the best next hardware purchase for this ecosystem.",
+        "rationale": "Separate vision from protected chat and add capacity.",
+        "source": "https://github.com/marvelousempire/yousirjuan/blob/7b1f77bf4686e6bda7c2e7c76250ea94c7915522/docs/setup/01-hardware.md",
+        "interpretation": "This is our hypothesis, not NVIDIA's claim.",
+        "directEvidence": "Existing source register has planned/not acquired slot; no matching local capacity experiment yet.",
+        "relatedEvidence": "Apple M5 Max and DGX Spark already include media engines; Edge-LLM supports Spark; smaller devices may suffice.",
+        "counterevidence": "No current workload, cost-benefit, actual throughput, spare capacity or physical proof; purchase premature.",
+        "verdict": "unknown",
+        "confidence": "No justified procurement conclusion.",
+        "nextStep": "SAH issue 26: current fleet baseline, alternative sizing, real BOM and independent review before explicit purchase decision.",
+        "directSources": [
+          "https://github.com/marvelousempire/yousirjuan/blob/7b1f77bf4686e6bda7c2e7c76250ea94c7915522/docs/setup/01-hardware.md"
+        ]
+      },
+      {
+        "id": "jetson-thor-c20",
+        "originalClaim": "JetPack 7.2.2 is the latest listed SDK and improves network/sensor support.",
+        "rationale": "New kernel/user space features and camera support.",
+        "source": "https://developer.nvidia.com/embedded/jetpack/downloads",
+        "interpretation": "Jetson Linux 39.2.2, CUDA 13.2.2, TensorRT 11.4.1 listed; AF_XDP and additional sensor support.",
+        "directEvidence": "Current NVIDIA download page.",
+        "relatedEvidence": "SIPL, DeepStream and Isaac support pages specify their own baselines.",
+        "counterevidence": "Package page recommends system upgrade; cannot infer every library interoperates or safely upgrade live machine.",
+        "verdict": "verified",
+        "confidence": "High for listed SDK, unknown joint deployment.",
+        "nextStep": "Pin exact image and compatibility; no package change in current study.",
+        "directSources": [
+          "https://developer.nvidia.com/embedded/jetpack/downloads"
+        ]
+      }
+    ],
+    "calculations": [
+      {
+        "name": "Raw camera rate",
+        "formula": "N*W*H*fps*bytes_per_pixel*8",
+        "inputs": "4,1920,1080,30,4",
+        "units": "bits/s",
+        "result": "7.962624 Gbit/s",
+        "assumptions": "BGRA packed 32-bit; no headers",
+        "uncertainty": "Stride, timestamps, protocol and copies add cost",
+        "baseline": "Single 1080p30 BGRA 1.990656 Gbit/s",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Four 4K streams",
+        "formula": "N*W*H*fps*bpp*8",
+        "inputs": "4,3840,2160,30,4",
+        "units": "bits/s",
+        "result": "31.850496 Gbit/s",
+        "assumptions": "BGRA packed",
+        "uncertainty": "Real link payload below advertised; 25GbE insufficient for raw four 4K streams",
+        "baseline": "Four 1080p30 BGRA 7.962624 Gbit/s",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "NV12 raw camera rate",
+        "formula": "N*W*H*fps*1.5*8",
+        "inputs": "4,1920,1080,30",
+        "units": "bits/s",
+        "result": "2.985984 Gbit/s",
+        "assumptions": "8-bit YUV420 12 bits/pixel",
+        "uncertainty": "Conversion overhead, chroma precision and stride excluded",
+        "baseline": "BGRA rate 7.962624 Gbit/s",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Metadata-only transport",
+        "formula": "N*fps*message_bytes*8",
+        "inputs": "4 streams,30fps,1024-byte observation",
+        "units": "bits/s",
+        "result": "0.98304 Mbit/s; about 8100x smaller than raw BGRA",
+        "assumptions": "Illustrative 1 KiB per frame, no thumbnails",
+        "uncertainty": "Actual events vary; retained raw evidence still needed; not measured",
+        "baseline": "7.962624 Gbit/s raw",
+        "evidenceType": "hypothetical"
+      },
+      {
+        "name": "Single frame link time",
+        "formula": "W*H*bpp*8/link_bits_per_s",
+        "inputs": "1920*1080*4 bytes; 1/5/10/25GbE",
+        "units": "ms",
+        "result": "66.3552 / 13.27104 / 6.63552 / 2.654208 ms",
+        "assumptions": "Ideal serialization only; no protocol, queue or decode",
+        "uncertainty": "Actual transport slower; pipelining changes end-to-end latency",
+        "baseline": "33.33 ms per frame at 30 FPS",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Frame deadline",
+        "formula": "1000/fps",
+        "inputs": "30,60",
+        "units": "ms",
+        "result": "33.333 and 16.667 ms",
+        "assumptions": "One frame period; pipelining can have longer bounded total latency",
+        "uncertainty": "Need p95/p99 age and drops, not FPS alone",
+        "baseline": "30 vs 60 FPS",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Sparse vs dense peak",
+        "formula": "2070/1035; 2070/1000",
+        "inputs": "T5000 advertised sparse/dense FP4 and Spark sparse FP4",
+        "units": "ratio",
+        "result": "2.00 sparse/dense; 2.07 Thor/Spark advertised sparse",
+        "assumptions": "Datasheet MAXN; theoretical peaks",
+        "uncertainty": "Neither ratio predicts app speed",
+        "baseline": "Dense T5000 1035 TFLOPS",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Memory bandwidth balance",
+        "formula": "peak_FLOPS/peak_B_per_s",
+        "inputs": "1035e12 dense FP4,273e9 bytes/s",
+        "units": "operations/byte",
+        "result": "3791.2 ops/byte",
+        "assumptions": "Roofline balance point for ideal peaks",
+        "uncertainty": "Actual kernels, cache and shared bandwidth differ",
+        "baseline": "Sparse peak balance 7582.4 ops/byte",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Model weight floor",
+        "formula": "P*b/8",
+        "inputs": "27e9 params,4/8/16 bits",
+        "units": "decimal GB",
+        "result": "13.5 / 27 / 54 GB",
+        "assumptions": "All dense parameters stored once, no metadata",
+        "uncertainty": "Scales, mixed precision, embeddings, cache and OS increase total",
+        "baseline": "27B FP16 54 GB",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Dense serial decode weight-stream model",
+        "formula": "B/(P*b/8)",
+        "inputs": "27B,4bit,273 and 614 GB/s",
+        "units": "tokens/s",
+        "result": "20.22 Thor/Spark; 45.48 M5 Max 40-core",
+        "assumptions": "One full raw weight read per output token, perfect bandwidth; not strict general upper bound",
+        "uncertainty": "Speculation, batching, cache, MoE and memory overhead invalidate simple model",
+        "baseline": "FP16 equivalent 5.06 and 11.37 tokens/s",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Illustrative transformer KV storage",
+        "formula": "2*layers*kv_heads*head_dim*bytes*context",
+        "inputs": "32 layers,8 KV heads,128 dims,FP16,131072 tokens",
+        "units": "GiB",
+        "result": "16 GiB; FP8 example 8 GiB",
+        "assumptions": "Generic attention model, NOT Qwen3.8 architecture; 1 sequence",
+        "uncertainty": "Hybrid/recurrent/attention layouts, scale overhead and cache paging differ",
+        "baseline": "At 32768 context 4 GiB FP16",
+        "evidenceType": "hypothetical"
+      },
+      {
+        "name": "Vendor workload ratio",
+        "formula": "157*60/(24*60+36)",
+        "inputs": "157 min reference,24 min 36 sec optimized",
+        "units": "ratio",
+        "result": "6.382x",
+        "assumptions": "Published rounded durations; different software and quantization",
+        "uncertainty": "No isolated attribution to hardware or individual optimization",
+        "baseline": "Same Thor reference workload",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Average turn time",
+        "formula": "elapsed_seconds/1007",
+        "inputs": "9420 and 1476 seconds",
+        "units": "seconds/turn",
+        "result": "9.354 vs 1.466 seconds per recorded turn",
+        "assumptions": "Average over complete workload, not TTFT",
+        "uncertainty": "Turn length varies; no actual browser measurement",
+        "baseline": "MLPerf vendor report",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Illustrative hot cache remaining prefill",
+        "formula": "prompt*(1-hit_rate)",
+        "inputs": "10000 tokens,96%",
+        "units": "tokens",
+        "result": "400 uncached, 9600 reused",
+        "assumptions": "Assume exact valid shared prefix, simple arithmetic",
+        "uncertainty": "96% observed in one vendor workload only; cold prompt 10000",
+        "baseline": "No cache 10000",
+        "evidenceType": "hypothetical"
+      },
+      {
+        "name": "Network vs memory bandwidth",
+        "formula": "GBps*8/link_Gbps",
+        "inputs": "273 GB/s vs 5/10/25 Gbit/s",
+        "units": "ratio",
+        "result": "436.8x / 218.4x / 87.36x",
+        "assumptions": "Peak decimal link, no overhead",
+        "uncertainty": "RDMA may lower copies not erase link bottleneck; no pooled VRAM",
+        "baseline": "Local memory 273 GB/s",
+        "evidenceType": "modeled"
+      },
+      {
+        "name": "Module energy illustration",
+        "formula": "W/1000*24*365",
+        "inputs": "40W,130W continuous",
+        "units": "kWh/year",
+        "result": "350.4 / 1138.8",
+        "assumptions": "Constant module draw, not wall measurement",
+        "uncertainty": "Idle/duty cycle, cooling, PSU loss unknown",
+        "baseline": "Electricity cost = measured wall kWh times actual rate",
+        "evidenceType": "hypothetical"
+      },
+      {
+        "name": "Purchase break-even labor illustration",
+        "formula": "price/hourly_net_value",
+        "inputs": "5499 USD,50 USD per net saved hour",
+        "units": "hours",
+        "result": "109.98 hours",
+        "assumptions": "Example value only, kit price before tax/BOM/energy; no claimed savings",
+        "uncertainty": "Actual benefit, opportunity cost, ongoing labor unknown",
+        "baseline": "Existing hardware no incremental purchase",
+        "evidenceType": "hypothetical"
+      },
+      {
+        "name": "Latency budget",
+        "formula": "capture+decode+preprocess+infer+transfer+queue+render",
+        "inputs": "8+5+4+20+3+6+4",
+        "units": "ms",
+        "result": "50 ms; exceeds one 30fps frame period",
+        "assumptions": "Illustrative serial times, not observed; overlap can preserve throughput",
+        "uncertainty": "P95 sums not exact joint p95; collect actual trace",
+        "baseline": "33.333 ms period",
+        "evidenceType": "hypothetical"
+      }
+    ],
+    "gaps": [
+      {
+        "id": "G01",
+        "owner": "ResearchTHAT",
+        "gap": "Native snapshot custody and exact primary evidence IDs/lines absent",
+        "nextStep": "Use existing engineering room allowlisted acquisition or permitted import, independent source readback; full exact datasheet image/screenshot retrieval failed despite text extraction; confirm exact hardware revision."
+      },
+      {
+        "id": "G02",
+        "owner": "TWO / Aces / Niece",
+        "gap": "Independent exact-revision adversarial review not received",
+        "nextStep": "Review each claim, vendor conflicts, all calculations and source limitations; sign actual private receipt against frozen digest."
+      },
+      {
+        "id": "G03",
+        "owner": "House of Cue Cards (within TWO)",
+        "gap": "Actual POW and Three-Year-Old Test not observed",
+        "nextStep": "Use existing native House gate, close nine drafted cards on exact digest; no fabricated accepted card receipts."
+      },
+      {
+        "id": "G04",
+        "owner": "SAH / ClusterTHAT / CameraTHAT",
+        "gap": "No measured family CPU/GPU/accelerator, camera accuracy, chat response, thermal or energy baseline",
+        "nextStep": "Execute issue 26 using current owner reservations; retain protected models and use approved synthetic/recorded fixtures."
+      },
+      {
+        "id": "G05",
+        "owner": "Language Pie / ClusterTHAT",
+        "gap": "Exact Edge-LLM full release SHA, tagged license and dependency/model artifact rights not acquired; local Spark ABI unverified",
+        "nextStep": "Read tagged source and wheel hashes, support/precision, actual local driver, safe isolation; compare current native model and compatible exact checkpoint."
+      },
+      {
+        "id": "G06",
+        "owner": "ResearchTHAT / TWO",
+        "gap": "No independent matched hardware performance study retrieved",
+        "nextStep": "Acquire reproducible benchmark logs and independently reproduce on actual approved hardware; vendor/MLCommons submissions are not family measurements."
+      },
+      {
+        "id": "G07",
+        "owner": "Oh Negative / MakeWAY / ACT V5",
+        "gap": "Existing declaration review not a complete compiled five-file cartridge, ACT inheritance or native receiver",
+        "nextStep": "Compile exact owner source and byte compare; actual CDRM registration, Particular Frequency allocation and existing Door reopen remain held."
+      },
+      {
+        "id": "G08",
+        "owner": "ProposeTHAT / GitTHAT",
+        "gap": "Canonical Gitea and current local clean checkout not accessible in this session; governing Library PR 220 unmerged",
+        "nextStep": "Reconcile clean canonical work, run exact current depth/council/work/review and inventory gates with native receipts; no force push or duplicate parent."
+      },
+      {
+        "id": "G09",
+        "owner": "TableTHAT / Yousir Juan",
+        "gap": "Physical possession, exact carrier/sensors, landed BOM, demand and purchase authorization absent",
+        "nextStep": "Benchmark current fleet; get quotes and verified compatibility only if gap warrants purchase. No purchase or actuation."
+      },
+      {
+        "id": "G10",
+        "owner": "SkillTHAT",
+        "gap": "NVIDIA skills source provenance and rights review not completed",
+        "nextStep": "Pin individual skill sources and compare existing SAH methods; no global agent install, flashing, package or service modification."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "launch",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "tech",
+      "url": "https://developer.nvidia.com/blog/introducing-nvidia-jetson-thor-the-ultimate-platform-for-physical-ai/",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "specs",
+      "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "faq",
+      "url": "https://developer.nvidia.com/embedded/faq",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "spark",
+      "url": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "mac",
+      "url": "https://support.apple.com/en-us/126319",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "jp",
+      "url": "https://developer.nvidia.com/embedded/jetpack/downloads",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "benchmarks",
+      "url": "https://developer.nvidia.com/embedded/jetson-benchmarks",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "agentic",
+      "url": "https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor/",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "mlcommons",
+      "url": "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "benchmark-method/reference"
+    },
+    {
+      "id": "mlmethod",
+      "url": "https://mlcommons.org/2026/07/mlperf-inference-v61-edge-agentic/",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "benchmark-method/reference"
+    },
+    {
+      "id": "mlref",
+      "url": "https://github.com/mlcommons/inference/blob/master/language/edge-agentic/README.md",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "benchmark-method/reference"
+    },
+    {
+      "id": "releases",
+      "url": "https://github.com/NVIDIA/TensorRT-Edge-LLM/releases",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "support",
+      "url": "https://nvidia.github.io/TensorRT-Edge-LLM/0.12.0/overview.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "supportMatrix",
+      "url": "https://nvidia.github.io/TensorRT-Edge-LLM/user_guide/getting_started/support-matrix.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "models",
+      "url": "https://nvidia.github.io/TensorRT-Edge-LLM/0.12.0/user_guide/getting_started/supported-models.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "limitations",
+      "url": "https://nvidia.github.io/TensorRT-Edge-LLM/0.12.0/user_guide/getting_started/limitations.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "license",
+      "url": "https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/LICENSE",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "fp4",
+      "url": "https://docs.nvidia.com/deeplearning/transformer-engine/features/low_precision_training/nvfp4/nvfp4.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "prefix",
+      "url": "https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "mig",
+      "url": "https://docs.nvidia.com/datacenter/tesla/mig-user-guide/latest/supported-mig-profiles.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "migSetup",
+      "url": "https://docs.nvidia.com/jetson/archives/r39.2.2/DeveloperGuide/SD/MiG.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "sipl",
+      "url": "https://docs.nvidia.com/jetson/archives/r39.2/DeveloperGuide/SD/CameraDevelopment/SIPLFramework/Introduction-to-SIPL.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "camera",
+      "url": "https://nvidia-holoscan.github.io/modules/camera/",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "hsb",
+      "url": "https://nvidia-holoscan.github.io/sensor-bridge/",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "deepstream",
+      "url": "https://docs.nvidia.com/deepstream/text/DS_Release_notes",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "deepstream91",
+      "url": "https://docs.nvidia.com/metropolis/deepstream/9.1/text/DS_Release_notes.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "isaac",
+      "url": "https://nvidia-isaac-ros.github.io/releases/index.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "roadmap",
+      "url": "https://blogs.nvidia.com/blog/jetson-thor-robotics-edge-ai-agent/",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "skills",
+      "url": "https://github.com/NVIDIA-AI-IOT/jetson-device-skills",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "skillsCatalog",
+      "url": "https://github.com/NVIDIA/skills",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "power",
+      "url": "https://docs.nvidia.com/jetson/archives/r39.2/DeveloperGuide/SD/PlatformPowerAndPerformance/JetsonThor.html",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "publisher/documentation"
+    },
+    {
+      "id": "hardware",
+      "url": "https://github.com/marvelousempire/yousirjuan/blob/7b1f77bf4686e6bda7c2e7c76250ea94c7915522/docs/setup/01-hardware.md",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "owner-mirror"
+    },
+    {
+      "id": "native",
+      "url": "https://github.com/marvelousempire/camera-that/blob/a54432723b58982c31c939135bab98d0caf24e79/docs/NATIVE-FRAME-INPUT.md",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "owner-mirror"
+    },
+    {
+      "id": "sah",
+      "url": "https://github.com/marvelousempire/systems-activity-health-studio/issues/26",
+      "access": "Reviewed public source or pinned GitHub owner mirror; see depth search scope and claim limits",
+      "class": "owner-mirror"
+    }
+  ],
+  "cards": [
+    {
+      "question": "who",
+      "identity": "jetson-thor-q-who",
+      "asked": "Who created Jetson Thor, and who is responsible for evaluating it?",
+      "output": "NVIDIA created Jetson Thor for physical AI. ResearchTHAT owns evidence, TWO checks it and ProposeTHAT holds this study. Native owner checks are pending.",
+      "before": "Prior staged intake and open measurements",
+      "now": "NVIDIA created Jetson Thor for physical AI. ResearchTHAT owns evidence, TWO checks it and ProposeTHAT holds this study. Native owner checks are pending.",
+      "evidence": "C01",
+      "expression": "NVIDIA built it. We must test it.",
+      "content": "ASKED: Who created Jetson Thor, and who is responsible for evaluating it?\nOUTPUT: NVIDIA created Jetson Thor for physical AI. ResearchTHAT owns evidence, TWO checks it and ProposeTHAT holds this study. Native owner checks are pending.\nBEFORE: Prior staged intake and open measurements.\nNOW: NVIDIA created Jetson Thor for physical AI. ResearchTHAT owns evidence, TWO checks it and ProposeTHAT holds this study. Native owner checks are pending.\nEVIDENCE: C01 (see claims in depth packet).\nEXPRESSION: NVIDIA built it. We must test it.",
+      "status": "proposed",
+      "receipt": "NONE — native House POW not received"
+    },
+    {
+      "question": "what",
+      "identity": "jetson-thor-q-what",
+      "asked": "What exactly is Thor?",
+      "output": "An edge computer combining CPU, GPU, specialized vision and video engines and shared memory. It does not automatically become our camera, assistant or robot controller.",
+      "before": "Prior staged intake and open measurements",
+      "now": "An edge computer combining CPU, GPU, specialized vision and video engines and shared memory. It does not automatically become our camera, assistant or robot controller.",
+      "evidence": "C03 C04 C06",
+      "expression": "One computer has several kinds of workers.",
+      "content": "ASKED: What exactly is Thor?\nOUTPUT: An edge computer combining CPU, GPU, specialized vision and video engines and shared memory. It does not automatically become our camera, assistant or robot controller.\nBEFORE: Prior staged intake and open measurements.\nNOW: An edge computer combining CPU, GPU, specialized vision and video engines and shared memory. It does not automatically become our camera, assistant or robot controller.\nEVIDENCE: C03 C04 C06 (see claims in depth packet).\nEXPRESSION: One computer has several kinds of workers.",
+      "status": "proposed",
+      "receipt": "NONE — native House POW not received"
+    },
+    {
+      "question": "when",
+      "identity": "jetson-thor-q-when",
+      "asked": "When is Thor available?",
+      "output": "T5000 launched August 25, 2025; T3000 and T2000 were announced July 15, 2026 for expected Q1 2027 availability. Actual future supply and prices are unknown.",
+      "before": "Prior staged intake and open measurements",
+      "now": "T5000 launched August 25, 2025; T3000 and T2000 were announced July 15, 2026 for expected Q1 2027 availability. Actual future supply and prices are unknown.",
+      "evidence": "C01 C16",
+      "expression": "The big one launched; the smaller ones are planned.",
+      "content": "ASKED: When is Thor available?\nOUTPUT: T5000 launched August 25, 2025; T3000 and T2000 were announced July 15, 2026 for expected Q1 2027 availability. Actual future supply and prices are unknown.\nBEFORE: Prior staged intake and open measurements.\nNOW: T5000 launched August 25, 2025; T3000 and T2000 were announced July 15, 2026 for expected Q1 2027 availability. Actual future supply and prices are unknown.\nEVIDENCE: C01 C16 (see claims in depth packet).\nEXPRESSION: The big one launched; the smaller ones are planned.",
+      "status": "proposed",
+      "receipt": "NONE — native House POW not received"
+    },
+    {
+      "question": "where",
+      "identity": "jetson-thor-q-where",
+      "asked": "Where should it work in our ecosystem?",
+      "output": "Candidate near approved sensors; existing FiveMac and Spark are compared first. ClusterTHAT alone admits workloads. No physical Thor or placement has been verified.",
+      "before": "Prior staged intake and open measurements",
+      "now": "Candidate near approved sensors; existing FiveMac and Spark are compared first. ClusterTHAT alone admits workloads. No physical Thor or placement has been verified.",
+      "evidence": "C07 C19",
+      "expression": "Keep the work near the data when tests show it helps.",
+      "content": "ASKED: Where should it work in our ecosystem?\nOUTPUT: Candidate near approved sensors; existing FiveMac and Spark are compared first. ClusterTHAT alone admits workloads. No physical Thor or placement has been verified.\nBEFORE: Prior staged intake and open measurements.\nNOW: Candidate near approved sensors; existing FiveMac and Spark are compared first. ClusterTHAT alone admits workloads. No physical Thor or placement has been verified.\nEVIDENCE: C07 C19 (see claims in depth packet).\nEXPRESSION: Keep the work near the data when tests show it helps.",
+      "status": "proposed",
+      "receipt": "NONE — native House POW not received"
+    },
+    {
+      "question": "why",
+      "identity": "jetson-thor-q-why",
+      "asked": "Why might Thor be useful?",
+      "output": "It combines perception and reasoning locally, potentially reducing data transfer and freeing the interactive AI lane. Whether this is worth buying remains unknown.",
+      "before": "Prior staged intake and open measurements",
+      "now": "It combines perception and reasoning locally, potentially reducing data transfer and freeing the interactive AI lane. Whether this is worth buying remains unknown.",
+      "evidence": "C01 C02 C19",
+      "expression": "Let the camera work without slowing our talking.",
+      "content": "ASKED: Why might Thor be useful?\nOUTPUT: It combines perception and reasoning locally, potentially reducing data transfer and freeing the interactive AI lane. Whether this is worth buying remains unknown.\nBEFORE: Prior staged intake and open measurements.\nNOW: It combines perception and reasoning locally, potentially reducing data transfer and freeing the interactive AI lane. Whether this is worth buying remains unknown.\nEVIDENCE: C01 C02 C19 (see claims in depth packet).\nEXPRESSION: Let the camera work without slowing our talking.",
+      "status": "proposed",
+      "receipt": "NONE — native House POW not received"
+    },
+    {
+      "question": "how",
+      "identity": "jetson-thor-q-how",
+      "asked": "How does it achieve speed?",
+      "output": "Specialized compute, compact numeric formats, matched context reuse and efficient data flow reduce some work. Every speed and accuracy gain must be tested under the same task.",
+      "before": "Prior staged intake and open measurements",
+      "now": "Specialized compute, compact numeric formats, matched context reuse and efficient data flow reduce some work. Every speed and accuracy gain must be tested under the same task.",
+      "evidence": "C09 C10 C11 C12",
+      "expression": "Reuse work and give each worker the right job.",
+      "content": "ASKED: How does it achieve speed?\nOUTPUT: Specialized compute, compact numeric formats, matched context reuse and efficient data flow reduce some work. Every speed and accuracy gain must be tested under the same task.\nBEFORE: Prior staged intake and open measurements.\nNOW: Specialized compute, compact numeric formats, matched context reuse and efficient data flow reduce some work. Every speed and accuracy gain must be tested under the same task.\nEVIDENCE: C09 C10 C11 C12 (see claims in depth packet).\nEXPRESSION: Reuse work and give each worker the right job.",
+      "status": "proposed",
+      "receipt": "NONE — native House POW not received"
+    },
+    {
+      "question": "which",
+      "identity": "jetson-thor-q-which",
+      "asked": "Which should we use first?",
+      "output": "Evaluate TensorRT Edge-LLM on an isolated DGX Spark candidate and compare existing Mac/Spark performance before considering a separate Thor. No winner proven.",
+      "before": "Prior staged intake and open measurements",
+      "now": "Evaluate TensorRT Edge-LLM on an isolated DGX Spark candidate and compare existing Mac/Spark performance before considering a separate Thor. No winner proven.",
+      "evidence": "C08 C13 C19",
+      "expression": "Test what we have before we buy.",
+      "content": "ASKED: Which should we use first?\nOUTPUT: Evaluate TensorRT Edge-LLM on an isolated DGX Spark candidate and compare existing Mac/Spark performance before considering a separate Thor. No winner proven.\nBEFORE: Prior staged intake and open measurements.\nNOW: Evaluate TensorRT Edge-LLM on an isolated DGX Spark candidate and compare existing Mac/Spark performance before considering a separate Thor. No winner proven.\nEVIDENCE: C08 C13 C19 (see claims in depth packet).\nEXPRESSION: Test what we have before we buy.",
+      "status": "proposed",
+      "receipt": "NONE — native House POW not received"
+    },
+    {
+      "question": "whose",
+      "identity": "jetson-thor-q-whose",
+      "asked": "Whose claims can we trust?",
+      "output": "NVIDIA supplies product claims; MLCommons supplies standardized methodology; our own independent owner receipts must establish family performance. Vendor success is not our success.",
+      "before": "Prior staged intake and open measurements",
+      "now": "NVIDIA supplies product claims; MLCommons supplies standardized methodology; our own independent owner receipts must establish family performance. Vendor success is not our success.",
+      "evidence": "C02 C09",
+      "expression": "The seller's test is not our test.",
+      "content": "ASKED: Whose claims can we trust?\nOUTPUT: NVIDIA supplies product claims; MLCommons supplies standardized methodology; our own independent owner receipts must establish family performance. Vendor success is not our success.\nBEFORE: Prior staged intake and open measurements.\nNOW: NVIDIA supplies product claims; MLCommons supplies standardized methodology; our own independent owner receipts must establish family performance. Vendor success is not our success.\nEVIDENCE: C02 C09 (see claims in depth packet).\nEXPRESSION: The seller's test is not our test.",
+      "status": "proposed",
+      "receipt": "NONE — native House POW not received"
+    },
+    {
+      "question": "what if",
+      "identity": "jetson-thor-q-what-if",
+      "asked": "What if the camera or AI cannot keep up?",
+      "output": "Report stale data, errors, dropped frames and capacity; stop only the trial, keep current conversation and services intact, and do not execute uncertain physical commands.",
+      "before": "Prior staged intake and open measurements",
+      "now": "Report stale data, errors, dropped frames and capacity; stop only the trial, keep current conversation and services intact, and do not execute uncertain physical commands.",
+      "evidence": "C05 C17 C18 C19",
+      "expression": "If it cannot keep up, stop the test safely.",
+      "content": "ASKED: What if the camera or AI cannot keep up?\nOUTPUT: Report stale data, errors, dropped frames and capacity; stop only the trial, keep current conversation and services intact, and do not execute uncertain physical commands.\nBEFORE: Prior staged intake and open measurements.\nNOW: Report stale data, errors, dropped frames and capacity; stop only the trial, keep current conversation and services intact, and do not execute uncertain physical commands.\nEVIDENCE: C05 C17 C18 C19 (see claims in depth packet).\nEXPRESSION: If it cannot keep up, stop the test safely.",
+      "status": "proposed",
+      "receipt": "NONE — native House POW not received"
+    }
+  ]
+}

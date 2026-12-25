@@ -1,0 +1,40 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "jetson-thor.purchase-fit",
+  "title": "Compare measured capacity gap to alternatives",
+  "recommendation_ids": [
+    "jetson-thor-r34"
+  ],
+  "owners": [
+    "TableTHAT",
+    "Yousir Juan"
+  ],
+  "inputs": [
+    "Actual measured need and complete quotes"
+  ],
+  "outputs": [
+    "Cost/fit decision with unknowns and no purchase action"
+  ],
+  "settings": [
+    "currency, landed cost, duty cycle, expiry"
+  ],
+  "dependencies": [
+    "Existing authorized owner interface; exact source and runtime readback required",
+    "Current private evidence and approved receipt boundary"
+  ],
+  "refusal": "Missing measured baseline or current quote",
+  "recovery": "Keep HOLD and refresh owner evidence",
+  "acceptance": "Real cost per correct workload; separate approval before purchase",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "jetson-thor.purchase-fit",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent Niece/owner result receiver; exact binding unverified"
+}

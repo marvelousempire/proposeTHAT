@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.stack-compatibility",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/stack-compatibility.json"
+  ],
+  "input": "Approved source version, ABI and model rights",
+  "output": "Compatibility decision and pinned artifact references",
+  "recovery": "Hold candidate, retain incumbent"
+}

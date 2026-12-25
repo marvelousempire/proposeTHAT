@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.decode",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/decode.json"
+  ],
+  "input": "Owned fixture and codec profile",
+  "output": "Timestamped decoded frame or refusal; separate software/hardware receipts",
+  "recovery": "Close only trial and preserve fixture"
+}

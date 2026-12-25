@@ -1,0 +1,44 @@
+{
+  "schema": "proposethat.prepared-microslice/v1",
+  "id": "jetson-thor.stack-compatibility",
+  "title": "Qualify an exact software cohort",
+  "recommendation_ids": [
+    "jetson-thor-r11",
+    "jetson-thor-r22",
+    "jetson-thor-r30",
+    "jetson-thor-r35"
+  ],
+  "owners": [
+    "TWO",
+    "stackTHAT",
+    "Language Pie"
+  ],
+  "inputs": [
+    "Approved source version, ABI and model rights"
+  ],
+  "outputs": [
+    "Compatibility decision and pinned artifact references"
+  ],
+  "settings": [
+    "allowlisted artifacts; immutable versions"
+  ],
+  "dependencies": [
+    "Existing authorized owner interface; exact source and runtime readback required",
+    "Current private evidence and approved receipt boundary"
+  ],
+  "refusal": "Unknown license/ABI/version or regression",
+  "recovery": "Hold candidate, retain incumbent",
+  "acceptance": "Read back exact sources and show refusal on mismatch",
+  "primary_target": "Oh Negative",
+  "supported_targets": [
+    "ACT V5"
+  ],
+  "particular_frequency": {
+    "identity": "jetson-thor.stack-compatibility",
+    "coordinates": null,
+    "allocation": "existing Particular Frequency owner; not allocated by this packet"
+  },
+  "state": "prepared-contract",
+  "runtime_verified": false,
+  "result_receiver": "Existing independent Niece/owner result receiver; exact binding unverified"
+}

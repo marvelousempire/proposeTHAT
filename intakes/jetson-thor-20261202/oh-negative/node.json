@@ -1,0 +1,104 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.preparation",
+  "kind": "source-preparation",
+  "source": "preparation.json",
+  "children": [
+    {
+      "name": "host-identity",
+      "folder": "host-identity",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "stack-compatibility",
+      "folder": "stack-compatibility",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "decode",
+      "folder": "decode",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "geometry",
+      "folder": "geometry",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "scene",
+      "folder": "scene",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "speech",
+      "folder": "speech",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "sensor-clock",
+      "folder": "sensor-clock",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "simulation",
+      "folder": "simulation",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "workload-reservation",
+      "folder": "workload-reservation",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "health",
+      "folder": "health",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "instrument",
+      "folder": "instrument",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "transport",
+      "folder": "transport",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "inference-audition",
+      "folder": "inference-audition",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "prefix-reuse",
+      "folder": "prefix-reuse",
+      "required": true,
+      "inline": false
+    },
+    {
+      "name": "purchase-fit",
+      "folder": "purchase-fit",
+      "required": true,
+      "inline": false
+    }
+  ],
+  "targets": [
+    "cartridge/jetson-thor/preparation.json"
+  ],
+  "input": "Evidence-linked research and owner contracts; no credentials or real device data",
+  "output": "Inert preparation and 15 contracts",
+  "recovery": "Retain prior outputs; new source needs a fresh destination; no effect"
+}

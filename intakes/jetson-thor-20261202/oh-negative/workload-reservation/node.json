@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.workload-reservation",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/workload-reservation.json"
+  ],
+  "input": "Owner capacity and admitted latency budget",
+  "output": "Placement candidate or HOLD with evidence",
+  "recovery": "Return to qualified existing route"
+}

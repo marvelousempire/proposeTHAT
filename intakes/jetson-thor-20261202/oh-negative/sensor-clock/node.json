@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.sensor-clock",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/sensor-clock.json"
+  ],
+  "input": "Typed observations and clock/calibration provenance",
+  "output": "Time-aligned observation or stale/error state",
+  "recovery": "Wait for fresh observation; never replay physical effect"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.inference-audition",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/inference-audition.json"
+  ],
+  "input": "Pinned checkpoint, workload, runtime and approved admission",
+  "output": "Model accuracy and timing distributions; no claim of selected winner",
+  "recovery": "Cancel trial, retain incumbent and model files"
+}

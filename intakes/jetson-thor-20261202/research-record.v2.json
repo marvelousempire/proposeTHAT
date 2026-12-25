@@ -1,0 +1,406 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "jetson-thor",
+    "kind": "hardware",
+    "source": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
+    "reviewed_at": "2026-12-02",
+    "upstream_revision": null,
+    "license": null,
+    "prior_reviews": [
+      "intakes/jetson-thor-20261202/review.md",
+      "https://github.com/marvelousempire/yousirjuan/blob/7b1f77bf4686e6bda7c2e7c76250ea94c7915522/docs/setup/01-hardware.md",
+      "intakes/jetson-thor-20261202/deep-research/README.md"
+    ]
+  },
+  "function_result": {
+    "role": "Dedicated candidate sensory and physical AI node, not a replacement general-purpose chat server",
+    "expected_result": "Prove isolated camera and sensor workloads improve measured responsiveness without harming current services",
+    "acceptance": [
+      "Refresh actual Oh Negative source and complete full capability review under docs/OH-NEGATIVE-PREPARATION.md; ACT V5 supported",
+      "Prepare existing five-file source-node anatomy and settings partitions; use Particular Frequency allocations only through owner",
+      "Benchmark existing hardware first; only consider purchase with measured unmet need and separate approval",
+      "Require independent local installation, device, integration, performance and Door reopen receipts",
+      "Use current PR #220 shared investigation, actual ResearchTHAT, TWO and House native evidence and POW, independent review, all material gaps closed; preserve the same research identity."
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "Yousir Juan",
+      "CameraTHAT",
+      "ClusterTHAT",
+      "SAH",
+      "Oh Negative"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "Yousir Juan hardware register reserves Thor as planned, not acquired",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/yousirjuan/blob/7b1f77bf4686e6bda7c2e7c76250ea94c7915522/docs/setup/01-hardware.md",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "statement": "CameraTHAT owner mirror has native vision frame input source changes",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/camera-that/commit/a54432723b58982c31c939135bab98d0caf24e79",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "statement": "Oh Negative source has updated desktop and composition work",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/oh-negative-node/commit/6b2bd9f24a9e44aa7c79dc340e2ad328bab28a82",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "statement": "ClusterTHAT source preserves tool-capable routing for local evidence",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/clusterthat/commit/ecb322b4cc773a3cf5c52c2414d7f1772137eac9",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "statement": "SAH source includes evidence-based diagnostics",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/systems-activity-health-studio/commit/d7314e1055a61ad8b95716044d578a5b4746e9a4",
+          "observed_at": "2026-12-02"
+        }
+      }
+    ],
+    "open_owners": [
+      "Verify current canonical Gitea and local owner revision",
+      "Full Oh Negative capability crosswalk and compiler receipt pending",
+      "TWO, SaidTHAT, DetectTHAT, TrackTHAT, Eye, SenseTHAT, MakeWAY, stackTHAT, NetworkTHAT, Automata, CCKTHAT and Particular Frequency must confirm exact receiving boundaries",
+      "ResearchTHAT native evidence custody; TWO independent exact digest audit; House nine-card POW; actual MakeWAY and Five Star Delivery receiving pending"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "Vendor specifies T5000 128GB, 273 GB/s, 2070 sparse FP4 TFLOPS and 40–130W",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
+          "observed_at": "2026-12-02"
+        }
+      },
+      {
+        "statement": "Vendor announces 32GB T3000 and 16GB T2000 for Q1 2027",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://blogs.nvidia.com/blog/jetson-thor-robotics-edge-ai-agent/",
+          "observed_at": "2026-12-02"
+        }
+      }
+    ],
+    "our_advantages": [],
+    "overlap": [
+      "DGX Spark and FiveMac already support some vision and language tasks; qualify existing capacity first",
+      "No assumed shared GPU memory"
+    ],
+    "reusable_parts": [
+      "DeepStream",
+      "TensorRT",
+      "VPI",
+      "Holoscan",
+      "Isaac ROS only after version support confirmation",
+      "Existing CameraTHAT input and result contracts"
+    ]
+  },
+  "hardware": {
+    "authority": "Yousir Juan / NetworkTHAT live qualification required; GitHub mirror only",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "https://github.com/marvelousempire/yousirjuan/blob/7b1f77bf4686e6bda7c2e7c76250ea94c7915522/docs/setup/01-hardware.md",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "M5 Max current live configuration unknown",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "https://github.com/marvelousempire/yousirjuan/blob/7b1f77bf4686e6bda7c2e7c76250ea94c7915522/docs/setup/01-hardware.md",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "GB10; current tuned configuration unknown",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "jetson-thor",
+        "identity_evidence": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "T5000 candidate only; vendor 128 GB, not owner-probed",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "nas",
+        "identity_evidence": "https://github.com/marvelousempire/yousirjuan/blob/7b1f77bf4686e6bda7c2e7c76250ea94c7915522/docs/setup/01-hardware.md",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Storage authority; current live configuration unknown",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "JetPack 7.2.2 reported current; qualify exact Jetson Linux image and digest",
+      "TensorRT / CUDA / DeepStream compatible pinned versions",
+      "ARM64 builds and license review",
+      "No blind apt upgrade or unreviewed installer"
+    ],
+    "installed_runtime_evidence": [],
+    "format": null,
+    "model_training": "unverified"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "bottleneck": "Fresh local baseline required",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "spark-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "bottleneck": "Protect live services and qualify capacity",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "thor-alone",
+        "kind": "single",
+        "workers": [
+          "jetson-thor"
+        ],
+        "state": "blocked",
+        "bottleneck": "No physical device proof or permission",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark",
+          "jetson-thor"
+        ],
+        "state": "blocked",
+        "bottleneck": "Thor unavailable; compare independent work with measured contention",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "sensory-pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "jetson-thor",
+          "dgx-spark",
+          "fivemac"
+        ],
+        "state": "blocked",
+        "bottleneck": "Preferred conditional candidate; network and owner receiving unproved",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "model-sharding",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark",
+          "jetson-thor"
+        ],
+        "state": "blocked",
+        "bottleneck": "No supported heterogeneous model sharding or pooled-memory claim",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "Dedicated sensory pipeline is a conditional design preference only; no admission or host performance proof."
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Hardware acquisition not verified",
+      "Cost, integration time, memory and thermal contention",
+      "Camera and microphone privacy",
+      "Unsafe motion and stale observations",
+      "SDK/version mismatch",
+      "Unproved network bandwidth or cross-machine model sharding"
+    ],
+    "data_boundary": "Owned benign recorded fixtures only until explicit scope approval; no external image/voice transfers or camera access. No production model changes.",
+    "authorization": "not-requested",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "intakes/jetson-thor-20261202",
+    "setup_state": "prepared",
+    "test_state": "not-run",
+    "test_plan": [
+      "Check canonical Gitea and exact owner source; deduplicate and run current generators only after acceptance",
+      "Benchmark existing machines on recorded fixtures with matched models and workload before buying",
+      "If separately approved, check physical unit, firmware, isolated network and rollback; run same fixtures on Thor",
+      "Compare full pipeline, including p95 browser first useful text and concurrent camera processing; protect existing chat",
+      "Receive a real native Oh Negative instrument and independently reopen; no physical motion without separate approval"
+    ],
+    "rollback": "No live changes in this packet. Disable only experiment-owned workers and remove its separate approved credentials; do not stop or delete existing models or conversations."
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "PARTIAL prudence-first research with 20 claim records, 18 modeled calculations, nine draft cards and 35 proposals; source and arithmetic checks are not independent research closure or measured family proof.",
+    "next_action": "First qualify exact TensorRT Edge-LLM compatibility and existing protected Spark baseline through Language Pie/ClusterTHAT/SAH issue 26; native owner receipts and actual compiler remain held.",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "installed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "running": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "tested": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}

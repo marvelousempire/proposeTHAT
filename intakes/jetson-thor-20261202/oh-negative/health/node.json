@@ -1,0 +1,13 @@
+{
+  "schema": "oh-negative.source-node/v1",
+  "id": "jetson-thor.health",
+  "kind": "prepared-microslice",
+  "source": "slice.json",
+  "children": [],
+  "targets": [
+    "cartridge/jetson-thor/slices/health.json"
+  ],
+  "input": "Approved read-only health and measurement references",
+  "output": "Observed memory, watts, clocks, temperature and timestamps",
+  "recovery": "Stop only trial; report missing observation"
+}
