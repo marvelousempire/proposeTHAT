@@ -1,0 +1,176 @@
+{
+  "schema": "proposethat.recommendations/v1",
+  "parent_id": "opentick",
+  "recorded_at": "2026-12-21",
+  "provenance": "Staged intake #57, upstream 5ca2a77fc4cc3e97cfd19509753653a6c237b265; not an official generated inventory entry",
+  "recommendations": [
+    {
+      "id": "opentick-r01",
+      "title": "Compact chart renderer",
+      "role": "Compact chart renderer",
+      "result": "Same fixture rendered, measured bytes/latency/memory",
+      "owners": [
+        "Market Compass",
+        "BenchmarkTHAT",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/opentick-20261221/README.md",
+      "why": "Benchmark only",
+      "next_test": "Same fixture rendered, measured bytes/latency/memory",
+      "receiving": {
+        "function_owner": "Market Compass",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "opentick-r02",
+      "title": "Indicator calculations",
+      "role": "Indicator calculations",
+      "result": "Numerical agreement on declared settings and warmup",
+      "owners": [
+        "Market Compass",
+        "BenchmarkTHAT",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/opentick-20261221/README.md",
+      "why": "Compare conventions",
+      "next_test": "Numerical agreement on declared settings and warmup",
+      "receiving": {
+        "function_owner": "Market Compass",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "opentick-r03",
+      "title": "Drawing primitives",
+      "role": "Drawing primitives",
+      "result": "Persist time/price anchors across reload and timeframe",
+      "owners": [
+        "Market Compass",
+        "BenchmarkTHAT",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/opentick-20261221/README.md",
+      "why": "Compare owner",
+      "next_test": "Persist time/price anchors across reload and timeframe",
+      "receiving": {
+        "function_owner": "Market Compass",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "opentick-r04",
+      "title": "Price alerts",
+      "role": "Price alerts",
+      "result": "Crossings, cooldown and stale data verified",
+      "owners": [
+        "Market Compass",
+        "BenchmarkTHAT",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/opentick-20261221/README.md",
+      "why": "Compare owner",
+      "next_test": "Crossings, cooldown and stale data verified",
+      "receiving": {
+        "function_owner": "Market Compass",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "opentick-r05",
+      "title": "Bar replay",
+      "role": "Bar replay",
+      "result": "No future leakage and isolated historical orders",
+      "owners": [
+        "Market Compass",
+        "BenchmarkTHAT",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/opentick-20261221/README.md",
+      "why": "Reject current chart-only execution semantics",
+      "next_test": "No future leakage and isolated historical orders",
+      "receiving": {
+        "function_owner": "Market Compass",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "opentick-r06",
+      "title": "Paper arithmetic",
+      "role": "Paper arithmetic",
+      "result": "Exact fixed-point reconciliation; no broker effects",
+      "owners": [
+        "Market Compass",
+        "BenchmarkTHAT",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/opentick-20261221/README.md",
+      "why": "Simulation only",
+      "next_test": "Exact fixed-point reconciliation; no broker effects",
+      "receiving": {
+        "function_owner": "Market Compass",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "opentick-r07",
+      "title": "Depth evidence",
+      "role": "Depth evidence",
+      "result": "Provenance, order, timestamp and reconnect validation",
+      "owners": [
+        "Market Compass",
+        "BenchmarkTHAT",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/opentick-20261221/README.md",
+      "why": "Refuse synthetic-as-real",
+      "next_test": "Provenance, order, timestamp and reconnect validation",
+      "receiving": {
+        "function_owner": "Market Compass",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    },
+    {
+      "id": "opentick-r08",
+      "title": "Portable offline browser path",
+      "role": "Portable offline browser path",
+      "result": "Network-denied clean startup and teardown",
+      "owners": [
+        "Market Compass",
+        "BenchmarkTHAT",
+        "Oh Negative"
+      ],
+      "status": "proposed",
+      "evidence_state": "unverified",
+      "source_ref": "intakes/opentick-20261221/README.md",
+      "why": "Sandbox held",
+      "next_test": "Network-denied clean startup and teardown",
+      "receiving": {
+        "function_owner": "Market Compass",
+        "result_owner": "Niece One / accepted result owner"
+      },
+      "adoption_receipt": null
+    }
+  ]
+}
