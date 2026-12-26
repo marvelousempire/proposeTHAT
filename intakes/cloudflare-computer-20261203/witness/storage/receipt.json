@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-03",
+  "scope": "isolated synthetic local Linux x86_64 witness; no product or SkillTHAT commissioning",
+  "command": "make witness",
+  "node": "v22.16.0",
+  "exit": 0,
+  "upstream": {
+    "repo": "cloudflare/computer",
+    "revision": "1bde75c922e988f8a24287d1a2e5bfce8f64dfb9",
+    "source": "packages/dofs/src/node-storage.ts",
+    "git_blob": "f07275196aaa58dc11d6a7dbe196636ead2da36c",
+    "sha256": "4180c0b98e9f72f03f8aad5e92a803fbf4050a3f6ee35806ed3cc3aa0fa93c04",
+    "license": "MIT"
+  },
+  "isolation": {
+    "host_paths_hidden": true,
+    "proc_absent": true,
+    "host_environment_hidden": true,
+    "inputs_readonly": true,
+    "output_writable": true,
+    "network_refused": "ENETUNREACH"
+  },
+  "write": {
+    "checks": [
+      "bound-write-read",
+      "outer-rollback",
+      "nested-savepoint-and-master-preserved",
+      "checkpoint"
+    ],
+    "checkpoint": {
+      "walFrames": 0,
+      "sizeBytes": 12288,
+      "durationMs": 2
+    },
+    "master_sha256": "0e507852c8a29c18850a538907fafd56af007cf801ab1e1d03f62d223fd1845d"
+  },
+  "reopen_checks": [
+    "fresh-process-reopen",
+    "same-request-readback",
+    "changed-request-refusal",
+    "no-duplicate-effect",
+    "independent-sqlite-readback",
+    "same-query-measurement",
+    "readback-does-not-change-database"
+  ],
+  "reopen_runs": [
+    {
+      "query_count": 10000,
+      "donor_ms": 88.987629,
+      "direct_ms": 50.28154000000001
+    },
+    {
+      "query_count": 10000,
+      "donor_ms": 57.98689400000001,
+      "direct_ms": 37.59437600000001
+    }
+  ],
+  "db_sha256": "29cd8d7daefed474e613c04a5ea27a04c6c656590580d321046cffaf4a699eb0",
+  "limits": [
+    "Two sequential measurements, donor first; not a robust benchmark or family-machine measurement",
+    "Node warned SQLite and type stripping experimental",
+    "Application-level replay protection is fixture logic, not an upstream guarantee",
+    "No full DOFS, workerd, Turso or pgrust execution",
+    "No formal 0051 transfer admission"
+  ]
+}

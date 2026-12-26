@@ -1,0 +1,50 @@
+{
+  "schema": "proposethat.pineal-harvest-audit/v1",
+  "date": "2026-12-03",
+  "source": {
+    "vault": "marvelousempire/cluster-that-pineal",
+    "revision": "f5b8a6c71cd2978b265e823755a0fb24e4b07c80",
+    "catalog_blob": "fc1077e292b864404ad6aab96707dc298b770f1b",
+    "wiki_blob": "bfd042a90516cbf5bde94cf2ea410c728414414d",
+    "gaps_blob": "d636bbefc2ddd8812485dd6b5c4d7c6465bec417",
+    "founding_blob": "1baf5beb9461b40079170b14e22bb001e9160e0f",
+    "skill_blob": "a18f7ff6aead71d82313d26b0c131654561e9fab"
+  },
+  "counts": {
+    "catalog_declared": 56,
+    "catalog_actual": 56,
+    "catalog_unique": 56,
+    "wiki_claimed": 75,
+    "wiki_actual": 71,
+    "wiki_unique": 71,
+    "wiki_only": 15
+  },
+  "missing_catalog_ids": [
+    "I17",
+    "I18",
+    "I19",
+    "I20",
+    "A09",
+    "A10",
+    "T09",
+    "T10",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "C09",
+    "C10",
+    "V09"
+  ],
+  "selection_rows": 26,
+  "all_selection_ids_match_wiki": true,
+  "owner_reviews": {
+    "workflow_manifesto": 5,
+    "makeway": 19,
+    "pineal_first": 21,
+    "pineal_catalog": 16
+  },
+  "scope": "GitHub source comparison, exact IDs and authored status; no catalog mutation, external deployment, installed proof or formal cherrypickTHAT transfer",
+  "canonical_forge": "HTTP 429",
+  "full_product_tests_run": false
+}

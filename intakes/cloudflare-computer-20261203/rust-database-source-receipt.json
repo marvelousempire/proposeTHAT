@@ -1,0 +1,43 @@
+{
+  "schema": "proposethat.rust-database-source-review/v1",
+  "reviewed_at": "2026-12-03",
+  "parent_review": 34,
+  "proposethat_main": "d5f4f8463f8c4a50c80fe739e154891f500db1bb",
+  "source": [
+    {
+      "repository": "malisper/pgrust",
+      "head": "df8a9bb44e98dc01f54e383affe3980aaaef0d49",
+      "version": "0.4-beta",
+      "release_announcement": "2026-10-22",
+      "license": "AGPL-3.0",
+      "readme_blob": "1e38175b93dd062a66536a2cd042979a98905443",
+      "license_blob": "ca9b05510c243996cedb25e35b8ae9ddf0ac7188"
+    },
+    {
+      "repository": "tursodatabase/turso",
+      "head": "53bbbba7aaa13fa2e2011bb901f726aad9853cd7",
+      "stable_release": "v0.8.4",
+      "prerelease": "v0.9.0-pre.8",
+      "license": "MIT",
+      "postgres_frontend": "experimental",
+      "readme_blob": "fb2ac82de6a1c212ee6e3b45d241d66d97376dd5",
+      "compat_blob": "f90a1cdb9eae2627f05c6479a4fac264db731294",
+      "license_blob": "9573cadaf0b69893bf64bb595f06c4be150366e3"
+    }
+  ],
+  "discovery": {
+    "scope": "GitHub main tree and indexes, named code/PR/issue/repository searches",
+    "named_existing_intake_found": false,
+    "canonical_forge": "HTTP 429",
+    "exhaustive": false
+  },
+  "decision": "HOLD",
+  "runtime": {
+    "installed": false,
+    "executed": false,
+    "benchmark_run": false,
+    "production_changed": false,
+    "external_service_invoked": false
+  },
+  "next": "qualify isolated embedded and client/server baseline comparisons separately"
+}

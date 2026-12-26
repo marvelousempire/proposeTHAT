@@ -1,0 +1,1 @@
+{"all_index_bytes_unchanged": true, "historical_reads": 2, "matched_rankings_and_scores": 10, "production_changed": false, "rust_runtime_tested": false, "scope": "exact Pineal C lexical referee on synthetic output", "source_blobs": {"include/pineal.h": "bab1d0b357eb8b9fbb94d8c615a82490c7bdf7c6", "src/pn_bm25.c": "43b180b77e54924698b62bf008f03c1e3260a219"}, "sqlite": "3.46.1"}
