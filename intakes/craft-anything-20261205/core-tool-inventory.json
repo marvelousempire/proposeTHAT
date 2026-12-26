@@ -1,0 +1,1897 @@
+{
+  "schema": "craft-anything.source-inventory/v1",
+  "upstream": {
+    "repository": "storytold/craft-anything",
+    "revision": "bb3209f684b1c46c7bb03a7786a9bef06c02738a",
+    "path": "docs/tools.md",
+    "blob": "73b1e7b44b5a66f017c627bced07c962d407248a"
+  },
+  "groups": {
+    "core": 37,
+    "native": 55,
+    "apple": 14,
+    "formats": 37,
+    "managed": 8,
+    "android": 14,
+    "java": 6,
+    "adb": 24,
+    "browser": 24,
+    "javascript": 11,
+    "runtime": 14,
+    "frida": 9,
+    "application": 17,
+    "database": 1,
+    "projects": 22,
+    "setup": 11,
+    "build": 7
+  },
+  "tools": [
+    {
+      "id": "core_target_open",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_target_close",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_session_show",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_targets_list",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_target_select",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_evidence_show",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_evidence_export",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_evidence_import",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_unknowns_show",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_unknown_add",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_unknown_edit",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_unknown_verify",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_evidence_groups_list",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_archive_show",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_archive_extract",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_archives_compare",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_person_ask",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_action_approve",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "assets_image_generate",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "assets_model_generate",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_investigation_show",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_brief_write",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_plan_update",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_hypothesis_record",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_hypothesis_update",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_finding_record",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_finding_edit",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_handoff_write",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_journal_read",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_report_save",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_report_write",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_overview_show",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_study",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_feature_find",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_target_triage",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_evidence_browse",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_text_read",
+      "toolset": "core",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_cursor_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_functions_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_sections_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_strings_browse",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_named_addresses_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_open_documents_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_bookmarks_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_functions_search",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_strings_find",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_bytes_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_address_offset_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_xrefs_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_name_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_comment_read",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_inline_comment_read",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_disassemble",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_callees_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_callers_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_references_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_pseudocode",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_address_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_instructions_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_find",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_instruction_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_call_site_resolve",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_data_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_name_set",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_names_set",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_comment_write",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_inline_comment_write",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_bookmark_add",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_bookmark_remove",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_function_label",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_cursor_address_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_cursor_function_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_document_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_cursor_goto",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_cursor_forward",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_cursor_back",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_call_graph_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_call_path_find",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_functions_decompile",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_name_xrefs_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_api_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_value_flow_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_dos_image_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_address_show",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_bytes_find",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_builds_line_up",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_source_folder_write",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_objdump_run",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_rizin_command_run",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_cutter_sessions_list",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_cutter_command_run",
+      "toolset": "native",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_objc_classes_list",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_objc_protocols_list",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_swift_types_list",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_dispatch_show",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_ui_action_trace",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_macho_show",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_signature_show",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_plist_show",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_slices_list",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_swift_symbols_demangle",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_nib_decode",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_archive_decode",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_assets_list",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_dylibs_resolve",
+      "toolset": "apple",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_recording_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_pe_resources_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_layout_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_crash_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_go_binary_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "formats_wasm_module_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "formats_evm_interface_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "formats_sbpf_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "formats_sbpf_disassemble",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "firmware_regions_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "firmware_image_extract",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_packed_files_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_packed_files_unpack",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "formats_bytecode_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "game_archives_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "game_pak_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "game_iostore_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "game_unity_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "game_unity_bundle_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "game_unity_asset_export",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "game_unreal_texture_export",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "game_pak_extract",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "game_unreal_sound_export",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "game_unity_code_names_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_folder_explain",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_rust_binary_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_library_calls_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_offered_symbols_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_publisher_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "formats_ai_weights_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "formats_wasm_compare",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "packets_capture_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "packets_fields_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "engines_tshark_check",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "packets_inventory_show",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "radio_recording_decode",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "radio_decoders_list",
+      "toolset": "formats",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "managed_assembly_show",
+      "toolset": "managed",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "managed_members_list",
+      "toolset": "managed",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "managed_native_calls_list",
+      "toolset": "managed",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "managed_assemblies_compare",
+      "toolset": "managed",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "managed_native_calls_verify",
+      "toolset": "managed",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "managed_reconstruction_check",
+      "toolset": "managed",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "managed_app_graph_build",
+      "toolset": "managed",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "managed_ilspy_decompile",
+      "toolset": "managed",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_package_show",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_classes_find",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_class_show",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_method_show",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_class_users_find",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_resources_read",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_components_list",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "engines_apktool_check",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_flutter_identify",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_dart_snapshot_show",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "engines_jeb_check",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_jeb_open",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_jeb_units_browse",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_jeb_decompile",
+      "toolset": "android",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "java_archive_show",
+      "toolset": "java",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "java_classes_find",
+      "toolset": "java",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "java_class_show",
+      "toolset": "java",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "java_method_show",
+      "toolset": "java",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "java_class_users_find",
+      "toolset": "java",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "java_vineflower_decompile",
+      "toolset": "java",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "engines_adb_check",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_devices_find",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_device_show",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_apps_list",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_log_read",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_app_show",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_running_processes_list",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_folder_list",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_device_features_list",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_system_services_list",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_display_show",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_window_show",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_setting_get",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_apps_find",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_app_download",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_file_download",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_screenshot_take",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_bugreport_save",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_file_upload",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_app_install",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_app_remove",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_app_launch",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_activity_open",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "adb_app_force_stop",
+      "toolset": "adb",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_browser_connect",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_pages_list",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_page_show",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_page_js_analyze",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_page_watch",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_mcp_tools_list",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_page_screenshot_take",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_snapshots_compare",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_pixels_compare",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_walkthrough_record",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_walkthrough_check",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_site_open",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_site_capture",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_page_states_capture",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_site_close",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_site_sign_in",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_site_sign_out",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_standin_build",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_standin_start",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_standin_stop",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_standin_show",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_coverage_measure",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_listeners_list",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_modules_trace",
+      "toolset": "browser",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_app_map",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_runtime_code_match",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "web_scripts_save",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_source_locate",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_sources_restore",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_electron_pages_list",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_electron_page_show",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_electron_walkthrough_record",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_runtimes_list",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_runtime_watch",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_electron_fuses_show",
+      "toolset": "javascript",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_window_capture",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "runtime_walkthrough_record",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "runtime_captures_compare",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "runtime_ui_read",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "runtime_ui_walkthrough_record",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_calls_observe",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_gdb_session_begin",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_gdb_command_run",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_gdb_session_show",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_gdb_session_end",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_rizin_session_begin",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_rizin_session_command_run",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_rizin_session_show",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "native_rizin_session_end",
+      "toolset": "runtime",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "frida_devices_find",
+      "toolset": "frida",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "frida_targets_list",
+      "toolset": "frida",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "frida_session_begin",
+      "toolset": "frida",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "frida_script_run",
+      "toolset": "frida",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "frida_session_continue",
+      "toolset": "frida",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "frida_script_forget",
+      "toolset": "frida",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "frida_session_show",
+      "toolset": "frida",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "frida_session_end",
+      "toolset": "frida",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "frida_instrument_run",
+      "toolset": "frida",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_feature_follow",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_function_explain",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_graphs_compare",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_exports_compare",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_source_import",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "js_source_bundle_compare",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_ledger_build",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_coverage_evaluate",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "android_app_graph_build",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "apple_app_graph_build",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "harmony_app_graph_build",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_function_versions_compare",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "core_evidence_exports_compare",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_changes_summarize",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_call_path_find",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_runtime_correlate",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "app_rebuild_claim_check",
+      "toolset": "application",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "db_sqlite_show",
+      "toolset": "database",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_list",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_show",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_inbox_answer",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_play",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_preview",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_open_folder",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_rename",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_plan_fold",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_duplicate",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_delete",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_questions_set",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_approvals_set",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_build_finish",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_assets_budget",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_assets_allow",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_usage_reset",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_pin_create",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_pins_list",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_pin_open",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_pin_stop",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_pin_rename",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "project_pin_delete",
+      "toolset": "projects",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "engines_list",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "engines_install",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "settings_show",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "settings_set",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "plugins_list",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "plugins_refresh",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "plugins_add",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "plugins_test",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "plugins_remove",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "engines_app_open",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "engines_analysis_stop",
+      "toolset": "setup",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "build_files_list",
+      "toolset": "build",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "build_file_read",
+      "toolset": "build",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "build_files_search",
+      "toolset": "build",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "build_file_write",
+      "toolset": "build",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "build_file_edit",
+      "toolset": "build",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "build_checklist",
+      "toolset": "build",
+      "status": "HOLD",
+      "execution": "not authorized"
+    },
+    {
+      "id": "build_command_run",
+      "toolset": "build",
+      "status": "HOLD",
+      "execution": "not authorized"
+    }
+  ],
+  "scope": "documented core only; no execution authority"
+}
