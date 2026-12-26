@@ -1,0 +1,470 @@
+{
+  "schema": "terraform.research-plan.draft/v1",
+  "date": "2026-12-14",
+  "status": "HOLD",
+  "evidence_scope": "GitHub source revision and public documentation review only; no model downloads, installation, run, benchmark, or live owner acceptance.",
+  "preserves_ids": [
+    "terraform-r01",
+    "terraform-r02",
+    "terraform-r03",
+    "terraform-r04",
+    "terraform-r05",
+    "terraform-r06",
+    "terraform-r07",
+    "terraform-r08",
+    "terraform-r09",
+    "terraform-r10"
+  ],
+  "additional_slices": [
+    {
+      "id": "terraform-r11",
+      "function": "Imagine and expand environment",
+      "result": "Proposed world with generated versus observed regions labeled.",
+      "gate": "Camera-loop and multi-view consistency; generated region never marked measured."
+    },
+    {
+      "id": "terraform-r12",
+      "function": "Train, edit and display visual splats",
+      "result": "Standalone splat asset plus independent runtime mesh and source manifest.",
+      "gate": "Held-out visual fidelity, train/render memory, viewer reopen."
+    },
+    {
+      "id": "terraform-r13",
+      "function": "Generate walkability and paths",
+      "result": "Navigable surface plus reachable/blocked route proof.",
+      "gate": "Two available routes, reject one unreachable route, preserve obstacle geometry."
+    },
+    {
+      "id": "terraform-r14",
+      "function": "Generate or retarget motion",
+      "result": "Compatible reusable motion clip with skeleton binding and explicit limitations.",
+      "gate": "Pose alignment, root transform, foot-slip and collision checks."
+    },
+    {
+      "id": "terraform-r15",
+      "function": "Optimize scene for device delivery",
+      "result": "Validated LOD/texture/geometry derivative with stable source IDs.",
+      "gate": "Size/frame-time/quality compare; skin/animation/IDs survive; original unchanged."
+    }
+  ],
+  "candidates": [
+    {
+      "repository": "facebookresearch/vggt",
+      "commit": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+      "source": "https://github.com/facebookresearch/vggt/tree/a288dd0f14786c93483e45524328726ab7b1b4ce",
+      "slices": [
+        "terraform-r02"
+      ],
+      "lane": "capture-geometry",
+      "stage": "source-reviewed",
+      "admission": "VGGT-1B-Commercial candidate; gating and exact commercial checkpoint reviewed by owner before production. Original weights noncommercial.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "facebookresearch/vggt-omega",
+      "commit": "48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+      "source": "https://github.com/facebookresearch/vggt-omega/tree/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+      "slices": [
+        "terraform-r02"
+      ],
+      "lane": "capture-geometry",
+      "stage": "source-reviewed",
+      "admission": "Research-only FAIR Noncommercial Research License at pinned code. Compare 1B-416 reproduce checkpoint after authorized access; no production admission.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "facebookresearch/sam-3d-objects",
+      "commit": "f91db411c50efee93d8db7aeb323885650f6f722",
+      "source": "https://github.com/facebookresearch/sam-3d-objects/tree/f91db411c50efee93d8db7aeb323885650f6f722",
+      "slices": [
+        "terraform-r03"
+      ],
+      "lane": "object-reconstruction",
+      "stage": "source-reviewed",
+      "admission": "Gated checkpoint; pinned setup lists Linux-64 and NVIDIA GPU with 32 GB VRAM; ARM64 build not verified; SAM license review required.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "Tencent-Hunyuan/HY-World-2.0",
+      "commit": "df9988efb87bfc0f4947eb3889411cf957478b06",
+      "source": "https://github.com/Tencent-Hunyuan/HY-World-2.0/tree/df9988efb87bfc0f4947eb3889411cf957478b06",
+      "slices": [
+        "terraform-r02",
+        "terraform-r11",
+        "terraform-r12"
+      ],
+      "lane": "capture-and-imagine",
+      "stage": "source-reviewed",
+      "admission": "Separate single-GPU reconstruction from generation; generation recommends at least 4 GPUs, tested on 8 H20; territory-limited community license.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "microsoft/TRELLIS.2",
+      "commit": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "source": "https://github.com/microsoft/TRELLIS.2/tree/75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "slices": [
+        "terraform-r03",
+        "terraform-r04"
+      ],
+      "lane": "object-generation",
+      "stage": "source-reviewed",
+      "admission": "Model/code MIT per README; dependencies separately licensed; Linux CUDA 24GB publisher requirement, A100/H100 tested only.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "Tencent-Hunyuan/Hunyuan3D-2.1",
+      "commit": "82920d643c0dc2f7bfd7255f45f62d386edfe60c",
+      "source": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/tree/82920d643c0dc2f7bfd7255f45f62d386edfe60c",
+      "slices": [
+        "terraform-r03",
+        "terraform-r04"
+      ],
+      "lane": "object-generation",
+      "stage": "source-reviewed",
+      "admission": "Publisher reports 10/21/29 GB shape/texture/both; territorial and commercial terms; macOS support claim requires backend proof.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "VAST-AI-Research/UniRig",
+      "commit": "6793c6640ff01c8fb389f3993434124bb43d2933",
+      "source": "https://github.com/VAST-AI-Research/UniRig/tree/6793c6640ff01c8fb389f3993434124bb43d2933",
+      "slices": [
+        "terraform-r06"
+      ],
+      "lane": "rigging",
+      "stage": "source-reviewed",
+      "admission": "Retain original comparison; MIT code; validate exact model availability and license.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "VAST-AI-Research/SkinTokens",
+      "commit": "273b691d35989d71cd17ff2895fdc735097b92d1",
+      "source": "https://github.com/VAST-AI-Research/SkinTokens/tree/273b691d35989d71cd17ff2895fdc735097b92d1",
+      "slices": [
+        "terraform-r06"
+      ],
+      "lane": "rigging",
+      "stage": "source-reviewed",
+      "admission": "MIT code; model terms separate; 14 GB NVIDIA requirement, CUDA build not proven.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "colmap/colmap",
+      "commit": "295f3b48efd50c8359a9de4861d9e4e339884a88",
+      "source": "https://github.com/colmap/colmap/tree/295f3b48efd50c8359a9de4861d9e4e339884a88",
+      "slices": [
+        "terraform-r02"
+      ],
+      "lane": "calibrated-reconstruction",
+      "stage": "reference-reviewed",
+      "admission": "New BSD source; test camera alignment and geometry with known dimensions.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "ArthurBrussee/brush",
+      "commit": "d43bd1e6b232c4d85112bdf7ad1c317b3973915e",
+      "source": "https://github.com/ArthurBrussee/brush/tree/d43bd1e6b232c4d85112bdf7ad1c317b3973915e",
+      "slices": [
+        "terraform-r12"
+      ],
+      "lane": "splat-training",
+      "stage": "source-reviewed",
+      "admission": "Rust/Burn + WebGPU; Apache 2.0 code; accepts COLMAP or Nerfstudio, native Mac/Linux/Windows claims; platform proof needed.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "WebODM/OpenSplat",
+      "commit": "2b90bb46088b9a7e3ca298e5ea64193f9b48c1a4",
+      "source": "https://github.com/WebODM/OpenSplat/tree/2b90bb46088b9a7e3ca298e5ea64193f9b48c1a4",
+      "slices": [
+        "terraform-r12"
+      ],
+      "lane": "splat-training",
+      "stage": "source-reviewed",
+      "admission": "Metal/MPS candidate; AGPL v3 license at pinned LICENSE.txt; assess obligations and integration boundaries before adoption.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "nerfstudio-project/gsplat",
+      "commit": "512d366b67073d77ca099ede742683c165dfc23b",
+      "source": "https://github.com/nerfstudio-project/gsplat/tree/512d366b67073d77ca099ede742683c165dfc23b",
+      "slices": [
+        "terraform-r12"
+      ],
+      "lane": "splat-training",
+      "stage": "reference-reviewed",
+      "admission": "Apache 2 source license; CUDA reference candidate; compiled ABI/backend and weights/data not established.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "playcanvas/supersplat",
+      "commit": "ad944eb8aca6eb0eff8c8e9f0e1848b269761b13",
+      "source": "https://github.com/playcanvas/supersplat/tree/ad944eb8aca6eb0eff8c8e9f0e1848b269761b13",
+      "slices": [
+        "terraform-r12"
+      ],
+      "lane": "splat-editing",
+      "stage": "reference-reviewed",
+      "admission": "MIT project; compare editor feature contracts, not adopt separate app.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "ahujasid/mcp-for-blender",
+      "commit": "72ead2e4e61649ca4ce8ff6f7b43bc212f3bbee1",
+      "source": "https://github.com/ahujasid/mcp-for-blender/tree/72ead2e4e61649ca4ce8ff6f7b43bc212f3bbee1",
+      "slices": [
+        "terraform-r05"
+      ],
+      "lane": "scene-authoring",
+      "stage": "source-reviewed",
+      "admission": "Code execution restricted by Approval Engine; telemetry disabled entirely; exact addon/distribution license review.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "Poly-Haven/Public-API",
+      "commit": "a9237895924ecef0bc4eb4412e44d8571ef27330",
+      "source": "https://github.com/Poly-Haven/Public-API/tree/a9237895924ecef0bc4eb4412e44d8571ef27330",
+      "slices": [
+        "terraform-r08"
+      ],
+      "lane": "asset-catalog",
+      "stage": "source-reviewed",
+      "admission": "Live terms require attribution and app-identifying requests; CC0 asset files maintained separately; cache hash and license.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "nv-tlabs/kimodo",
+      "commit": "e1c219c99b4b94ba48be1fb6a1cbc64ecee4c954",
+      "source": "https://github.com/nv-tlabs/kimodo/tree/e1c219c99b4b94ba48be1fb6a1cbc64ecee4c954",
+      "slices": [
+        "terraform-r14"
+      ],
+      "lane": "motion-generation",
+      "stage": "source-reviewed",
+      "admission": "SOMA-specific model variants governed by model-specific terms; publisher ~17 GB GPU, CPU text encoder option <3 GB; human first, not arbitrary creature motion.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "recastnavigation/recastnavigation",
+      "commit": "9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+      "source": "https://github.com/recastnavigation/recastnavigation/tree/9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+      "slices": [
+        "terraform-r13"
+      ],
+      "lane": "traversability",
+      "stage": "reference-reviewed",
+      "admission": "Zlib license; reuse existing qualified path if available; candidate only.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "zeux/meshoptimizer",
+      "commit": "67a14bf4845963b35b67f857234ab3baf62260d9",
+      "source": "https://github.com/zeux/meshoptimizer/tree/67a14bf4845963b35b67f857234ab3baf62260d9",
+      "slices": [
+        "terraform-r15"
+      ],
+      "lane": "geometry-optimization",
+      "stage": "reference-reviewed",
+      "admission": "gltfpack can change node names and hierarchy; check exact license and stable identity/skin/animation preservation.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "KhronosGroup/glTF",
+      "commit": "5fee79829eb718a9a62c5913de82ef0b02f81f05",
+      "source": "https://github.com/KhronosGroup/glTF/tree/5fee79829eb718a9a62c5913de82ef0b02f81f05",
+      "slices": [
+        "terraform-r10",
+        "terraform-r12"
+      ],
+      "lane": "interchange",
+      "stage": "source-reviewed",
+      "admission": "Core glTF 2.0 plus ratified KHR_gaussian_splatting extension; viewer and validator support must be qualified independently.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    },
+    {
+      "repository": "KhronosGroup/glTF-Validator",
+      "commit": "40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "source": "https://github.com/KhronosGroup/glTF-Validator/tree/40a561dad1bfaee4f1adbcb3d0fb0718fdf6b200",
+      "slices": [
+        "terraform-r10",
+        "terraform-r15"
+      ],
+      "lane": "validation",
+      "stage": "reference-reviewed",
+      "admission": "JSON validation reports, core/extension support audit; clean validation not proof of gameplay.",
+      "installed": false,
+      "executed": false,
+      "weights_verified": false
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "TF-B01",
+      "name": "Calibration room",
+      "purpose": "Captured geometry not generated guess",
+      "input": "Original synthetic 4m x 3m x 2.5m room; marked 1m reference; 40 known camera poses plus 10 held-out views",
+      "methods": [
+        "COLMAP",
+        "VGGT",
+        "VGGT-Omega research-only",
+        "WorldMirror"
+      ],
+      "checks": [
+        "camera registration coverage",
+        "absolute scale using known reference (not only similarity alignment)",
+        "median relative distance error target <=5% after scale calibration",
+        "held-out silhouette/depth/reprojection errors",
+        "missing surfaces/unobserved regions flagged"
+      ]
+    },
+    {
+      "id": "TF-B02",
+      "name": "Hero object and prop",
+      "purpose": "Separate mesh/texture from captured scene",
+      "input": "Original rigid chair and curved original stylized creature; front image plus reference views and dimensions",
+      "methods": [
+        "SAM 3D Objects",
+        "TRELLIS.2",
+        "Hunyuan3D",
+        "Apple Object Capture multi-view baseline"
+      ],
+      "checks": [
+        "valid geometry and correct orientation",
+        "held-out silhouette IoU and sampled surface distance reported",
+        "texture comparison under neutral lighting",
+        "editable independent object",
+        "manual repair minutes and file size"
+      ]
+    },
+    {
+      "id": "TF-B03",
+      "name": "Capture-to-splat",
+      "purpose": "Visual fidelity on Apple and CUDA workers",
+      "input": "Same licensed camera poses and image set as TF-B01",
+      "methods": [
+        "Brush",
+        "OpenSplat after AGPL integration review",
+        "gsplat"
+      ],
+      "checks": [
+        "held-out PSNR/SSIM and visual artifacts",
+        "train/render duration and peak memory",
+        "viewer orbit and offline reopen",
+        "report independent collision geometry rather than declaring splat solid"
+      ]
+    },
+    {
+      "id": "TF-B04",
+      "name": "Rig and motion",
+      "purpose": "Valid skeleton is not an animation",
+      "input": "Original biped and quadruped with manually authored reference skeletons, neutral pose and short deterministic clips",
+      "methods": [
+        "UniRig",
+        "SkinTokens",
+        "manual Blender rig baseline",
+        "Kimodo compatible human model only"
+      ],
+      "checks": [
+        "acyclic hierarchy and finite normalized skin weights",
+        "pose reference joints with deformation inspection",
+        "retarget matching root motion and units",
+        "foot slip and surface penetration reported",
+        "quadruped uses own authored motion unless separately qualified"
+      ]
+    },
+    {
+      "id": "TF-B05",
+      "name": "Living world receiving",
+      "purpose": "Playable original scene and recovery",
+      "input": "Original 8m x 8m forest clearing, two routes, one blocked route, independent props, creature, camera, lighting and physics fixtures",
+      "methods": [
+        "manual modular parts baseline",
+        "separated assisted pipeline",
+        "HY-World full generation held unless supported resources"
+      ],
+      "checks": [
+        "collision tests: no passage through closed wall or floor",
+        "two reachable routes and one impossible route refused",
+        "scene edits and undo, Return, save/reopen offline",
+        "export GLB zero core validator errors and independent renderer readback; splat extension support checked separately",
+        "proposed sustained 30fps at chosen target device with p95 frame time and cold-start measured",
+        "source hashes, license, settings, motion replay, last working scene intact"
+      ]
+    }
+  ],
+  "protocol": {
+    "runs": "One cold run and four warm runs per deterministic candidate/fixture with identical versions/settings; stochastic models use three fixed seeds with at least one full cold and warm repeat per compatible seed. Report sample sizes and failed runs; do not compare runs with different precision or quality as equivalent.",
+    "measurements": [
+      "wall-clock per stage",
+      "p50/p95 stage time",
+      "peak process and unified memory",
+      "backend and exact job placement",
+      "GPU utilization and thermal constraints where available",
+      "output bytes and mesh/splat counts",
+      "transfer time",
+      "quality metrics",
+      "manual correction minutes",
+      "crash/failure/rollback evidence"
+    ],
+    "fleet_topologies": [
+      "FiveMac single (native/compatible only)",
+      "DGX single (compatible only)",
+      "FiveMac capture/author, DGX heavy jobs sequential",
+      "FiveMac author while DGX generation and other Macs independent local validation",
+      "Mixed lightweight jobs on smaller eligible devices with heavy jobs queued on DGX"
+    ],
+    "unavailable": [
+      "Canonical Gitea connector 429; cannot certify deduplication or freshness.",
+      "Checkpoint files, hashes and exact model terms not verified.",
+      "No owner Council attendance, actual hardware placement, isolation or independent review.",
+      "Complete Oh Negative current capability inventory and DREAM MACHINE runtime source owner unresolved.",
+      "All engineering thresholds proposed; not user approved, and not measured."
+    ]
+  },
+  "source_record_checks": {
+    "unique_slices": 15,
+    "preserved_slices": 10,
+    "new_slices": 5,
+    "pinned_repositories": 20,
+    "fixtures": 5,
+    "validation": "Draft JSON structure, references and immutable commit format checked; not canonical engine check or runtime proof."
+  }
+}
