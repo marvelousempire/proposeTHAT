@@ -1,18 +1,19 @@
 .DEFAULT_GOAL := help
-.PHONY: help check test go start stop status
+.PHONY: help check test go start stop status prepare
 help:
-	@echo 'check / test = local research-file validation; start/go refuse unapproved execution'
+	@echo 'prepare = receive pinned source; start/go = launch local owner; stop/status = lifecycle'
 check:
 	@python3 -m json.tool manifest.json >/dev/null
 	@python3 -m json.tool recommendations.json >/dev/null
 	@python3 -m json.tool ../../records/gods-eye-view.v2.json >/dev/null
 test: check
 	@python3 ../../engine/validate_research.py ../../records/gods-eye-view.v2.json
+prepare:
+	@python3 owner.py prepare
 status:
-	@echo 'God's Eye View: HOLD; installed=false; runtime_tested=false'
+	@python3 owner.py status
 go: start
 start:
-	@echo 'HOLD: not approved for installation or launch'
-	@exit 2
+	@python3 owner.py launch
 stop:
-	@echo 'No experiment-owned process has been started'
+	@python3 owner.py stop

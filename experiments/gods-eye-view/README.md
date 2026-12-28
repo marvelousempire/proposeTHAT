@@ -1,6 +1,6 @@
 # God's Eye View — proposeTHAT research experiment
 
-Status: **HOLD / source notes only**; not installed, run or adopted.
+Status: **bounded local receiving candidate**; canonical/FiveMac acceptance remains HOLD. See [actual launch and lifecycle instructions](DELIVERY.md).
 
 Source: https://github.com/bilawalsidhu/gods-eye-view
 

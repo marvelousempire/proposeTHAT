@@ -3,13 +3,13 @@
   "id": "gods-eye-view",
   "kind": "software",
   "review_date": "2026-11-19",
-  "state": "research-proposed-runtime-unverified",
+  "state": "bounded-local-receiving-candidate",
   "upstream": {
     "repository": "bilawalsidhu/gods-eye-view",
     "url": "https://github.com/bilawalsidhu/gods-eye-view",
-    "revision": null,
-    "readme_blob_sha": null,
-    "license": "not-yet-verified"
+    "revision": "3aed61757e80a655368c152d8ae733fc8374c068",
+    "readme_blob_sha": "3efec50db52c83da8d9919896e2390f6418e85d6",
+    "license": "MIT source code; data and assets separate terms"
   },
   "installed": false,
   "tested": false,

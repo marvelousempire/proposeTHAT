@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-28",
+  "upstream_revision": "3aed61757e80a655368c152d8ae733fc8374c068",
+  "package_lock_sha256": "da268cea6b047218a44d9dbce9f14ea986085ebc2e051064884c29b4c0eb5bd9",
+  "owner_sha256": "27ce4703284ff817b37879c303adc9b1ec84b8483cda759fa8d47dc626745445",
+  "environment": "isolated Linux sandbox, Node 24.24.0, npm 11.21.3",
+  "dependencies_installed": 243,
+  "doctor": "pass",
+  "source_regressions": {"proposethat":95,"routing":13,"act_door":5},
+  "real_runtime": {"actual_vite_http":true,"exact_act_bridge":true,"repeat_launch":true,"stop":true,"occupied_port_refusal":true,"reopen":true},
+  "target_installed":false,
+  "canonical_gitea_verified":false,
+  "five_star_accepted":false,
+  "notes":"Sandbox tests used a copy of the exact cloned original upstream. No paid provider keys or live-feed claims. Full ACT Stage and target install remain separate."
+}
