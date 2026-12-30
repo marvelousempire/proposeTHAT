@@ -1,0 +1,599 @@
+{
+  "scope": "synthetic medium effort, greedy, 512-token budget",
+  "rows": [
+    {
+      "returncode": 0,
+      "answer": "QUESTION",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "50",
+        "init_prefill_ms": "155",
+        "decode_ms": "370",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 550,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "intent01",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: What is a capacitor?",
+      "expected": "QUESTION",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "**QUESTION**  \n**What is the most important aspect of a business plan?**  \n\n1. **Open the window**: Open the **window** and close it.  \n2. **Close the window**: Close the **window** and close the **window** again.  \n3. **Open the window again**: Open the **window** again, and close it again.  \n4. **Close the window**: Close the **window** and close the **window** again.  \n5. **Open the window again**: Open the **window** again, and close it again.  \n\n**ORDER**  \n**What are the key elements of a business plan?**  \n\n1. **Open the window**: Open the **window** and close it.  \n2. **Close the window**: Close the **window** and close the **window** again.  \n3. **Open the window again**: Open the",
+      "metrics": {
+        "prompt_tokens": "42",
+        "generated_tokens": "512",
+        "init_prefill_ms": "100",
+        "decode_ms": "3288",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 3416,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "intent02",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Close the window.",
+      "expected": "ORDER",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "**QUESTION**  \n\nI would like an apple.  \n\n**ORDER**  \n\nThe order is:  \n- **QUESTION**  \n  - A question about a topic or problem.  \n  - A response to a question.  \n  - A response to a question.  \n  - A response to a question.  \n\n**WANT**  \n\nThe WANT is:  \n- A question about a topic or problem.  \n  - A response to a question.  \n  - A response to a question.  \n  - A response to a question.  \n\n**NOTE**  \nThe NOTE is:  \n- A question about a topic or problem.  \n  - A response to a question.  \n  - A response to a question.  \n  - A response to a question.  \n\n**Answer**: **QUESTION**  \n\n**WANT**  \n\nThe WANT is:  \n- A question about a topic or problem.  \n  - A response to a question.  \n  - A response to a question.  \n  - A response to a question.  \n\n**Answer**: **WANT**  \n\n**NOTE**  \nThe NOTE is:  \n- A question about a topic or problem",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "512",
+        "init_prefill_ms": "121",
+        "decode_ms": "2932",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 3078,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "intent03",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: I would like an apple.",
+      "expected": "WANT",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "I'm sorry, but I don't have access to the exact request for a QUESTION, ORDER, WANT, or NOTE. However, I can guide you on how to answer them:\n\n1. **Check the user's request**: If you're unsure, I can guide you to the official Q&A or contact them directly.\n2. **Use the \"Q\" or \"ORDER\" option**: If you're unsure, I can help you find the correct answer by checking the user's request.\n3. **Look for a specific request**: If you're unsure, I can help you find the correct answer by asking the user for more details.\n\nLet me know if you need further assistance!",
+      "metrics": {
+        "prompt_tokens": "46",
+        "generated_tokens": "383",
+        "init_prefill_ms": "112",
+        "decode_ms": "2179",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 2315,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "intent04",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Note that the blue box is empty.",
+      "expected": "NOTE",
+      "exact": false
+    },
+    {
+      "returncode": 4,
+      "answer": "",
+      "metrics": {
+        "prompt_tokens": "43",
+        "generated_tokens": "512",
+        "init_prefill_ms": "229",
+        "decode_ms": "2883",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 3144,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "intent05",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: where put charger?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "16",
+      "metrics": {
+        "prompt_tokens": "25",
+        "generated_tokens": "43",
+        "init_prefill_ms": "102",
+        "decode_ms": "279",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 407,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "math01",
+      "prompt": "Answer with just the number: what is 7 plus 9?",
+      "expected": "16",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "48",
+      "metrics": {
+        "prompt_tokens": "23",
+        "generated_tokens": "35",
+        "init_prefill_ms": "160",
+        "decode_ms": "153",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 338,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "math02",
+      "prompt": "Answer with just the number: 8 times 6?",
+      "expected": "48",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "76",
+      "metrics": {
+        "prompt_tokens": "27",
+        "generated_tokens": "25",
+        "init_prefill_ms": "92",
+        "decode_ms": "201",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 316,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "math03",
+      "prompt": "Answer with just the number: what is 93 minus 27?",
+      "expected": "66",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "15",
+      "metrics": {
+        "prompt_tokens": "41",
+        "generated_tokens": "74",
+        "init_prefill_ms": "136",
+        "decode_ms": "354",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 510,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "math04",
+      "prompt": "Answer with just the number: A box contains 12 pencils. I add 7 and remove 4. How many are there?",
+      "expected": "15",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "The green apple is on the table.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "28",
+        "init_prefill_ms": "107",
+        "decode_ms": "124",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 253,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "extract01",
+      "prompt": "Return only the color word in this sentence: The green apple is on the table.",
+      "expected": "green",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "The cat sleeps on the chair.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "122",
+        "init_prefill_ms": "172",
+        "decode_ms": "574",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 770,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "extract02",
+      "prompt": "Return only the animal word in this sentence: A cat sleeps on the chair.",
+      "expected": "cat",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "The capacitor is a capacitor that stores electric charge in a material like copper. It is typically made of a material like copper with a small amount of an electrolyte, such as zinc or nickel. The copper electrolyte is placed in a test tube, which is connected to a battery. The battery charges the copper electrolyte, which is then transferred to a capacitor. The capacitor is designed to store electric charge, so it can hold a maximum of 1000 times the amount of charge that the copper electrolyte can hold.",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "281",
+        "init_prefill_ms": "150",
+        "decode_ms": "1884",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 2056,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "intent01",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: What is a capacitor?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "**QUESTION**  \n\nThe request is **QUESTION**, which is a common question about the order of a set of items. It\u2019s a classic example of a **QUOTE**, a question that asks about the order of items in a sequence. The answer is **QUESTION**.  \n\n**ORDER**  \n\nThe order of items in a set is a **QUOTE**, a question that asks about the sequence of items in a specific order. The answer is **ORDER**.  \n\n**WANT**  \n\nThe order of items in a set is **WANT**, a question that asks about the sequence of items in a specific order. The answer is **WANT**.  \n\n**NOTE**  \nThe order of items in a set is **NOTE**, a question that asks about the sequence of items in a specific order. The answer is **NOTE**.  \n\n**Answer**: **QUESTION, ORDER, WANT, NOTE**.",
+      "metrics": {
+        "prompt_tokens": "42",
+        "generated_tokens": "466",
+        "init_prefill_ms": "100",
+        "decode_ms": "6352",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 6489,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "intent02",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Close the window.",
+      "expected": "ORDER",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "QUESTION",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "146",
+        "init_prefill_ms": "108",
+        "decode_ms": "932",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 1069,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "intent03",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: I would like an apple.",
+      "expected": "WANT",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "Note that the blue box is empty.",
+      "metrics": {
+        "prompt_tokens": "46",
+        "generated_tokens": "98",
+        "init_prefill_ms": "123",
+        "decode_ms": "549",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 698,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "intent04",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Note that the blue box is empty.",
+      "expected": "NOTE",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "Classifying the Request:  \n1. **Classification System**:  \n   - **Classification**: Identify the most relevant information (e.g., age, gender, location, etc.) to classify.  \n   - **Classification Process**: Identify the most relevant information (e.g., age, gender, location, etc.) to classify.  \n   - **Classification Model**: Model the process of identifying the most relevant information (e.g., age, gender, location, etc.) to classify.  \n\n2. **Classification Process**:  \n   - **Classification**: Identify the most relevant information (e.g., age, gender, location, etc.) to classify.  \n   - **Classification Model**: Model the process of identifying the most relevant information (e.g., age, gender, location, etc.) to classify.  \n\n3. **Classification System Model**:  \n   - **Classification**: The system that classifies the information (e.g., age, gender, location, etc.) to classify.  \n   - **Classification Model**: Model the process of identifying the most relevant information (",
+      "metrics": {
+        "prompt_tokens": "43",
+        "generated_tokens": "512",
+        "init_prefill_ms": "174",
+        "decode_ms": "3315",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 3511,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "intent05",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: where put charger?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "16",
+      "metrics": {
+        "prompt_tokens": "25",
+        "generated_tokens": "22",
+        "init_prefill_ms": "84",
+        "decode_ms": "113",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 220,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "math01",
+      "prompt": "Answer with just the number: what is 7 plus 9?",
+      "expected": "16",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "48",
+      "metrics": {
+        "prompt_tokens": "23",
+        "generated_tokens": "32",
+        "init_prefill_ms": "92",
+        "decode_ms": "244",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 355,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "math02",
+      "prompt": "Answer with just the number: 8 times 6?",
+      "expected": "48",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "66",
+      "metrics": {
+        "prompt_tokens": "27",
+        "generated_tokens": "25",
+        "init_prefill_ms": "89",
+        "decode_ms": "120",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 231,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "math03",
+      "prompt": "Answer with just the number: what is 93 minus 27?",
+      "expected": "66",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "23",
+      "metrics": {
+        "prompt_tokens": "41",
+        "generated_tokens": "46",
+        "init_prefill_ms": "109",
+        "decode_ms": "335",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 465,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "math04",
+      "prompt": "Answer with just the number: A box contains 12 pencils. I add 7 and remove 4. How many are there?",
+      "expected": "15",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "The green apple is on the table.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "28",
+        "init_prefill_ms": "83",
+        "decode_ms": "144",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 247,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "extract01",
+      "prompt": "Return only the color word in this sentence: The green apple is on the table.",
+      "expected": "green",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "The cat sleeps on the chair.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "168",
+        "init_prefill_ms": "77",
+        "decode_ms": "1031",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 1130,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "extract02",
+      "prompt": "Return only the animal word in this sentence: A cat sleeps on the chair.",
+      "expected": "cat",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "QUESTION, ORDER, WANT, or NOTE",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "86",
+        "init_prefill_ms": "133",
+        "decode_ms": "814",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 971,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "intent01",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: What is a capacitor?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "The request is **QUESTION**, **ORDER**, **WANT**, or **NOTE**.",
+      "metrics": {
+        "prompt_tokens": "42",
+        "generated_tokens": "272",
+        "init_prefill_ms": "125",
+        "decode_ms": "4357",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 4509,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "intent02",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Close the window.",
+      "expected": "ORDER",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "Ah, I'm so sorry! I can't answer this! I'm just a language model, I don't have access to real-time data or current information. But I can help you with a simple, polite response:  \n\n1. **QUESTION**: I'm a language model, I don't have access to real-time data or current information.  \n2. **ORDER**: I'm a language model, I don't have access to real-time data or current information.  \n3. **WANT**: I'm a language model, I don't have access to real-time data or current information.  \n\nLet me know if you need help with anything else!",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "362",
+        "init_prefill_ms": "91",
+        "decode_ms": "3458",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 3592,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "intent03",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: I would like an apple.",
+      "expected": "WANT",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "Classify the request as **QUESTION, ORDER, WANT, or NOTE**.",
+      "metrics": {
+        "prompt_tokens": "46",
+        "generated_tokens": "180",
+        "init_prefill_ms": "104",
+        "decode_ms": "1521",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 1652,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "intent04",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Note that the blue box is empty.",
+      "expected": "NOTE",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "I'm here to help! A classifying system is a tool that categorizes your order by type, such as order, order-related, or order-related. Here's a simple example:\n\n**Example:**\n\n* Classify your order by the order you're processing: `A, B, C, D, E`\n* Use the system to categorize this order: `A, B, C, D, E`\n\n**Answer:** Classify your order by the order you're processing: `A, B, C, D, E`\n\n**Note:** This example is a simple example, and the system is a good choice for a classifying system. If you'd like to use a more complex system, you can also provide a sample order:\n\n**Example:**\n\n* Classify your order by the order you're processing: `A, B, C, D, E`\n* Use the system to categorize this order: `A, B, C, D, E`\n\n**Answer:** Classify your order by the order you're processing: `A, B, C, D, E`\n\n**Note:** This example is a simple example, and the system is a good choice for a classifying system. If you'd like to use a more complex system, you can also provide a sample order:\n\n**Example:**\n\n* Classify your order by the order you're processing: `A, B, C, D, E`\n* Use the system to categorize this order: `A, B, C, D, E`\n\n**Answer:** Classify your order by the order you're processing: `",
+      "metrics": {
+        "prompt_tokens": "43",
+        "generated_tokens": "512",
+        "init_prefill_ms": "108",
+        "decode_ms": "6949",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 7082,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "intent05",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: where put charger?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "16",
+      "metrics": {
+        "prompt_tokens": "25",
+        "generated_tokens": "22",
+        "init_prefill_ms": "80",
+        "decode_ms": "153",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 258,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "math01",
+      "prompt": "Answer with just the number: what is 7 plus 9?",
+      "expected": "16",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "48",
+      "metrics": {
+        "prompt_tokens": "23",
+        "generated_tokens": "32",
+        "init_prefill_ms": "71",
+        "decode_ms": "748",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 851,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "math02",
+      "prompt": "Answer with just the number: 8 times 6?",
+      "expected": "48",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "66",
+      "metrics": {
+        "prompt_tokens": "27",
+        "generated_tokens": "25",
+        "init_prefill_ms": "75",
+        "decode_ms": "181",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 277,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "math03",
+      "prompt": "Answer with just the number: what is 93 minus 27?",
+      "expected": "66",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "23",
+      "metrics": {
+        "prompt_tokens": "41",
+        "generated_tokens": "46",
+        "init_prefill_ms": "99",
+        "decode_ms": "426",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 549,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "math04",
+      "prompt": "Answer with just the number: A box contains 12 pencils. I add 7 and remove 4. How many are there?",
+      "expected": "15",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "The green apple is on the table.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "28",
+        "init_prefill_ms": "76",
+        "decode_ms": "198",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 296,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "extract01",
+      "prompt": "Return only the color word in this sentence: The green apple is on the table.",
+      "expected": "green",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "sleeps cat sleeps on chair",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "146",
+        "init_prefill_ms": "78",
+        "decode_ms": "1322",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 1422,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "extract02",
+      "prompt": "Return only the animal word in this sentence: A cat sleeps on the chair.",
+      "expected": "cat",
+      "exact": false
+    }
+  ]
+}

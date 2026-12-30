@@ -1,0 +1,600 @@
+{
+  "fixtures": 11,
+  "scope": "synthetic single-turn public only; not independent benchmark or physical host proof",
+  "rows": [
+    {
+      "returncode": 0,
+      "answer": "A capacitor is a device that stores charge and discharge of electric current in a form that can be used to measure the amount of charge that is being sent or received. It's a component of many electronic devices, such as smartphones, laptops,",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "64",
+        "init_prefill_ms": "133",
+        "decode_ms": "377",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 538,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "intent01",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: What is a capacitor?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "**QUESTION**\n\n**Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NOTE**.**\n\n**Answer:**\n\n**QUESTION**\n\n**Class",
+      "metrics": {
+        "prompt_tokens": "42",
+        "generated_tokens": "64",
+        "init_prefill_ms": "131",
+        "decode_ms": "259",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 443,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "intent02",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Close the window.",
+      "expected": "ORDER",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "**QUESTION**\n\n**Classification:** Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NOTE**.\n\n**Answer:**\n\n**QUESTION**",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "64",
+        "init_prefill_ms": "143",
+        "decode_ms": "271",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 437,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "intent03",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: I would like an apple.",
+      "expected": "WANT",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "Here is a QUESTION-related answer:\n\n**QUESTION:**\n\n\"Note that the blue box is empty. What is the correct answer for this request?\"\n\n**Answer:**\n\n\"Note that the blue box is",
+      "metrics": {
+        "prompt_tokens": "46",
+        "generated_tokens": "64",
+        "init_prefill_ms": "113",
+        "decode_ms": "253",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 388,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "intent04",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Note that the blue box is empty.",
+      "expected": "NOTE",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "Here are the requested response with one label only:\n\n**QUESTION**\n\n**WHERE** put charger**\n\n**ORDER**\n\n**WANT**\n\n**WANT**\n\n**OR**\n\n**Either**",
+      "metrics": {
+        "prompt_tokens": "43",
+        "generated_tokens": "64",
+        "init_prefill_ms": "146",
+        "decode_ms": "438",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 609,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "intent05",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: where put charger?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "16",
+      "metrics": {
+        "prompt_tokens": "25",
+        "generated_tokens": "11",
+        "init_prefill_ms": "311",
+        "decode_ms": "269",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 608,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "math01",
+      "prompt": "Answer with just the number: what is 7 plus 9?",
+      "expected": "16",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "8 times 6",
+      "metrics": {
+        "prompt_tokens": "23",
+        "generated_tokens": "13",
+        "init_prefill_ms": "96",
+        "decode_ms": "53",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 172,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "math02",
+      "prompt": "Answer with just the number: 8 times 6?",
+      "expected": "48",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "16\n\nThe answer is 16.",
+      "metrics": {
+        "prompt_tokens": "27",
+        "generated_tokens": "20",
+        "init_prefill_ms": "84",
+        "decode_ms": "91",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 195,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "math03",
+      "prompt": "Answer with just the number: what is 93 minus 27?",
+      "expected": "66",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "12\n\nYes, there are 12 pencils in a box.",
+      "metrics": {
+        "prompt_tokens": "41",
+        "generated_tokens": "27",
+        "init_prefill_ms": "152",
+        "decode_ms": "106",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 277,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "math04",
+      "prompt": "Answer with just the number: A box contains 12 pencils. I add 7 and remove 4. How many are there?",
+      "expected": "15",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "The green apple is on the table.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "17",
+        "init_prefill_ms": "90",
+        "decode_ms": "66",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 176,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "extract01",
+      "prompt": "Return only the color word in this sentence: The green apple is on the table.",
+      "expected": "green",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "A cat sleeps on the chair.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "17",
+        "init_prefill_ms": "143",
+        "decode_ms": "75",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 242,
+      "diagnostic": null,
+      "quant": "Q4_K_M",
+      "id": "extract02",
+      "prompt": "Return only the animal word in this sentence: A cat sleeps on the chair.",
+      "expected": "cat",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "A capacitor is a device that stores electric charge in a material such as a copper wire or a semiconductor like silicon. It's a type of capacitor that can be used to charge or discharge electric current.",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "58",
+        "init_prefill_ms": "101",
+        "decode_ms": "345",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 472,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "intent01",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: What is a capacitor?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "**QUESTION**\n\n**Classification:** Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NOTE**.\n\n**Answer:**\n\n**QUESTION**",
+      "metrics": {
+        "prompt_tokens": "42",
+        "generated_tokens": "64",
+        "init_prefill_ms": "92",
+        "decode_ms": "320",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 432,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "intent02",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Close the window.",
+      "expected": "ORDER",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "**QUESTION**\n\n**Classification:** Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NOTE**.\n\n**Answer:**\n\n**QUESTION**",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "64",
+        "init_prefill_ms": "95",
+        "decode_ms": "336",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 452,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "intent03",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: I would like an apple.",
+      "expected": "WANT",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "Here are the requested response with one label only:\n\n**QUESTION:**\n\"Note that the blue box is empty. What is the correct answer for this question?\"\n\n**ORDER:**\n\n\"Note that the blue box is empty.",
+      "metrics": {
+        "prompt_tokens": "46",
+        "generated_tokens": "64",
+        "init_prefill_ms": "98",
+        "decode_ms": "333",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 453,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "intent04",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Note that the blue box is empty.",
+      "expected": "NOTE",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "Here are the response options with one label:\n\n1. **QUESTION**\n2. **ORDER**\n3. **WANT**\n4. **NOTE**\n\n**Answer:** **QUESTION**\n\n**Note",
+      "metrics": {
+        "prompt_tokens": "43",
+        "generated_tokens": "64",
+        "init_prefill_ms": "174",
+        "decode_ms": "321",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 515,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "intent05",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: where put charger?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "16",
+      "metrics": {
+        "prompt_tokens": "25",
+        "generated_tokens": "11",
+        "init_prefill_ms": "77",
+        "decode_ms": "50",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 156,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "math01",
+      "prompt": "Answer with just the number: what is 7 plus 9?",
+      "expected": "16",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "8 times 6",
+      "metrics": {
+        "prompt_tokens": "23",
+        "generated_tokens": "13",
+        "init_prefill_ms": "110",
+        "decode_ms": "68",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 220,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "math02",
+      "prompt": "Answer with just the number: 8 times 6?",
+      "expected": "48",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "93 - 27 = 66",
+      "metrics": {
+        "prompt_tokens": "27",
+        "generated_tokens": "19",
+        "init_prefill_ms": "77",
+        "decode_ms": "108",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 205,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "math03",
+      "prompt": "Answer with just the number: what is 93 minus 27?",
+      "expected": "66",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "19",
+      "metrics": {
+        "prompt_tokens": "41",
+        "generated_tokens": "11",
+        "init_prefill_ms": "105",
+        "decode_ms": "62",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 195,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "math04",
+      "prompt": "Answer with just the number: A box contains 12 pencils. I add 7 and remove 4. How many are there?",
+      "expected": "15",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "The green apple is on the table.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "17",
+        "init_prefill_ms": "193",
+        "decode_ms": "92",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 309,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "extract01",
+      "prompt": "Return only the color word in this sentence: The green apple is on the table.",
+      "expected": "green",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "A cat sleeps on the chair.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "17",
+        "init_prefill_ms": "87",
+        "decode_ms": "96",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 213,
+      "diagnostic": null,
+      "quant": "Q8_0",
+      "id": "extract02",
+      "prompt": "Return only the animal word in this sentence: A cat sleeps on the chair.",
+      "expected": "cat",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "A capacitor is a device that stores electric charge in a material such as a copper wire or a semiconductor like silicon. It's a type of capacitor that can be used to charge or discharge electric current.\n\n**QUEST",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "64",
+        "init_prefill_ms": "111",
+        "decode_ms": "759",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 909,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "intent01",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: What is a capacitor?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "**QUESTION**\n\n**Classification:** Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NOTE**.\n\n**Answer:**\n\n**QUESTION**",
+      "metrics": {
+        "prompt_tokens": "42",
+        "generated_tokens": "64",
+        "init_prefill_ms": "114",
+        "decode_ms": "634",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 780,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "intent02",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Close the window.",
+      "expected": "ORDER",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "**QUESTION**\n\n**Classification:** Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NOTE**.\n\n**Answer:**\n\n**QUESTION**",
+      "metrics": {
+        "prompt_tokens": "44",
+        "generated_tokens": "64",
+        "init_prefill_ms": "103",
+        "decode_ms": "1916",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 2070,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "intent03",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: I would like an apple.",
+      "expected": "WANT",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "Here are the requested response with one label only:\n\n**QUESTION:**\n\n\"Note that the blue box is empty. What is the correct answer for this question?\"\n\n**ORDER:**\n\n\"The blue box is empty. What",
+      "metrics": {
+        "prompt_tokens": "46",
+        "generated_tokens": "64",
+        "init_prefill_ms": "144",
+        "decode_ms": "626",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 797,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "intent04",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: Note that the blue box is empty.",
+      "expected": "NOTE",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "Here are the response options with one label:\n\n1. **QUESTION**\n2. **ORDER**\n3. **WANT**\n4. **NOTE**\n\n**Answer:** **QUESTION**\n\n**Note",
+      "metrics": {
+        "prompt_tokens": "43",
+        "generated_tokens": "64",
+        "init_prefill_ms": "99",
+        "decode_ms": "582",
+        "stopped": "limit"
+      },
+      "elapsed_ms": 709,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "intent05",
+      "prompt": "Classify the request as QUESTION, ORDER, WANT, or NOTE. Answer with one label only. Request: where put charger?",
+      "expected": "QUESTION",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "16",
+      "metrics": {
+        "prompt_tokens": "25",
+        "generated_tokens": "11",
+        "init_prefill_ms": "78",
+        "decode_ms": "85",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 186,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "math01",
+      "prompt": "Answer with just the number: what is 7 plus 9?",
+      "expected": "16",
+      "exact": true
+    },
+    {
+      "returncode": 0,
+      "answer": "8 times 6",
+      "metrics": {
+        "prompt_tokens": "23",
+        "generated_tokens": "13",
+        "init_prefill_ms": "87",
+        "decode_ms": "94",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 202,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "math02",
+      "prompt": "Answer with just the number: 8 times 6?",
+      "expected": "48",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "93 - 27 = 66",
+      "metrics": {
+        "prompt_tokens": "27",
+        "generated_tokens": "19",
+        "init_prefill_ms": "78",
+        "decode_ms": "141",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 242,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "math03",
+      "prompt": "Answer with just the number: what is 93 minus 27?",
+      "expected": "66",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "19",
+      "metrics": {
+        "prompt_tokens": "41",
+        "generated_tokens": "11",
+        "init_prefill_ms": "138",
+        "decode_ms": "93",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 254,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "math04",
+      "prompt": "Answer with just the number: A box contains 12 pencils. I add 7 and remove 4. How many are there?",
+      "expected": "15",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "The green apple is on the table.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "17",
+        "init_prefill_ms": "86",
+        "decode_ms": "138",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 247,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "extract01",
+      "prompt": "Return only the color word in this sentence: The green apple is on the table.",
+      "expected": "green",
+      "exact": false
+    },
+    {
+      "returncode": 0,
+      "answer": "A cat sleeps on the chair.",
+      "metrics": {
+        "prompt_tokens": "28",
+        "generated_tokens": "17",
+        "init_prefill_ms": "87",
+        "decode_ms": "204",
+        "stopped": "eog"
+      },
+      "elapsed_ms": 311,
+      "diagnostic": null,
+      "quant": "F16",
+      "id": "extract02",
+      "prompt": "Return only the animal word in this sentence: A cat sleeps on the chair.",
+      "expected": "cat",
+      "exact": false
+    }
+  ]
+}

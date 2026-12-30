@@ -1,8 +1,8 @@
 {
   "schema": "proposethat.recommendations-index/v1",
   "source": "experiments/*/recommendations.json",
-  "count": 237,
-  "experiment_count": 47,
+  "count": 241,
+  "experiment_count": 48,
   "entries": [
     {
       "id": "act-v2-wordpress-watch-retarget-r01",
@@ -4278,6 +4278,91 @@
       "next_test": "Unsupported route refusals, energy per task, device coverage",
       "function_owner": "Nephew One or named owner",
       "result_owner": "Niece One / independent owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "superintelligence-1-r01",
+      "parent_id": "superintelligence-1",
+      "title": "Pinned offline edge inference",
+      "role": "Acquire exact GGUF and matching runtime; execute bounded public one-turn requests",
+      "result": "Reproduce verified sandbox output and measured memory/latency; compare native compatibility",
+      "owners": [
+        "ModelTHAT",
+        "HermesTHAT",
+        "stackTHAT",
+        "SAH"
+      ],
+      "status": "test",
+      "evidence_state": "verified",
+      "source_ref": "experiments/superintelligence-1/review.md",
+      "why": "Three variants execute locally; no operational quality acceptance",
+      "next_test": "Repeat fresh target sandbox then measure memory and energy; keep no production service.",
+      "function_owner": "ModelTHAT / Nephew FUNCTION",
+      "result_owner": "Niece RESULT / named owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "superintelligence-1-r02",
+      "parent_id": "superintelligence-1",
+      "title": "Post-machinery intent suggestions",
+      "role": "Candidate classification only after exact Brain route declines",
+      "result": "No wrong or malformed suggestion admitted as a real chair or command",
+      "owners": [
+        "AVERY good Brain",
+        "Pineal",
+        "Bootstrap Language",
+        "ClassifyTHAT"
+      ],
+      "status": "rejected",
+      "evidence_state": "failed",
+      "source_ref": "experiments/superintelligence-1/review.md",
+      "why": "Strict label tests fail across release variants",
+      "next_test": "If revisited, use independent holdout and deterministic validation; abstain on any invalid/failing output.",
+      "function_owner": "AVERY good Brain / Nephew FUNCTION",
+      "result_owner": "Niece RESULT / named owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "superintelligence-1-r03",
+      "parent_id": "superintelligence-1",
+      "title": "Calculator comparison",
+      "role": "Compare generated arithmetic to exact ledger instruments",
+      "result": "Exact verified answer or explicit abstention",
+      "owners": [
+        "CalculateTHAT",
+        "LedgerTHAT",
+        "AVERY good Brain"
+      ],
+      "status": "rejected",
+      "evidence_state": "failed",
+      "source_ref": "experiments/superintelligence-1/review.md",
+      "why": "Incorrect answers persisted at medium effort",
+      "next_test": "Use machinery exclusively for exact arithmetic; no model delegated authority.",
+      "function_owner": "CalculateTHAT / Nephew FUNCTION",
+      "result_owner": "Niece RESULT / named owner",
+      "adoption_receipt": null
+    },
+    {
+      "id": "superintelligence-1-r04",
+      "parent_id": "superintelligence-1",
+      "title": "Edge model research and packaging",
+      "role": "Study footprint and possible narrow-domain tuning on approved targets",
+      "result": "Only receive source/receipts into existing catalog and qualify actual isolated endpoint if quality improves",
+      "owners": [
+        "ProposeTHAT",
+        "ResearchTHAT",
+        "TWO",
+        "Oh Negative",
+        "ClusterTHAT",
+        "SAH"
+      ],
+      "status": "hold",
+      "evidence_state": "unverified",
+      "source_ref": "experiments/superintelligence-1/review.md",
+      "why": "Physical targets and owner integration unproven; general instruction-following fails",
+      "next_test": "Verify actual canonical owners and independent Council, run focused held-out task comparison before adoption.",
+      "function_owner": "ProposeTHAT / Nephew FUNCTION",
+      "result_owner": "Niece RESULT / named owner",
       "adoption_receipt": null
     },
     {

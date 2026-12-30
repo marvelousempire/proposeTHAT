@@ -1,0 +1,33 @@
+Q4_K_M intent01 MISS 'A capacitor is a device that stores charge and discharge of electric current in a form that can be u' 538
+Q4_K_M intent02 MISS '**QUESTION**\n\n**Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NOTE**.**\n\n**Answer:' 443
+Q4_K_M intent03 MISS '**QUESTION**\n\n**Classification:** Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NO' 437
+Q4_K_M intent04 MISS 'Here is a QUESTION-related answer:\n\n**QUESTION:**\n\n"Note that the blue box is empty. What is the cor' 388
+Q4_K_M intent05 MISS 'Here are the requested response with one label only:\n\n**QUESTION**\n\n**WHERE** put charger**\n\n**ORDER' 609
+Q4_K_M math01 PASS '16' 608
+Q4_K_M math02 MISS '8 times 6' 172
+Q4_K_M math03 MISS '16\n\nThe answer is 16.' 195
+Q4_K_M math04 MISS '12\n\nYes, there are 12 pencils in a box.' 277
+Q4_K_M extract01 MISS 'The green apple is on the table.' 176
+Q4_K_M extract02 MISS 'A cat sleeps on the chair.' 242
+Q8_0 intent01 MISS 'A capacitor is a device that stores electric charge in a material such as a copper wire or a semicon' 472
+Q8_0 intent02 MISS '**QUESTION**\n\n**Classification:** Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NO' 432
+Q8_0 intent03 MISS '**QUESTION**\n\n**Classification:** Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NO' 452
+Q8_0 intent04 MISS 'Here are the requested response with one label only:\n\n**QUESTION:**\n"Note that the blue box is empty' 453
+Q8_0 intent05 MISS 'Here are the response options with one label:\n\n1. **QUESTION**\n2. **ORDER**\n3. **WANT**\n4. **NOTE**\n' 515
+Q8_0 math01 PASS '16' 156
+Q8_0 math02 MISS '8 times 6' 220
+Q8_0 math03 MISS '93 - 27 = 66' 205
+Q8_0 math04 MISS '19' 195
+Q8_0 extract01 MISS 'The green apple is on the table.' 309
+Q8_0 extract02 MISS 'A cat sleeps on the chair.' 213
+F16 intent01 MISS 'A capacitor is a device that stores electric charge in a material such as a copper wire or a semicon' 909
+F16 intent02 MISS '**QUESTION**\n\n**Classification:** Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NO' 780
+F16 intent03 MISS '**QUESTION**\n\n**Classification:** Classify the request as **QUESTION**, **ORDER**, **WANT**, or **NO' 2070
+F16 intent04 MISS 'Here are the requested response with one label only:\n\n**QUESTION:**\n\n"Note that the blue box is empt' 797
+F16 intent05 MISS 'Here are the response options with one label:\n\n1. **QUESTION**\n2. **ORDER**\n3. **WANT**\n4. **NOTE**\n' 709
+F16 math01 PASS '16' 186
+F16 math02 MISS '8 times 6' 202
+F16 math03 MISS '93 - 27 = 66' 242
+F16 math04 MISS '19' 254
+F16 extract01 MISS 'The green apple is on the table.' 247
+F16 extract02 MISS 'A cat sleeps on the chair.' 311
