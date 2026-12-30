@@ -104,7 +104,7 @@ Read [no-effects fleet snapshot handoff](docs/HOST-AND-CLUSTER-READBACK.md). Its
 <!-- PROPOSETHAT-INVENTORY:START -->
 ## Living inventory — generated from source folders
 
-**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**48 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -120,6 +120,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Models | [penclaw glm 5 3 offensive cyber](experiments/penclaw-glm-5-3-offensive-cyber/) · [record](records/penclaw-glm-5-3-offensive-cyber.v2.json) | [upstream](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber) | HOLD | Unverified | Unverified |
 | Models | [qwen3 8 27b ultimate heretic agi neo](experiments/qwen3-8-27b-ultimate-heretic-agi-neo/) · [record](records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json) | [upstream](https://huggingface.co/DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) | HOLD | Unverified | Unverified |
 | Models | [qwenputer](experiments/qwenputer/) · [record](records/qwenputer.v2.json) | [upstream](https://github.com/divagr18/qwenputer) | RESEARCH | Unverified | Unverified |
+| Models | [superintelligence 1](experiments/superintelligence-1/) · [record](records/superintelligence-1.v2.json) | [upstream](https://github.com/CyberTofue/Superintelligence-1) | HOLD | Verified | Verified |
 | Models | [voxtral tts 2603](experiments/voxtral-tts-2603/) · [record](records/voxtral-tts-2603.v2.json) | [upstream](https://huggingface.co/mistralai/Voxtral-4B-TTS-2603) | HOLD | Unverified | Unverified |
 | Security | [crowdstrike falcon local security](experiments/crowdstrike-falcon-local-security/) · [record](records/crowdstrike-falcon-local-security.v2.json) | [upstream](https://www.crowdstrike.com/en-us/platform/) | RESEARCH | Unverified | Unverified |
 | Security | [pentest agent suite claude](experiments/pentest-agent-suite-claude/) · [record](records/pentest-agent-suite-claude.v2.json) | [upstream](https://github.com/H-mmer/pentest-agents) | HOLD | Unverified | Unverified |
@@ -166,7 +167,7 @@ This section is maintained by `python3 tools/build_inventory.py --write`. Do not
 <!-- PROPOSETHAT-RECOMMENDATIONS:START -->
 ## Living capability and recommendation index
 
-**237 tracked recommendations** linked to **47 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
+**241 tracked recommendations** linked to **48 experiment folders**. Stages reflect linked evidence; source entries alone do not prove current runtime availability.
 
 Each child has its own original research link, intended THAT owners, FUNCTION/RESULT responsibility, status and next verification step. Full descriptions and source provenance are in the parent `recommendations.json`.
 
@@ -390,6 +391,10 @@ Each child has its own original research link, intended THAT owners, FUNCTION/RE
 | [stackthat-productivity-value-opportunities](experiments/stackthat-productivity-value-opportunities/) | [Privacy-qualified media creation](experiments/stackthat-productivity-value-opportunities/recommendations.json) · `stackthat-productivity-value-opportunities-r28` | marvelousempire/makethat, proposeTHAT, StackTHAT | PROPOSED / unverified | Creation cycle time, usable output rate, local GPU efficiency, consent violations |
 | [stackthat-productivity-value-opportunities](experiments/stackthat-productivity-value-opportunities/) | [Structural retrieval and exact citation research](experiments/stackthat-productivity-value-opportunities/recommendations.json) · `stackthat-productivity-value-opportunities-r29` | marvelousempire/stack-that, proposeTHAT, StackTHAT | PROPOSED / unverified | Valid leaf IDs, section recall, citation accuracy, answer correctness |
 | [stackthat-productivity-value-opportunities](experiments/stackthat-productivity-value-opportunities/) | [Native device awareness across Apple and cluster](experiments/stackthat-productivity-value-opportunities/recommendations.json) · `stackthat-productivity-value-opportunities-r30` | marvelousempire/clusterthat, proposeTHAT, StackTHAT | PROPOSED / unverified | Unsupported route refusals, energy per task, device coverage |
+| [superintelligence-1](experiments/superintelligence-1/) | [Pinned offline edge inference](experiments/superintelligence-1/recommendations.json) · `superintelligence-1-r01` | ModelTHAT, HermesTHAT, stackTHAT, SAH | TEST / verified | Repeat fresh target sandbox then measure memory and energy; keep no production service. |
+| [superintelligence-1](experiments/superintelligence-1/) | [Post-machinery intent suggestions](experiments/superintelligence-1/recommendations.json) · `superintelligence-1-r02` | AVERY good Brain, Pineal, Bootstrap Language, ClassifyTHAT | REJECTED / failed | If revisited, use independent holdout and deterministic validation; abstain on any invalid/failing output. |
+| [superintelligence-1](experiments/superintelligence-1/) | [Calculator comparison](experiments/superintelligence-1/recommendations.json) · `superintelligence-1-r03` | CalculateTHAT, LedgerTHAT, AVERY good Brain | REJECTED / failed | Use machinery exclusively for exact arithmetic; no model delegated authority. |
+| [superintelligence-1](experiments/superintelligence-1/) | [Edge model research and packaging](experiments/superintelligence-1/recommendations.json) · `superintelligence-1-r04` | ProposeTHAT, ResearchTHAT, TWO, Oh Negative, ClusterTHAT, SAH | HOLD / unverified | Verify actual canonical owners and independent Council, run focused held-out task comparison before adoption. |
 | [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [Live Vision Mixer](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r01` | TrackThat | PROPOSED / unverified | Serve Live page and test controls |
 | [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [EfficientDet-Lite0 detector](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r02` | TrackThat | PROPOSED / unverified | Run real moving multiclass clip with hash |
 | [trackthat-live-vision-mixer](experiments/trackthat-live-vision-mixer/) | [OpenCV CSRT pixel tracking](experiments/trackthat-live-vision-mixer/recommendations.json) · `trackthat-live-vision-mixer-r03` | TrackThat | PROPOSED / unverified | Test long occlusion and re-lock |

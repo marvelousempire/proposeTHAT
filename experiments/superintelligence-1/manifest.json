@@ -1,0 +1,15 @@
+{
+ "schema":"proposethat.experiment/v1",
+ "id":"superintelligence-1",
+ "kind":"model",
+ "review_date":"2026-12-30",
+ "status":"sandbox-runtime-demonstrated-quality-gate-failed-owner-receiving-held",
+ "upstream":{"url":"https://github.com/CyberTofue/Superintelligence-1","revision":"e8c750f82772d83c976fa4d88b95bd21b8cf50e1","license":"Apache-2.0"},
+ "role":"Small offline model challenger for post-machinery, bounded non-authoritative language tasks",
+ "expected_result":"Measure exact instruction following and answer correctness against fixed synthetic fixtures; no model dispatch authority",
+ "existing_owners":["ProposeTHAT","ResearchTHAT","TWO","House of Cue Cards","AVERY good Brain","Pineal","ModelTHAT","HermesTHAT","ClusterTHAT","SAH","Oh Negative"],
+ "installed":true,"tested":true,"hardware_verified":false,"output_verified":false,
+ "local_first_required":true,"cloud_inference_allowed":false,"private_data_egress_allowed":false,"default_service_changed":false,
+ "door":null,"port":null,
+ "installation_scope":"ephemeral producer Linux x86_64 offline sandbox only; quality tests failed; no native owner acceptance"
+}

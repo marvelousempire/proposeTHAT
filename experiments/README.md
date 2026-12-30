@@ -4,7 +4,7 @@ This full index is generated from the actual folders and records. Do not edit ma
 
 ## Living inventory — generated from source folders
 
-**47 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
+**48 experiments** across 7 categories. Entries are based on actual folder manifests and matching 13-section records, not a manually curated shortlist.
 
 Source records do **not** prove installation, performance, ACT V5 delivery or physical machine readiness.
 
@@ -20,6 +20,7 @@ Source records do **not** prove installation, performance, ACT V5 delivery or ph
 | Models | [penclaw glm 5 3 offensive cyber](../experiments/penclaw-glm-5-3-offensive-cyber/) · [record](../records/penclaw-glm-5-3-offensive-cyber.v2.json) | [upstream](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber) | HOLD | Unverified | Unverified |
 | Models | [qwen3 8 27b ultimate heretic agi neo](../experiments/qwen3-8-27b-ultimate-heretic-agi-neo/) · [record](../records/qwen3-8-27b-ultimate-heretic-agi-neo.v2.json) | [upstream](https://huggingface.co/DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF) | HOLD | Unverified | Unverified |
 | Models | [qwenputer](../experiments/qwenputer/) · [record](../records/qwenputer.v2.json) | [upstream](https://github.com/divagr18/qwenputer) | RESEARCH | Unverified | Unverified |
+| Models | [superintelligence 1](../experiments/superintelligence-1/) · [record](../records/superintelligence-1.v2.json) | [upstream](https://github.com/CyberTofue/Superintelligence-1) | HOLD | Verified | Verified |
 | Models | [voxtral tts 2603](../experiments/voxtral-tts-2603/) · [record](../records/voxtral-tts-2603.v2.json) | [upstream](https://huggingface.co/mistralai/Voxtral-4B-TTS-2603) | HOLD | Unverified | Unverified |
 | Security | [crowdstrike falcon local security](../experiments/crowdstrike-falcon-local-security/) · [record](../records/crowdstrike-falcon-local-security.v2.json) | [upstream](https://www.crowdstrike.com/en-us/platform/) | RESEARCH | Unverified | Unverified |
 | Security | [pentest agent suite claude](../experiments/pentest-agent-suite-claude/) · [record](../records/pentest-agent-suite-claude.v2.json) | [upstream](https://github.com/H-mmer/pentest-agents) | HOLD | Unverified | Unverified |

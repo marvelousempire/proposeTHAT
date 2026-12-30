@@ -1,0 +1,324 @@
+{
+  "schema": "proposethat.research-record/v2",
+  "identity": {
+    "id": "superintelligence-1",
+    "kind": "model",
+    "source": "https://github.com/CyberTofue/Superintelligence-1",
+    "reviewed_at": "2026-12-30",
+    "upstream_revision": "e8c750f82772d83c976fa4d88b95bd21b8cf50e1",
+    "license": "Apache-2.0",
+    "prior_reviews": [
+      "experiments/superintelligence-1/review.md"
+    ]
+  },
+  "function_result": {
+    "role": "Bounded offline post-machinery tiny-model challenger",
+    "expected_result": "A strictly correct and well-formed synthetic answer without dispatch authority; candidate failed the acceptance gate",
+    "acceptance": [
+      "Compare against actual existing owners and observe one reproducible useful output",
+      "Apply docs/OH-NEGATIVE-PREPARATION.md using freshly reviewed, pinned Oh Negative source; ACT V5 remains a supported surface",
+      "Define bounded MicroSlices with Particular Frequency settings, owner, inputs, outputs, dependencies, refusal, recovery and observable evidence",
+      "Review all current Oh Negative capabilities for supported reuse and record applicability, reasons and evidence; unverified receivers and behavior remain on HOLD"
+    ]
+  },
+  "ecosystem": {
+    "owners_compared": [
+      "Oh Negative",
+      "ACT V5",
+      "Pineal",
+      "stackTHAT",
+      "NetworkTHAT",
+      "ClusterTHAT",
+      "Automata"
+    ],
+    "existing_capabilities": [
+      {
+        "statement": "Brain before-model exact/hold route and Fleet validated instrument boundary (GitHub mirror 4e96c2347cef03f97307d74a280a51918b8d2e8d)",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/avery-goodman-brain/blob/4e96c2347cef03f97307d74a280a51918b8d2e8d/before-model/route.mjs",
+          "observed_at": "2026-12-30"
+        }
+      },
+      {
+        "statement": "Oh Negative source settings/owner boundary (GitHub mirror 39e5e6e83900f72b6e3314d2505fd8316eb32ecb)",
+        "evidence": {
+          "state": "verified",
+          "reference": "https://github.com/marvelousempire/oh-negative-node/blob/39e5e6e83900f72b6e3314d2505fd8316eb32ecb/AGENTS.md",
+          "observed_at": "2026-12-30"
+        }
+      }
+    ],
+    "open_owners": [
+      "Verify all original product owners and accepted runtime evidence",
+      "Refresh Oh Negative source and capability inventory with exact revisions and observation dates; verify ACT V5 receiver support separately",
+      "Preserve Pineal knowledge and matrix ownership and ClusterTHAT runtime placement; preparation creates no replacement owner",
+      "ResearchTHAT/TWO/House of Cue Cards and Niece independent native receipts absent; no Forge receiving"
+    ]
+  },
+  "uniqueness": {
+    "external_advantages": [
+      {
+        "statement": "72.9M parameters; 50.8MB Q4 model file; native effort control",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/superintelligence-1/review.md",
+          "observed_at": "2026-12-30"
+        }
+      }
+    ],
+    "our_advantages": [
+      {
+        "statement": "Deterministic calculations, lexical lookup, preserved unresolved input and permissions",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/superintelligence-1/review.md",
+          "observed_at": "2026-12-30"
+        }
+      }
+    ],
+    "overlap": [
+      "Short language processing and math suggestions; strict instruction tests fail"
+    ],
+    "reusable_parts": [
+      "Bounded fixture comparison, pinned GGUF and prompt format; no production integration"
+    ]
+  },
+  "hardware": {
+    "authority": "YouSirJuan/NetworkTHAT must provide fresh owner observations",
+    "inventory_observed_at": null,
+    "machines": [
+      {
+        "id": "fivemac",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured Apple Silicon runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      },
+      {
+        "id": "dgx-spark",
+        "identity_evidence": "NetworkTHAT/YouSirJuan current reading required",
+        "configured_runtime": [],
+        "runtime_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "memory_gb": null,
+        "compute": "Actual configured NVIDIA GB10 runtime unverified",
+        "health": "unknown",
+        "observed_at": null,
+        "custom_tuning": [],
+        "reserved_services": [],
+        "power_mode": null,
+        "tuning_evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        }
+      }
+    ],
+    "storage_paths": []
+  },
+  "stack": {
+    "runtime_requirements": [
+      "llama.cpp custom architecture fork 05b0251a47c0bfb660ed71246c789eb80cdaadfa",
+      "GGUF revision 4d083ae48965e014b7b140615ef62cb32f1201ad",
+      "Producer x86_64 Linux CMake 3.31.6 GCC 14.2.0 separated namespace and private filesystem"
+    ],
+    "installed_runtime_evidence": [
+      {
+        "statement": "Producer Linux CPU build and clean reconstruction observed",
+        "evidence": {
+          "state": "verified",
+          "reference": "experiments/superintelligence-1/receipts/retest.txt",
+          "observed_at": "2026-12-30"
+        }
+      }
+    ],
+    "format": "GGUF v3, superintelligence",
+    "model_training": "unverified"
+  },
+  "cluster": {
+    "owner": "ClusterTHAT",
+    "strategies": [
+      {
+        "id": "fivemac-alone",
+        "kind": "single",
+        "workers": [
+          "fivemac"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current toolchain and host availability unverified"
+      },
+      {
+        "id": "dgx-alone",
+        "kind": "single",
+        "workers": [
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Current configuration and service contention unverified"
+      },
+      {
+        "id": "independent-parallel",
+        "kind": "parallel",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Workload partition and service coordination unverified"
+      },
+      {
+        "id": "pipeline",
+        "kind": "pipeline",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "candidate",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "Network, staged transfer and owner outputs unmeasured"
+      },
+      {
+        "id": "distributed-model",
+        "kind": "distributed-model",
+        "workers": [
+          "fivemac",
+          "dgx-spark"
+        ],
+        "state": "blocked",
+        "evidence": {
+          "state": "unknown",
+          "reference": null,
+          "observed_at": null
+        },
+        "bottleneck": "No verified cross-vendor model sharding; irrelevant to non-model candidates unless later justified"
+      }
+    ],
+    "selected_strategy": null,
+    "reason": "No model or program placement qualified from source metadata"
+  },
+  "performance": {
+    "baseline": {
+      "source": null,
+      "value": null,
+      "unit": null,
+      "workload": null,
+      "observed_at": null
+    },
+    "candidate": {
+      "source": "experiments/superintelligence-1/receipts/qualification-medium.json",
+      "value": 4,
+      "unit": "exact matches of 11",
+      "workload": "Q4 medium single-turn synthetic prompt fixture",
+      "observed_at": "2026-12-30"
+    },
+    "comparison_valid": false
+  },
+  "risk_privacy": {
+    "risks": [
+      "Custom fork compatibility and supply chain",
+      "Failed strict instructions and incorrect calculations",
+      "Benchmark family overlap and self-report, real hardware/runtime unknown",
+      "No live canonical or independent Council receipt"
+    ],
+    "data_boundary": "Producer offline sandbox only; public synthetic requests; no private data, cloud or owner dispatch",
+    "authorization": "pending",
+    "protect_running_services": true
+  },
+  "experiment": {
+    "folder": "experiments/superintelligence-1",
+    "setup_state": "verified-running",
+    "test_state": "failed",
+    "test_plan": [
+      "Pin exact source, license and dependency closure",
+      "Refresh current Oh Negative owner source and capability inventory; record reuse, adapt, blocked or not-applicable with a reason and source evidence for each capability",
+      "Prepare Oh Negative first and retain ACT V5 support under docs/OH-NEGATIVE-PREPARATION.md; keep source preparation separate from accepted receiver execution",
+      "Describe and review each MicroSlice's Particular Frequency settings, owner, inputs, outputs, dependencies, refusal, recovery and evidence before any execution",
+      "Compare current owners and hardware; retain Pineal knowledge and matrices and ClusterTHAT placement authority",
+      "Run isolated original-behavior check only through an authorized existing owner",
+      "Prove same-work result and recovery with exact output receipts before qualifying any surface or runtime",
+      "Actual test: 66 public calls, 13 strict outputs correct, no adoption. Repeat native owner acceptance only if quality improves."
+    ],
+    "rollback": "No production effect; abandon isolated experiment only"
+  },
+  "decision": {
+    "state": "hold",
+    "reason": "Real sandbox inference verified but strict quality gate failed (13/66); no authority or native receiving",
+    "next_action": "Keep existing Brain machinery, record negative qualification; canonical Forge owner and independent readback before any renewed pilot",
+    "human_acceptance": "pending"
+  },
+  "presentation": {
+    "mode": "none",
+    "receiver_verified": false,
+    "stage_verified": false
+  },
+  "receipts": {
+    "source": {
+      "state": "verified",
+      "reference": "experiments/superintelligence-1/receipts/hf-metadata.json",
+      "observed_at": "2026-12-30"
+    },
+    "installed": {
+      "state": "verified",
+      "reference": "experiments/superintelligence-1/receipts/build-simple-chat.log",
+      "observed_at": "2026-12-30"
+    },
+    "running": {
+      "state": "verified",
+      "reference": "experiments/superintelligence-1/receipts/qualification.json",
+      "observed_at": "2026-12-30"
+    },
+    "tested": {
+      "state": "verified",
+      "reference": "experiments/superintelligence-1/receipts/qualification-medium.json",
+      "observed_at": "2026-12-30"
+    },
+    "benchmarked": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    },
+    "production_changed": {
+      "state": "unknown",
+      "reference": null,
+      "observed_at": null
+    }
+  }
+}
